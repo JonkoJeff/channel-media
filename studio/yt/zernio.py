@@ -104,7 +104,7 @@ elif cmd == "shorts":
     plid = None if ch == "religion" else cfg.get("playlists", {}).get("Money Shorts" if ch == "moneyatnight" else "Psychology Shorts")
     for sid, url in sorted(res.get("shorts", {}).items()):
         if sid in done: continue
-        yt_account(ch); m = meta.get(sid, {}); f = os.path.join(TMP, f"{sid}.mp4")
+        yt_account(ch); m = meta.get(sid) or res.get("shorts_meta", {}).get(sid, {}); f = os.path.join(TMP, f"{sid}.mp4")
         pre = f"{m.get('title', '')}\n\n"[:40]
         ex = existing(pre) if m.get("title") else None   # FAILSAFE: this Short already exists on Zernio -> adopt, never post twice
         if ex:

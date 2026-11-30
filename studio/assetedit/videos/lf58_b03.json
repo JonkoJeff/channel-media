@@ -1,0 +1,138 @@
+{
+ "id": "lf58_b03",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "There are two opposite beliefs about what sleep talk sounds like. One says it's all mumbling, and any words you think you caught were your own imagination filling gaps. The other says a sleep talker speaks clearly, like someone reading aloud. By late morning, as Clara and Samira walk down the lane to the harbour, they've each taken one side.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A03",
+    "bg": "bedroom_night",
+    "n": 2,
+    "title": "Gibberish, or clear speech?"
+   }
+  },
+  {
+   "say": "One of the most detailed looks we have comes from a team in France led by the neurologist Isabelle Arnulf, published in the journal Sleep in 2017. They gathered recordings of people talking during nights in the sleep laboratory, and then took them apart almost the way a linguist would, counting sounds, words, sentences, tone, pauses and who was being addressed.",
+   "show": {
+    "type": "study",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "who": "Isabelle Arnulf and colleagues",
+    "where": "Sleep, 2017",
+    "what": "Researchers recorded speech from sleepers in the laboratory and analysed every utterance"
+   }
+  },
+  {
+   "say": "There's an important detail to hold on to. The study included 232 people, and most of them were being seen because of conditions that cause unusual behaviour at night, such as sleepwalking, sleep terrors, or acting out dreams. Only a handful were healthy volunteers. So this is a rich window into sleep speech, but it isn't a perfect picture of an ordinary night in an ordinary bedroom.",
+   "show": {
+    "type": "stat",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "title": "People in the study",
+    "big": "232",
+    "label": "most of them patients with unusual sleep behaviours"
+   }
+  },
+  {
+   "say": "From those nights the researchers collected 883 separate episodes. Think of each one as a little burst, something that might last a second or somewhat longer. A mutter, a shout, a laugh, a full remark. It's a surprisingly large collection for something so fleeting, and it let the team ask not just whether sleepers talk, but how.",
+   "show": {
+    "type": "stat",
+    "sprite": "A10",
+    "bg": "autumn_overlook",
+    "title": "Speech episodes captured",
+    "big": "883",
+    "label": "moments of talking, mumbling, shouting or laughing"
+   }
+  },
+  {
+   "say": "Here's the first answer. Fifty-nine percent of what they captured wasn't understandable speech. It was mumbling, shouting, whispering or laughing. So more often than not, if you listen to a sleeper, what you get is the shape of talking without clear content. Clara, who had been arguing for gibberish, looks pleased with herself and walks a little faster.",
+   "show": {
+    "type": "stat",
+    "sprite": "N14",
+    "bg": "conspiracy_board",
+    "title": "Not clear words",
+    "big": "59%",
+    "label": "of the utterances were mumbles, shouts, whispers or laughs"
+   }
+  },
+  {
+   "say": "But Samira gets her turn. Among all that murmuring, the researchers could make out 3,349 understandable words. Real words, in real order, often in whole sentences. So both beliefs are partly right. Much of sleep talk is blurred, and a good share of it is perfectly recognisable language, sometimes startlingly crisp.",
+   "show": {
+    "type": "stat",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "title": "Words they could make out",
+    "big": "3,349",
+    "label": "understandable words across the recordings"
+   }
+  },
+  {
+   "say": "Why would so much come out muddy? One plausible part of the story is that speaking well takes fine, fast coordination of the lips, tongue, jaw and breath, and during sleep the body's muscles are generally more relaxed. A sentence that starts out clearly in the brain might reach the room as a soft blur. That's an explanation that fits what we know, though it hasn't been neatly proven for every utterance.",
+   "show": {
+    "type": "char",
+    "sprite": "N22",
+    "bg": "neon_alley_rain",
+    "cap": "Why so much is blurred",
+    "sub": "A sleepy mouth"
+   }
+  },
+  {
+   "say": "It helps to imagine sleep talk as a range, with soft murmurs at one end and complete remarks at the other. The same person can produce several kinds on the same night. Clara's blue sentence sat near the clear end. An hour earlier, for all anyone knows, she may have been making small, shapeless sounds that nobody woke up to hear.",
+   "show": {
+    "type": "list",
+    "sprite": "N07",
+    "bg": "living_room_day",
+    "title": "The range of sounds",
+    "items": [
+     "A murmur",
+     "A whisper",
+     "A laugh",
+     "A sudden shout",
+     "A single clear word",
+     "A full sentence with a pause for a reply"
+    ]
+   }
+  },
+  {
+   "say": "Down at the harbour the water slaps gently against the stones, and the boats knock together. It's full of sound that almost seems to mean something. Our ears are eager to find words. That's worth remembering whenever someone reports a sleeper's exact sentence, because a half-awake listener may tidy a mumble into something far neater than what was really there.",
+   "show": {
+    "type": "photo",
+    "file": "lf58_b03_01.jpg",
+    "cap": "Rope and water at the harbour"
+   }
+  },
+  {
+   "say": "This is one reason researchers prefer recordings to bedside reports. A person woken from their own sleep hears something, builds a meaning around it, drifts off again, and describes it hours later. Each step can smooth the edges. Samira insists she was wide awake and that the sentence was exactly as she said. Clara asks whether she wrote it down. Samira had not.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "bedroom_night",
+    "cap": "The listener's edit",
+    "sub": "Memory tidies things up"
+   }
+  },
+  {
+   "say": "They agree, as a sort of friendly wager, that Samira can leave a recorder running on her own side of the room tonight, with Clara's permission, so that any further announcements are preserved. Permission matters here. A recording of a sleeping person is a recording of someone who can't say yes or no in the moment, so it's only fair to ask beforehand, while they're awake.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "street_day",
+    "cap": "A small experiment",
+    "sub": "A phone on the table"
+   }
+  },
+  {
+   "say": "So belief number two turns out to be a false choice. Sleep talk is neither all gibberish nor all clear speech. In that large laboratory sample, most utterances weren't understandable, and thousands of words still came through. And that raises a better question. When the words are clear, are they strung together properly? Or are they just a heap of vocabulary, tipped out at random?",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "cafe_sunset",
+    "cap": "The second verdict",
+    "sub": "A bit of both"
+   }
+  }
+ ]
+}

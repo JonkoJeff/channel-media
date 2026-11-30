@@ -1,0 +1,157 @@
+{
+ "id": "lf58_b13",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "To send an answer from inside sleep, a person would need to know they were dreaming, remember an arrangement made while awake, understand a question from outside, and then signal back without waking up. It sounds like a great deal to ask. But there's a kind of dreamer who makes a good partner for such a test, the lucid dreamer, who realises during a dream that it is a dream.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A05",
+    "bg": "street_day",
+    "n": 12,
+    "title": "A reply from inside a dream"
+   }
+  },
+  {
+   "say": "Many people have had at least one dream like this, a moment of noticing, oh, I'm dreaming. A smaller number have them often, or practise bringing them on. Researchers had already shown, decades ago, that some lucid dreamers could signal from REM sleep by moving their eyes in a pattern agreed beforehand, since the eyes escape the general stillness of that stage.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "bedroom_night",
+    "cap": "Lucid dreaming",
+    "sub": "Knowing you're asleep"
+   }
+  },
+  {
+   "say": "In 2021, Karen Konkoly, Ken Paller and a group of colleagues in the United States, France, Germany and the Netherlands published something remarkable. Working in separate laboratories, they tried to ask sleeping people questions while those people were in verified lucid dreams, and to receive answers in real time, while brain and eye activity confirmed that they were still asleep.",
+   "show": {
+    "type": "study",
+    "sprite": "N27",
+    "bg": "street_day",
+    "who": "Karen Konkoly, Ken Paller and colleagues",
+    "where": "Current Biology, 2021",
+    "what": "Teams in four countries put simple questions to people during verified lucid dreams"
+   }
+  },
+  {
+   "say": "There were 36 participants across the work, people who reported remembering dreams and who had been prepared for lucid dreaming. The questions were modest on purpose. A little sum, such as eight minus six, or a yes or no. The answer came back as a number of eye movements, or in one laboratory as tiny, deliberate twitches of the face.",
+   "show": {
+    "type": "stat",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "title": "Participants",
+    "big": "36",
+    "label": "people trained or experienced in noticing their dreams"
+   }
+  },
+  {
+   "say": "The researchers counted 158 attempts made while lucidity had been confirmed. That careful filter matters, because it means they weren't simply picking out lucky moments afterwards. For each attempt, they asked what came back. Was it the right answer, a wrong one, something unclear, or nothing at all?",
+   "show": {
+    "type": "stat",
+    "sprite": "A15",
+    "bg": "street_day",
+    "title": "Attempts at contact",
+    "big": "158",
+    "label": "trials where the dream was verified as lucid and a question was sent"
+   }
+  },
+  {
+   "say": "The most common result, at about 60 percent, was no response. But about 18 percent of attempts received a correct answer, a similar share was ambiguous, and only around 3 percent were clearly wrong. Eighteen percent may sound small. Consider that each one means a sleeping person heard a sum, solved it, and signalled the result, while the instruments still showed sleep.",
+   "show": {
+    "type": "bars",
+    "sprite": "A04",
+    "bg": "attic_rain",
+    "title": "What came back",
+    "unit": "percent of attempts, rounded",
+    "bars": [
+     [
+      "No reply",
+      60.0
+     ],
+     [
+      "Correct",
+      18.0
+     ],
+     [
+      "Unclear",
+      18.0
+     ],
+     [
+      "Wrong",
+      3.0
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Afterwards, some dreamers described how the questions had arrived. A voice might seem to come from outside the scene, like narration, or be woven into the story, coming from a radio or some other part of the dream. The outside world didn't always arrive as itself. The dream sometimes found a costume for it first, then let the dreamer reply.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "bedroom_night",
+    "cap": "Questions in disguise",
+    "sub": "How the dream took them in"
+   }
+  },
+  {
+   "say": "Now the limits, because they're important. These results concern lucid dreaming, in people prepared for it, in laboratories, and even then most attempts got nothing back. It would be a large mistake to conclude that an ordinary sleeper can hold a conversation with you, or that the mumbling person beside you is answering your questions. The study shows that two-way contact is possible under special conditions.",
+   "show": {
+    "type": "char",
+    "sprite": "A20",
+    "bg": "street_day",
+    "cap": "The limits",
+    "sub": "Special dreamers, special nights"
+   }
+  },
+  {
+   "say": "Notice too that these replies weren't speech. They travelled through eye movements and small muscle signals that had been agreed in advance. Ordinary sleep talk is unplanned. The speaker doesn't know it's happening and hasn't made any arrangement with you. So the two things are cousins at most, both reminding us that the border between asleep and awake can be crossed in more ways than we assumed.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "bedroom_night",
+    "cap": "Not the same as sleep talk",
+    "sub": "Eyes, not voices"
+   }
+  },
+  {
+   "say": "Samira likes the picture of it, someone sitting in a dim control room, carefully reading a sum into a microphone, and then staring at a jagged line on a screen, waiting for two flicks of a sleeper's eyes. It's patient work. A great many questions go out and meet only quiet. And then, once in a while, the line jumps twice.",
+   "show": {
+    "type": "photo",
+    "file": "lf58_b13_01.jpg",
+    "cap": "A question into the night"
+   }
+  },
+  {
+   "say": "Clara asks whether Samira should try a sum on her tonight. Samira points out that Clara has never had a lucid dream, has no agreed signal, and would be cross to be woken by mental arithmetic. All true. They settle on the simpler arrangement. The recorder runs, nobody asks anything, and whatever turns up can be discussed over toast.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "cap": "Could I try tonight?",
+    "sub": "A friendly warning"
+   }
+  },
+  {
+   "say": "It follows that anything a sleeper seems to agree to shouldn't be relied upon. If you ask who's making coffee and hear a drowsy, me, that isn't an arrangement. The words may have no connection to your question, and even if some of it got through, nothing says it will be stored. Ask again in daylight, preferably after the coffee.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "living_room_day",
+    "cap": "Answers aren't promises",
+    "sub": "Don't rely on it"
+   }
+  },
+  {
+   "say": "So the eighth belief is wrong as a blanket statement. Sleepers can register some of what's said, and in special circumstances a dreamer has taken a question in and answered it. At the same time, none of that means your sleeping friend is listening to you in any ordinary sense. Both halves are true, and the interesting part lives between them.",
+   "show": {
+    "type": "char",
+    "sprite": "N14",
+    "bg": "bedroom_night",
+    "cap": "The eighth verdict",
+    "sub": "Not simply deaf"
+   }
+  }
+ ]
+}

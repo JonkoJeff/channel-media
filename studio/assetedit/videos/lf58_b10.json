@@ -1,0 +1,133 @@
+{
+ "id": "lf58_b10",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Here's the belief with the sharpest edge. If the guard is down, the truth comes out. Films and stories love this idea, the sleeper who murmurs a name, the partner who sits very still in the dark, listening. Back at the cottage, making a late lunch, Clara asks it lightly, but not entirely lightly. Could I give something away without knowing?",
+   "show": {
+    "type": "chapter",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "n": 9,
+    "title": "Does it give away secrets?"
+   }
+  },
+  {
+   "say": "The most honest place to start is with what the research doesn't contain. There's no body of evidence showing that statements made during sleep are accurate. Nobody has established that a sleeping sentence is more truthful than a waking one, and what we've already seen gives good reasons to doubt it. The words often don't even match the dream in progress, let alone the facts of the sleeper's life.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "cap": "What we don't have",
+    "sub": "No test of truthfulness"
+   }
+  },
+  {
+   "say": "Think about what dreams do. They put you back in a school you left years ago, give you a dog you've never owned, and seat a stranger at the table who is somehow also your aunt. You can feel entirely sincere inside that world. A sentence spoken from there may be perfectly sincere and completely false, because it's a remark about things that never happened.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "cafe_sunset",
+    "cap": "Dreams invent freely",
+    "sub": "Places that never were"
+   }
+  },
+  {
+   "say": "Put these together. The link to real events is unreliable. The setting may be made up. Much of the sound is unclear. A listener, especially a worried one, will naturally fill the gaps with whatever they already fear or hope. And in the morning the speaker usually can't say what they meant. It would be hard to design a weaker kind of testimony.",
+   "show": {
+    "type": "list",
+    "sprite": "A05",
+    "bg": "cabin_fireplace",
+    "title": "Why a sleeping sentence is poor evidence",
+    "items": [
+     "No reliable link to real events",
+     "Context is often invented",
+     "Many words are unclear",
+     "The listener fills the gaps",
+     "The speaker usually can't explain it"
+    ]
+   }
+  },
+  {
+   "say": "And why can't the speaker explain it? Part of the answer lies in how memory behaves around sleep. In a study published in 1994, James Wyatt, Richard Bootzin and their colleagues presented word pairs to people around the time they were going to sleep, and woke them later to test what had stayed. Material that arrived in the last moments before sleep was remembered especially poorly.",
+   "show": {
+    "type": "study",
+    "sprite": "N27",
+    "bg": "living_room_day",
+    "who": "James Wyatt, Richard Bootzin and colleagues",
+    "where": "Sleep, 1994",
+    "what": "Showed people word pairs around bedtime and tested what they could remember after sleeping"
+   }
+  },
+  {
+   "say": "It seems that laying down a new memory needs some waking time afterwards, and sleep arriving too quickly can cut that short. Something said in the middle of sleep is in an even worse position. So when Clara says she remembers nothing about the blue instruction, that isn't suspicious. It's exactly what you'd expect, even if she'd said it loudly and twice.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "autumn_overlook",
+    "cap": "The tape doesn't save",
+    "sub": "Gone by morning"
+   }
+  },
+  {
+   "say": "The same applies to the short awakenings that dot every night. You turn over, notice the time, perhaps mutter something, and by morning none of it exists for you. People are often surprised to learn how much happened between lights out and the alarm. The night feels like one smooth gap largely because the little interruptions never made it into memory.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cafe_sunset",
+    "cap": "Brief wakings vanish too",
+    "sub": "A night of small gaps"
+   }
+  },
+  {
+   "say": "So suppose you do hear something that worries you. A name, an apology, an angry phrase. It's very human to want to treat it as a clue. The fairest thing the evidence allows is to say that you can't read it that way. If something about the relationship is troubling you, that's worth a calm conversation about the waking worry, and not a cross-examination about a sentence the other person never knew they said.",
+   "show": {
+    "type": "char",
+    "sprite": "A20",
+    "bg": "rooftop_dusk",
+    "cap": "If you heard something upsetting",
+    "sub": "Please go gently"
+   }
+  },
+  {
+   "say": "Some people are tempted to ask questions while the sleeper is still talking, to see what else comes out. It's kinder not to. The person can't agree to it, can't check what they're saying, and may answer with pure invention. Whatever you collected would tell you very little, and would feel, quite reasonably, like an intrusion if the positions were reversed.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "cap": "Don't interrogate a sleeper",
+    "sub": "They can't consent"
+   }
+  },
+  {
+   "say": "Clara cuts two tomatoes and thinks about it. She says it's oddly reassuring. Her sleeping self turns out to be a hopeless witness, someone who invents settings, mangles half the words and then forgets the whole interview. Samira agrees. I wouldn't hire her, she says. I wouldn't even ask her the way to the shop.",
+   "show": {
+    "type": "photo",
+    "file": "lf58_b10_01.jpg",
+    "cap": "An unreliable witness"
+   }
+  },
+  {
+   "say": "There's a modern twist to all this. Phones and apps can now record a whole night, and it's easy to share the funniest clip. It's worth pausing first. The person on the recording never chose those words. Ask them, while they're awake, whether they're happy to be recorded at all, and again before anyone else hears it. Most people like being asked, and some really would rather not.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "autumn_overlook",
+    "cap": "Recordings and privacy",
+    "sub": "Whose words are they?"
+   }
+  },
+  {
+   "say": "So belief seven doesn't stand. Sleep talk isn't a truth serum. It may occasionally touch on something real, as dreams sometimes do, but you can't tell which fragment that is from the fragment alone. Treat it as night weather, interesting to notice and unwise to build anything on. And yet the idea is remarkably hard to shake, which is worth a moment of its own before we move on.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "cap": "The seventh verdict",
+    "sub": "Not a confession"
+   }
+  }
+ ]
+}

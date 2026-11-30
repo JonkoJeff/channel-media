@@ -1,0 +1,146 @@
+{
+ "id": "lf58_b06",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "The fifth belief is probably the most widespread of all. If someone is talking in their sleep, they must be dreaming, and dreaming happens in the famous stage with the flickering eyes. It all seems to fit together so neatly. As they climb the cliff path in the early afternoon, with the grass blowing flat around their ankles, Samira explains why the neatness is misleading.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N29",
+    "bg": "rooftop_dusk",
+    "n": 5,
+    "title": "Only when dreaming?"
+   }
+  },
+  {
+   "say": "In 1953, Eugene Aserinsky and Nathaniel Kleitman reported something that changed how people thought about the night. During sleep there were recurring periods when the eyes darted about under closed lids, and sleepers woken then often described vivid dreams. This became known as REM sleep, for rapid eye movement. The rest of sleep was grouped together as non-REM.",
+   "show": {
+    "type": "study",
+    "sprite": "A01",
+    "bg": "street_day",
+    "who": "Eugene Aserinsky and Nathaniel Kleitman",
+    "where": "Science, 1953",
+    "what": "Reported regular periods of rapid eye movement during sleep, linked with reports of dreaming"
+   }
+  },
+  {
+   "say": "A typical night moves through these in cycles of very roughly an hour and a half. You drift from light sleep into deeper sleep, spend a while in the slow, heavy kind, come up again and pass into REM, and then begin once more. The deep sleep tends to be thickest early in the night. The REM periods generally grow longer towards morning.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "autumn_overlook",
+    "title": "A night's rough map",
+    "items": [
+     "Light sleep",
+     "Deeper sleep",
+     "The deepest, slow-wave sleep",
+     "REM sleep",
+     "The cycle repeats several times"
+    ]
+   }
+  },
+  {
+   "say": "So here's the simple sketch. REM takes up little of the early night and more of the later hours. Again, treat it as an outline and not a measurement of anyone in particular. If sleep talking happened only during REM, you'd expect to hear it bunched up in those later stretches, and almost never in the deep sleep soon after somebody dozes off.",
+   "show": {
+    "type": "curve",
+    "sprite": "A03",
+    "bg": "cafe_sunset",
+    "title": "REM sleep across one night, in outline",
+    "x": "hours asleep",
+    "y": "share of REM",
+    "peak": 0.85,
+    "label": "towards morning"
+   }
+  },
+  {
+   "say": "That isn't what researchers find. Sleep talking has been recorded in light sleep, in deep sleep and in REM sleep. The 2017 analysis compared them and found differences in flavour, with questions and negations and swearing more frequent outside REM, while bouts of verbal abuse lasted longer in REM and were mostly insulting or condemning. But the talking itself belongs to no single stage.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "What recordings show",
+    "sub": "Talk in every stage"
+   }
+  },
+  {
+   "say": "The old idea that dreaming happens only in REM has also softened. When people are woken from non-REM sleep, they quite often report some kind of experience too, although these reports tend, on average, to be briefer or more thought-like. So there are two separate things to untangle. Talking can happen outside REM, and some form of dreaming can happen outside REM as well.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "autumn_overlook",
+    "cap": "Dreams outside REM",
+    "sub": "Less tidy than once thought"
+   }
+  },
+  {
+   "say": "There's a lovely wrinkle here. During REM sleep, most of the body's major muscles are normally switched very low, a state often called atonia. It's thought to keep us from acting out what we dream. Breathing carries on, and the eyes still move. So when speech does break through in REM, something has briefly slipped past that general hush, long enough to get a few words out.",
+   "show": {
+    "type": "char",
+    "sprite": "A04",
+    "bg": "bedroom_night",
+    "cap": "The body in REM",
+    "sub": "Usually held still"
+   }
+  },
+  {
+   "say": "For most people, most of the time, that brake does its job well. A dream may involve running, climbing and long arguments, while the sleeper lies perfectly still and silent. Small twitches and the odd murmur aren't unusual. Later this evening we'll meet a condition in which the brake fails much more seriously, and why that one deserves a doctor's attention.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "cap": "The quiet brake",
+    "sub": "Mostly it works"
+   }
+  },
+  {
+   "say": "From the top of the path the whole bay opens out, grey and silver, with the cottage a small square at the far end. Samira says she heard Clara not long after they'd put the lights out, perhaps within the first hour or two. If that's right, it was early in the night, when deep sleep is usually plentiful and REM is still scarce.",
+   "show": {
+    "type": "photo",
+    "file": "lf58_b06_01.jpg",
+    "cap": "The path above the bay"
+   }
+  },
+  {
+   "say": "Can we say for certain what stage Clara was in? No. Timing gives a hint and nothing more. To know, you'd need sensors recording her brain waves, eye movements and muscle activity while she spoke. That's what a sleep laboratory does, and it's the reason so much of what we know comes from nights spent wired up in a quiet room with a microphone nearby.",
+   "show": {
+    "type": "char",
+    "sprite": "N07",
+    "bg": "rooftop_dusk",
+    "cap": "What we can't tell",
+    "sub": "Without electrodes"
+   }
+  },
+  {
+   "say": "Researchers have long wondered whether you could tell the stage from the sound. There are tendencies. Some REM utterances sound closely tied to an unfolding story, and some from deeper sleep sound abrupt or confused. But these are tendencies across many recordings. Listening to a single sentence through a cottage wall, nobody could reliably say which stage it came from.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "street_day",
+    "cap": "A difference in style",
+    "sub": "Hints, not rules"
+   }
+  },
+  {
+   "say": "So there's no single hour at which sleep talk is bound to happen. One person might mutter soon after dropping off, another in the long dreaming stretch before the alarm, and the same person might do both on different nights. If you're hoping to catch someone at it, the research offers no timetable, only a great deal of patient waiting.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "cap": "A talker's timetable",
+    "sub": "No fixed hour"
+   }
+  },
+  {
+   "say": "So the fifth belief is wrong in its simplest form. Sleep talking isn't confined to REM sleep. It turns up across the night's stages, including ones we don't usually picture as dreamy at all. And if you're wondering how a brain that's asleep can organise speech in the first place, that's exactly where we're going next, still on the cliff, with the wind in our ears.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "cap": "The fifth verdict",
+    "sub": "Not just dreaming sleep"
+   }
+  }
+ ]
+}

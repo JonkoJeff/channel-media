@@ -1,0 +1,152 @@
+{
+ "id": "lf58_b02",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Our first belief says that talking in your sleep is unusual, a little oddity that most people never experience. It sounds reasonable. If you did it, surely you'd know. But there's the trouble right away. The one person who is guaranteed to miss it is the person doing it, so our own sense of how common it is can't be worth very much.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N01",
+    "bg": "bedroom_night",
+    "n": 1,
+    "title": "Is it rare?"
+   }
+  },
+  {
+   "say": "To get a better picture, researchers have to ask large numbers of people. In a study published in 2010, Bjørn Bjorvatn, Janne Grønli and Ståle Pallesen did that with a random sample of adults in Norway. They asked about a whole list of things people can do in their sleep, from walking to grinding to talking, both ever in their lives and in the previous three months.",
+   "show": {
+    "type": "study",
+    "sprite": "A05",
+    "bg": "street_day",
+    "who": "Bjørn Bjorvatn, Janne Grønli and Ståle Pallesen",
+    "where": "Sleep Medicine, 2010",
+    "what": "A random sample of adults in Norway was asked about a long list of unusual sleep behaviours"
+   }
+  },
+  {
+   "say": "Sleep talking came out as the most common item on that list by a wide margin. Roughly two in every three adults said they had talked in their sleep at some point in their lives. That's no rare quirk. If you picture a table of six friends at dinner, the survey suggests that about four of them have, at one time or another, said something while fast asleep.",
+   "show": {
+    "type": "stat",
+    "sprite": "N27",
+    "bg": "cafe_sunset",
+    "title": "Ever talked in their sleep",
+    "big": "2 in 3",
+    "label": "adults in the 2010 Norwegian survey, roughly"
+   }
+  },
+  {
+   "say": "The more recent figure was lower, as you'd expect. Somewhere around one adult in six reported talking in their sleep during the three months before the survey. So for many people it's an occasional visitor, something that turned up in childhood or during a difficult stretch, and then went quiet. For a smaller group, it keeps coming back.",
+   "show": {
+    "type": "stat",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "title": "In the last three months",
+    "big": "About 1 in 6",
+    "label": "adults in the same survey"
+   }
+  },
+  {
+   "say": "A 2023 summary from the Max Planck Institute for Psycholinguistics gives a similar shape. About 66 percent of people talk in their sleep at some time, while only around 6 percent do it as often as every week. Both numbers matter. The first says that this is a thoroughly normal human thing. The second says that for most of us, it really is only now and then.",
+   "show": {
+    "type": "bars",
+    "sprite": "N22",
+    "bg": "conspiracy_board",
+    "title": "How often it happens",
+    "unit": "percent, approximate",
+    "bars": [
+     [
+      "At some point",
+      66.0
+     ],
+     [
+      "Every week",
+      6.0
+     ]
+    ]
+   }
+  },
+  {
+   "say": "It's easy to see why Clara thought it was rare. To know that you've talked in your sleep, you generally need two things to happen. Somebody else has to be awake enough to hear you, and they have to remember to mention it. If you sleep alone, or beside a heavy sleeper, you could deliver a short speech every Tuesday for years and never find out.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "rooftop_dusk",
+    "cap": "Why we underestimate it",
+    "sub": "No witness, no memory"
+   }
+  },
+  {
+   "say": "We should be honest about what surveys can do. When you ask adults whether they've ever talked in their sleep, they're mostly passing on what others have told them. Some will forget. Some were never informed. So these figures may well be on the low side, although nobody can say by how much. What they can tell us with some confidence is that a great many people do it.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "autumn_overlook",
+    "cap": "A limit of surveys",
+    "sub": "People report what they're told"
+   }
+  },
+  {
+   "say": "Childhood seems to be a particularly talkative time. Parents often hear it first, a small voice from the next room arguing about a game or announcing something about a dog, and then silence. Large studies of twins, which we'll come to later this evening, found that sleep talking was reported more often in childhood than in adult life. Many people simply do less of it as they grow up.",
+   "show": {
+    "type": "char",
+    "sprite": "A20",
+    "bg": "living_room_day",
+    "cap": "Children",
+    "sub": "Chattering at night"
+   }
+  },
+  {
+   "say": "If you drew it as a very rough sketch, you'd see more of it in the early years and less later on. Please don't read exact values into that shape. It's a simple outline of a general tendency, and individual lives don't follow it neatly. Some people barely talk as children and begin as adults, often during a period when their sleep has become unsettled.",
+   "show": {
+    "type": "curve",
+    "sprite": "N29",
+    "bg": "street_day",
+    "title": "Across a lifetime, in rough outline",
+    "x": "age",
+    "y": "how often it's reported",
+    "peak": 0.25,
+    "label": "childhood"
+   }
+  },
+  {
+   "say": "Think of how many households have a story like that. A sentence about a toy boat, said with enormous conviction by someone who won't remember a word of it by morning. These stories tend to be told fondly, for years. They're often among the first hints a family gets that sleep isn't the blank, silent switch-off it appears to be from the inside.",
+   "show": {
+    "type": "photo",
+    "file": "lf58_b02_01.jpg",
+    "cap": "Small voices in the night"
+   }
+  },
+  {
+   "say": "Over a second mug, Samira admits something. Her own brother once told her that she'd said, quite politely, no thank you, I've already got one, in the middle of the night on a family trip. She'd forgotten all about it. So at this one small breakfast table, the score is now two out of two, and Clara looks distinctly more cheerful about her blue instruction.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "cap": "Samira's confession",
+    "sub": "She does it too"
+   }
+  },
+  {
+   "say": "So the first belief doesn't hold up. Talking in your sleep is one of the most ordinary unusual things a person can do. It happens to a large share of people at some point, and it usually passes without any consequence at all, apart from a slightly puzzled conversation over toast. If you've done it, you're in very broad company.",
+   "show": {
+    "type": "char",
+    "sprite": "A04",
+    "bg": "neon_alley_rain",
+    "cap": "The first verdict",
+    "sub": "Common, not odd"
+   }
+  },
+  {
+   "say": "Which leads Clara straight to the next question. If so many people are doing it, what are they all saying? Is it mostly noise, little grunts and murmurs that a friend generously turns into words? Or are sleepers walking around inside perfectly formed conversations? To answer that, someone had to record people all night and listen very carefully.",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "cabin_fireplace",
+    "cap": "But what comes out?",
+    "sub": "The next question"
+   }
+  }
+ ]
+}

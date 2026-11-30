@@ -1,0 +1,145 @@
+{
+ "id": "lf58_b15",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "The ninth belief says that sleep talking is just a random habit, picked up by chance, with nothing to do with the people you're related to. Clara's mother, on the phone from home, disagrees at once. Your grandmother recited shopping lists, she says. Your aunt scolded a goat. We never owned a goat. It's a good story, but one family's stories can't settle the question.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A20",
+    "bg": "rooftop_dusk",
+    "n": 14,
+    "title": "Nothing to do with family?"
+   }
+  },
+  {
+   "say": "Families share bedrooms, thin walls and a habit of noticing certain things. If one household tells sleep talk stories with relish, everyone will remember the examples. That could make it look inherited when it isn't. To separate the effect of genes from the effect of simply living together, researchers have a classic tool, and it involves twins.",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "autumn_overlook",
+    "cap": "The trouble with family stories",
+    "sub": "Shared homes, shared attention"
+   }
+  },
+  {
+   "say": "The logic is neat. Identical twins share almost all their genetic material. Fraternal twins share about half of the part that varies between people, like ordinary siblings. Both usually grow up under one roof. So if identical twins resemble each other in some habit noticeably more than fraternal twins do, that extra resemblance points towards a genetic contribution.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "title": "How a twin study works",
+    "items": [
+     "Identical twins share nearly all their genes",
+     "Fraternal twins share about half on average",
+     "Both kinds usually grow up together",
+     "If identical twins match more often, genes likely play a part"
+    ]
+   }
+  },
+  {
+   "say": "In 1998, Christer Hublin, Jaakko Kaprio, Markku Partinen and Markku Koskenvuo published a study of sleep talking using the Finnish twin cohort, a large register that has supported a great deal of health research. Adult twins reported how often they talked in their sleep, both as children and as grown-ups, along with other information about their health.",
+   "show": {
+    "type": "study",
+    "sprite": "A03",
+    "bg": "attic_rain",
+    "who": "Christer Hublin, Jaakko Kaprio, Markku Partinen and Markku Koskenvuo",
+    "where": "Behavior Genetics, 1998",
+    "what": "Studied sleep talking in a large group of adult twins from Finland"
+   }
+  },
+  {
+   "say": "Identical twins resembled each other in sleep talking more than fraternal twins did. From that pattern, the researchers estimated that genetic factors accounted for a substantial share of the differences between people, something in the region of half in childhood, and rather less in adulthood. So the grandmother with the shopping lists may be on to something.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "What the twins showed",
+    "sub": "Genes play a real part"
+   }
+  },
+  {
+   "say": "A figure like that is easy to misread. It doesn't mean that half of your sleep talk comes from your parents, or that a child of a talker has even odds of becoming one. It describes how much of the variation across a whole group is associated with genetic differences. The rest is linked to everything else, including experiences that even twins raised together don't share.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "cap": "What half means",
+    "sub": "Not half of your sentences"
+   }
+  },
+  {
+   "say": "As an outline, then, the family contribution looked stronger for childhood talking and somewhat weaker for adult talking. That fits a common pattern, where the circumstances of grown-up life, sleep habits, stress, health and shared beds, add their own layers on top of whatever tendency a person started with. Don't read exact heights into the sketch.",
+   "show": {
+    "type": "curve",
+    "sprite": "A10",
+    "bg": "cafe_sunset",
+    "title": "Genetic share of the differences, as a sketch",
+    "x": "stage of life",
+    "y": "relative share",
+    "peak": 0.3,
+    "label": "higher in childhood"
+   }
+  },
+  {
+   "say": "Nobody has found one gene that makes people talk at night, and it would be surprising if there were such a simple switch. Most traits like this involve many small genetic influences together. Related night behaviours, such as sleepwalking, also tend to cluster in families and in the same people, which suggests some shared tendency towards these partial stirrings out of sleep.",
+   "show": {
+    "type": "char",
+    "sprite": "N07",
+    "bg": "cabin_fireplace",
+    "cap": "No single gene",
+    "sub": "A tendency, not a switch"
+   }
+  },
+  {
+   "say": "Clara's mother promises to look out an old notebook in which she once wrote down the best examples from three generations. It lived in a kitchen drawer with spare keys and birthday candles. She hasn't opened it in years. Clara asks her to read one aloud, and it turns out to be Clara, aged six, firmly informing someone that the ducks were not ready.",
+   "show": {
+    "type": "photo",
+    "file": "lf58_b15_01.jpg",
+    "cap": "A family album of night voices"
+   }
+  },
+  {
+   "say": "So Clara, who began the day insisting that she never does this, turns out to have a record stretching back to early childhood. She takes it well. In a way it's a comfort. The blue instruction isn't a new development or a sign that something changed this autumn. It's more like an old family habit paying one of its occasional visits.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "cap": "So she did it before",
+    "sub": "A long career"
+   }
+  },
+  {
+   "say": "Alongside any inherited tendency, sleep specialists commonly mention things that seem to make night talking more likely for some people, such as short or broken sleep, stress, fever, and alcohol. The evidence for each is mixed in strength, and much of it comes from people's own reports. Still, if a quiet sleeper turns chatty during a hard week, that wouldn't be unusual.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "autumn_overlook",
+    "cap": "Other things that nudge it",
+    "sub": "What people often notice"
+   }
+  },
+  {
+   "say": "Clara counts it up. A long last week of term, two late nights packing, a five-hour journey with three changes, a strange room and the noise of the sea. If anything was going to tip her into a few words, it might have been that. She can't prove it, and neither can we. But she decides it's a better suspect than the picture books alone.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "Clara's week",
+    "sub": "The end of term"
+   }
+  },
+  {
+   "say": "So the ninth belief doesn't hold. Sleep talking appears to have a real family component, especially in childhood, while leaving plenty of room for circumstance. That brings us to the last belief, the one that people sometimes carry around quietly. If I talk in my sleep, is that a sign that something is wrong with me?",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "living_room_day",
+    "cap": "The ninth verdict",
+    "sub": "It often runs in families"
+   }
+  }
+ ]
+}

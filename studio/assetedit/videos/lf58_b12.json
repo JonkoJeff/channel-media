@@ -1,0 +1,135 @@
+{
+ "id": "lf58_b12",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "The eighth belief says that a sleeping person is sealed off. Words spoken in the room simply don't arrive, so answering a sleep talker is like replying to the radio. It's a natural assumption, because sleepers so rarely react. But lack of reaction and lack of processing aren't the same thing, and some rather elegant experiments have pulled them apart.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A04",
+    "bg": "neon_alley_rain",
+    "n": 11,
+    "title": "Is the sleeper deaf to us?"
+   }
+  },
+  {
+   "say": "An early one was published in 1960 by Ian Oswald, Anne Taylor and Michel Treisman. Sleeping volunteers heard a stream of spoken names, and had been asked beforehand to respond with a small hand movement to certain ones. While asleep, they responded, in their bodies and brain waves, more readily to their own name than to other names. Something was still sorting the sounds.",
+   "show": {
+    "type": "study",
+    "sprite": "N14",
+    "bg": "conspiracy_board",
+    "who": "Ian Oswald, Anne Taylor and Michel Treisman",
+    "where": "Brain, 1960",
+    "what": "Played spoken names to sleeping volunteers and watched for responses"
+   }
+  },
+  {
+   "say": "Many people recognise this from daily life. A parent sleeps through traffic and wakes at one small cough from the next room. Someone dozing on a train stirs at the name of their station. These everyday stories aren't experiments, but they sit comfortably beside the laboratory finding. The sleeping brain appears to keep a light watch for sounds that matter.",
+   "show": {
+    "type": "char",
+    "sprite": "N22",
+    "bg": "neon_alley_rain",
+    "cap": "Your name in the dark",
+    "sub": "It cuts through"
+   }
+  },
+  {
+   "say": "A cleverer test came in 2014. Sid Kouider, Thomas Andrillon and their colleagues asked people to listen to spoken words and sort them, animals with one hand, objects with the other. The participants lay comfortably in a dark room and were allowed to drift off while the words kept coming. Meanwhile the researchers watched the brain's preparations for moving each hand.",
+   "show": {
+    "type": "study",
+    "sprite": "A01",
+    "bg": "street_day",
+    "who": "Sid Kouider, Thomas Andrillon and colleagues",
+    "where": "Current Biology, 2014",
+    "what": "People sorted spoken words into animals and objects with left and right button presses as they fell asleep"
+   }
+  },
+  {
+   "say": "After people fell asleep, their hands stopped moving. But their brain activity still showed the appropriate side getting ready to respond, as though it had understood that this word was an animal and that one an object. The preparation was slower and drawn out compared with waking. Still, the meaning of a spoken word had evidently got through.",
+   "show": {
+    "type": "char",
+    "sprite": "A04",
+    "bg": "bedroom_night",
+    "cap": "What the brain kept doing",
+    "sub": "Preparing the answer"
+   }
+  },
+  {
+   "say": "They found something similar when the task was to separate real words from made-up ones, like boat and foat. Even in sleep, the brain's preparation reflected which kind it had heard, even for words that hadn't been played while the person was awake. That last point matters, because it suggests more than a simple reflex learned a few minutes earlier.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "street_day",
+    "cap": "A second version",
+    "sub": "Real words and invented ones"
+   }
+  },
+  {
+   "say": "We should keep the boundaries clear. These findings show that some processing of words can continue, particularly for a simple task the person had already started while awake. They don't show that a sleeper follows your account of your day, weighs your opinion about the curtains, or will remember any of it later. A light watch isn't the same as attention.",
+   "show": {
+    "type": "list",
+    "sprite": "N14",
+    "bg": "attic_rain",
+    "title": "What this does and doesn't show",
+    "items": [
+     "Some words are processed in sleep",
+     "Simple, practised judgements can carry on",
+     "Responses are slower and hidden",
+     "It does not show full understanding of a conversation",
+     "It does not show later memory of what was said"
+    ]
+   }
+  },
+  {
+   "say": "The kitchen clock ticks, a kettle rumbles, and beyond the window the sea keeps up its long, even noise. Samira says she sleeps through the sea completely and wakes if a floorboard creaks. Her brain, it seems, has strong views about which sounds are worth a visit. Clara says hers evidently has strong views about the colour blue.",
+   "show": {
+    "type": "photo",
+    "file": "lf58_b12_01.jpg",
+    "cap": "Sounds that still arrive"
+   }
+  },
+  {
+   "say": "The story is more subtle still. In 2017, Andrillon, Kouider and their colleagues played sleepers short patterns hidden inside noise, then tested them after waking. Patterns heard during REM sleep and lighter sleep could be picked up more easily afterwards. Patterns heard during one phase of deeper sleep showed the opposite, becoming harder to learn, as if they had been actively weakened.",
+   "show": {
+    "type": "study",
+    "sprite": "N07",
+    "bg": "street_day",
+    "who": "Thomas Andrillon, Daniel Pressnitzer, Damien Léger and Sid Kouider",
+    "where": "Nature Communications, 2017",
+    "what": "Played repeating patterns of noise to sleepers and tested recognition afterwards"
+   }
+  },
+  {
+   "say": "So the sleeping brain isn't simply open or closed. How it treats a sound depends on the stage it's in. At some moments it may lay down a trace, at others it seems to push the same kind of material away. That's a good reason to be careful with sweeping statements about learning while you sleep, in either direction.",
+   "show": {
+    "type": "char",
+    "sprite": "N22",
+    "bg": "bedroom_night",
+    "cap": "The night changes its hearing",
+    "sub": "Stage by stage"
+   }
+  },
+  {
+   "say": "So what happens if you reply to someone talking in their sleep? Anyone who's tried will know the usual range. Often there's silence. Sometimes the sleeper carries on as if you hadn't spoken. And now and then you get something that sounds like an answer, which may or may not have anything to do with your question. From outside, it's difficult to know whether you were heard.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "street_day",
+    "cap": "Answering a sleep talker",
+    "sub": "What usually happens"
+   }
+  },
+  {
+   "say": "Already the eighth belief looks shaky. Sleepers aren't completely cut off from the room. Their brains can still register names and sort simple words. But that's processing, hidden and silent. Could a sleeper take in a real question, work out an answer, and deliberately send it back? Until fairly recently, most people would have said certainly not.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "cap": "Half the eighth verdict",
+    "sub": "Not sealed off"
+   }
+  }
+ ]
+}

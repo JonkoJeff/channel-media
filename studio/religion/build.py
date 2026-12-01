@@ -288,7 +288,11 @@ for n, (a, b, title) in enumerate(shorts[:4], 1):
     for s in sel:
         if s["start"] + s["dur"] - st > 58: break
         en = s["start"] + s["dur"]
-    en = min(max(en, st + 20), st + 58); sid = f"{vid}_s{n}"; tf = os.path.join(W, sid + ".txt"); open(tf, "w").write("\n".join(textwrap.wrap(title, 22)[:3]))
+    en = min(max(en, st + 20), st + 58); sid = f"{vid}_s{n}"
+    head = ""   # one drawtext per title line: a newline inside a textfile renders as a missing-glyph box
+    for i, line in enumerate(textwrap.wrap(title, 22)[:3]):
+        tf = os.path.join(W, f"{sid}_{i}.txt"); open(tf, "w").write(line)
+        head += f"drawtext=fontfile={FONT}:textfile={tf}:fontcolor={GOLD}:fontsize=60:x=(w-text_w)/2:y={285 + i * 78}-ascent:shadowcolor=black:shadowx=3:shadowy=3:enable='between(t,1.7,5)',"
     cf, cv = os.path.join(W, sid + "_f.jpg"), os.path.join(W, sid + "_cover.jpg")   # cover = thumbnail frame for the first 1.7 s (Zernio takes the frame at 1.5 s)
     sh("ffmpeg", "-y", "-loglevel", "error", "-ss", f"{st + 1:.2f}", "-i", os.path.join(OUT, vid + ".mp4"), "-frames:v", "1", "-q:v", "2", cf)
     cx = os.path.join(ROOT, "studio", "covers", sid + ".jpg")   # cover painted by Codex (factory rel_cover), else the drawn one
@@ -296,7 +300,7 @@ for n, (a, b, title) in enumerate(shorts[:4], 1):
     else: import cover as _cv; _cv.cover(cf, title, n, cv, int(re.sub(r"\D", "", vid) or 0))
     vv = vertical(st, en, sid); cap = os.path.join(W, sid + ".ass"); captions(st, en, cap)
     fc = ("[0:v][1:v]overlay=0:0:enable='lt(t,1.7)',"
-          f"drawtext=fontfile={FONT}:textfile={tf}:fontcolor={GOLD}:fontsize=60:x=(w-text_w)/2:y=230:line_spacing=12:shadowcolor=black:shadowx=3:shadowy=3:enable='between(t,1.7,5)',ass={cap}[v]")
+          f"{head}ass={cap}[v]")
     sh("ffmpeg", "-y", "-loglevel", "error", "-i", vv, "-loop", "1", "-t", f"{en - st:.2f}", "-i", cv, "-ss", f"{st:.2f}", "-t", f"{en - st:.2f}", "-i", os.path.join(OUT, vid + ".mp4"),
        "-filter_complex", fc, "-map", "[v]", "-map", "2:a", "-shortest", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", os.path.join(OUT, sid + ".mp4"))
     meta[sid] = {"title": title, "tags": ["#shorts"] + ["#" + re.sub(r"\W", "", t) for t in hd.get("TAGS", "").split(",")[:3] if t.strip()]}

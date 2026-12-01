@@ -14,10 +14,12 @@ def cover(frame, title, n, path, ep=0):
     im = ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.15)).enhance(1.1)
     y = np.linspace(0, 1, H)[:, None]; k = 1 - 0.80 * np.clip(1 - y / 0.55, 0, 1) ** 1.4 - 0.65 * np.clip((y - 0.78) / 0.22, 0, 1)   # dark top (text) and foot
     im = Image.fromarray((np.asarray(im) * k[..., None]).clip(0, 255).astype(np.uint8)); d = ImageDraw.Draw(im)
-    f = ImageFont.truetype(SERIF, 104); lines = []
-    for w in title.upper().split():
-        if lines and d.textlength(lines[-1] + " " + w, font=f) <= 940: lines[-1] += " " + w
-        else: lines.append(w)
+    for size in range(104, 59, -8):   # shrink until the whole hook fits in 4 lines (never drop a word)
+        f = ImageFont.truetype(SERIF, size); lines = []
+        for w in title.upper().split():
+            if lines and d.textlength(lines[-1] + " " + w, font=f) <= 940: lines[-1] += " " + w
+            else: lines.append(w)
+        if len(lines) <= 4: break
     lines = lines[:4]; yy = 170
     for i, ln in enumerate(lines):
         tw = d.textlength(ln, font=f); L = (W - tw) / 2

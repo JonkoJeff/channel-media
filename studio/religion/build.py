@@ -294,7 +294,9 @@ for n, (a, b, title) in enumerate(shorts[:4], 1):
         tf = os.path.join(W, f"{sid}_{i}.txt"); open(tf, "w").write(line)
         head += f"drawtext=fontfile={FONT}:textfile={tf}:fontcolor={GOLD}:fontsize=60:x=(w-text_w)/2:y={285 + i * 78}-ascent:shadowcolor=black:shadowx=3:shadowy=3:enable='between(t,1.7,5)',"
     cf, cv = os.path.join(W, sid + "_f.jpg"), os.path.join(W, sid + "_cover.jpg")   # cover = thumbnail frame for the first 1.7 s (Zernio takes the frame at 1.5 s)
-    sh("ffmpeg", "-y", "-loglevel", "error", "-ss", f"{st + 1:.2f}", "-i", os.path.join(OUT, vid + ".mp4"), "-frames:v", "1", "-q:v", "2", cf)
+    pics = [p[1] for j, p in enumerate(plan) if starts[j] < en and starts[j + 1] > st and not os.path.basename(p[1]).startswith(("card", "tl"))] or POOL[(n * 3) % max(len(POOL), 1):]
+    if pics: cf = pics[0]   # cover art = a clean source picture, never a text card or a burned-in chapter label
+    else: sh("ffmpeg", "-y", "-loglevel", "error", "-ss", f"{st + 1:.2f}", "-i", os.path.join(OUT, vid + ".mp4"), "-frames:v", "1", "-q:v", "2", cf)
     cx = os.path.join(ROOT, "studio", "covers", sid + ".jpg")   # cover painted by Codex (factory rel_cover), else the drawn one
     if os.path.exists(cx): cv = cx
     else: import cover as _cv; _cv.cover(cf, title, n, cv, int(re.sub(r"\D", "", vid) or 0))

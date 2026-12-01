@@ -1,0 +1,228 @@
+{
+ "id": "lf59_b05",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "The lead comes off its hook. Out on the pavement, Felix says left, and then wait, and then leave it, as a damp chip wrapper drifts by. Biscuit manages two out of three. It's a respectable score for a gentleman of his years. It's nothing, though, next to a border collie called Rico, who turned up in the scientific journals in 2004.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N07",
+    "bg": "street_day",
+    "n": 4,
+    "title": "The word collectors"
+   }
+  },
+  {
+   "say": "Juliane Kaminski, Josep Call and Julia Fischer, working in Leipzig, reported on Rico in the journal Science. His owners said he knew the names of about 200 toys and objects. The researchers tested this carefully. Rico was sent into another room to fetch a named item from a collection, where he couldn't pick up hints from anyone's face, and he performed very well.",
+   "show": {
+    "type": "study",
+    "sprite": "N09",
+    "bg": "cabin_fireplace",
+    "who": "Juliane Kaminski, Josep Call and Julia Fischer",
+    "where": "Science, 2004",
+    "what": "A border collie's learning of object names, including by exclusion"
+   }
+  },
+  {
+   "say": "Then came the really intriguing test. The researchers put one unfamiliar object among several that Rico already knew, and asked for something using a word he'd never heard. Quite often, he came back with the new thing. He seemed to reason, in his own fashion, that a new word probably went with the object that didn't yet have one. Some weeks later, he sometimes still remembered the pairing.",
+   "show": {
+    "type": "list",
+    "sprite": "N27",
+    "bg": "cafe_sunset",
+    "title": "The guessing test",
+    "items": [
+     "A new object among familiar ones",
+     "A word he had never heard",
+     "Rico often fetched the new object"
+    ]
+   }
+  },
+  {
+   "say": "Anyone who studies talking animals has an old story at the back of their mind. In early twentieth century Berlin, a horse called Clever Hans appeared to do arithmetic by tapping his hoof. A psychologist, Oskar Pfungst, showed that the horse was responding to tiny unintended movements from the people watching, who tensed and then relaxed as he reached the right number.",
+   "show": {
+    "type": "char",
+    "sprite": "N22",
+    "bg": "conspiracy_board",
+    "cap": "The Clever Hans worry",
+    "sub": "Could he be reading faces?"
+   }
+  },
+  {
+   "say": "Hans wasn't cheating, and neither was anyone else. He was very good at something, only it wasn't sums. That's why the detail about Rico fetching from a separate room matters so much. If the person who knows the answer can't be seen, the dog can't lean on a raised eyebrow. The word itself has to be doing some of the work.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "autumn_overlook",
+    "cap": "Why the other room mattered",
+    "sub": "No faces to read"
+   }
+  },
+  {
+   "say": "Then there was Chaser. John Pilley, a retired psychology professor in South Carolina, trained his border collie intensively for about three years. In a paper with Alliston Reid, published in 2011, they reported that Chaser had learned the names of 1,022 objects, mostly soft toys, balls and flying discs, and that she was tested on them in careful batches.",
+   "show": {
+    "type": "study",
+    "sprite": "N29",
+    "bg": "rooftop_dusk",
+    "who": "John Pilley and Alliston Reid",
+    "where": "Behavioural Processes, 2011",
+    "what": "A border collie learned and retained the names of more than a thousand objects"
+   }
+  },
+  {
+   "say": "One thousand and twenty-two. Each toy had its own name written on it, partly so that her owner could keep them straight, which tells you who was finding it harder to remember. New names were added a few at a time, with plenty of play, and older ones were revisited so they didn't slip away. It was a long, patient, cheerful piece of work.",
+   "show": {
+    "type": "stat",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "title": "Chaser's vocabulary of object names",
+    "big": "1,022",
+    "label": "as reported by Pilley and Reid, 2011"
+   }
+  },
+  {
+   "say": "Put side by side, the numbers are striking. About 200 for Rico, and more than a thousand for Chaser after years of dedicated daily training. Please don't read this as a ranking of two clever dogs, though. They were raised and tested differently. What the pair shows is that the ceiling, for at least some dogs, sits remarkably high.",
+   "show": {
+    "type": "bars",
+    "sprite": "A02",
+    "bg": "cafe_sunset",
+    "title": "Object names reported for two border collies",
+    "unit": "names, approximate for Rico",
+    "bars": [
+     [
+      "Rico",
+      200.0
+     ],
+     [
+      "Chaser",
+      1022.0
+     ]
+    ]
+   }
+  },
+  {
+   "say": "If you're curious how it's done, the recipe is homely. Play with the thing. Say its name while you're both attending to it. Make finding it worthwhile. Go back to older names now and then. Social play seems to be central, which may be why lessons given through lively interaction tend to work better than a word simply played from a speaker.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "living_room_day",
+    "title": "How dogs seem to learn a name",
+    "items": [
+     "The object is handled and played with",
+     "The word is repeated while attention is shared",
+     "The dog is rewarded for the right choice",
+     "Old names are revisited"
+    ]
+   }
+  },
+  {
+   "say": "And that phrase, at least some dogs, is doing honest work. Rico and Chaser were unusual individuals, from a breed selected for attending closely to people, living with owners who poured in time. Researchers who've since gone looking for word-learning dogs have found that the gifted ones are rare. Most dogs know a modest set of words, and that's entirely normal.",
+   "show": {
+    "type": "char",
+    "sprite": "N25",
+    "bg": "attic_rain",
+    "cap": "Most dogs are not these dogs",
+    "sub": "Exceptional cases"
+   }
+  },
+  {
+   "say": "In 2021, Claudia Fugazza and colleagues in Budapest compared two dogs already known for learning toy names with twenty typical family dogs. The two gifted dogs could pick up new names after only a few exposures in play, though much of that learning faded quickly without practice. The typical dogs showed no sign of learning the names that way. The talent looked real and uncommon.",
+   "show": {
+    "type": "study",
+    "sprite": "A20",
+    "bg": "cafe_sunset",
+    "who": "Claudia Fugazza, Shany Dror, Andrea Sommese, Andrea Temesi and Ádám Miklósi",
+    "where": "Scientific Reports, 2021",
+    "what": "How quickly a few gifted dogs picked up new toy names compared with typical dogs"
+   }
+  },
+  {
+   "say": "It would be a shame if anyone went home and drilled a puzzled spaniel on the names of forty soft toys out of a sense that it was underperforming. These unusual dogs are fascinating because they show what's possible. They aren't a standard. Biscuit's five words, held faithfully for a decade, have done everything the two of them ever asked of language.",
+   "show": {
+    "type": "quote",
+    "sprite": "N10",
+    "bg": "autumn_overlook",
+    "text": "A rare gift is still a gift, and an ordinary dog is still a good dog",
+    "by": "A fair way to put it"
+   }
+  },
+  {
+   "say": "Still, picture that heap. A thousand chewed and cherished objects, and a dog who could be asked for one by name. It changes how the ordinary question sounds. When you chatter at your own dog, you're talking to a species that, in the best cases, can pin a spoken label to a thing and hold on to it. Whether yours bothers is another matter.",
+   "show": {
+    "type": "photo",
+    "file": "lf59_b05_01.jpg",
+    "cap": "A toy box, somewhat chewed"
+   }
+  },
+  {
+   "say": "It's also worth marking the edge of the achievement. Knowing that a word goes with a toy is a real and impressive link. It isn't the same as grasping that you had a difficult morning, or that you'll be back later than usual. Those involve time, other minds and grammar, and the toy-fetching studies weren't designed to test any of that.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "bedroom_night",
+    "cap": "Names are one thing",
+    "sub": "Sentences are another"
+   }
+  },
+  {
+   "say": "Biscuit's vocabulary, as Felix would list it, goes something like this. Walk. Dinner. Sit, on a good day. Bath, which sends him under the table. And the name of the neighbour who keeps treats in her pocket. It's not a thousand. It's five or so words that organise the whole of an old dog's happiness, and he's never needed another.",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "street_day",
+    "cap": "Biscuit's own list",
+    "sub": "Short but deeply felt"
+   }
+  },
+  {
+   "say": "Felix, for his part, produces thousands of words around those five. Why bother? If he only wanted obedience, he could manage with a very small phrase book and a lot of silence. Clearly most of what he says isn't a command at all. It's commentary, affection, complaint and company. That suggests the talking has other jobs, and we'll come to them.",
+   "show": {
+    "type": "list",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "title": "What most pet talk is for",
+    "items": [
+     "Commentary",
+     "Affection",
+     "Complaint",
+     "Company"
+    ]
+   }
+  },
+  {
+   "say": "So here's the puzzle in a sharper form. We aren't really fooled. Ask Felix whether his dog follows the news about the tram timetable, and he'll laugh. Yet in the moment he addresses Biscuit as a full conversational partner. Something in the way the dog looks back makes that very easy to do, and the evening light is about to show us what.",
+   "show": {
+    "type": "char",
+    "sprite": "A04",
+    "bg": "neon_alley_rain",
+    "cap": "The puzzle sharpens",
+    "sub": "We know, and we talk anyway"
+   }
+  },
+  {
+   "say": "So we have three pictures to carry on the walk home. Rico, working out which toy a new word belonged to. Chaser, building a vast collection over years of patient games. And the ordinary dog, who learns a modest set of sounds from the shape of ordinary days. All three are listening. They simply differ a great deal in how many labels they can keep.",
+   "show": {
+    "type": "list",
+    "sprite": "A05",
+    "bg": "street_day",
+    "title": "Two dogs and one lesson",
+    "items": [
+     "Rico: new words by working out the odd one out",
+     "Chaser: a very large store built over years",
+     "Most dogs: a modest set, learned from daily life"
+    ]
+   }
+  },
+  {
+   "say": "At the corner by the chestnut tree, Biscuit stops, sits, and looks up. His forehead lifts, his eyes grow round, and Felix says, oh, don't look at me like that. He reaches into his pocket at once. It's the oldest negotiation between them, conducted without a single bark, and it may have been a very long time in the making.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "autumn_overlook",
+    "cap": "Under the streetlamp",
+    "sub": "A pair of eyes"
+   }
+  }
+ ]
+}

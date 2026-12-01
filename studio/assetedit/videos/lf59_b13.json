@@ -1,0 +1,204 @@
+{
+ "id": "lf59_b13",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "The stove ticks as it warms. Felix has one hand dangling over the arm of the chair, and the hand has found an ear. He talks and strokes without thinking about either. His shoulders have come down about an inch since he got home. It's tempting to credit the dog for that inch. Several researchers have tried to measure whether we should.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A05",
+    "bg": "cabin_fireplace",
+    "n": 12,
+    "title": "The calming company"
+   }
+  },
+  {
+   "say": "In 1983, Erika Friedmann, Aaron Katcher and their colleagues measured children's blood pressure while they rested and while they read aloud, which for many children is a slightly nervous business. In some sessions a friendly dog was in the room, belonging to the experimenter. Readings tended to be lower when the dog was there, most noticeably when it was present from the start.",
+   "show": {
+    "type": "study",
+    "sprite": "N09",
+    "bg": "living_room_day",
+    "who": "Erika Friedmann, Aaron Katcher, Sue Thomas, James Lynch and Peter Messent",
+    "where": "Journal of Nervous and Mental Disease, 1983",
+    "what": "Children's blood pressure at rest and while reading aloud, with and without a friendly dog present"
+   }
+  },
+  {
+   "say": "In 1991, Karen Allen, Jim Blascovich and colleagues asked women who owned dogs to do mental arithmetic, a reliable way to raise anyone's pulse. Some had a close friend beside them, some had their dog, and some had just the experimenter. Bodily signs of stress were highest with the friend there, and markedly low when the dog was the company.",
+   "show": {
+    "type": "study",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "who": "Karen Allen, Jim Blascovich, Joe Tomaka and Robert Kelsey",
+    "where": "Journal of Personality and Social Psychology, 1991",
+    "what": "Women doing a stressful task with a friend present, a pet dog present, or neither"
+   }
+  },
+  {
+   "say": "Why would a friend make it worse? The researchers' reading was that a friend, however kind, can still judge how you're doing. You want to look competent in front of them. A dog has no opinion about your subtraction. If that's right, part of what an animal offers is presence without assessment, someone there who isn't keeping score.",
+   "show": {
+    "type": "char",
+    "sprite": "A04",
+    "bg": "conspiracy_board",
+    "cap": "Why might a friend raise it?",
+    "sub": "The feeling of being judged"
+   }
+  },
+  {
+   "say": "That idea of company without a scorecard turns up in ordinary life too. People practise a speech to the cat. They try out a difficult sentence on the dog before saying it to a colleague. The animal gives them a warm body to aim at and no verdict at all. Whether this steadies a pulse in your kitchen, nobody has measured, but the appeal is easy to feel.",
+   "show": {
+    "type": "quote",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "text": "A friendly presence that keeps no score",
+    "by": "One reading of the arithmetic studies"
+   }
+  },
+  {
+   "say": "Allen, Blascovich and Wendy Mendes returned to the question in 2002 with 240 married couples, half of whom kept a cat or a dog. Participants faced mental arithmetic and a hand in iced water, alone or with their pet, their spouse, a friend, or a combination. Pet owners showed lower resting heart rate and blood pressure, and smaller rises under strain.",
+   "show": {
+    "type": "study",
+    "sprite": "A15",
+    "bg": "autumn_overlook",
+    "who": "Karen Allen, Jim Blascovich and Wendy Mendes",
+    "where": "Psychosomatic Medicine, 2002",
+    "what": "The truth about cats and dogs: heart rate and blood pressure in 240 married couples"
+   }
+  },
+  {
+   "say": "With their pet present, owners tended to react least and recover quickly. It's a striking pattern, and the study is often quoted. But notice one thing about this part of the design. People weren't randomly handed a pet or denied one years in advance. Those who choose to keep animals may differ from those who don't, in health, temperament or daily habits.",
+   "show": {
+    "type": "stat",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "title": "Married couples in the 2002 study",
+    "big": "240",
+    "label": "half of them kept a cat or a dog"
+   }
+  },
+  {
+   "say": "So read this whole area with some care. Owners and non-owners can differ in many ways. A few minutes of arithmetic isn't a hard year. Larger surveys of pets and health have produced mixed results, some positive, some showing little difference. And animals bring broken nights, worry and grief along with comfort. The sensible claim is that a trusted animal's presence can ease some moments for some people.",
+   "show": {
+    "type": "list",
+    "sprite": "A20",
+    "bg": "living_room_day",
+    "title": "Reading pet health studies carefully",
+    "items": [
+     "Owners may differ from non-owners",
+     "Lab stress is brief and artificial",
+     "Results across studies are mixed",
+     "A pet also brings work and worry"
+    ]
+   }
+  },
+  {
+   "say": "It follows that nobody should be told to get a dog for their blood pressure on the strength of this. An animal is a living responsibility, some people are allergic or frightened, and some lives can't fit one fairly. If you have questions about your heart or your health, they belong with a doctor. We're talking about why an evening can feel gentler, which is a smaller thing.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "Not a prescription",
+    "sub": "And not for everyone"
+   }
+  },
+  {
+   "say": "Where does the talking come in? The studies mostly tested presence, so I can only offer a thought. The way we speak to a calm animal tends to be slow and soft, with pauses, and no need to impress. Speaking like that probably slows our breathing a little too. It would be a neat thing to measure properly, separating the words from the stroking and the company.",
+   "show": {
+    "type": "char",
+    "sprite": "N07",
+    "bg": "cabin_fireplace",
+    "cap": "Where talking fits",
+    "sub": "Slow speech, slow breath"
+   }
+  },
+  {
+   "say": "If Felix's evening were a line, it might start high at the front door and drift downwards as he walks, feeds, chats and sits. Please take this as a picture only. No one measured it, and the same line could be drawn for a bath or a good book. The dog is one of several things in the evening that give his attention somewhere easy to rest.",
+   "show": {
+    "type": "curve",
+    "sprite": "A10",
+    "bg": "cafe_sunset",
+    "title": "A rough sketch of an evening winding down",
+    "x": "time since getting home",
+    "y": "tension",
+    "peak": 0.1,
+    "label": "arrival"
+   }
+  },
+  {
+   "say": "In 2003, Johannes Odendaal and Roy Meintjes measured people and dogs before and after a spell of gentle stroking, soft talking and play. Blood pressure fell in both species, and several hormones linked with bonding and calm shifted too. It was a small study without every control one might want. Still, it's one of the few that thought to measure the dog as well as the person.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "who": "Johannes Odendaal and Roy Meintjes",
+    "where": "The Veterinary Journal, 2003",
+    "what": "Blood pressure and hormones in people and dogs during quiet, friendly contact"
+   }
+  },
+  {
+   "say": "And the dog's side deserves a check. A dog who's enjoying himself tends to lean in, stay loose, and ask for more when your hand stops. One who isn't may turn his head away, lick his lips, stiffen or move off. A simple method is to pause and see what he does. Company that either party is free to leave is usually the kind that calms them both.",
+   "show": {
+    "type": "list",
+    "sprite": "N07",
+    "bg": "cafe_sunset",
+    "title": "Signs a dog is enjoying the attention",
+    "items": [
+     "Leaning in or staying close",
+     "Loose, relaxed body",
+     "Nudging for more when you pause",
+     "Free to walk away, and choosing not to"
+    ]
+   }
+  },
+  {
+   "say": "This is the part of the day that no experiment quite captures. The orange square in the stove door, the blanket, the particular weight of an animal leaning on your ankle. Felix has stopped mid-sentence and hasn't noticed. Neither has Biscuit, who doesn't mind whether the story about the singing passenger ever reaches its end.",
+   "show": {
+    "type": "photo",
+    "file": "lf59_b13_01.jpg",
+    "cap": "The stove and the chair"
+   }
+  },
+  {
+   "say": "There's a particular freedom in a listener like this. With a person, even a loving one, we watch their face, trim the dull bits, wonder if we've said it before. With Biscuit you can say it badly, say it again, trail off and start somewhere else. Nothing needs to be managed. Some people find that this is exactly when they discover what they actually think.",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "rooftop_dusk",
+    "cap": "The listener without a reply",
+    "sub": "Why that can help"
+   }
+  },
+  {
+   "say": "Much human company, even good company, carries a small task. You're expected to listen properly, reply in good time and keep an eye on how it's going. The old dog on your foot sets no such task. He doesn't notice a pause. He won't wonder what you meant. For someone who's spent all day being polite to strangers, that may be the most restful hour available.",
+   "show": {
+    "type": "quote",
+    "sprite": "A20",
+    "bg": "living_room_day",
+    "text": "Some company asks nothing of you except to be there",
+    "by": "What the old dog offers"
+   }
+  },
+  {
+   "say": "That prompts a fair worry. If an animal is such an easy audience, could it become a substitute for the harder, richer business of talking with people? For most, it seems more like an addition than a replacement. But it's a reasonable thing to ask oneself, and there's research that looks at pets alongside human relationships, which is where we'll go next.",
+   "show": {
+    "type": "char",
+    "sprite": "N13",
+    "bg": "neon_alley_rain",
+    "cap": "A fair worry",
+    "sub": "Instead of people?"
+   }
+  },
+  {
+   "say": "On the arm of the chair, Felix's phone lights up. His sister. He looks at it, then down at the dog. Shall I? he asks, as if Biscuit had a view. The dog sighs. Felix takes that as encouragement, naturally, and reaches for the phone. But before she picks up, let's ask what a pet adds to a person's sense of belonging.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "cap": "The phone on the table",
+    "sub": "A message waiting"
+   }
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "id": "lf60_b11",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "There's a particular kind of sound that Odile has never quite got used to. It's the noise of the school boiler, which wakes up at twenty to six every morning and begins, in a low and rolling voice, to say something. She's heard it more than a thousand times. And on some mornings she'd swear it says her name, long and slow, with the stress in the middle, like a visitor reading it off a card.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A20",
+    "bg": "street_day",
+    "n": 10,
+    "title": "Faces for the ears"
+   }
+  },
+  {
+   "say": "It isn't the boiler, of course. It's a rhythm of rumbles and a rise and fall, and a brain that has spent a lifetime listening for voices. Because what the eye does with a face, the ear does with speech. Give it any pattern even a little like words, and it will hear words. Water in the pipes. A fan on a hot night. A distant radio in another room, when you can't quite pick out what's being said.",
+   "show": {
+    "type": "photo",
+    "file": "lf60_b11_01.jpg",
+    "cap": "A tap and a drop of water"
+   }
+  },
+  {
+   "say": "It's the very same habit we've been following all evening. In vision it was faces. In hearing it's voices. In each case the brain has a very strong template for something that matters a great deal to us, and it will match that template to anything that gets close enough. A face tells us someone is looking. A voice tells us someone is speaking. Both are worth catching early.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "cafe_sunset",
+    "cap": "The same habit, in another sense",
+    "sub": "Pattern first, truth afterwards"
+   }
+  },
+  {
+   "say": "If you ask people, the same few places come up again and again. Taps and fans, wind, the hum of a machine, the blur of a crowd. What these have in common is steady, layered, speech-like sound, with no clear shape of its own, which is exactly what invites the ear to supply one. An ordinary evening is full of such places, and an ordinary mind happily fills them in.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Where people tend to hear voices that aren't there",
+    "items": [
+     "Running water and fans",
+     "Wind through gaps and chimneys",
+     "Machines humming in a steady rhythm",
+     "Crowds and distant music"
+    ]
+   }
+  },
+  {
+   "say": "Now let's look at a mistake that has its own name. In 1954, a writer called Sylvia Wright published an essay in Harper's Magazine about something she remembered from childhood. Her mother used to read her old Scottish ballads, and one of them described the death of an earl. In the line she remembered, they had slain the Earl o' Moray and laid him on the green.",
+   "show": {
+    "type": "study",
+    "sprite": "A15",
+    "bg": "autumn_overlook",
+    "who": "Sylvia Wright",
+    "where": "Harper's Magazine, United States, 1954",
+    "what": "The Death of Lady Mondegreen"
+   }
+  },
+  {
+   "say": "But young Sylvia heard it differently. She heard that they had slain the Earl o' Moray, and Lady Mondegreen. She pictured the lady lying beside him, a sad and tender figure, and she loved her. There was only one problem, which she discovered later on. There was no Lady Mondegreen. The words were simply, laid him on the green, and the child's ear had built a whole person out of them.",
+   "show": {
+    "type": "photo",
+    "file": "lf60_b11_02.jpg",
+    "cap": "An old book of ballads"
+   }
+  },
+  {
+   "say": "Wright decided that a mistake so charming deserved a name, and she gave it one, the mondegreen. The word has stayed with us ever since. It describes any time you mishear a phrase and find a perfectly sensible alternative inside it. It's the ear's version of seeing a face in a plug socket, and the lady in the ballad is a face made of sound.",
+   "show": {
+    "type": "quote",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "text": "They laid him on the green",
+    "by": "And a lady appeared"
+   }
+  },
+  {
+   "say": "Here's the thing about ordinary speech. It doesn't come in neat separate words. In the sound itself, a sentence is more like a smooth, continuous ribbon, and the gaps we think we hear between words are mostly supplied by the listener. Your brain is constantly making good guesses about where one word ends and another begins. Usually it guesses well. Sometimes it guesses beautifully, and wrongly.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "cap": "Why the ear does this",
+    "sub": "Because speech is fast"
+   }
+  },
+  {
+   "say": "Four reasons keep turning up. Words run together. The brain predicts what's coming. Context and expectation do a lot of the work. And when a phrase is unfamiliar, we tend to hear the nearest thing we already know. So a child who doesn't know the word green in that old setting can easily end up with a lady instead.",
+   "show": {
+    "type": "list",
+    "sprite": "A02",
+    "bg": "cafe_sunset",
+    "title": "Why mishearing is so easy",
+    "items": [
+     "Words run together in natural speech",
+     "The brain guesses what comes next",
+     "Context and expectation fill the gaps",
+     "Unfamiliar phrases are heard as familiar ones"
+    ]
+   }
+  },
+  {
+   "say": "Here's a demonstration that psychologists have loved for a long time. In 1981, Robert Remez and colleagues published a paper in Science describing something called sine-wave speech. They took a spoken sentence and stripped it down to just a few whistling tones that followed the main movements of the voice. It no longer sounded like a person at all. To most listeners, it sounded like a set of odd, wandering whistles.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "who": "Robert Remez, Philip Rubin, David Pisoni and Thomas Carrell",
+    "where": "Science, 1981",
+    "what": "Speech perception without traditional speech cues"
+   }
+  },
+  {
+   "say": "But here's the part that makes it magical. If you first hear the original sentence in a normal voice, and then listen to the whistles again, the whistles suddenly turn into speech. You can't un-hear it afterwards. Same sound, same ears, same brain, but a different expectation, and a different experience. The words didn't change. What changed was what the mind knew to look for.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "living_room_day",
+    "cap": "And then the trick",
+    "sub": "Hearing it twice"
+   }
+  },
+  {
+   "say": "It's a very good reminder that expectations aren't merely opinions that sit on top of what we sense. They reach down into the sensing itself. And that's why people who are told, in advance, what a strange sound is supposed to be saying will often hear exactly that. The sentence is delivered in advance by the person who told them.",
+   "show": {
+    "type": "quote",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "text": "Knowing changes hearing",
+    "by": "Not just understanding"
+   }
+  },
+  {
+   "say": "There's an even stranger example, described by the psychologist Diana Deutsch. As she has reported, if you play short, repeating patterns of syllables from two loudspeakers at once, slightly out of step, listeners begin to hear words that aren't actually in either sound. Different people tend to hear different words, and the words often seem to be ones that matter to them somehow. We're keeping our claims modest here, but the effect is a lovely picture of a mind constructing speech out of ambiguity.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "cap": "Phantom words",
+    "sub": "Real words from nothing"
+   }
+  },
+  {
+   "say": "If you were to summarise it in a sentence, it would be this. The ear hears what it's ready to hear. Whatever you've been thinking about, or worrying about, or hoping for, is a word waiting to be found in the noise.",
+   "show": {
+    "type": "list",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "title": "What phantom words suggest",
+    "items": [
+     "Ambiguous sound invites the ear to supply words",
+     "People often report different words",
+     "Familiar or personally important words may come first",
+     "Expectation seems to matter"
+    ]
+   }
+  },
+  {
+   "say": "You might also have heard of people who record radio static, or silence, or a running tap, and then listen for voices in the playback. There's a long tradition of this, going back at least to the 1960s. Researchers who've looked into such claims generally suggest that listeners are finding words in noise in just the way we've been describing, helped along by hope, by suggestion, and by the fact that it's very easy to hear a word in a rough hiss if you've been told which one to listen for.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "street_day",
+    "cap": "Voices in the static",
+    "sub": "A very old story"
+   }
+  },
+  {
+   "say": "The same goes for the old claim that hidden messages can be found by playing recordings backwards. A pair of psychologists, Vokey and Read, published a study in 1985 in the American Psychologist on this very question. As far as the report tells us, people couldn't reliably pick out meaning in backward speech on their own, but when they were told what the message was supposed to be, they often began to hear it. It's the whistle trick all over again.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "autumn_overlook",
+    "cap": "A cousin of the same trick",
+    "sub": "Played backwards"
+   }
+  },
+  {
+   "say": "It's worth remembering how often a strange sound becomes a message only after somebody has pointed to it. That doesn't make the person who points a trickster. They may truly hear it. It's just that hearing, like seeing, tends to fall into the shape of whatever it's been told to expect.",
+   "show": {
+    "type": "quote",
+    "sprite": "N29",
+    "bg": "street_day",
+    "text": "The message arrives with the hint",
+    "by": "Not before it"
+   }
+  },
+  {
+   "say": "Of course, there's a good side to the habit. The same eagerness that finds a lady in a ballad helps you hear your own name across a noisy room, or pick out a friend's voice in a crowd, or follow a quiet conversation in the middle of a party. A brain that holds its templates close and ready is useful far more often than it's embarrassing.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "cap": "Why this is kind of a gift",
+    "sub": "When it's chosen"
+   }
+  },
+  {
+   "say": "Let's pause and gather what we have. Faces, from the barest hint of a face. A louder hunger for pattern when we feel unsettled. Words in water and in ballads. And expectations that reach down into what we actually see and hear. Put together, they paint a picture of a mind that doesn't passively record the world, but actively proposes it.",
+   "show": {
+    "type": "list",
+    "sprite": "A15",
+    "bg": "rooftop_dusk",
+    "title": "What this evening has shown so far",
+    "items": [
+     "Faces from two dots and a line",
+     "Pattern-hunting when we feel out of control",
+     "Words in water, fans and ballads",
+     "Expectations that reach down into perception"
+    ]
+   }
+  },
+  {
+   "say": "That raises a question you may well have been asking yourself. Does everybody do this equally? Are some people more likely to find faces in clouds, or voices in static? And what about children, or people who are very tired, or people who have trouble recognising faces at all? That's the next part of the evening, and it has a few surprises in it.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "cabin_fireplace",
+    "cap": "One question left over",
+    "sub": "Who sees more of it?"
+   }
+  },
+  {
+   "say": "Back at the boiler room, Odile switches on the light and stands for a moment in the low, rolling sound. She says good morning to it, as she has done for years. It rumbles on without a reply, shaping something that is almost her name. She laughs softly, switches off the light, and goes upstairs to open the front doors.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Odile and the boiler",
+    "sub": "A friendly nod"
+   }
+  }
+ ]
+}

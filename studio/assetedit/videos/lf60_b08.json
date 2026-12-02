@@ -1,0 +1,204 @@
+{
+ "id": "lf60_b08",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "The school day ends, as school days do, in a noisy rush of coats and lost gloves. By half past five Odile has locked the side door, and she and Tomas walk home along the canal. The light is going gold. And there, low and enormous above the rooftops, is the moon, looking at them with a face that people have been seeing for as long as anyone has been writing things down.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A01",
+    "bg": "rooftop_dusk",
+    "n": 7,
+    "title": "The moon and Mars"
+   }
+  },
+  {
+   "say": "Tomas points at it and says, the man is smiling. His grandmother has heard this a hundred times and still enjoys it. It is a good thing to say, because the moon has to be one of the most face friendly objects in the sky. It is bright, round, close enough to show some detail, and decorated with a pattern of darker patches that arranges itself, for many people, into eyes, a nose and a mouth.",
+   "show": {
+    "type": "photo",
+    "file": "lf60_b08_01.jpg",
+    "cap": "The moon above the rooftops"
+   }
+  },
+  {
+   "say": "Those dark patches are real, and they have a real explanation. They are broad plains of dark volcanic rock, called maria, which is the Latin word for seas. Early observers thought they might be water, and the name stuck. Because the moon always shows us the same side, the pattern never changes, which gives people a steady face to get to know.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "cap": "What the patches are",
+    "sub": "Dark plains, nothing more"
+   }
+  },
+  {
+   "say": "The remarkable thing is that nobody agrees on what face it is. In many European traditions, people spoke of a man in the moon, sometimes with a bundle of sticks on his back. In other places, a woman. And across a good part of East Asia, the dark patches are seen as a rabbit or a hare, crouched beside a pot or pounding something with a mallet.",
+   "show": {
+    "type": "list",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "title": "Faces that people have found in the moon",
+    "items": [
+     "A man in the moon, in many European traditions",
+     "A woman in the moon, in some other stories",
+     "A rabbit or hare, in parts of East Asia",
+     "Many more, across cultures"
+    ]
+   }
+  },
+  {
+   "say": "In Chinese tradition there is the story of a jade rabbit who lives on the moon. In Japan, people often describe a rabbit pounding rice to make rice cakes. In Korea, a similar rabbit is said to pound rice cake too. And there is an ancient Indian tale, from the Buddhist stories about the Buddha's earlier lives, in which a hare gives itself as an offering, and is rewarded with a place on the moon.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "The rabbit story",
+    "sub": "Told in several countries"
+   }
+  },
+  {
+   "say": "Notice what that tells us. The pattern on the moon is the same for everybody, and yet it becomes a man, a woman, a rabbit, and more. The brain brings its own faces to the pattern, and the faces it brings depend on the stories, the pictures and the habits it has grown up with. The moon is a mirror, in a way, as much as a window.",
+   "show": {
+    "type": "quote",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "text": "The same patches, many different faces",
+    "by": "Why the pattern doesn't point to one answer"
+   }
+  },
+  {
+   "say": "This is a useful point about pareidolia in general. The first guess comes from deep in the brain, and it's shared, but the final picture is influenced by culture. If you grow up with a rabbit in the moon, you'll look for long ears. If you grow up with a man, you'll look for a nose and a chin. Both are drawing on the same machinery, tuned a little differently by the stories we were told as children.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "rooftop_dusk",
+    "cap": "Pareidolia and culture",
+    "sub": "Where we look is shaped by what we know"
+   }
+  },
+  {
+   "say": "Now let us leave the moon and travel somewhere less friendly. In the summer of 1976, NASA's Viking 1 orbiter was circling Mars, photographing possible landing sites for its companion lander. On the twenty fifth of July, it took a picture of a region called Cydonia. And in that picture, a rocky hill seemed to look back at the camera with a human face.",
+   "show": {
+    "type": "photo",
+    "file": "lf60_b08_02.jpg",
+    "cap": "A rocky plateau under a pale sky"
+   }
+  },
+  {
+   "say": "The picture showed a rocky mesa, lit from the side, so that shadows gave it what looked like eyes, a nose and a mouth. The image was released, and one caption in a NASA press release described it as a formation that resembled a human head, though the scientists treated it as an effect of light and shadow. The public reaction, as you can imagine, was enormous.",
+   "show": {
+    "type": "study",
+    "sprite": "A05",
+    "bg": "street_day",
+    "who": "NASA Viking 1 orbiter team",
+    "where": "Cydonia region of Mars, July 1976",
+    "what": "A mesa that, in one image, resembled a face"
+   }
+  },
+  {
+   "say": "Over the following years, a number of writers argued that the face might be a monument made by an ancient civilisation. Most scientists disagreed, and said it was a trick of the sun's angle in a low resolution picture. The disagreement lasted until a better camera could be sent. The question was simple. If the face was real, a sharper picture would only make it clearer.",
+   "show": {
+    "type": "list",
+    "sprite": "N27",
+    "bg": "living_room_day",
+    "title": "What happened next",
+    "items": [
+     "Books and magazines said it was artificial",
+     "Scientists said light and shadow",
+     "More pictures were taken",
+     "A different view settled it"
+    ]
+   }
+  },
+  {
+   "say": "In 1998, NASA's Mars Global Surveyor passed over Cydonia, and its camera took a far sharper picture. It was repeated in 2001 with an even better one. They showed, as NASA reported, an eroded mesa, a natural landform of the kind found in many dry regions of Mars. With the light from a different angle, and with much more detail, the face simply was not there any more.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "cap": "The second look",
+    "sub": "A sharper camera, a clearer answer"
+   }
+  },
+  {
+   "say": "That's the point worth keeping. The face wasn't hidden by the better picture, it was removed by it. When the quick, rough guess met clearer evidence, the evidence won. That's exactly what we'd expect from the two stage idea in the last chapters, and it makes the Mars story a rather neat experiment that nobody planned.",
+   "show": {
+    "type": "quote",
+    "sprite": "A12",
+    "bg": "street_day",
+    "text": "The face melted when the picture got better",
+    "by": "A lesson from the red planet"
+   }
+  },
+  {
+   "say": "While we are with the moon, there is a second illusion that Tomas is enjoying without knowing it. Low on the horizon, the moon looks enormous. Higher in the sky it seems smaller. Yet a camera shows that its size hasn't changed at all. People have wondered about this since ancient times, and the explanation is still discussed. Researchers don't fully agree on why it happens.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "cafe_sunset",
+    "cap": "One more moon puzzle",
+    "sub": "Why it looks so big tonight"
+   }
+  },
+  {
+   "say": "The honest summary is that the moon illusion belongs to the same family. The eyes report one thing, the brain builds a picture, and the picture is shaped by the surroundings. It is a reminder that what we see is partly something our minds construct, and that sometimes even the experts say, we are not completely sure yet.",
+   "show": {
+    "type": "list",
+    "sprite": "N29",
+    "bg": "cabin_fireplace",
+    "title": "The big moon at the horizon",
+    "items": [
+     "The size in a photograph stays the same",
+     "The brain compares it with houses and trees",
+     "The sky may seem like a flattened dome",
+     "No single explanation is accepted by everyone"
+    ]
+   }
+  },
+  {
+   "say": "The astronomer Carl Sagan wrote about this in his 1995 book The Demon Haunted World, where he used the face on Mars and the man in the moon as examples of how easily the human mind finds faces. He wasn't mocking anyone. He was making the case that wonder and careful checking go well together, and that the checking is no less wonderful than the first look.",
+   "show": {
+    "type": "char",
+    "sprite": "N07",
+    "bg": "rooftop_dusk",
+    "cap": "The astronomer's view",
+    "sub": "Carl Sagan on the face"
+   }
+  },
+  {
+   "say": "It's a generous sort of attitude. Enjoy the first impression, because it is a lovely thing about being human. Then look again, using a better picture if you can find one. And if the evidence disagrees with the first guess, let the evidence win, and don't feel foolish about it. That is not the story of a mistake. It is the story of a mind working properly.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "autumn_overlook",
+    "title": "What Sagan's point adds",
+    "items": [
+     "Enjoy the first impression",
+     "Check it against better evidence",
+     "Let the evidence win, kindly"
+    ]
+   }
+  },
+  {
+   "say": "Back on the towpath, the moon has risen a little higher and grown paler. Tomas asks whether the man in the moon is lonely. His grandmother tells him that people in some places see a rabbit up there, and that the rabbit has plenty of friends. He thinks about it carefully and decides that the rabbit is the better arrangement. Then he asks if they can have pancakes.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "street_day",
+    "cap": "Back on the canal",
+    "sub": "Odile, Tomas and a smiling moon"
+   }
+  },
+  {
+   "say": "The pancakes win, naturally. But the question stays with her, a little, on the walk home. We have looked up for thousands of years and seen ourselves. There's something tender about that. And as we turn from the sky to the other places people have found sacred faces, in food and in cloud, we will keep that tenderness with us, because the next chapter needs it. So hold on to your coat, and to the moon over the canal, and come with me into the kitchen where the toast is browning.",
+   "show": {
+    "type": "quote",
+    "sprite": "A10",
+    "bg": "living_room_day",
+    "text": "A face in the sky is still just the sky",
+    "by": "And that's perfectly all right"
+   }
+  }
+ ]
+}

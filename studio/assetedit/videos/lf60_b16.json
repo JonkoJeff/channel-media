@@ -1,0 +1,199 @@
+{
+ "id": "lf60_b16",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Odile is home. The door is closed behind her, the key is on its hook, and the house smells faintly of the soup she left on the stove that morning. She doesn't switch on the big light. She puts on the small lamp by the window, and the room fills slowly with a soft, amber glow. There's nothing left to do tonight, and nowhere to be.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "n": 18,
+    "title": "The last quiet hour"
+   }
+  },
+  {
+   "say": "The kettle is on the counter, just as she left it. In the lamplight, its curved handle and its little spout make the same shy smile they made this morning. Odile nods to it, the way you might nod to a neighbour across a landing, and fills it with water. She doesn't need it to be anything. It's enough that it's there, and that she's the sort of person who can enjoy it.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "The kettle",
+    "sub": "A small, familiar grin"
+   }
+  },
+  {
+   "say": "Outside, a light rain has begun. It taps on the glass, slowly at first, and then a little more, and the drops run down in thin, wandering lines. If you like, you can let your eyes rest on those lines now. There's no need to find anything in them. They're only drops of water, taking their time, one after another, finding their own way down.",
+   "show": {
+    "type": "photo",
+    "file": "lf60_b16_01.jpg",
+    "cap": "Rain on the window"
+   }
+  },
+  {
+   "say": "Let your breath go out, and then let it come in by itself. In, and out. There's nothing to do with it. Notice the small pause at the bottom of each breath, that quiet moment before the next one begins. It's been there all day, and you may never have noticed it. It's an easy place to rest, and it asks nothing of you at all.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "cap": "Breathing out",
+    "sub": "Slowly"
+   }
+  },
+  {
+   "say": "Odile looks around the room, slowly, and names the things in it without hurry. The lamp. The window. The cup of tea cooling on the sill. The soft chair that has held her shape for twenty years. None of them is looking back at her. They're simply there, quiet and steady, doing what such things do, and the room is calm because of it. If you like, you can look around your own room in the same way, naming each thing in a whisper, and letting each one be exactly what it is, no more and no less.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "living_room_day",
+    "title": "Things in the room",
+    "items": [
+     "The lamp",
+     "The window",
+     "The cup of tea",
+     "The soft chair"
+    ]
+   }
+  },
+  {
+   "say": "She wraps both hands around the cup. It's warm, and the warmth moves into her fingers, then her palms, then the bones of her wrists. You might notice, in your own hands, a faint heaviness arriving, as if they'd been carrying something and were now allowed to put it down. Let them rest wherever they are, open, and soft, and still.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "cap": "Tea by the window",
+    "sub": "Warm hands"
+   }
+  },
+  {
+   "say": "Above the roofs across the way, the clouds have thinned, and the moon has come out. It's a plain, pale, round moon. Odile looks at it for a while. She knows, of course, that there's a face in it, that people have seen a man, a woman, a rabbit there for thousands of years. Tonight she lets it be only the moon, large and silver and quiet, hanging over the street.",
+   "show": {
+    "type": "photo",
+    "file": "lf60_b16_02.jpg",
+    "cap": "A plain moon"
+   }
+  },
+  {
+   "say": "And that's a pleasure too. Not looking for anything. Not asking the sky to say something, or the wall, or the cloud. The faces will come back tomorrow, as they always do, in kettles and sockets and the fronts of parked cars, and she'll enjoy them then. But tonight, the world can be as plain as it likes, and she can be plainly at home in it.",
+   "show": {
+    "type": "quote",
+    "sprite": "N13",
+    "bg": "attic_rain",
+    "text": "Tonight the moon can just be the moon.",
+    "by": "A thought at the window"
+   }
+  },
+  {
+   "say": "Slower, now. The words can come a little further apart. There's the sound of the rain, and the warmth of the cup, and the weight of your own body being held by whatever's underneath you. Your forehead is smooth. Your jaw is loose. Your tongue rests quietly in your mouth. All of that is happening without you, and you don't have to help.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "street_day",
+    "cap": "Slower still",
+    "sub": "Heavier now"
+   }
+  },
+  {
+   "say": "Let go of your shoulders, first, and let them sink. Then your arms, from the top to the wrist. Then your hands, open and soft. Then your legs, long and heavy, and your feet, loose and easy. Each part, as it softens, hands its weight to the surface beneath you, and the surface takes it, gently, without any effort at all. There's no rush. We have all night.",
+   "show": {
+    "type": "list",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "title": "Letting go, one by one",
+    "items": [
+     "The shoulders",
+     "The arms",
+     "The hands",
+     "The legs",
+     "The feet"
+    ]
+   }
+  },
+  {
+   "say": "Think of anything that's been left undone today, and let it sit on a shelf, just for the night. The emails, the errands, the half-written note. They'll be exactly where you left them in the morning, and you'll be better at them after sleep than you are now. The shelf is sturdy. It will hold everything, and so you can put the day down, completely, the way Odile has put down her keys, her mop and her school. Nothing needs finishing tonight. Nothing at all.",
+   "show": {
+    "type": "quote",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "text": "Nothing needs finishing tonight.",
+    "by": "A line for the end of the day"
+   }
+  },
+  {
+   "say": "Odile eats her soup slowly, standing at the counter at first, and then sitting. It's thick and warm, and she tastes the onions, and the pepper, and the thyme she grew on the balcony. She isn't thinking of the school, or of tomorrow's keys, or of anything much. She takes one spoonful and then another, with a calm that seems to have settled over her somewhere on the walk home.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "The soup",
+    "sub": "A quiet supper"
+   }
+  },
+  {
+   "say": "When the bowl is rinsed and left to dry, she turns off the lamp. The room darkens, and then, little by little, the darkness is filled with small things. The grey square of the window. The faint outline of the wardrobe. A thread of light from the street, laid across the ceiling. She lies down, and she pulls the covers up, and the bed is cool and then, slowly, warm.",
+   "show": {
+    "type": "char",
+    "sprite": "N14",
+    "bg": "bedroom_night",
+    "cap": "To bed",
+    "sub": "Lamp off"
+   }
+  },
+  {
+   "say": "Some of those shapes might look like something, if she let them. A coat on the door might become a tall visitor. The gap beside the curtain might seem a pale face. Odile smiles, a little sleepily, and thinks, that's only my quick guess. She looks once, and again, and each shape settles back into a coat, a curtain, a shadow, and nothing in the room asks anything more of her.",
+   "show": {
+    "type": "quote",
+    "sprite": "N22",
+    "bg": "bedroom_night",
+    "text": "Shapes in the dark are only shapes.",
+    "by": "A gentle reminder"
+   }
+  },
+  {
+   "say": "Quieter, now. You've listened for such a long time, and you've done it well. If your mind drifts away from my voice, let it. It will find its own way down, as the raindrops do, line by line, towards a place that is dim and soft and safe. And if you notice that you've drifted, there's no need to come back. You can simply carry on, drifting.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "Quieter",
+    "sub": "Almost silent"
+   }
+  },
+  {
+   "say": "The rain goes on. Her breath goes in, and out, and in. Somewhere across the street, a window goes dark, and then another. The whole neighbourhood is putting itself away for the night, lamp by lamp, roof by roof, and all of it is calm, and all of it is held.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "autumn_overlook",
+    "title": "Across the street",
+    "items": [
+     "Rain on the roofs",
+     "A window going dark",
+     "A lamp going out",
+     "A quiet street"
+    ]
+   }
+  },
+  {
+   "say": "Goodnight, Odile, and goodnight to the kettle with its little grin, to the socket in the hall, and to the moon, which was only the moon. Goodnight to whoever is listening, and to whatever is listening back. Sleep well. You've seen enough for one day, and everything you saw was gently, kindly, yours. May your night be long and soft, and may your morning find you rested.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "cabin_fireplace",
+    "cap": "Sleep well",
+    "sub": "Goodnight"
+   }
+  },
+  {
+   "say": "Next time, if you'd like to join me again, we'll follow our noses. Why does a whiff of cut grass or a burnt biscuit carry you straight back to a kitchen or a playground from decades ago, and what is going on in your brain when a smell opens a door that nothing else can? I'll see you then.",
+   "show": {
+    "type": "end",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "next": "Why Smells Bring Memories Back"
+   }
+  }
+ ]
+}

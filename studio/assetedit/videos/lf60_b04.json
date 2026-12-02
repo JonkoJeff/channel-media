@@ -1,0 +1,232 @@
+{
+ "id": "lf60_b04",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "By half past six, the radiators are warm and the caretaker's office smells of tea. Odile sits down for a moment, and Tomas, who has come along for the morning and is colouring at her desk, asks a very reasonable question. Gran, how does my head know which things are faces? It's exactly what the neuroscientists of the nineties asked, and they went looking for the answer with a magnet.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A20",
+    "bg": "street_day",
+    "n": 3,
+    "title": "The face machinery"
+   }
+  },
+  {
+   "say": "By the early 1990s, a technique called functional magnetic resonance imaging, or fMRI, let researchers watch which parts of a living brain became busier when a person looked at different things. The machine doesn't read thoughts. It tracks changes in blood flow, which rise a little in regions that are working harder. It's a bit like seeing which windows in a tall building have their lights on.",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "street_day",
+    "cap": "A magnetic look",
+    "sub": "Inside the head"
+   }
+  },
+  {
+   "say": "In 1997, Nancy Kanwisher and her colleagues put volunteers in a scanner and showed them pictures of faces, houses, hands and everyday objects. In most of the volunteers, a small patch on the underside of the right side of the brain lit up more for faces than for the other things. They called it the fusiform face area.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Nancy Kanwisher, Josh McDermott and Marvin Chun",
+    "where": "Journal of Neuroscience, 1997",
+    "what": "In a set of volunteers, a patch of the right fusiform gyrus on the underside of the brain responded more to faces than to a range of other objects"
+   }
+  },
+  {
+   "say": "It's worth being careful with the headlines. The fusiform face area is a real finding, and it has been seen many times. But it isn't the only part of the brain involved in faces, and scientists still argue about how exclusively it deals with them. A good picture is a team of regions, each doing a share, rather than one little cell that does all the work.",
+   "show": {
+    "type": "list",
+    "sprite": "A05",
+    "bg": "autumn_overlook",
+    "title": "What the face area does and doesn't tell us",
+    "items": [
+     "A small patch responds strongly to faces",
+     "It sits low on the underside of the brain",
+     "It isn't the only region involved",
+     "Scientists still debate how specialised it is"
+    ]
+   }
+  },
+  {
+   "say": "For a long time before scanners, scientists studying faces had to rely on rare cases, people who had lost the ability to recognise faces after a brain injury. That condition, now called prosopagnosia, suggested that faces had a special place in the brain, though the scans were what brought the idea to life. One patch, a handful of colours on a grey picture, and suddenly the idea had a location.",
+   "show": {
+    "type": "photo",
+    "file": "lf60_b04_01.jpg",
+    "cap": "The brain on a lightbox"
+   }
+  },
+  {
+   "say": "Next came a clever step. If humans have a patch for faces, maybe other animals do too. In 2006, a team led by Doris Tsao and Margaret Livingstone worked with macaque monkeys, whose brains are somewhat similar to ours, and made a striking discovery. In a small region, almost every single brain cell they tested responded more to faces than to anything else.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "living_room_day",
+    "cap": "Monkeys tell the story",
+    "sub": "A cousin's brain"
+   }
+  },
+  {
+   "say": "The title of their paper said it all. It was called A Cortical Region Consisting Entirely of Face-Selective Cells. It wasn't a human, and the number of animals was small, as it is in most work with monkeys. But the finding helped to show that the brain gives faces a dedicated corner, and that it's an old arrangement, shared with our animal relatives.",
+   "show": {
+    "type": "study",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "who": "Doris Tsao, Winrich Freiwald, Roger Tootell and Margaret Livingstone",
+    "where": "Science, 2006",
+    "what": "In macaque monkeys, a small cortical patch was found in which almost every recorded cell responded more to faces than to other objects"
+   }
+  },
+  {
+   "say": "It's a fine title, and a wonderful sentence to say aloud. It makes you realise how seriously the brain takes faces. There isn't a region for kettles, or one for doormats. There's a region for faces, and a good many of the cells in it seem to care about nothing else. No wonder it sees them everywhere.",
+   "show": {
+    "type": "quote",
+    "sprite": "N10",
+    "bg": "cafe_sunset",
+    "text": "A cortical region consisting entirely of face-selective cells",
+    "by": "Tsao and colleagues, 2006"
+   }
+  },
+  {
+   "say": "Here's the key idea. A machine built to find faces quickly will have to say yes to a lot of things that are almost faces. Think of a smoke alarm. A good one is jumpy. It goes off for burnt toast, a candle, a steamy bathroom, because the cost of missing a real fire is so much greater than the nuisance of a false alarm. Faces, we'll see, are the same.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "living_room_day",
+    "cap": "The smoke alarm",
+    "sub": "A fast, sensitive system"
+   }
+  },
+  {
+   "say": "Odile pours the tea, and in the curve of the metal spoon she can see a very small, very upside-down version of her own face. The strange thing is that she doesn't need to turn the spoon around to know that it's her. Her mind straightens it out, almost without effort. Or does it? That's a question psychologists have asked for a very long time.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "cafe_sunset",
+    "cap": "Odile's mug",
+    "sub": "A cup and a spoon"
+   }
+  },
+  {
+   "say": "In 1969, a psychologist called Robert Yin published a paper with a nice plain title, Looking at Upside-Down Faces. He showed people pictures of faces and other things, then turned them upside down. Faces became much harder to recognise than the other objects did, and this is now called the face inversion effect.",
+   "show": {
+    "type": "study",
+    "sprite": "A20",
+    "bg": "street_day",
+    "who": "Robert Yin",
+    "where": "Journal of Experimental Psychology, 1969",
+    "what": "Participants found upside-down faces much harder to recognise than upside-down houses and other objects"
+   }
+  },
+  {
+   "say": "The finding is a bit like the little mirror in your bag. Turn it over and nothing about the mirror itself has changed, but the experience is quite different. In the same way, an upside-down face has all of its parts. The eyes, nose and mouth are all still there. But the brain's face machinery works best when everything is the right way up, and it struggles when it isn't.",
+   "show": {
+    "type": "photo",
+    "file": "lf60_b04_02.jpg",
+    "cap": "A mirror, face down"
+   }
+  },
+  {
+   "say": "The best known demonstration of this comes from 1980. A British psychologist called Peter Thompson took a photograph of a well-known politician, cut out the eyes and the mouth, and turned them upside down in the face. Viewed the right way up, the picture looks grotesque. Viewed upside down, it looks nearly normal. The trick is called the Thatcher illusion, after the politician in the original picture.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "cafe_sunset",
+    "cap": "The strange illusion",
+    "sub": "A famous party trick"
+   }
+  },
+  {
+   "say": "What the illusion shows is that we don't see faces as a collection of separate parts. We see them as a whole, in a particular orientation. Turn the whole thing upside down, and the brain's special reading doesn't work as well, so the strange eyes and mouth slip by. It's a picture of a face machine with a very specific job.",
+   "show": {
+    "type": "list",
+    "sprite": "A15",
+    "bg": "rooftop_dusk",
+    "title": "What the Thatcher illusion shows",
+    "items": [
+     "Upside down, the odd features go unnoticed",
+     "Right way up, they look horrifying",
+     "The brain reads a face as a whole",
+     "It's tuned to the usual upright layout"
+    ]
+   }
+  },
+  {
+   "say": "Why does all this matter for a plug socket? Because it tells us the machine isn't a general-purpose pattern spotter. It's tuned. It likes faces upright, with eyes above a mouth, arranged just so. And the faces we find in things almost always follow that arrangement, two eyes up high and a mouth below, the way the socket does.",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "street_day",
+    "cap": "Why this matters",
+    "sub": "Back to the socket"
+   }
+  },
+  {
+   "say": "Eyes up, mouth down. If you turn a socket on its side, or a car upside down, it stops looking like a face almost at once. That's the face machinery in action. It isn't looking for a drawing of a face. It's looking for a particular way of laying out a few parts, and when it finds one, it fires, whether or not the thing in question is alive.",
+   "show": {
+    "type": "quote",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "text": "Eyes up, mouth down",
+    "by": "The arrangement matters"
+   }
+  },
+  {
+   "say": "You can try it for yourself, if you like. Find a face in an object tonight, a socket or a tap or a car. Then tilt your head, or turn the picture upside down, and watch what happens. Nine times out of ten the face fades. It's a lovely small experiment, and it tells you that the face was in the arrangement, not in the thing.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "cabin_fireplace",
+    "cap": "A gentle experiment",
+    "sub": "Try it yourself"
+   }
+  },
+  {
+   "say": "Tomas takes the spoon and looks at his own upside-down face in it. He pulls a face, and the face in the spoon pulls one back. Then he turns the spoon the other way up and pulls it again, and both versions make him laugh. Odile watches, and she thinks that he is doing, with total joy, what a laboratory does with a lot of equipment.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "street_day",
+    "cap": "Tomas and the spoon",
+    "sub": "A small boy's wonder"
+   }
+  },
+  {
+   "say": "Here's what we have so far. Babies prefer face-like patterns from the first minutes of life. The adult brain has regions that respond strongly to faces. Faces are best read the right way up, and as a whole. And the system is fast and generous, a bit like a smoke alarm, which means that it will sometimes go off for things that aren't faces at all.",
+   "show": {
+    "type": "list",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "title": "What we know so far",
+    "items": [
+     "Babies prefer face-like patterns",
+     "The brain has a face region",
+     "Faces are best read upright",
+     "The system is fast and generous"
+    ]
+   }
+  },
+  {
+   "say": "That raises a thing that neuroscientists couldn't resist. If the face region is so fast and so generous, what happens when you show it something that isn't really a face, but looks a bit like one? Does it behave as though it's a mistake, or as though it's the real thing? The answer, when it came, was a surprise, and it's where we go next.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "cabin_fireplace",
+    "cap": "A bridge",
+    "sub": "The question that follows"
+   }
+  },
+  {
+   "say": "Out in the corridor, the school's front door bangs, and a very early arrival, a cleaner, calls good morning. The building begins to wake up. Odile finishes her tea, puts Tomas's colouring away, and takes his hand. They have a few more rooms to open, and a few more ideas to catch up with before the day properly begins.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "autumn_overlook",
+    "cap": "The door opens",
+    "sub": "The first children"
+   }
+  }
+ ]
+}

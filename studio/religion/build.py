@@ -84,6 +84,9 @@ def wmq(q, cat):
 SPACE = re.compile(r"(?i)\b(star|stars|night sky|galaxy|nebula|planet|earth|sun|moon|cosmos|universe|space|milky|orbit|eclipse|smoke|mist cloud)\b")
 CACHE = {}; POOL = []
 def find(sc):
+    if sc["src"] == "pin":   # hand-checked stills (studio/religion/pins/<ep>/<name>.jpg), no search
+        d = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pins", vid[3:]); got = [os.path.join(d, n + ".jpg") for n in sc["vis"].split()]
+        a = "Hand-checked public-domain / CC0 works - Wikimedia Commons and The Met Open Access"; a in ATTR or ATTR.append(a); POOL.extend(got); return got
     v = re.split(r"[;.]", sc["vis"])[0]; v = re.sub(r"(?i)\b(slow|slowly|gentle|gently|quiet|soft|wide|close|forward|drift|pan|zoom|no people|restrained|abstract|illustration|unlabelled|empty|unoccupied|contemporary|text card)\b", " ", v)
     q = " ".join(re.sub(r"[^\w ]", " ", v).split()[:8])
     if sc["src"] in ("text-card", "map") or re.match(r"(?i)(minimal )?text card|three-column|four-window|six |seven |card", sc["vis"]) or not q: return []

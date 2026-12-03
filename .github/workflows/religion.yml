@@ -53,8 +53,10 @@ jobs:
           if os.path.exists("out/thumb.jpg"): shutil.copy("out/thumb.jpg", d + "/thumb.jpg"); th = d + "/thumb.jpg"   # own headline thumbnail (GAP 2)
           rel = f"https://github.com/JonkoJeff/channel-media/releases/download/{i}/"
           sh = {os.path.basename(f)[:-4]: rel + os.path.basename(f) for f in sorted(glob.glob(f"out/{i}_s*.mp4"))}
-          held = os.path.exists(d + "/result.json") and json.load(open(d + "/result.json")).get("hold")   # a held video stays held until QC removes it
-          json.dump({**({"hold": "re-rendered, QC pending"} if held else {}), "id": i, "video": rel + i + ".mp4", "thumb": "https://raw.githubusercontent.com/JonkoJeff/channel-media/main/" + th, "shorts": sh, "shorts_meta": m["shorts_meta"]}, open(d + "/result.json", "w"), indent=1)
+          old = json.load(open(d + "/result.json")) if os.path.exists(d + "/result.json") else {}
+          held = old.get("hold")   # a held video stays held until QC removes it
+          keep = {k: old[k] for k in ("zernio_id", "scheduled", "route", "shorts_posted") if k in old}   # a re-render never forgets what is already on Zernio
+          json.dump({**({"hold": "re-rendered, QC pending"} if held else {}), "id": i, "video": rel + i + ".mp4", "thumb": "https://raw.githubusercontent.com/JonkoJeff/channel-media/main/" + th, "shorts": sh, "shorts_meta": m["shorts_meta"], **keep}, open(d + "/result.json", "w"), indent=1)
           open(d + "/description.txt", "w").write(m["desc"])
           json.dump({"id": i, "title": m["title"], "channel": "religion", "tags": m["tags"], "playlists": []}, open(f"studio/assetedit/videos/{i}.json", "w"), indent=1)
           PY

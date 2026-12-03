@@ -217,6 +217,21 @@ elif cmd == "rethumb":   # a = comma-separated video ids (lf09,rel01): re-attach
             for x in mi: x.pop("_id", None); x["thumbnail"] = url if x.get("type") == "video" else x.get("thumbnail")
             try: call("PUT", f"/posts/{pid}", {"mediaItems": mi}); print(f"::notice::{key}: thumbnail re-attached")
             except SystemExit as e: print(f"::notice::{key}: {str(e)[:200]}")
+elif cmd == "remedia":   # a = video id: replace the video files of its still-scheduled posts (long + Shorts) after a re-render. Same posts: nothing deleted, nothing posted twice.
+    vid = sys.argv[2]; v = json.load(open(os.path.join(D, "..", "assetedit", "videos", vid + ".json"))); res = json.load(open(os.path.join(R, vid, "result.json"))); yt_account(v.get("channel", "crazyfacts"))
+    for key, pid in [(vid, res.get("zernio_id"))] + sorted((s, x.get("zernio_id")) for s, x in res.get("shorts_posted", {}).items()):
+        mp4 = os.path.join(TMP, key + ".mp4"); _, p = call("GET", f"/posts/{pid}"); post = p.get("post", p)
+        if post.get("status") != "scheduled": print(f"::warning::{key}: status {post.get('status')}, not changed"); continue
+        _, ps = call("POST", "/media/presign", {"filename": key + ".mp4", "contentType": "video/mp4", "size": os.path.getsize(mp4)})
+        urllib.request.urlopen(urllib.request.Request(ps["uploadUrl"], data=open(mp4, "rb"), method="PUT", headers={"Content-Type": "video/mp4", "Content-Length": str(os.path.getsize(mp4))}), timeout=3600).read()
+        mi = [dict(x) for x in post.get("mediaItems", [])]
+        for x in mi:
+            x.pop("_id", None)
+            if x.get("type") == "video": x["url"] = ps["publicUrl"]
+        body = {"mediaItems": mi}
+        if key == vid: body["content"] = open(os.path.join(R, vid, "description.txt")).read()
+        call("PUT", f"/posts/{pid}", body); _, p = call("GET", f"/posts/{pid}"); q = p.get("post", p)
+        print(f"::notice::{key}: media replaced, status {q.get('status')} {q.get('scheduledFor')}, url ok {any(x.get('url') == ps['publicUrl'] for x in q.get('mediaItems', []))}")
 elif cmd == "reschedule":  # a = post id, b = local time YYYY-MM-DDTHH:MM
     st, p = call("PUT", f"/posts/{sys.argv[2]}", {"scheduledFor": sys.argv[3], "timezone": "Europe/Amsterdam"}); post = p.get("post", p)
     print(f"::notice::{st} {post.get('status')} {post.get('scheduledFor')} {json.dumps(p)[:300]}")

@@ -232,6 +232,11 @@ elif cmd == "remedia":   # a = video id: replace the video files of its still-sc
         if key == vid: body["content"] = open(os.path.join(R, vid, "description.txt")).read()
         call("PUT", f"/posts/{pid}", body); _, p = call("GET", f"/posts/{pid}"); q = p.get("post", p)
         print(f"::notice::{key}: media replaced, status {q.get('status')} {q.get('scheduledFor')}, url ok {any(x.get('url') == ps['publicUrl'] for x in q.get('mediaItems', []))}")
+elif cmd == "media":   # a = video id: show what media its long post and Shorts hold on Zernio (read-only)
+    res = json.load(open(os.path.join(R, sys.argv[2], "result.json"))); yt_account("religion" if sys.argv[2].startswith("rel") else "crazyfacts")
+    for key, pid in [(sys.argv[2], res.get("zernio_id"))] + sorted((s, x.get("zernio_id")) for s, x in res.get("shorts_posted", {}).items()):
+        _, p = call("GET", f"/posts/{pid}"); q = p.get("post", p)
+        print(f"::notice::{key}: {q.get('status')} updated {q.get('updatedAt')} media {json.dumps(q.get('mediaItems'))[:600]} | {str(q.get('content'))[-200:]!r}")
 elif cmd == "reschedule":  # a = post id, b = local time YYYY-MM-DDTHH:MM
     st, p = call("PUT", f"/posts/{sys.argv[2]}", {"scheduledFor": sys.argv[3], "timezone": "Europe/Amsterdam"}); post = p.get("post", p)
     print(f"::notice::{st} {post.get('status')} {post.get('scheduledFor')} {json.dumps(p)[:300]}")

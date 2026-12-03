@@ -1,0 +1,208 @@
+{
+ "id": "lf61_b03",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "The second belief is that humans have a poor sense of smell. Matteo would agree without thinking. His neighbour's terrier can tell that he's had cheese for lunch from the far side of a fence, while Matteo can't find a gas leak until it's all around him. Dogs are plainly very gifted. But does it follow that people are hopeless? Researchers have been rethinking that rather sharply.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A13",
+    "bg": "rooftop_dusk",
+    "n": 2,
+    "title": "How good is your nose?"
+   }
+  },
+  {
+   "say": "In 2017 the neuroscientist John McGann published a review in the journal Science with a blunt title, saying that poor human olfaction is a nineteenth century myth. He traced the idea partly to the anatomist Paul Broca, who noted that the human olfactory bulb is small compared with the rest of our large brain, and sorted people among the weaker smellers.",
+   "show": {
+    "type": "study",
+    "sprite": "A01",
+    "bg": "street_day",
+    "who": "John McGann",
+    "where": "Science, 2017",
+    "what": "A review arguing that the idea of poor human smell rests largely on nineteenth century assumptions that later evidence does not support"
+   }
+  },
+  {
+   "say": "The trouble is the comparison. Our olfactory bulbs look modest because the rest of the brain around them is so big. In absolute terms they're quite substantial, and McGann argued that the number of nerve cells in them compares reasonably with that in many other mammals. Being small beside an enormous neighbour isn't the same thing as being small, or being weak.",
+   "show": {
+    "type": "char",
+    "sprite": "N14",
+    "bg": "attic_rain",
+    "cap": "Small compared with what?",
+    "sub": "A question of proportion"
+   }
+  },
+  {
+   "say": "If you want a livelier test than counting cells, you can ask people to follow a scent along the ground. It sounds like a joke. Picture a grown adult on hands and knees on a lawn, blindfolded, with thick gloves and ear coverings so that nothing but the nose can help, sniffing their way along an invisible line. Researchers at the University of California, Berkeley did exactly that.",
+   "show": {
+    "type": "photo",
+    "file": "lf61_b03_01.jpg",
+    "cap": "A trail across the grass"
+   }
+  },
+  {
+   "say": "In a study published in 2007, led by Jess Porter in Noam Sobel's group, 32 blindfolded volunteers met a trail about ten metres long, scented with chocolate essence and laid across a field. About two thirds of them managed to follow it to the end within three tries. When their noses were blocked, they couldn't do it. So the information really was coming through the nose, and ordinary people could use it.",
+   "show": {
+    "type": "study",
+    "sprite": "A04",
+    "bg": "bedroom_night",
+    "who": "Jess Porter and colleagues",
+    "where": "Nature Neuroscience, 2007",
+    "what": "Blindfolded volunteers followed a ten metre trail of chocolate scent across grass using only their sense of smell"
+   }
+  },
+  {
+   "say": "Two out of three, with no special training, on a task most of them had surely never imagined doing. And when a handful of volunteers went on to practise over several days, they got noticeably quicker and wandered off the line less. That last group was tiny, only four people, so treat it as a promising hint. Still, it suggests that the nose is a skill that can be sharpened.",
+   "show": {
+    "type": "stat",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "title": "Following a chocolate trail",
+    "big": "2 in 3",
+    "label": "of 32 blindfolded volunteers reached the end within three attempts, in Porter's study"
+   }
+  },
+  {
+   "say": "The same research found that people tracked better with both nostrils working than with one. The two nostrils draw air from slightly different patches of space, a few centimetres apart, and the brain seems able to use that difference, a little as it uses two ears to place a sound. You've been carrying around a sort of stereo sniffer all your life without being introduced.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "autumn_overlook",
+    "cap": "Two nostrils",
+    "sub": "A kind of stereo"
+   }
+  },
+  {
+   "say": "Outside the laboratory, your nose is busy with quiet jobs. It warns you of smoke and of milk that has turned. It supplies much of what you call flavour. It helps places and familiar people feel like themselves. And it colours your mood without bothering to announce itself. Many of these only become obvious to people when the sense is taken away, for a week of heavy cold or for much longer.",
+   "show": {
+    "type": "list",
+    "sprite": "N01",
+    "bg": "living_room_day",
+    "title": "Everyday jobs your nose does",
+    "items": [
+     "Warns of smoke and spoiled food",
+     "Adds most of what we call flavour",
+     "Helps us notice familiar people and places",
+     "Colours our mood without asking"
+    ]
+   }
+  },
+  {
+   "say": "So it's fair to say that the human nose is better than its reputation. That doesn't make us equal to a bloodhound. Dogs sniff differently, have far more receptor cells, and devote more of their lives to the job. The point is narrower than that. For many tasks, people turn out to be capable smellers who simply don't practise much, or pay much attention.",
+   "show": {
+    "type": "quote",
+    "sprite": "A15",
+    "bg": "cabin_fireplace",
+    "text": "Our nose is better than its reputation.",
+    "by": "A fair summary"
+   }
+  },
+  {
+   "say": "Now for a bolder claim, and a good lesson in caution. In 2014, Caroline Bushdid and colleagues reported tests in which volunteers tried to pick the odd one out among mixtures built from 128 kinds of odour molecule. From their results they estimated that humans can tell apart more than one trillion smells. The number travelled around the world very quickly indeed.",
+   "show": {
+    "type": "study",
+    "sprite": "A02",
+    "bg": "cafe_sunset",
+    "who": "Caroline Bushdid and colleagues",
+    "where": "Science, 2014",
+    "what": "Volunteers compared mixtures of odour molecules, and the authors estimated that people could tell apart more than a trillion of them"
+   }
+  },
+  {
+   "say": "It's worth holding that number loosely. In 2015, other researchers, including Richard Gerkin with Jason Castro, and separately Markus Meister, argued that the mathematics used to get from a modest set of tests to a trillion was very fragile. Change reasonable assumptions and the estimate could swing enormously. The safe conclusion is that we can tell apart a great many mixtures, without pretending to know how many.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "cap": "Hold that number loosely",
+    "sub": "Other scientists pushed back"
+   }
+  },
+  {
+   "say": "That's a pattern you'll see often tonight. A solid core, that people can discriminate an impressive range of smells, with a spectacular figure balanced rather unsteadily on top. When a number sounds too grand, it's fair to ask how it was reached. A trillion was calculated, not counted. Nobody sat down and sniffed a trillion little bottles, which would take a very long afternoon.",
+   "show": {
+    "type": "photo",
+    "file": "lf61_b03_02.jpg",
+    "cap": "Vials and careful questions"
+   }
+  },
+  {
+   "say": "Honesty runs both ways, so here's where we do struggle. We're fairly poor at saying where in a room a smell is coming from. We find it hard to pick many separate ingredients out of a mixture. We're notoriously bad at naming smells, which we'll come to later. And we quickly stop noticing a smell that stays around, as anyone who has cooked with garlic will have discovered from their visitors.",
+   "show": {
+    "type": "list",
+    "sprite": "A20",
+    "bg": "autumn_overlook",
+    "title": "Where the nose is weaker",
+    "items": [
+     "Pointing to where a smell comes from",
+     "Picking apart many smells in a mix",
+     "Putting names to smells",
+     "Noticing a smell that has lingered"
+    ]
+   }
+  },
+  {
+   "say": "On his way past the closing market stalls, Matteo decides to try something. He shuts his eyes for a moment beside the last few crates. Oranges, easily. Something green and peppery, probably herbs. Fish from the stall that has already packed away. He can't name every one, but the list is longer than he'd expected from a man who has always said he can't smell much.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "rooftop_dusk",
+    "cap": "Matteo tests himself",
+    "sub": "Eyes shut by the market"
+   }
+  },
+  {
+   "say": "Why did the old idea last so long? Probably because we're so plainly a visual species that anything else looks like an afterthought. We say I see when we mean I understand. We have dozens of everyday words for colours and shapes, and rather few that belong to smell alone. It's easy to slide from we talk about it less to we're bad at it, and those are very different statements.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "living_room_day",
+    "cap": "Why the old idea lasted",
+    "sub": "Eyes got the credit"
+   }
+  },
+  {
+   "say": "If you'd like to give your own nose a turn, nothing special is needed. Smell your food before the first bite. Notice what the air does after rain. Hold two herbs from the kitchen under your nose with your eyes shut and see whether you can tell them apart. Name what you can, and let the rest be unnamed. It costs nothing, and it makes an ordinary day a little thicker.",
+   "show": {
+    "type": "list",
+    "sprite": "A03",
+    "bg": "cabin_fireplace",
+    "title": "Ways to give your nose a turn",
+    "items": [
+     "Smell your food before the first bite",
+     "Notice the air after rain",
+     "Compare two herbs with your eyes shut",
+     "Name what you can, and let the rest be"
+    ]
+   }
+  },
+  {
+   "say": "One gentle way to put it is that we aren't so much poor smellers as distracted ones. We live among screens and signs and voices, and give our noses very little to answer for. That doesn't mean the information isn't arriving. It arrives constantly, gets sorted, and mostly goes unremarked, until something like a tube of glue makes you stop in the middle of a job.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "bedroom_night",
+    "text": "We are not poor smellers. We are distracted ones.",
+    "by": "One way to put it"
+   }
+  },
+  {
+   "say": "So here's the second verdict. The human sense of smell is far from useless. Practice appears to help, at least in the small groups tested. Dogs still beat us comfortably at plenty of tasks. And grand totals, like the trillion, deserve caution. With a perfectly serviceable nose established, we can ask where its messages go once they get inside.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "street_day",
+    "title": "The verdict on belief two",
+    "items": [
+     "Human smell is far from useless",
+     "Practice appears to help",
+     "Dogs are still much better at many tasks",
+     "Grand totals deserve caution"
+    ]
+   }
+  }
+ ]
+}

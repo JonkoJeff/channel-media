@@ -1,0 +1,211 @@
+{
+ "id": "lf61_b07",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "The fifth belief is that smells reach further into the past than other cues do. People say it all the time. That smells like my first school. That smells like being four. Matteo passes the primary school, shut for the evening, and wonders whether it's really true, or whether childhood simply seems to be where all dramatic memories belong. It turns out we can put a number of sorts on this.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "living_room_day",
+    "n": 6,
+    "title": "How far back?"
+   }
+  },
+  {
+   "say": "First you need a picture of what's normal. When older adults are asked to recall events from their lives, cued by ordinary words, the memories don't spread evenly across the years. There's usually a cluster from roughly adolescence and early adulthood. Researchers call it the reminiscence bump. It's the era of firsts, first jobs, first loves, first rooms of one's own, and it has been found many times.",
+   "show": {
+    "type": "photo",
+    "file": "lf61_b07_01.jpg",
+    "cap": "A school bench"
+   }
+  },
+  {
+   "say": "Picture it as a gentle hill. Very little from the first few years of life. A rise through childhood, a broad swell around the teens and twenties, then a dip across the middle years, with a climb again for recent events. This is a sketch of the general shape, not data from a single study. The question is whether smells move that hill somewhere else.",
+   "show": {
+    "type": "curve",
+    "sprite": "A13",
+    "bg": "autumn_overlook",
+    "title": "The usual pattern with word cues",
+    "x": "Age when the event happened",
+    "y": "How often it is recalled",
+    "peak": 0.35,
+    "label": "the reminiscence bump"
+   }
+  },
+  {
+   "say": "In 2000, Simon Chu and John Downes in Liverpool published a paper with a cheerful title, Long live Proust. With older volunteers, they compared memories cued by odours and by the names of those odours. The memories prompted by the actual smells tended to peak earlier in life, in childhood, while memories prompted by words leaned more towards the familiar later bump.",
+   "show": {
+    "type": "study",
+    "sprite": "A02",
+    "bg": "living_room_day",
+    "who": "Simon Chu and John Downes",
+    "where": "Cognition, 2000",
+    "what": "In older volunteers, memories cued by odours tended to come from an earlier period of life than memories cued by words"
+   }
+  },
+  {
+   "say": "One study is a start. What turns a start into something sturdier is another team, with other volunteers and other materials, finding a similar thing. That happened a few years later in Sweden, with a larger group, and with pictures added as a third kind of cue. It's the kind of follow up that rarely makes headlines and matters more than the first announcement.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "cap": "One study is a start",
+    "sub": "Then someone repeats it"
+   }
+  },
+  {
+   "say": "Johan Willander and Maria Larsson gave 93 older adults cues in one of three forms, a word, a picture or an odour, and asked for personal events. The memories cued by odours came mostly from the first ten years of life. Those cued by words and pictures peaked later, between eleven and twenty. The title of the paper says it plainly, smell your way back to childhood.",
+   "show": {
+    "type": "study",
+    "sprite": "N07",
+    "bg": "cabin_fireplace",
+    "who": "Johan Willander and Maria Larsson",
+    "where": "Psychonomic Bulletin and Review, 2006",
+    "what": "Among 93 older adults, odour cued memories mostly came from before age ten, while word and picture cued memories peaked between eleven and twenty"
+   }
+  },
+  {
+   "say": "Ninety-three people, three kinds of cue, and a clear shift in where the memories came from. They also reported a stronger sense of being brought back in time with the odour cued ones, and said they'd thought about those memories less often. You'll notice those two results fit very neatly with what we heard earlier in the evening, from rather different groups of people.",
+   "show": {
+    "type": "stat",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "title": "Smell your way back",
+    "big": "93",
+    "label": "older adults took part in the 2006 Swedish study of word, picture and odour cues"
+   }
+  },
+  {
+   "say": "So the fifth belief does rather well. In these studies, odours led people back towards the first ten years more than words or pictures did. It's one of the more consistent findings in the field. It doesn't mean every smell memory is from childhood, or that childhood can only be reached through the nose. It means the centre of gravity shifts earlier.",
+   "show": {
+    "type": "quote",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "text": "Odours led people back to the first ten years.",
+    "by": "Willander and Larsson's finding, in short"
+   }
+  },
+  {
+   "say": "Why might that happen? One idea is that childhood is when we meet most smells for the first time. Boiled sweets from a paper bag, wet dog, a wax crayon, the inside of a particular cupboard. Those first meetings may get a kind of head start. And many of those exact blends are rarely met again, so nothing arrives later to overwrite them.",
+   "show": {
+    "type": "photo",
+    "file": "lf61_b07_02.jpg",
+    "cap": "A paper bag of boiled sweets"
+   }
+  },
+  {
+   "say": "So there are several possible reasons, and they could all be partly true. Many smells are first met when we're small. The first thing a smell gets linked with may be unusually hard to replace. Odour memories seem to lean less on language, which a young child has less of anyway. And some childhood smells simply stop happening once we grow up and move away.",
+   "show": {
+    "type": "list",
+    "sprite": "A03",
+    "bg": "cafe_sunset",
+    "title": "Possible reasons for the early shift",
+    "items": [
+     "Many smells are first met in childhood",
+     "First pairings may be hard to overwrite",
+     "Odour memories lean less on words",
+     "Some childhood smells are rarely met again"
+    ]
+   }
+  },
+  {
+   "say": "In 2009, Larsson and Willander gathered up the picture in a way that's easy to remember. Odour evoked autobiographical memories, they suggested, tend to be linked to limbic brain areas, old, vivid, emotional and rare. Take the first letters and you get the word lover. It's a summary of tendencies seen across studies, and not a promise about any one memory of yours.",
+   "show": {
+    "type": "study",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "who": "Maria Larsson and Johan Willander",
+    "where": "Annals of the New York Academy of Sciences, 2009",
+    "what": "Summarised odour memories as limbic, old, vivid, emotional and rare, using the word LOVER"
+   }
+  },
+  {
+   "say": "Of those five words, rare is the one people tend to leave out, and it may be the most important. Rare means that these moments don't happen often, and that the memories aren't often revisited. It's a useful antidote to the idea that your nose is constantly hauling you off into the past. Most days, it hauls you nowhere, and simply tells you that something is toasting.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "Rare is the quiet word",
+    "sub": "The one people leave out"
+   }
+  },
+  {
+   "say": "It's fair to say what these studies leave open. Much of this work was done with older adults in a few European countries. Dates given for childhood events are estimates, and nobody checked them against a diary. We shouldn't assume every group of people would show the same curve. And how early a smell can really reach remains uncertain, since memories of the first few years are scarce whatever the cue.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "title": "What older volunteers cannot tell us",
+    "items": [
+     "Whether young people show the same shift",
+     "Whether the dates people give are right",
+     "Whether every culture is alike",
+     "How early the earliest ones can be"
+    ]
+   }
+  },
+  {
+   "say": "Through a half open window of the school comes a faint whiff of something like modelling clay and radiator paint. Matteo never attended this school. It doesn't matter. The blend is close enough, and he's suddenly under a low table, rolling a long grey snake while an adult's shoes go past. He can't see a face. He can see the shoes very well indeed.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "rooftop_dusk",
+    "cap": "At the school gate",
+    "sub": "Plasticine and wet coats"
+   }
+  },
+  {
+   "say": "One of those ideas is worth a second look, the one about words. As children grow, more and more of their experience gets filed under names and told as stories. Smells mostly escape that filing. A memory that was never put into words may be harder to reach with words afterwards, and still quite reachable through the nose. It's a reasonable idea, and it hasn't been firmly proved.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "autumn_overlook",
+    "cap": "Words arrive later",
+    "sub": "One idea about the language gap"
+   }
+  },
+  {
+   "say": "If you have an older relative who likes to talk, smells make kind questions. What did your first home smell of? Which smell meant a holiday? Which one told you somebody had come back? You may hear things that no question about dates or events would have drawn out. Listen without correcting, and let them take as long as they like to find the answer, or not find it.",
+   "show": {
+    "type": "list",
+    "sprite": "A04",
+    "bg": "attic_rain",
+    "title": "Questions for an older relative",
+    "items": [
+     "What did your first home smell of",
+     "Which smell meant a holiday",
+     "Which one meant someone was back",
+     "Listen without correcting"
+    ]
+   }
+  },
+  {
+   "say": "It's often like that with the oldest ones. Not an event with a beginning and an end, but a viewpoint. How high the world was. The texture of something under your hands. These fragments are small and they're hard to check, and people hold them very dearly. That seems quite right, so long as we remember that holding something dearly and knowing it's accurate are two separate things.",
+   "show": {
+    "type": "quote",
+    "sprite": "N14",
+    "bg": "bedroom_night",
+    "text": "A child's view: mostly shoes, coats and the undersides of tables.",
+    "by": "Matteo, at the school gate"
+   }
+  },
+  {
+   "say": "So here's the fifth verdict. Odour cues often lead to earlier memories. More than one team has found that shift. The samples are modest and mostly older, and the ages are self-reported. Even so, of all the popular claims about smell and memory, this is one of the better supported. It also hints at something about the very first time you meet a smell, which is where we go next.",
+   "show": {
+    "type": "list",
+    "sprite": "N27",
+    "bg": "street_day",
+    "title": "The verdict on belief five",
+    "items": [
+     "Odour cues often lead to earlier memories",
+     "The shift has been found by more than one team",
+     "Samples are modest and mostly older adults",
+     "Dates are self reported"
+    ]
+   }
+  }
+ ]
+}

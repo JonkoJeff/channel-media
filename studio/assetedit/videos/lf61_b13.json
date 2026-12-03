@@ -1,0 +1,204 @@
+{
+ "id": "lf61_b13",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Home is only a few streets off now, and Matteo is thinking of his daughter, who has an exam soon and has asked whether it helps to study beside a particular smell. He's read something of the sort. Sniff peppermint while you learn, sniff it again in the exam hall, and the facts come flooding back. It's worth asking carefully what such a trick can really do.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A12",
+    "bg": "autumn_overlook",
+    "n": 12,
+    "title": "A scent you can study with?"
+   }
+  },
+  {
+   "say": "The idea behind it is called context dependent memory. What's around you while you learn can become part of what you learn, and meeting it again can help you find your way back. Rooms, sounds and moods have all been studied in this way. A smell is an attractive candidate for a context, because it can be bottled and taken somewhere else, which is difficult to do with a room.",
+   "show": {
+    "type": "photo",
+    "file": "lf61_b13_02.jpg",
+    "cap": "A desk, a notebook, a square of chocolate"
+   }
+  },
+  {
+   "say": "In 1989, two researchers named Cann and Ross had people look at a set of photographs of faces while a particular scent was in the room. They were tested a couple of days later. Those who met the same scent again at the test tended to do better than those who met a different one at either stage. The match between the two occasions seemed to be what mattered.",
+   "show": {
+    "type": "study",
+    "sprite": "A10",
+    "bg": "living_room_day",
+    "who": "Cann and Ross",
+    "where": "American Journal of Psychology, 1989",
+    "what": "Recognition of photographs studied with a scent in the room tended to be better when the same scent was present again later"
+   }
+  },
+  {
+   "say": "The following year, Frank Schab reported similar experiments with the smell of chocolate. Students were given adjectives and wrote down opposites for them. Later they tried to recall the words they'd written. When the chocolate smell was present at both stages, recall tended to be better. Chocolate has probably never had a more diligent job to do.",
+   "show": {
+    "type": "study",
+    "sprite": "A05",
+    "bg": "cafe_sunset",
+    "who": "Frank Schab",
+    "where": "Journal of Experimental Psychology: Learning, Memory, and Cognition, 1990",
+    "what": "A chocolate smell present both while generating words and at a later test was linked with better recall"
+   }
+  },
+  {
+   "say": "Notice that the helpful thing in these studies was the match. It wasn't that chocolate or any particular scent makes the brain cleverer. It was that the same background was present when the material went in and when it was wanted back. A smell at only one of those two moments doesn't offer that. And the gains in this sort of work are modest, not miraculous.",
+   "show": {
+    "type": "char",
+    "sprite": "A20",
+    "bg": "rooftop_dusk",
+    "cap": "What matched",
+    "sub": "Not the chocolate itself"
+   }
+  },
+  {
+   "say": "So read it like this. The same cue needs to be there at learning and at recall. It's likely to help most when you have few other things to go on. The size of the benefit is modest. And it can't restore something that was never learned in the first place. A scent is a handle on a drawer. If the drawer's empty, the handle is no great help.",
+   "show": {
+    "type": "list",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "title": "How to read a context effect",
+    "items": [
+     "The same cue at learning and at recall",
+     "It helps most when other cues are weak",
+     "The size of the benefit is modest",
+     "It cannot restore what was never learned"
+    ]
+   }
+  },
+  {
+   "say": "Now for the museum. In the English city of York there's a visitor centre devoted to the Viking age, built around reconstructed streets and homes, and well known for piping smells at its visitors. Wood smoke, damp, workshops and less polite things. If you wanted to test whether smells could bring back a particular day years later, you could hardly design a better place.",
+   "show": {
+    "type": "photo",
+    "file": "lf61_b13_01.jpg",
+    "cap": "A reconstructed timber hut"
+   }
+  },
+  {
+   "say": "Can a smell bring back a museum visit? John Aggleton and Louise Waskett tested it, and published the results in 1999. They found people who had visited the centre several years earlier, around six or seven by the report, and questioned them about its contents. When they were given odours matching those in the museum, their recall tended to improve, compared with what unrelated smells or no smells managed.",
+   "show": {
+    "type": "study",
+    "sprite": "N27",
+    "bg": "rooftop_dusk",
+    "who": "John Aggleton and Louise Waskett",
+    "where": "British Journal of Psychology, 1999",
+    "what": "People who had visited a Viking museum years earlier recalled more about it when given the museum's distinctive smells"
+   }
+  },
+  {
+   "say": "Six or seven years is a long gap, and it's one of the things that makes the study so appealing. These were real memories of a real outing, not word lists learned that morning. At the same time it's a fairly small study, the pattern depended on the order of testing, and a museum with a famous smell is an unusual case. It's a fine clue, not a general law.",
+   "show": {
+    "type": "stat",
+    "sprite": "A15",
+    "bg": "living_room_day",
+    "title": "The Viking museum visitors",
+    "big": "6-7",
+    "label": "years is roughly how long it had been since their visit, according to the study"
+   }
+  },
+  {
+   "say": "Part of why it worked may be that the smells were so unusual. A Viking latrine isn't something most people meet again at the supermarket. The blend pointed to one afternoon and nowhere else, exactly the opposite of the overloaded hook we met at the start. If you want a smell to serve as a key, it helps enormously if it only fits one lock.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "cabin_fireplace",
+    "cap": "Distinct, and specific",
+    "sub": "Why this place was ideal"
+   }
+  },
+  {
+   "say": "If someone like Matteo's daughter wanted to try it, the sensible version goes like this. Pick a mild and slightly unusual scent. Keep it for one subject only. Have it present while studying and, only if the rules allow it, at recall. And never swap it for real practice. Testing yourself and spacing out the work have far more evidence behind them than any bottle.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "cafe_sunset",
+    "title": "If your daughter wants to try it",
+    "items": [
+     "Pick an unusual, mild scent",
+     "Use it only for that subject",
+     "Have it at study and, if permitted, at recall",
+     "Never instead of real practice"
+    ]
+   }
+  },
+  {
+   "say": "There's even a sleeping version. In 2007, Björn Rasch and colleagues had people learn the locations of pairs of cards while smelling roses. Some then met the same scent again during deep sleep. Next morning they tended to remember the locations better. It was a carefully controlled laboratory result, with equipment that watched the sleepers' brain waves, and not something to copy with a pillow spray.",
+   "show": {
+    "type": "study",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "who": "Björn Rasch and colleagues",
+    "where": "Science, 2007",
+    "what": "A rose scent present during learning and again during deep sleep was linked with better memory for card locations"
+   }
+  },
+  {
+   "say": "So that's our bonus verdict. A matching scent can help bring back what you learned or lived through, modestly, and especially when it's distinctive. It isn't a shortcut round the learning. And the strongest examples come from settings where the smell and the experience had been tied together honestly, because they really did happen at the same time.",
+   "show": {
+    "type": "quote",
+    "sprite": "N01",
+    "bg": "autumn_overlook",
+    "text": "A scent is a handle. It cannot fill an empty drawer.",
+    "by": "The bonus verdict"
+   }
+  },
+  {
+   "say": "Matteo composes a message to his daughter in his head. Sure, light your odd little candle while you revise, though they probably won't let you take it into the hall. Do the practice questions first. And sleep. He deletes the lecture before he sends it and writes only, try it if it makes revising nicer. He suspects that's the part most likely to help.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "His daughter's candle",
+    "sub": "A realistic hope"
+   }
+  },
+  {
+   "say": "There's a gentler use than exams. Some people choose a particular scent for a holiday or a special stretch of time, a soap or a tea they don't use otherwise, and then put it away. Months later, they bring it out. From what we've seen, rarity and a clear single setting are on its side. There's no guarantee, but it's a pleasant bet and a harmless one.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "title": "A smell as a bookmark for good days",
+    "items": [
+     "Choose one for a holiday",
+     "Or for a calm evening",
+     "Don't use it every day",
+     "Let it surprise you later"
+    ]
+   }
+  },
+  {
+   "say": "One more caveat belongs here. If you know you're testing a scent, you may simply try harder when you smell it, or believe in yourself a bit more. That isn't a bad outcome on an exam morning. It just means a home experiment can't tell you whether the smell did the work. The laboratory studies tried to deal with that by swapping scents between groups.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "autumn_overlook",
+    "cap": "An honest caveat",
+    "sub": "Expecting it to work"
+   }
+  },
+  {
+   "say": "Keep it rare and let it point to one place. That's about as close to a recipe as the evidence will allow. Use the special soap every morning and it'll soon mean mornings in general. Save it, and it may keep hold of that one fortnight, with the wind off the water and somebody calling that breakfast was ready.",
+   "show": {
+    "type": "quote",
+    "sprite": "A10",
+    "bg": "autumn_overlook",
+    "text": "Keep it rare, and let it point to one place.",
+    "by": "A recipe for a bookmark"
+   }
+  },
+  {
+   "say": "Matteo turns the last corner. The street lamps have come on, orange in the wet. From his own building comes the smell of the stairwell, cold stone and a neighbour's coffee, which has meant nothing for years and everything on the day he first carried boxes up it. He pauses on the step, and finds he's thinking about the people for whom smells bring back longing.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "cabin_fireplace",
+    "cap": "The last corner",
+    "sub": "A warm, particular smell"
+   }
+  }
+ ]
+}

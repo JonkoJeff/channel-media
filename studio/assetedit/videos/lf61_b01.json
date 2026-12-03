@@ -1,0 +1,211 @@
+{
+ "id": "lf61_b01",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "At a quarter to five, in a narrow bicycle workshop with the radio turned low, Matteo twists the cap off a new tube of rubber glue. And he stops. For a moment he isn't fifty-two years old with a flat tyre across his knees. He is nine, standing in the doorway of his aunt's shed, with gravel stuck to one knee and the summer going on forever behind him.",
+   "show": {
+    "type": "char",
+    "sprite": "A20",
+    "bg": "rooftop_dusk",
+    "cap": "A tube of glue",
+    "sub": "\"Where did that come from?\""
+   }
+  },
+  {
+   "say": "It's only a smell. A sharp, rubbery, slightly sweet smell from a tube no longer than his thumb. Yet it hasn't arrived as a fact. He doesn't think, I once had an aunt with a shed. He sees the green door. He feels how low the handle was. He remembers that she hummed when she worked, something he'd have told you he had completely forgotten.",
+   "show": {
+    "type": "photo",
+    "file": "lf61_b01_01.jpg",
+    "cap": "One small tin, one whole afternoon"
+   }
+  },
+  {
+   "say": "Matteo is an imagined person. We've invented him to keep us company, and we'll stay beside him as he closes the shop, walks home through the town, makes some supper and goes to bed. Nothing about him is a case study. But what has just happened at his workbench has very probably happened to you, with a sun lotion, a school corridor, a certain soap or a pan of something on the stove.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "cafe_sunset",
+    "cap": "Imagined company",
+    "sub": "Meet Matteo"
+   }
+  },
+  {
+   "say": "That is the sentence a smell tends to produce. I haven't thought about that in forty years. It comes with a small shock, as if a drawer had slid open by itself. People often add that they couldn't have recalled the scene on purpose, however hard they tried. The question for tonight is why a few molecules drifting into your nose should be able to do that.",
+   "show": {
+    "type": "quote",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "text": "I haven't thought about that in forty years.",
+    "by": "The sentence a smell produces"
+   }
+  },
+  {
+   "say": "If you ask around, you'll hear some confident answers. Smell is wired straight into the memory centre. Smell brings back more than sight or sound ever could. A smell memory never fades. And because it feels so real, it must be accurate. Some of these hold up rather well. Some are half right. And one or two turn out to be nearly the opposite of what the research shows.",
+   "show": {
+    "type": "list",
+    "sprite": "A03",
+    "bg": "attic_rain",
+    "title": "The popular answers",
+    "items": [
+     "Smell is wired straight into memory",
+     "Smell memories are stronger than any others",
+     "They never fade",
+     "And they're always true"
+    ]
+   }
+  },
+  {
+   "say": "So that's how we'll spend the evening. We'll take ten common beliefs about smell and memory, one at a time, and set each beside what researchers have actually found. We'll say which ideas come from large, repeated work and which rest on a handful of volunteers. You don't need any background at all. A nose and a bit of curiosity will do nicely.",
+   "show": {
+    "type": "char",
+    "sprite": "N14",
+    "bg": "bedroom_night",
+    "cap": "Our plan",
+    "sub": "Ten beliefs, one at a time"
+   }
+  },
+  {
+   "say": "The workshop is a good place to begin, because it's full of smells that Matteo no longer notices. Chain oil, old rubber, wet coats on a hook, the dusty warmth of the heater. He could work here for a week without remarking on any of them. And yet a single tube, one he opens perhaps twice a month, has just taken him somewhere else entirely.",
+   "show": {
+    "type": "photo",
+    "file": "lf61_b01_02.jpg",
+    "cap": "A workshop at the end of the day"
+   }
+  },
+  {
+   "say": "Here's where we're heading. We'll start with a famous cake and a cup of tea. We'll ask how good the human nose really is, and follow the unusual path a smell takes into the brain. We'll find out whether a smell truly beats a photograph at bringing back the past, and what childhood, first impressions and forgetting have to do with it.",
+   "show": {
+    "type": "list",
+    "sprite": "N29",
+    "bg": "autumn_overlook",
+    "title": "Tonight, we'll explore",
+    "items": [
+     "A famous cake and a cup of tea",
+     "How good your nose really is",
+     "The unusual path from nose to brain",
+     "Whether smells beat photographs",
+     "Childhood, first impressions and forgetting"
+    ]
+   }
+  },
+  {
+   "say": "Later on we'll meet babies who seem to recognise a flavour from before they were born, and discover why a smell you know perfectly well can be so hard to name. We'll watch a single word change how something smells. We'll visit a museum that pipes Viking odours at its visitors. And we'll finish gently, with nostalgia, supper and sleep.",
+   "show": {
+    "type": "list",
+    "sprite": "A15",
+    "bg": "living_room_day",
+    "title": "And later on",
+    "items": [
+     "What babies learn before birth",
+     "Why smells are so hard to name",
+     "How a label changes a scent",
+     "A museum full of Viking odours",
+     "Scent, nostalgia and a quiet ending"
+    ]
+   }
+  },
+  {
+   "say": "Here's a question to carry with you before we start. Matteo has looked at that repair tin a thousand times. The colour of it, the shape of it, the little rattle of the lid have never once taken him back to the shed. Only the smell did. Why should one sense reach so far, when the others walk past the same door every day without opening it?",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "street_day",
+    "cap": "A question to carry",
+    "sub": "Why this sense, and not another?"
+   }
+  },
+  {
+   "say": "Part of the answer is surprisingly simple, and you can already feel your way towards it. He sees that tin constantly, so the sight of it has been attached to hundreds of ordinary afternoons, one on top of another. The smell of fresh glue is rarer. It hasn't been written over so many times. A cue that points to fewer places can point to one of them much more clearly.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "The tin he sees every week did nothing. The smell did everything.",
+    "by": "Matteo's puzzle"
+   }
+  },
+  {
+   "say": "Researchers often call this idea cue overload, the notion that the more memories hang on one hook, the less helpful the hook becomes. It's a sensible piece of the puzzle, and it applies to any sense, not just smell. But it isn't the whole story. To see the rest of it, we'll need the brain, a bit of childhood, and some careful experiments.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "autumn_overlook",
+    "cap": "Not the whole story",
+    "sub": "Rarity is only one piece"
+   }
+  },
+  {
+   "say": "You might like to join in as we go. At some point this evening, notice one smell, from your kitchen, your soap, your coat. Ask quietly what comes with it. It might be a place, or a person, or only a mood without any picture attached. It might be nothing at all, which is perfectly ordinary. There's no prize for finding a memory, and nothing to force.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "title": "Try it yourself, gently",
+    "items": [
+     "Notice one smell this evening",
+     "Ask what comes with it",
+     "A place, a person, or only a mood",
+     "No need to force anything"
+    ]
+   }
+  },
+  {
+   "say": "A few honest warnings before we go on. Some of the studies we'll meet involve only a small group of volunteers. Some findings are still argued about. Feeling certain about a memory isn't the same as being right about it. And your own nose may differ a good deal from the average one, because people vary enormously in what they can detect, and in what they make of it.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "title": "A few honest warnings",
+    "items": [
+     "Some studies here are small",
+     "Some findings are still argued about",
+     "Feeling certain is not the same as being right",
+     "Your own nose may differ from the average"
+    ]
+   }
+  },
+  {
+   "say": "Why bother checking beliefs as pleasant as these? Partly because the true version tends to be more interesting than the popular one. A slogan like smell is the strongest memory sense gives you nowhere to go. Once you ask stronger in what way, for whom, and measured how, you find several different answers, and a few surprises that no slogan would have led you to.",
+   "show": {
+    "type": "char",
+    "sprite": "N07",
+    "bg": "street_day",
+    "cap": "Heard, not tested",
+    "sub": "Why beliefs are worth checking"
+   }
+  },
+  {
+   "say": "Matteo works the sandpaper over the inner tube, and the humming comes back to him, three notes going up and one coming down. He doesn't know the tune. He's not sure his aunt knew it either. It arrived with the glue, free of charge, along with the green door and the grit on his knee, and for a minute or two he works very slowly so as not to disturb it.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "cafe_sunset",
+    "cap": "The humming",
+    "sub": "A detail that came free"
+   }
+  },
+  {
+   "say": "Matteo puts the cap back on the tube. The shed fades, though not all the way, and he finds he's still half listening for the humming. He finishes the patch, spins the wheel, and hangs the bicycle on its hook with a paper tag. Then he switches off the radio, pulls down the shutter, and steps out into an evening that smells of rain on warm stone.",
+   "show": {
+    "type": "quote",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "text": "Cap on, radio off, shutter down.",
+    "by": "Closing time"
+   }
+  },
+  {
+   "say": "And as he walks, the smell of baking drifts from a doorway across the lane, buttery and warm. It's a fitting thing to meet just now, because the most famous story ever told about this experience begins with a small cake and a cup of tea. It's been repeated so often that it has gathered a few beliefs of its own. Let's begin with that one.",
+   "show": {
+    "type": "quote",
+    "sprite": "A12",
+    "bg": "rooftop_dusk",
+    "text": "Before the first belief, there was a cake.",
+    "by": "Where we go next"
+   }
+  }
+ ]
+}

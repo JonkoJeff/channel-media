@@ -1,0 +1,235 @@
+{
+ "id": "lf61_b15",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "The soup is on, and it'll look after itself for a while. Matteo sits at the small kitchen table with the window a little open, and this is a good moment to tidy our evening, gathering what we've found and putting it where we can find it again. We started with a tube of rubber glue and a green shed door, and we've come quite a long way.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A05",
+    "bg": "street_day",
+    "n": 14,
+    "title": "What we found"
+   }
+  },
+  {
+   "say": "We began with Proust and his small cake. He gave us a wonderfully exact description of a feeling arriving before its memory, and a handful of questions. He didn't give us measurements, and he didn't claim to. The measuring came later, from people with bottles, word lists, scanners, and in one case a long chocolate trail across a lawn.",
+   "show": {
+    "type": "photo",
+    "file": "lf61_b15_01.jpg",
+    "cap": "Soup on a low flame"
+   }
+  },
+  {
+   "say": "About the nose itself, we found it's better than its reputation, though no match for a dog at many jobs. Around four hundred types of receptor work in combinations. The route from there to regions involved in emotion and memory is unusually short. And that short road, tempting as it is, can't by itself tell us that smell beats the other senses.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "title": "The nose and the road",
+    "items": [
+     "Human smell is better than its reputation",
+     "Around four hundred receptor types work in patterns",
+     "The route to emotion and memory regions is short",
+     "Anatomy alone cannot rank the senses"
+    ]
+   }
+  },
+  {
+   "say": "About the memories, the picture was more interesting than the slogan. Smells don't reliably bring back more. They're often slower, and they draw more blanks. What they do bring may be less visited, as in the 1984 experiments, and it often comes from earlier in life, as older volunteers in England and Sweden showed with their odour cues.",
+   "show": {
+    "type": "list",
+    "sprite": "N07",
+    "bg": "street_day",
+    "title": "What smell memories are like",
+    "items": [
+     "Not more of them",
+     "Often slower to arrive",
+     "Less often thought about before",
+     "Frequently from earlier in life"
+    ]
+   }
+  },
+  {
+   "say": "If there's a single line to keep, it might be this one. Fewer doors, perhaps, but some of them haven't been opened in years. That accounts for much of the startle. A memory you've rehearsed arrives smooth and expected. One you haven't touched since you were small arrives all at once, with the door handle at the wrong height and somebody humming.",
+   "show": {
+    "type": "quote",
+    "sprite": "N01",
+    "bg": "bedroom_night",
+    "text": "Fewer doors, perhaps, but some that had not been opened in years.",
+    "by": "The heart of it"
+   }
+  },
+  {
+   "say": "On feeling, we found that smell seems good at carrying people back, with emotional colour that's often reported, though not in every study. And we found, firmly, that none of that vividness is proof. The details can be rebuilt like those of any other memory. It's possible, and perfectly comfortable, to treasure a memory and hold its particulars lightly.",
+   "show": {
+    "type": "list",
+    "sprite": "N27",
+    "bg": "street_day",
+    "title": "Feeling and accuracy",
+    "items": [
+     "Odour memories often feel transporting",
+     "Emotion results are somewhat mixed",
+     "Vividness is not proof",
+     "Details can be rebuilt"
+    ]
+   }
+  },
+  {
+   "say": "On firsts, the laboratory work was striking. Early odour links resisted being replaced, and the 2009 imaging study found a distinct trace for first smell pairings. Add the babies who met carrot and anise before birth, and a picture forms of a sense that takes its first notes very seriously, and doesn't easily cross them out.",
+   "show": {
+    "type": "study",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "who": "Yaara Yeshurun and colleagues",
+    "where": "Current Biology, 2009",
+    "what": "First pairings of objects with smells showed a distinct brain signature that later pairings did not"
+   }
+  },
+  {
+   "say": "Against that stubbornness, set the labels. The same odour could be welcomed or rejected depending on what it was called. So smell memory has two forces in it. Something that holds on to early meanings, and something that's open to suggestion in the moment. Both are true, and between them they explain a good deal of the arguments people have over cheese.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "street_day",
+    "cap": "And the labels",
+    "sub": "The other force"
+   }
+  },
+  {
+   "say": "And the rest. Naming smells is hard for many of us, though speakers of some languages do it with ease. A matching scent can modestly help you recall what you learned or lived. The sense often declines in later life, sometimes unnoticed. And a sudden or unexplained change is worth mentioning to a doctor.",
+   "show": {
+    "type": "list",
+    "sprite": "A03",
+    "bg": "attic_rain",
+    "title": "Words, learning and loss",
+    "items": [
+     "Naming smells is hard for many, not all",
+     "Matching scents can help recall modestly",
+     "Smell often declines with age",
+     "Sudden changes are worth a doctor's visit"
+    ]
+   }
+  },
+  {
+   "say": "A good tidying up also lists what we don't know. We can't say exactly why odour memories lean early. We can't say how much of any liking is inborn. Many of the studies we met were small, some very small, and much of the work comes from a few wealthy countries. So this is a working picture, which better studies will keep adjusting.",
+   "show": {
+    "type": "photo",
+    "file": "lf61_b15_02.jpg",
+    "cap": "Rosemary under the knife"
+   }
+  },
+  {
+   "say": "If you want a rough map of confidence, here's mine. I'd be fairly sure that odour cues often lead to earlier memories, and that familiar smells are hard for many people to name. I'd be less sure how far the laboratory findings on first pairings carry into daily life. And the question of inborn liking I'd leave open. Reasonable readers could shade these a little differently.",
+   "show": {
+    "type": "list",
+    "sprite": "A02",
+    "bg": "street_day",
+    "title": "How sure can we be",
+    "items": [
+     "Fairly sure: odour cues often reach earlier memories",
+     "Fairly sure: familiar smells are often hard to name",
+     "Less sure: how special first pairings are in daily life",
+     "Open: how much of liking is inborn"
+    ]
+   }
+  },
+  {
+   "say": "There are a few small things you might take away tonight, and none of them asks anything difficult of you. They're habits of noticing, mostly, the sort that fit in a coat pocket. Let's go through them slowly, with the soup bubbling quietly and the kitchen window beginning to mist.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "n": 15,
+    "title": "Things to take with you"
+   }
+  },
+  {
+   "say": "The first is to pause when a smell stops you. Feel whatever it brings before you hurry to name it. Ask gently what comes with it, the weather, the height of the world, who was nearby. And if nothing comes, let it go without chasing. Some doors open on the third try, as Proust's did, and some are simply walls.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "street_day",
+    "title": "One",
+    "items": [
+     "Pause when a smell stops you",
+     "Feel it before you name it",
+     "Ask gently what comes with it",
+     "Let it go if nothing comes"
+    ]
+   }
+  },
+  {
+   "say": "The second is for the ones that do open. Jot down what came, in plain words, before you've told it three times at dinner. Mark which details you're sure of and which you're guessing. You'll have a record of it while its edges are still on, and a small kindness for your future self, who will certainly remember it a little differently.",
+   "show": {
+    "type": "quote",
+    "sprite": "A10",
+    "bg": "bedroom_night",
+    "text": "Write it down before you tell it too often.",
+    "by": "A habit for fresh memories"
+   }
+  },
+  {
+   "say": "The third is to share it, if it's a good one. Ring the cousin. Ask about the door. You may be told it was blue, and you may be told something else about your aunt that you never knew, and that's worth a great deal more than winning on the colour. Smell memories are solitary things to receive and very sociable things to pass on.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "Three",
+    "sub": "Share it"
+   }
+  },
+  {
+   "say": "If you asked Matteo what surprised him most, I don't think he'd say the trillion, or the brain scans. He'd say it was the idea that his memory of the shed was fresh partly because he'd left it alone. All those years of not thinking about it were, in a way, what kept it so sharp at the edges. Neglect turned out to be rather a good storage method.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "cap": "What surprised Matteo",
+    "sub": "Not the thing he expected"
+   }
+  },
+  {
+   "say": "So a few old sayings can be retired. That humans can hardly smell. That smell always wins the contest of remembering. That a vivid memory must be an accurate one. And that a smell stays the same whatever you call it. None of them was silly. Each had hold of a corner of something true, and had pulled it a bit too far.",
+   "show": {
+    "type": "list",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "title": "Beliefs we can now retire",
+    "items": [
+     "Humans can hardly smell",
+     "Smell always wins at remembering",
+     "Vivid means accurate",
+     "A smell is the same whatever you call it"
+    ]
+   }
+  },
+  {
+   "say": "And the fourth is to give your nose a few minutes of attention now and then. Cook something that has a history. Open the window after rain. Smell the soap on purpose. You won't be able to tell which of these will matter in thirty years. That's quite all right. It's good company for the present either way.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "bedroom_night",
+    "title": "Four",
+    "items": [
+     "Cook something with a history",
+     "Open the window after rain",
+     "Smell the soap on purpose",
+     "Give your nose a few minutes of attention"
+    ]
+   }
+  },
+  {
+   "say": "Matteo lifts the lid, and the steam comes up full of onion, rosemary and lemon, and for once nothing from the past comes with it. It's only tonight's soup. He fills a bowl, turns down the radio, and carries it to the table by the window. From here on we'll go slower, and there's nothing at all left to work out.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "cap": "The soup is ready",
+    "sub": "Time to slow down"
+   }
+  }
+ ]
+}

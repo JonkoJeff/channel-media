@@ -38,3 +38,7 @@ Deel 3 — Quran: Creation & the Beginning of Humanity
 28. Why Was Adam Created?
 29. Adam Created from Clay
 30. Adam Is Taught the Names
+
+Deel 4 — Hindu epics
+
+301. Rama: The Exiled Prince

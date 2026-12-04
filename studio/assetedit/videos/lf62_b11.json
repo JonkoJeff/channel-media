@@ -1,0 +1,202 @@
+{
+ "id": "lf62_b11",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Before we follow her any further indoors, let's go back, if you don't mind, to the moment Tamsin locked the library, and walk that way home again slowly, because we hurried. She turned off the lamp in the children's corner. She straightened a cushion shaped like a snail. She tried the back window. And on the way out she stopped by a small framed print near the stairs, a thing she's walked past for years.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A05",
+    "bg": "rooftop_dusk",
+    "n": 11,
+    "title": "Locking up, and an old song"
+   }
+  },
+  {
+   "say": "The print shows a strip of dark paper with a thin, trembling white line running across it. It looks like a child's drawing of a calm sea. It's a copy of a very early attempt to capture sound, made in Paris in the middle of the nineteenth century, long before anyone could play such a thing back. There's a quiet story in it, and it's about not recognising a voice.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "cap": "The print by the stairs",
+    "sub": "A line on blackened paper"
+   }
+  },
+  {
+   "say": "A Parisian printer and inventor named Edouard-Leon Scott de Martinville built a machine he called the phonautograph. You spoke or sang into a funnel. At its narrow end a membrane trembled, and a fine bristle attached to it scratched the trembling onto paper blackened with soot. His hope was that sound might write itself down, to be studied by the eye. Playing it back wasn't part of the plan.",
+   "show": {
+    "type": "study",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "who": "Edouard-Leon Scott de Martinville",
+    "where": "Paris, 1850s and 1860",
+    "what": "Built a device that traced the vibrations of sound as a line on soot blackened paper"
+   }
+  },
+  {
+   "say": "So the little lines lay silent in French archives for a very long time. Edison's phonograph, which could both record and replay, came in 1877. Scott died two years after that. It wasn't until our own century that a group of researchers and sound historians, working under the name First Sounds, set out to turn some of those scratched lines back into something an ear could hear.",
+   "show": {
+    "type": "photo",
+    "file": "lf62_b11_01.jpg",
+    "cap": "Sound that wrote itself down"
+   }
+  },
+  {
+   "say": "In 2008 the First Sounds team released a few seconds from a tracing Scott made on sooty paper in 1860. Out of the hiss came a thin, wavering voice singing a scrap of the old French song Au clair de la lune. It was widely reported as the earliest recognisable recording of a human voice. And to many listeners it sounded like a young woman, or perhaps a child, singing gently from very far away.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "autumn_overlook",
+    "cap": "2008",
+    "sub": "A voice comes out of the paper"
+   }
+  },
+  {
+   "say": "But they had the speed wrong, and they found it out themselves. The playback speed rested on a reading of a tuning fork's trace that Scott had recorded alongside. Studying further recordings in early 2009, the team concluded that the fork had vibrated at half the rate they'd assumed. So the song needed to run much more slowly. And slowed down, the singer changed completely.",
+   "show": {
+    "type": "quote",
+    "sprite": "A10",
+    "bg": "cafe_sunset",
+    "text": "They had the speed wrong.",
+    "by": "A discovery about a discovery"
+   }
+  },
+  {
+   "say": "What came out now sounded like a man, singing each note with great care, very likely Scott himself. Nothing on the paper had altered by a hair. Only the way it was handed back to the ear. For about a year, people had been moved by a voice that never quite existed, and then they got to meet the one that did, which was older, slower and rather touching.",
+   "show": {
+    "type": "list",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "title": "The same lines on paper ;; at two speeds",
+    "items": [
+     "First, something like a girl's voice",
+     "Then, a man singing slowly",
+     "Very likely Scott himself",
+     "The paper had not changed at all"
+    ]
+   }
+  },
+  {
+   "say": "Tamsin likes that story more than she can explain. She likes the man leaning into his funnel, going very slowly so the bristle could keep up, with no notion that anyone would ever hear him. He never had the chance to wince. He never pressed play and said, do I really sound like that? He just sang carefully into the dark, and left the line there.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "rooftop_dusk",
+    "cap": "What stays with her",
+    "sub": "Patient singing"
+   }
+  },
+  {
+   "say": "There's a gentle comfort in the thought. Every voice goes out beyond the reach of its owner. It lands in other ears, in other rooms, sometimes years later, and does things its owner never hears. Most of yours has done that already. It said goodnight, or well done, or mind the step, and carried on its way without waiting for you to approve it.",
+   "show": {
+    "type": "quote",
+    "sprite": "A20",
+    "bg": "autumn_overlook",
+    "text": "He never heard it. We did.",
+    "by": "The man with the funnel"
+   }
+  },
+  {
+   "say": "Outside, the air was cool and smelled of seaweed and diesel from the harbour. She pulled the library door until it clicked, then pushed it once, then once more, as she always does. The lamp over the step came on by itself and went off again. Somewhere a halyard was tapping a mast, a light and irregular sound, like someone politely knocking who isn't in any hurry to be let in.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "cap": "The step outside",
+    "sub": "Cool air"
+   }
+  },
+  {
+   "say": "A harbour at that hour has a modest orchestra. A rope creaks round a cleat. Water slaps in the dark under the wall and sucks back. The halyard taps. A pair of gulls finish an argument about nothing and tuck their heads away. None of these sounds asks you to judge it. None of them is yours. They can simply arrive, one by one, and be allowed to pass.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "title": "Sounds along the harbour",
+    "items": [
+     "A rope creaking on a cleat",
+     "Water slapping under the wall",
+     "A halyard tapping a mast",
+     "Gulls settling their complaints"
+    ]
+   }
+  },
+  {
+   "say": "It's worth noticing how restful that kind of listening is. You don't ask the water whether it sounded confident. You don't wish the rope had come across better. You hear the creak, and that's the end of your duties. Perhaps there's an evening in which even your own voice could be heard like that, as one more sound in the room, with nothing riding on it.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "cap": "Listening without grading",
+    "sub": "A restful way to hear"
+   }
+  },
+  {
+   "say": "Old Pettifer was coiling a line on the deck of his boat and didn't look up. Evening, Tamsin, he said. He'd known her from the sound of her heel on the cobbles, or the squeak of her bag strap, or the little cough she gives before a greeting. She doesn't know which. He doesn't either. He only knows that it's her, and wishes her a quiet night.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "rooftop_dusk",
+    "cap": "A neighbour on his boat",
+    "sub": "Evening, Tamsin"
+   }
+  },
+  {
+   "say": "She hadn't known about the cough until her sister mentioned it, years ago. I do not, she'd said, and coughed. We all carry these little signatures, plain as a front door to the people around us and nearly invisible to ourselves. They aren't faults to be corrected. They're the way somebody on a boat, with his back to you, knows that a friend is passing.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "autumn_overlook",
+    "cap": "The cough before hello",
+    "sub": "A thing others know"
+   }
+  },
+  {
+   "say": "You might let that idea settle for a moment. Somewhere there's probably a person who knows you're home from the way the key goes in. Who can tell your tired step from your cheerful one on the stair. You've never heard those signals the way they have. You don't need to. They've been received, and understood, and mostly welcomed, all without your having to do anything.",
+   "show": {
+    "type": "quote",
+    "sprite": "A03",
+    "bg": "attic_rain",
+    "text": "Someone has known you by your footsteps for years.",
+    "by": "A thought on the cobbles"
+   }
+  },
+  {
+   "say": "Her pace slowed along the sea wall. Heel, then toe. A breath every few steps, without arranging it. The strap squeaking on the left side. If you're lying down, you've no cobbles to manage, which is an improvement. You can borrow the rhythm anyway. One slow step in your imagination, and another, and no particular place you have to reach by the end of them.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "title": "Walking pace",
+    "items": [
+     "Heel, then toe",
+     "A breath every few steps",
+     "The bag strap's small squeak",
+     "Nothing to keep up with"
+    ]
+   }
+  },
+  {
+   "say": "Near the end of the wall there's a bench with one slat missing, and she sat on the sound side of it for a few minutes. The sky over the water had gone from grey to a deep ink blue. A single window across the bay lit up, small and yellow. She didn't take out her phone. She had nothing to play, and for once nothing whatever to say.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "cap": "The bench",
+    "sub": "A short sit"
+   }
+  },
+  {
+   "say": "The quiet there wasn't really silent. It had the water in it, and a far off motor, and her own breathing, and a faint hum that might have been the town or might have been her ears. It's the sort of quiet that makes room. Whatever you've been saying all day, at work, on the phone, inside your head, can be set down beside you on the bench.",
+   "show": {
+    "type": "quote",
+    "sprite": "N07",
+    "bg": "rooftop_dusk",
+    "text": "Quiet is also something you can hear.",
+    "by": "On the harbour bench"
+   }
+  }
+ ]
+}

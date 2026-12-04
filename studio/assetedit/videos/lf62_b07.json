@@ -1,0 +1,210 @@
+{
+ "id": "lf62_b07",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "When someone else speaks near you, your hearing gets on with the job of making sense of it. When you speak, something extra happens. Your brain already knows what's coming, because it's the one sending the orders to your tongue and lips. So it seems to prepare the hearing side in advance, a bit like a stage hand dimming a lamp just before it would dazzle.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "n": 7,
+    "title": "The brain that listens to itself"
+   }
+  },
+  {
+   "say": "Researchers often describe it in terms of a prediction. As the movement is ordered, a kind of copy of that order is used to forecast what the result should sound like. Then the real sound comes in and is compared with the forecast. If they match, the response can be turned down. If they don't, that's news, and something may need correcting. It happens far too quickly to notice.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "title": "A forecast before the sound",
+    "items": [
+     "The brain sends commands to speak",
+     "A copy helps predict the result",
+     "The real sound arrives",
+     "Match and mismatch are compared"
+    ]
+   }
+  },
+  {
+   "say": "In 2002 John Houde and colleagues used magnetoencephalography, which picks up the tiny magnetic fields from brain activity. People spoke a vowel, and later listened to a recording of themselves. The response in the auditory cortex was weaker while they were speaking than while they were merely listening to the playback. Earlier work by Gabriel Curio and colleagues, published in 2000, pointed the same way.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "bedroom_night",
+    "who": "John Houde and colleagues",
+    "where": "Journal of Cognitive Neuroscience, 2002",
+    "what": "Recorded brain responses while people spoke and while they later listened to a recording of the same speech"
+   }
+  },
+  {
+   "say": "So even the part of your brain that hears may treat your voice differently at the moment you make it and at the moment you replay it. It's not only that the physics differs. Your listening differs. In one case the sound is expected and handled with a sort of practised discount. In the other it arrives from outside, and gets the full attention a stranger's voice would get.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Same sound, different treatment",
+    "sub": "Speaking turns it down"
+   }
+  },
+  {
+   "say": "This isn't only a human trick. In a study published in Nature in 2008, Steven Eliades and Xiaoqin Wang recorded from single nerve cells in marmosets while the monkeys called. Many cells in the hearing cortex were quietened during the animals' own calls. But when the researchers altered what the monkeys heard, a number of those cells responded strongly, as if flagging that something wasn't as ordered.",
+   "show": {
+    "type": "study",
+    "sprite": "N07",
+    "bg": "autumn_overlook",
+    "who": "Steven Eliades and Xiaoqin Wang",
+    "where": "Nature, 2008",
+    "what": "Recorded from neurons in the auditory cortex of marmoset monkeys while they vocalised with normal and altered feedback"
+   }
+  },
+  {
+   "say": "There are some sensible uses for such a system. It helps to mark which sounds are yours and which belong to the world. It may keep your own voice from drowning everything else out. And it provides a way of catching errors, since a sound that doesn't match the forecast stands out. Different researchers stress different benefits, and more than one may be true.",
+   "show": {
+    "type": "list",
+    "sprite": "A03",
+    "bg": "rooftop_dusk",
+    "title": "Why quieten your own voice?",
+    "items": [
+     "To tell self from others",
+     "To keep from being startled",
+     "To keep ears free for other sounds",
+     "To catch your own mistakes"
+    ]
+   }
+  },
+  {
+   "say": "In 1998 John Houde and Michael Jordan showed how much we steer our speech by what we hear. Volunteers whispered words while their vowels were electronically altered and fed straight back into their ears, so that the vowel they heard drifted away from the one they made. Gradually, they changed how they whispered, pushing the other way, so that what they heard came closer to what they intended.",
+   "show": {
+    "type": "study",
+    "sprite": "N14",
+    "bg": "bedroom_night",
+    "who": "John Houde and Michael Jordan",
+    "where": "Science, 1998",
+    "what": "Altered the vowels speakers heard themselves whisper, in real time, and watched how their speech adapted"
+   }
+  },
+  {
+   "say": "And many of them carried that adjustment on for a while even when noise was masking their hearing of themselves, which suggests they hadn't just been correcting each sound as it came. Something about the plan for the vowel had been updated. Your mouth, it seems, keeps a working model of how it ought to sound, and revises the model when the world keeps disagreeing.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "cap": "Without noticing",
+    "sub": "A quiet steering"
+   }
+  },
+  {
+   "say": "You can catch the loop at work in daily life. Put a person in a noisy place and they raise their voice without deciding to. That's called the Lombard effect, after Etienne Lombard, a French doctor who described it in the early twentieth century. Put music in someone's headphones and they may bellow their answer across a silent room, quite surprised at the faces.",
+   "show": {
+    "type": "list",
+    "sprite": "N10",
+    "bg": "cafe_sunset",
+    "title": "Everyday signs of the loop",
+    "items": [
+     "Talking louder over a noisy fan",
+     "Shouting with headphones on",
+     "Voices drifting in a bad phone line",
+     "Stumbling over an echo"
+    ]
+   }
+  },
+  {
+   "say": "It's a small comedy. You ask, politely as you think, whether anybody wants tea, and the whole family jumps. Your brain was setting the volume by comparing what you made with what you could hear, and with a song filling your ears, you could hear very little of yourself. So up went the dial. Your voice is steered by ear far more than it feels.",
+   "show": {
+    "type": "char",
+    "sprite": "A20",
+    "bg": "cabin_fireplace",
+    "cap": "The headphone bellow",
+    "sub": "We've all done it"
+   }
+  },
+  {
+   "say": "And you can upset the loop on purpose, or by accident. Anyone who's had a poor internet call, with their own words returning a fraction of a second late, knows how quickly speech falls apart. You slow down, you trip, you repeat a syllable, and eventually you give up and say, sorry, there's an echo, could I ring you back? That isn't clumsiness on your part.",
+   "show": {
+    "type": "photo",
+    "file": "lf62_b07_01.jpg",
+    "cap": "An echo on the line"
+   }
+  },
+  {
+   "say": "In 1950 Bernard Lee reported what happens when your own voice comes back to you late. When speakers heard their own voices played back with a short delay, their speech often slowed, grew louder, or broke into stumbles. This delayed auditory feedback has been studied many times since. In 2012 two Japanese researchers, Kazutaka Kurihara and Koji Tsukada, even built a handheld device on the principle, which earned them one of the cheerful Ig Nobel prizes.",
+   "show": {
+    "type": "study",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "who": "Bernard Lee",
+    "where": "Journal of the Acoustical Society of America, 1950",
+    "what": "Reported that playing speakers' voices back to them with a short delay disrupted their speech"
+   }
+  },
+  {
+   "say": "People vary a great deal in how badly it throws them. Some plough on almost untroubled. Others can barely finish a line. And, interestingly, delayed feedback has long been explored as a help for some people who stutter, with mixed results. It's a good example of how much of talking relies on hearing yourself on time, even though it never feels like listening at all.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "cafe_sunset",
+    "title": "Delayed feedback",
+    "items": [
+     "Your words return a moment late",
+     "The forecast and the sound disagree",
+     "Speech may slow or stumble",
+     "Some people are affected far more than others"
+    ]
+   }
+  },
+  {
+   "say": "Compare the two delays. A fraction of a second late, while you're still talking, and your speech can come undone. An hour late, played from a phone, and your speech is safe, but your composure may not be. In the first case the loop is being fed bad information. In the second there's no loop at all. There's just you, a listener, with strong opinions.",
+   "show": {
+    "type": "char",
+    "sprite": "N22",
+    "bg": "bedroom_night",
+    "cap": "The odd asymmetry",
+    "sub": "Live late is hard, an hour late is only strange"
+   }
+  },
+  {
+   "say": "It also helps explain something gentle. Perhaps you've never really listened to your voice, in the way you listen to a friend's. Much of it arrives forecast and discounted, checked for errors and then waved through. So when a recording lays the whole thing out, with nothing predicted and nothing turned down, you may be giving it, for the first time, an honest and undivided hearing.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "autumn_overlook",
+    "cap": "What the quiet response means",
+    "sub": "Your own voice is half expected"
+   }
+  },
+  {
+   "say": "That's a large thing to realise about something so ordinary. You've spent your life hearing your voice while busy making it, with the volume of your attention turned partly down. It would be odd if the first full hearing didn't contain surprises. A slight drawl. A habit of ending on a lift. A laugh that comes in sooner than you'd thought.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "text": "You have spent your life hearing your voice while busy making it.",
+    "by": "Why the first full hearing surprises"
+   }
+  },
+  {
+   "say": "And now for something stranger. If your ears are constantly checking your speech against a forecast, perhaps they do more than catch slips. Perhaps part of how you know what you've just said, and how you feel while saying it, comes from hearing it. Two experiments from Sweden and France suggest something of the kind, and the first time I met them they sounded impossible.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "living_room_day",
+    "text": "If the ear checks the voice so closely, does it also tell you what you said?",
+    "by": "A stranger possibility"
+   }
+  },
+  {
+   "say": "Tamsin passes the little boats, knocking softly against one another on their ropes. She starts to say something to herself about supper, loses the thread as a van goes by, and can't hear the end of her own sentence. Did she say rice or rye bread? For a moment she honestly isn't sure. It doesn't trouble her, but it's a nicely timed thing to wonder about.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "Past the boats",
+    "sub": "Tamsin talks to the tide"
+   }
+  }
+ ]
+}

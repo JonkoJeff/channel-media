@@ -1,0 +1,222 @@
+{
+ "id": "lf63_b02",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Think of the first morning on a new route to work. Every shopfront asks to be looked at. A fortnight later the same street has gone soft and easy, and you might even feel a flicker of affection for a bright yellow door you never chose and have never opened. Nothing about the door has changed. The only new fact is that you've now seen it many times.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A01",
+    "bg": "street_day",
+    "n": 2,
+    "title": "Seen it before"
+   }
+  },
+  {
+   "say": "In 1968 the social psychologist Robert Zajonc published a long and much quoted paper on this. He gathered evidence, including his own experiments with unfamiliar words, Chinese-style characters and photographs of men's faces, that simply being exposed to something more often tends to make people feel more favourably towards it. No reward was needed, and no explanation. This became known as the mere exposure effect.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "who": "Robert Zajonc",
+    "where": "Journal of Personality and Social Psychology, 1968",
+    "what": "Found that simply meeting unfamiliar words, characters and faces more often tended to make people rate them more favourably"
+   }
+  },
+  {
+   "say": "It's a modest effect, and it has limits we'll come to. But it's been found in many settings since. In 1989 Robert Bornstein published a review that pooled a couple of hundred experiments on exposure and liking, and concluded that the pattern was reliable. It also found it tended to be stronger under certain conditions, such as when exposures were brief and the material was somewhat varied.",
+   "show": {
+    "type": "photo",
+    "file": "lf63_b02_01.jpg",
+    "cap": "Worn smooth by returning"
+   }
+  },
+  {
+   "say": "That's worth pausing on, because it's so unlike the story we tell about ourselves. We like to think we prefer things for their qualities, and often we do. But some part of the preference can come from the sheer history of meeting them. The song that irritated you in March may be tolerable in April and oddly welcome by May, with nothing to thank but repetition.",
+   "show": {
+    "type": "stat",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "title": "A large review",
+    "big": "1989",
+    "label": "Bornstein pooled many exposure experiments and found the familiarity effect reliable"
+   }
+  },
+  {
+   "say": "Why should a mind work that way? One cautious suggestion, which Zajonc himself discussed, is that something you've met repeatedly, with nothing bad following, has in a sense proved itself harmless. A strange rustle deserves attention. The rustle you've heard every evening for a month, which has never once bitten you, can safely be filed under home.",
+   "show": {
+    "type": "char",
+    "sprite": "N19",
+    "bg": "cafe_sunset",
+    "cap": "Why would a brain do that?",
+    "sub": "A cautious thought"
+   }
+  },
+  {
+   "say": "There's a second idea that fits alongside it, usually called processing fluency. A thing you've met before is easier for the mind to take in. You recognise the shapes faster, you predict the next beat, you stumble less. That smoothness seems to carry a faint pleasant feeling. And because the feeling arrives while you're attending to the thing, it's very natural to credit it to the thing.",
+   "show": {
+    "type": "list",
+    "sprite": "A20",
+    "bg": "cabin_fireplace",
+    "title": "The idea called fluency",
+    "items": [
+     "Familiar things are easier to process",
+     "That ease can feel pleasant",
+     "The pleasant feeling is easy to misattribute",
+     "We may call it liking the thing itself"
+    ]
+   }
+  },
+  {
+   "say": "In 2004 Rolf Reber, Norbert Schwarz and Piotr Winkielman set out an argument in a review about beauty. They proposed that the more fluently a person can process an object, the more positive their response tends to be. Clearer images, simpler shapes and repeated items had all been linked with warmer judgements in earlier work. Beauty, on this view, lives partly in the ease of the beholder.",
+   "show": {
+    "type": "study",
+    "sprite": "N07",
+    "bg": "autumn_overlook",
+    "who": "Rolf Reber, Norbert Schwarz and Piotr Winkielman",
+    "where": "Personality and Social Psychology Review, 2004",
+    "what": "Argued that the more fluently people can process something, the more positively they tend to judge it, including its beauty"
+   }
+  },
+  {
+   "say": "It doesn't follow that familiar things are the only lovely ones, or that a difficult new film is secretly worse. It means that when Joren sinks into the opening tune of Pinfold Lane, some of his pleasure may come from how little work it asks. His mind knows where every note is going. There's no effort of catching up, and that lack of effort feels, from the inside, like fondness.",
+   "show": {
+    "type": "quote",
+    "sprite": "A03",
+    "bg": "rooftop_dusk",
+    "text": "Part of what we call lovely may simply be what goes down easily.",
+    "by": "The fluency idea in a line"
+   }
+  },
+  {
+   "say": "But if exposure only ever added warmth, we'd all be listening to one song forever, rapturously, until the end of time. That isn't what happens. Most people can name a tune that was a delight on Monday and a torment by Friday. Somewhere between strange and unbearable there seems to be a comfortable middle, and an early theory tried to draw it.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "cap": "The limit",
+    "sub": "Too much of a good thing"
+   }
+  },
+  {
+   "say": "In the 1970s the psychologist Daniel Berlyne described liking for new material as something like an upside-down U. At first, strangeness keeps us a little guarded. With repetition, liking climbs. Keep going, and boredom starts to drag it down again. This is a sketch of a shape and not a measurement of anyone's evening, and later research suggests the shape varies a good deal.",
+   "show": {
+    "type": "curve",
+    "sprite": "N29",
+    "bg": "street_day",
+    "title": "A classic sketch of liking",
+    "x": "times met",
+    "y": "liking",
+    "peak": 0.5,
+    "label": "familiar, not yet stale"
+   }
+  },
+  {
+   "say": "Several things seem to move the high point of that curve. Rich, layered material may survive more repetitions than something very simple. Repeats packed tightly together tend to tire us faster than repeats spread apart. Having chosen to come back, rather than being made to, may well matter. And mood matters, because the same episode can feel stale on a restless day and perfect on a weary one.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "title": "What shifts the peak",
+    "items": [
+     "How complex the material is",
+     "How close together the repeats are",
+     "Whether you chose the repeat",
+     "What mood you bring to it"
+    ]
+   }
+  },
+  {
+   "say": "Joren has, without any planning, arranged things rather favourably. He doesn't watch episode four every night. It comes round every couple of months, between other things, after he's half forgotten the middle section with the village fete. The tune is thoroughly familiar and the details are slightly hazy. That may be close to the sweet spot, if such a spot exists for him.",
+   "show": {
+    "type": "char",
+    "sprite": "N11",
+    "bg": "living_room_day",
+    "cap": "Pinfold Lane at the peak",
+    "sub": "Spaced by accident"
+   }
+  },
+  {
+   "say": "You might notice this in your own favourites. The ones that last tend to have plenty in them, crowds of small people, jokes tucked behind other jokes, a score that does something clever under the talking. And you tend to leave gaps. Familiar enough to be easy, forgotten enough to be a little fresh. It isn't a formula, but it's a pleasant thing to recognise.",
+   "show": {
+    "type": "quote",
+    "sprite": "A02",
+    "bg": "cafe_sunset",
+    "text": "Familiar enough to be easy, forgotten enough to be fresh.",
+    "by": "The comfortable middle"
+   }
+  },
+  {
+   "say": "There's an objection here, though, and Femi at the depot would make it. Granted, familiar things feel nice. But a new thing might feel far nicer, after the first awkward ten minutes. If Joren only ever follows the easy feeling, he'll never find out. So the real question isn't whether the old episode is pleasant. It's how accurately he's comparing it with the alternatives.",
+   "show": {
+    "type": "char",
+    "sprite": "N02",
+    "bg": "cabin_fireplace",
+    "cap": "A fair objection",
+    "sub": "Liking isn't choosing"
+   }
+  },
+  {
+   "say": "In his head the comparison runs something like this. The new show is unknown and might be wonderful. The old one is known, and surely a bit worn out by now. Notice that both halves of that are guesses. We can't test the first without watching. But the second one, how worn out a repeat will feel, has been tested, and the guesses people make turn out to be rather interesting.",
+   "show": {
+    "type": "list",
+    "sprite": "A15",
+    "bg": "autumn_overlook",
+    "title": "The comparison in his head",
+    "items": [
+     "The new show: unknown, maybe wonderful",
+     "The old show: known, probably stale",
+     "Both guesses could be wrong",
+     "One of them has been tested"
+    ]
+   }
+  },
+  {
+   "say": "You can feel a version of this with people. A face you've passed at the bus stop all year, and never spoken to, starts to seem rather decent. If you met that person somewhere strange, on holiday, you might greet them like a friend, to your mutual surprise. Nothing has passed between you except a great many mornings of standing a few feet apart and not minding.",
+   "show": {
+    "type": "char",
+    "sprite": "A20",
+    "bg": "rooftop_dusk",
+    "cap": "Names and faces",
+    "sub": "A small test"
+   }
+  },
+  {
+   "say": "It needs some care, though. The shift in liking is usually small. With very many repetitions it can level off or turn round. If something strikes you as unpleasant from the start, meeting it more won't necessarily help, and may make things worse. And what surrounds the repeats matters. A tune heard daily in a place you dread isn't likely to become your friend.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "title": "Where the effect needs care",
+    "items": [
+     "It is usually small",
+     "It can fade or reverse with too many repeats",
+     "Things disliked at first may not improve",
+     "Context still matters a great deal"
+    ]
+   }
+  },
+  {
+   "say": "So it's best thought of as a nudge. It won't turn a dreadful film into a treasure. It may tip a pleasant one a little further towards beloved, especially if there's something in it worth meeting again. Joren didn't come to love Pinfold Lane because it was on a loop. He liked it first. Then the years of meeting it did some quiet extra work.",
+   "show": {
+    "type": "quote",
+    "sprite": "N19",
+    "bg": "street_day",
+    "text": "Familiarity nudges. It doesn't work miracles.",
+    "by": "Keeping it in proportion"
+   }
+  },
+  {
+   "say": "On the screen the village fete is being set up, badly. Joren has forgotten that there's a goat. He'd completely lost the goat. When it wanders through the cake tent he sits up with real delight, as if somebody had slipped a new scene into his old episode. Nobody had. The goat was always there. He simply hadn't kept it.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "cap": "Spoon down",
+    "sub": "The second half"
+   }
+  }
+ ]
+}

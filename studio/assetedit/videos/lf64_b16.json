@@ -1,0 +1,205 @@
+{
+ "id": "lf64_b16",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "With the lamp off, the window comes forward. There are the roofs, wet and faintly shining. There are the lower windows going out one at a time down the hill, and the single light on the water, which swings a little and comes back. The room behind is dark and perfectly ordinary, and has in it one woman, one blue chair, and a sleepy smell of onions.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A05",
+    "bg": "rooftop_dusk",
+    "n": 29,
+    "title": "The flat at night"
+   }
+  },
+  {
+   "say": "Somebody down the slope is still up. A square of yellow, with a shape moving across it now and then. Perhaps filling a bottle for the bed, or looking for glasses, or standing in a hall with their coat still on, new to the place and not yet able to sit down. We can't tell from here. We can wish them a warm corner, and let the square be.",
+   "show": {
+    "type": "photo",
+    "file": "lf64_b16_01.jpg",
+    "cap": "Lights going out"
+   }
+  },
+  {
+   "say": "She gets up without really waking and takes the nine steps. Her shoulder knows about the door frame now and turns a fraction to miss it. The sheets are cool and smell of her own washing, which she can't smell, and of the old pillow, which she brought, and which has the hollow in it exactly where a head would like to find one.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cabin_fireplace",
+    "cap": "To bed",
+    "sub": "Nine steps"
+   }
+  },
+  {
+   "say": "The blanket's weight arrives along her whole length. She turns the pillow for the cool side. One knee goes wandering off to find its usual place and finds it. The rain is nearly done, just a drip from a gutter now, spaced out and unhurried, each one a little longer in coming than you'd expect.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "title": "Under the covers",
+    "items": [
+     "The weight of the blanket",
+     "The cool side of the pillow",
+     "Rain, far less now",
+     "One knee finding its place"
+    ]
+   }
+  },
+  {
+   "say": "The gull is asleep, wherever gulls put themselves, with the day's complaints put away. The fridge hums and thinks better of it. When the boiler knocks, if it knocks, there'll be nobody here who needs to ask what it was. She may not even hear it. It's an old friend of the man downstairs and is on its way to being one of hers.",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "rooftop_dusk",
+    "cap": "The bailiff",
+    "sub": "Asleep somewhere"
+   }
+  },
+  {
+   "say": "You've perhaps got your own night noises around you. A pipe, a distant road, someone else's breathing, a clock. For this little while, none of them is a question. They're simply the sound of the place being itself. You can let each one go past, as you'd let a neighbour go past on the stairs, with the smallest nod, and no need at all to stop and talk.",
+   "show": {
+    "type": "quote",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "text": "Nobody here needs to ask what it was.",
+    "by": "The night noise"
+   }
+  },
+  {
+   "say": "Behind her eyes the town arranges itself, badly and kindly. The hill is far too steep. The café window is enormous and fogged. There's a slipway with a low wall, drawn with great care though she's only seen it once. And down at the bottom, going nowhere in particular, a canal has somehow been added, with a bench. Nobody is going to correct it.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "bedroom_night",
+    "cap": "A drawn map",
+    "sub": "In the dark"
+   }
+  },
+  {
+   "say": "The two towns lie over one another like a pair of thin sheets. The launderette stands next to the chapel. Her brother is walking past a window and tutting at a lamp. The gull seems to be in both places at once, which is very like him. In the half sleep nothing has to be chosen between them. There's room for the pair, side by side.",
+   "show": {
+    "type": "list",
+    "sprite": "N07",
+    "bg": "rooftop_dusk",
+    "title": "Two towns, one map",
+    "items": [
+     "The old bench and the new slipway",
+     "The launderette beside the chapel",
+     "A lamp in a former window",
+     "A gull in both places"
+    ]
+   }
+  },
+  {
+   "say": "Some time later she half surfaces, finds that one shoulder has got cold, and pulls the blanket up to her ear. It takes no thought at all. The edge is where an edge should be. She makes a small contented noise that she'd be mortified to have overheard, tucks her chin, and goes straight back down to wherever she had got to.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "cabin_fireplace",
+    "cap": "The blanket",
+    "sub": "Pulled higher"
+   }
+  },
+  {
+   "say": "Her breathing has lengthened. In, and a little rest at the top. Out, and a longer rest at the bottom, where nothing is needed for a moment. Yours may be doing whatever it likes, and that's exactly right. You needn't make it match. If it happens to slow, you can let it, the way you'd let a boat drift at the end of its rope.",
+   "show": {
+    "type": "char",
+    "sprite": "A04",
+    "bg": "bedroom_night",
+    "cap": "Slower",
+    "sub": "Breathing"
+   }
+  },
+  {
+   "say": "There are no more beliefs to test. No more names, no more years. Nothing on any card that you'll be wanting in the morning. If a word or two from earlier floats by, insideness, or refuge, or the cool side of a pillow, you can watch it float and leave it unclaimed. The evening has done its part, and you've nothing to add.",
+   "show": {
+    "type": "list",
+    "sprite": "N27",
+    "bg": "rooftop_dusk",
+    "title": "Nothing more to learn",
+    "items": [
+     "No more beliefs to test",
+     "No more names or years",
+     "No list you need to keep",
+     "Only the night going on"
+    ]
+   }
+  },
+  {
+   "say": "And if where you are tonight isn't home, if it's a hospital chair, or a spare room, or somewhere you're only passing through, then perhaps one corner of it will do for a few hours. The warm bit of the blanket. The shape your own head makes. You carry a few things that are familiar wherever you go, and your own slow breath is one of them.",
+   "show": {
+    "type": "quote",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "text": "Home, for tonight, can be wherever your breathing is easy.",
+    "by": "A small offer"
+   }
+  },
+  {
+   "say": "The gutter lets one more drop fall. You find yourself waiting for the next. It takes a long while. It may not be coming at all. Somewhere in the waiting the shoulders settle a little further, and the hands lie wherever they were left, and the question of the next drop becomes very small, and then too small to hold.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "attic_rain",
+    "cap": "The drip",
+    "sub": "Spacing out"
+   }
+  },
+  {
+   "say": "Under the floor, a man with paint still on one arm is asleep with his own window a finger's width open. Over the road a curtain moves and stops. The woman from the café will be up earliest of anyone, and for now isn't. It's a whole slope full of people being unconscious together, each in the place where they've put down their shoes.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "cap": "Downstairs",
+    "sub": "One floor of quiet"
+   }
+  },
+  {
+   "say": "Hers are by the door, one upright and one on its side. They didn't go in a box and nobody tidied them. They lie where they came off, which is as good a sign as any we've met tonight. A person doesn't usually kick off her shoes like that in a waiting room.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "cap": "Her shoes",
+    "sub": "By the door"
+   }
+  },
+  {
+   "say": "So we'll leave everything as it is. The shoes, the bowl in the sink, the two keys lying together in the saucer, the last box still closed. The socks are drying stiffly on the radiator. Morning can come and find them all where they were put, and she can find them too, without having to search, which is a very good way to wake up.",
+   "show": {
+    "type": "list",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "title": "Left just as they are",
+    "items": [
+     "The shoes by the door",
+     "The bowl in the sink",
+     "The two keys in the saucer",
+     "The last box, closed"
+    ]
+   }
+  },
+  {
+   "say": "Whatever room you're in, you've kept an eye on it long enough for one day. The sounds have been checked. The door is as shut as it's going to be. You can stop keeping watch now and let the dark be an ordinary dark. Let the next breath look after itself, and the one after that. Goodnight, and sleep well.",
+   "show": {
+    "type": "quote",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "text": "You can stop keeping watch now.",
+    "by": "Goodnight"
+   }
+  },
+  {
+   "say": "If you'd like to come back another evening, we'll be wondering why we talk with our hands, even on the telephone, when the person we're talking to can't possibly see them. Until then, there's nothing you need to do. The lamp is off, the rain has stopped, and you can rest here for as long as you like.",
+   "show": {
+    "type": "end",
+    "sprite": "A02",
+    "bg": "cabin_fireplace",
+    "next": "Why We Talk With Our Hands"
+   }
+  }
+ ]
+}

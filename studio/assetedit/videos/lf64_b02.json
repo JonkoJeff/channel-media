@@ -1,0 +1,225 @@
+{
+ "id": "lf64_b02",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "In 1977 the geographer Yi-Fu Tuan published a book called Space and Place. One of its central ideas is simple to say. What begins as undifferentiated space becomes place as we get to know it and endow it with value. It's an argument rather than an experiment. But it gives us useful words. Orla is currently living in a perfectly good space, which hasn't yet turned into a place.",
+   "show": {
+    "type": "study",
+    "sprite": "A15",
+    "bg": "autumn_overlook",
+    "who": "Yi-Fu Tuan",
+    "where": "Space and Place, 1977",
+    "what": "A geographer's argument that unfamiliar space becomes place as we get to know it and give it value"
+   }
+  },
+  {
+   "say": "You can watch the change happen on a holiday. On the first afternoon the rented room is a set of surfaces. Where's the switch? Which way is the sea? By the fourth day you walk in and drop your things on the same corner of the table without looking. Nothing has been added to the room. It has simply collected some of your habits, and they've begun to answer back.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Space, then place",
+    "sub": "A slow change"
+   }
+  },
+  {
+   "say": "Put roughly, space is somewhere you could be doing anything, with no memory attached. Place is somewhere that already means something to you. The difference between them is built up by use, and Tuan's kind of thinking suggests it can happen to a bedroom, a bus stop or a whole city. It can also wear away again, which anyone who has gone back to an old school will have felt.",
+   "show": {
+    "type": "list",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "title": "Space and place, roughly",
+    "items": [
+     "Space: somewhere you could be anywhere",
+     "Place: somewhere with meaning to you",
+     "The difference is built up",
+     "It can also wear away"
+    ]
+   }
+  },
+  {
+   "say": "Researchers call the bond we're describing place attachment. In 2010 Leila Scannell and Robert Gifford reviewed a rather scattered literature and proposed a way to organise it, with three parts. There's the person, or group, who is attached. There's the process, meaning the feelings, thoughts and behaviour involved. And there's the place, with both its physical features and the people in it.",
+   "show": {
+    "type": "study",
+    "sprite": "A20",
+    "bg": "rooftop_dusk",
+    "who": "Leila Scannell and Robert Gifford",
+    "where": "Journal of Environmental Psychology, 2010",
+    "what": "Proposed a framework with three parts for place attachment: the person, the psychological process, and the place itself"
+   }
+  },
+  {
+   "say": "That framework is handy because it stops us looking for the answer in only one spot. If a place doesn't feel like home, the reason could lie with the person, who may be grieving somewhere else. It could lie in the process, because nothing has been done there yet. Or it could lie in the place, which may be noisy, or cold, or empty of anyone who knows your name. Often it's a mixture.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "street_day",
+    "title": "Three parts of the bond",
+    "items": [
+     "Person: whose memories and meanings?",
+     "Process: feelings, knowledge, behaviour",
+     "Place: physical and social",
+     "All three can differ"
+    ]
+   }
+  },
+  {
+   "say": "Try it on Orla. The person is tired, a little homesick, and spending her energy learning a new round of pianos. The process has barely begun, because she mostly sleeps here. And the place is physically fine but socially blank, since she doesn't know who lives downstairs. None of those is a verdict on the flat. Two of the three could easily look quite different by spring.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "Orla's three",
+    "sub": "A quick check"
+   }
+  },
+  {
+   "say": "That brings up a second version of the belief. If home means anything more than the building, surely it means the building most of all, with the street coming second and the town a distant third, in neat rings of fondness. It sounds sensible. Closer means dearer. When researchers actually asked people about the different scales, though, the picture came out a little crooked.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "n": 2,
+    "title": "Second belief: the house is what we love most"
+   }
+  },
+  {
+   "say": "In 2001 the psychologists Carmen Hidalgo and Bernardo Hernández asked residents of Santa Cruz de Tenerife, well under two hundred of them, how attached they felt at three scales: the house, the neighbourhood and the city. They also separated attachment to the people there from attachment to the physical place. The neighbourhood, which you might expect to sit neatly in the middle, came out weakest.",
+   "show": {
+    "type": "study",
+    "sprite": "A03",
+    "bg": "attic_rain",
+    "who": "M. Carmen Hidalgo and Bernardo Hernández",
+    "where": "Journal of Environmental Psychology, 2001",
+    "what": "Asked residents of Santa Cruz de Tenerife about attachment to their house, neighbourhood and city; the neighbourhood came lowest"
+   }
+  },
+  {
+   "say": "They reported three broad things. Attachment to the neighbourhood was the lowest of the three scales. On the whole, attachment to the social side, the people, ran stronger than attachment to the physical side. And the amount differed somewhat with age and between women and men. It's one sample in one city, though, so we shouldn't carve it into a doorstep.",
+   "show": {
+    "type": "list",
+    "sprite": "A02",
+    "bg": "cabin_fireplace",
+    "title": "What they reported",
+    "items": [
+     "Neighbourhood attachment was weakest",
+     "Social attachment was stronger than physical",
+     "Patterns differed by age and sex",
+     "One city, one sample"
+    ]
+   }
+  },
+  {
+   "say": "In 2010 the Polish psychologist Maria Lewicka returned to the question with a much larger set of respondents, and asked about the same three scales. Again, on average, people reported weaker attachment to the neighbourhood than to their home or their city. So the rings of fondness don't simply fade outward from the front door. There seems to be a dip in the middle.",
+   "show": {
+    "type": "study",
+    "sprite": "A05",
+    "bg": "street_day",
+    "who": "Maria Lewicka",
+    "where": "Journal of Environmental Psychology, 2010",
+    "what": "In a larger comparison of home, neighbourhood and city, neighbourhood attachment again tended to be weaker than the other two"
+   }
+  },
+  {
+   "say": "Why might that be? Nobody can say for certain. One cautious thought is that the dwelling is something you control, and the city is something with a name, a skyline and a story you can tell about yourself. A neighbourhood is often fuzzier. Where does it start? Who decided? For some people it's rich and vivid. For others it's mainly the stretch they cross on the way to somewhere else.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "bedroom_night",
+    "cap": "Why a dip?",
+    "sub": "A cautious thought"
+   }
+  },
+  {
+   "say": "So where does home begin for you? At the mat? At the corner where you first see your own window? At the sign on the road into town, when the traffic sorts itself into something familiar? Many people find that it isn't one line but several, one inside another, and that on a long journey back they feel themselves arriving more than once.",
+   "show": {
+    "type": "photo",
+    "file": "lf64_b02_01.jpg",
+    "cap": "Where does home begin?"
+   }
+  },
+  {
+   "say": "You might list your own. A particular bridge, or a hill, or a smell off the water that tells you you're back in the region. The first familiar skyline. The corner where the pavement tilts. And at last the key. Each is a small threshold. Each takes a little more of your guard down, so that by the time you're indoors, much of the settling has already happened on the way.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "cafe_sunset",
+    "title": "Several front doors",
+    "items": [
+     "The edge of the region",
+     "The first familiar skyline",
+     "The corner of the street",
+     "The key in the lock"
+    ]
+   }
+  },
+  {
+   "say": "That's a picture rather than a finding, but it fits Orla rather well. She has a front door. What she hasn't got yet are the outer ones. No hill that means nearly there, no corner that her feet recognise. She steps from a town that is entirely strange straight into a hallway, and asks the hallway to do all the work of five thresholds at once.",
+   "show": {
+    "type": "quote",
+    "sprite": "N07",
+    "bg": "rooftop_dusk",
+    "text": "Home is not one line but several, one inside another.",
+    "by": "A way to picture it"
+   }
+  },
+  {
+   "say": "Her old city still has all of hers. If she shut her eyes on the train going back, she thinks she'd know the last ten minutes by the sound of the points under the wheels. She didn't choose to learn that. She didn't even much like the old flat, which had a bathroom window that never closed. It had simply been surrounded, over eight years, by dozens of small signals that said, you know this.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "autumn_overlook",
+    "cap": "The old city",
+    "sub": "Still counted"
+   }
+  },
+  {
+   "say": "So how does the first belief hold up? A building is certainly part of home for most people. But it's far from the whole. The people in it and round it seem to carry a great deal. The bond runs at several scales, and not in tidy order. And meaning looks like something added by use, which means an empty, excellent flat can truthfully feel like nowhere in particular.",
+   "show": {
+    "type": "list",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "title": "The belief, revisited",
+    "items": [
+     "A building is part of it",
+     "But so are people and scale",
+     "Meaning is added by use",
+     "The neighbourhood may lag behind"
+    ]
+   }
+  },
+  {
+   "say": "Mr. Pettersen, over the tea, said something about this. In all his years on the ferries, he told her, he never felt home at the front door. It was when the boat came round the headland and he could see the grain tower. His wife used to say he came in already sitting down. Orla, who hasn't got a grain tower yet, wrote the phrase on the back of an invoice.",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "cap": "The commute home",
+    "sub": "Arriving by degrees"
+   }
+  },
+  {
+   "say": "There's some consolation in that, and Orla could use it. She'd half decided that she had chosen badly, that a better tenant would have chosen a flat with character and been happy by the first weekend. But if home is largely accumulated, then a flat you've had for five weeks is supposed to feel thin. It's a new notebook. The fact that it's mostly blank isn't a complaint against the paper.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cabin_fireplace",
+    "cap": "A consolation",
+    "sub": "Not a fault in her"
+   }
+  },
+  {
+   "say": "Still, that raises the obvious next question, and she asks it aloud to the boxes. If it's all down to accumulation, how did Mr. Pettersen's kitchen manage it in a minute? Hold that thought, because we'll come back to it from several directions. First we need to look at the clock, and at the very popular idea that you either click with a place at once or you never will.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cafe_sunset",
+    "text": "A flat you've had for five weeks is supposed to feel thin.",
+    "by": "Early days"
+   }
+  }
+ ]
+}

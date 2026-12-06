@@ -1,0 +1,226 @@
+{
+ "id": "lf64_b13",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "This stretch of the evening is a heavier one, and we'll go gently. If at the moment you'd rather not think about a home you've lost or can't get back to, it's completely fine to let these few minutes drift past. What follows is about what happens when the thing we've been describing is pulled away, and why that can hurt far more than outsiders expect.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "n": 24,
+    "title": "When home is lost"
+   }
+  },
+  {
+   "say": "Around 1960 a close-knit district of Boston called the West End was cleared for redevelopment, and its residents were moved out. The psychologist Marc Fried and his colleagues interviewed many of them before and after. In a chapter published in 1963, with the title Grieving for a Lost Home, he reported that a large number described reactions that looked very much like mourning.",
+   "show": {
+    "type": "study",
+    "sprite": "N01",
+    "bg": "autumn_overlook",
+    "who": "Marc Fried",
+    "where": "Chapter titled Grieving for a Lost Home, 1963",
+    "what": "Interviews with residents moved out of Boston's West End found many with lasting grief-like reactions"
+   }
+  },
+  {
+   "say": "By Fried's account, close to half of the women, and well over a third of the men, showed a fairly severe grief reaction or worse. They spoke of painful loss, continuing longing, and a low mood that was still there a long while later. This was a forced move of a whole community, a particular and harsh case. But officials at the time had largely expected people to be pleased with newer housing.",
+   "show": {
+    "type": "bars",
+    "sprite": "A03",
+    "bg": "living_room_day",
+    "title": "Fairly severe grief, as reported",
+    "unit": "%",
+    "bars": [
+     [
+      "Women",
+      46.0
+     ],
+     [
+      "Men",
+      38.0
+     ]
+    ]
+   }
+  },
+  {
+   "say": "What had gone wasn't only a set of flats, some of them admittedly poor. It was streets they could walk half asleep, doorsteps where people stood talking, a grocer who knew the family, and a sense of being someone in particular in a particular spot. Almost every ingredient we've met tonight was removed at once. Seen that way, grief is hardly a surprising word for it.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "title": "What they had lost",
+    "items": [
+     "Their rooms",
+     "Their streets and routes",
+     "Neighbours and familiar faces",
+     "Part of who they were"
+    ]
+   }
+  },
+  {
+   "say": "In 1983 Harold Proshansky, Abbe Fabian and Robert Kaminoff proposed an idea they called place identity. Part of the self, they suggested, is made of memories, feelings and preferences tied to the physical settings of a life. It's a theoretical proposal and has been argued over. But it helps explain why losing a place can feel like losing a piece of oneself and not only a location.",
+   "show": {
+    "type": "study",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "who": "Harold Proshansky, Abbe Fabian and Robert Kaminoff",
+    "where": "Journal of Environmental Psychology, 1983",
+    "what": "Proposed the idea of place identity: that part of a person's sense of self is built from the places they know"
+   }
+  },
+  {
+   "say": "We should be even-handed. Plenty of people leave a place and feel enormous relief. A home can be cramped, unsafe, lonely or full of bad history, and getting out can be the best day of a year. Some feel both at once, delighted to be gone and ambushed, a month later, by a longing for the corner shop. Neither reaction is the correct one.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "autumn_overlook",
+    "cap": "Not everyone grieves",
+    "sub": "Some are glad to go"
+   }
+  },
+  {
+   "say": "Now the milder and far commoner version, and the thirteenth thing people believe, as a sort of bonus. Homesickness is for children on their first night away. A grown woman with a van and a trade ought to be past it. If she isn't, it's best not mentioned, and it'll be gone by the end of the month if she keeps busy and stops looking at old photographs.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "n": 25,
+    "title": "Homesickness"
+   }
+  },
+  {
+   "say": "In 1987 Shirley Fisher and Bruce Hood looked at students before and after starting university. On average, measures of low mood and strain went up after the move, and students who reported homesickness showed more of it, along with more trouble concentrating. Those studying from their own homes made a useful comparison. These were young people in one setting, but they were certainly not small children.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "who": "Shirley Fisher and Bruce Hood",
+    "where": "British Journal of Psychology, 1987",
+    "what": "Students who had left home to start university showed more psychological strain, and the homesick ones more again"
+   }
+  },
+  {
+   "say": "In a 2012 article on homesickness among university students, Christopher Thurber and Edward Walton described it as very common, a distress tied to being separated from home and the people and routines there. Most people who've been away have felt some. For a smaller number it becomes intense enough to disrupt daily life. They suggested that preparation, honest talk and building new connections can help.",
+   "show": {
+    "type": "study",
+    "sprite": "N29",
+    "bg": "street_day",
+    "who": "Christopher Thurber and Edward Walton",
+    "where": "Journal of American College Health, 2012",
+    "what": "Described homesickness as a common experience among students, and outlined preparation and support that may ease it"
+   }
+  },
+  {
+   "say": "In 2015 Margaret Stroebe, Henk Schut and Maaike Nauta published a systematic review of the research. It treated homesickness as a real form of distress, found in children, students, workers and migrants, and likened it in some ways to a small grief. They also noted how patchy the evidence still was, on who suffers most and on what reliably helps. That honesty is worth keeping.",
+   "show": {
+    "type": "study",
+    "sprite": "N09",
+    "bg": "cafe_sunset",
+    "who": "Margaret Stroebe, Henk Schut and Maaike Nauta",
+    "where": "Review of General Psychology, 2015",
+    "what": "A systematic review treating homesickness as a real and widespread form of distress, in adults as well as children"
+   }
+  },
+  {
+   "say": "Fairly described, then, it's common at many ages. It often comes in waves rather than as a steady weight. For most it eases, though not on any timetable. And for some it becomes serious. If someone is not eating, not sleeping, unable to get through the day or feeling hopeless, that's the moment for a doctor or a counsellor, and there's nothing childish about going.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "title": "Homesickness, fairly described",
+    "items": [
+     "Common at many ages",
+     "Often comes in waves",
+     "Usually eases, but not on a timetable",
+     "Can be serious for some"
+    ]
+   }
+  },
+  {
+   "say": "Some people keep a key to a door they'll never open again. It sits in a dish with the spare buttons. They couldn't say why. It's no use to anyone, the lock has certainly been changed, and yet throwing it away seems like an act with consequences. It may be doing a small, quiet job, which is to agree that the place happened.",
+   "show": {
+    "type": "photo",
+    "file": "lf64_b13_01.jpg",
+    "cap": "A key to nowhere"
+   }
+  },
+  {
+   "say": "Orla's old key is in the new saucer, by accident, next to the new one. She picked them both up on Tuesday and tried the wrong one first, and stood in the drizzle quite unable to understand why her own door had turned against her. When she saw, she sat on the step for a minute. It was more than she'd allowed herself since the van.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "autumn_overlook",
+    "cap": "The old key",
+    "sub": "In the saucer"
+   }
+  },
+  {
+   "say": "If you're missing somewhere, a few thoughts, none of them a cure. It's allowed. Keeping some contact with people there helps many, though living entirely on the phone to the old town may crowd out the new one. Try not to make each new thing compete with its predecessor, because nothing five weeks old can beat something eight years old. And tell one person.",
+   "show": {
+    "type": "list",
+    "sprite": "A05",
+    "bg": "street_day",
+    "title": "If you're missing somewhere",
+    "items": [
+     "Let yourself miss it",
+     "Keep some contact if it helps",
+     "Don't make the new place compete",
+     "Tell one person"
+    ]
+   }
+  },
+  {
+   "say": "She tells her brother. He lives in the old city still and, she discovers, has been walking past her former window and finding it very irritating that there's a different lamp in it. They talk about the lamp, which is apparently dreadful, for nearly twenty minutes. Neither says that they miss each other. The lamp does all of that on their behalf.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "cap": "On the phone",
+    "sub": "To her brother"
+   }
+  },
+  {
+   "say": "If you're the one who stayed, you can help more than you'd think. Ask about particular things, the neighbour, the bus, the gull. Send the dull news from home, the roadworks and the bakery's new sign, since dull news is what home mostly consists of. And if you can visit, do. A place someone you love has sat in is never quite so strange afterwards.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "title": "A word to those who stayed",
+    "items": [
+     "The move affects you too",
+     "Ask about the new place by detail",
+     "Send the dull news",
+     "Visit if you can"
+    ]
+   }
+  },
+  {
+   "say": "So that belief we can retire. Losing a home, especially unwillingly, can bring something very like mourning. Homesickness visits adults too and keeps no timetable. Relief and longing can live in one person. And when it gets heavy enough to stop a life working, it's worth real help, the same as any other heavy thing.",
+   "show": {
+    "type": "list",
+    "sprite": "A10",
+    "bg": "cafe_sunset",
+    "title": "The belief, revisited",
+    "items": [
+     "Losing a home can bring real grief",
+     "Homesickness isn't only for children",
+     "Relief at leaving is also normal",
+     "Severe distress deserves help"
+    ]
+   }
+  },
+  {
+   "say": "We've now been round all the beliefs we set out to test, and one extra. It's time to gather what's left standing. There's also one last study to meet, from a small community in the hills, where a researcher listened to old people talk about their place for long enough to notice that they were inside it in more than one way at once.",
+   "show": {
+    "type": "quote",
+    "sprite": "N10",
+    "bg": "autumn_overlook",
+    "text": "Nothing five weeks old can beat something eight years old.",
+    "by": "Unfair contests"
+   }
+  }
+ ]
+}

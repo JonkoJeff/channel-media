@@ -1,0 +1,228 @@
+{
+ "id": "lf64_b06",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "The sixth belief is one we hardly know we hold. A home is mainly a visual thing. When we picture the perfect one, we picture it: the window seat, the colour of the walls. Photographs in magazines can't carry anything else. But open the door of a house you grew up in, and what gets to you first may well be something you couldn't photograph at all.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A05",
+    "bg": "cafe_sunset",
+    "n": 9,
+    "title": "Sixth belief: home is something you see"
+   }
+  },
+  {
+   "say": "You'll know that other people's houses smell. Washing powder, toast, dog, old paper, something with cumin in it. And you may have noticed that your own doesn't smell of anything in particular. It would be remarkable if you happened to live in the one odourless house in the world. What's far more likely is that your nose has long since stopped reporting it.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "cap": "The breath at the door",
+    "sub": "Other people's houses"
+   }
+  },
+  {
+   "say": "In 1996 Pamela Dalton and Charles Wysocki asked volunteers to have a particular fragrance going continuously in their homes for two weeks. Afterwards, most of them had become less sensitive to that odour, specifically, and for most the dulling could still be measured up to two weeks after the exposure ended. The nose had adjusted to the house, and was in no hurry to adjust back.",
+   "show": {
+    "type": "study",
+    "sprite": "N07",
+    "bg": "autumn_overlook",
+    "who": "Pamela Dalton and Charles Wysocki",
+    "where": "Perception & Psychophysics, 1996",
+    "what": "People exposed to an odour in their homes for two weeks became less sensitive to it, often still measurably two weeks after it stopped"
+   }
+  },
+  {
+   "say": "Two weeks in, and the effect lingered for as much as two more. It was a modest laboratory-style test using specific fragrances, not the full soup of a real household. But it fits common experience. We lose our own home's smell and keep everybody else's. And a fortnight away can sometimes hand it back to you for a few minutes on your return.",
+   "show": {
+    "type": "stat",
+    "sprite": "A03",
+    "bg": "cabin_fireplace",
+    "title": "Living with one scent",
+    "big": "2",
+    "label": "weeks of exposure at home left many people still less sensitive to that smell two weeks later"
+   }
+  },
+  {
+   "say": "That returning moment can be strange. You put the suitcase down and there it is, the smell your visitors must know. It isn't quite what you'd have chosen. There's a bit of radiator dust in it. And yet for many people it brings an immediate loosening, before the post is picked up or a single light is on. Something has been recognised, and the recognition arrives as relief.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "living_room_day",
+    "cap": "Back from away",
+    "sub": "Oh, that's us"
+   }
+  },
+  {
+   "say": "Smell may have a special place in this for a few reasons. It meets you at the threshold, before you've looked at anything. You stop noticing your own, so it works from underneath. It can't easily be copied or bought, being a mixture of your soap, your cooking, your coats and your building. And it accumulates only by living there, which is exactly what a new flat lacks.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "title": "Why smell may matter here",
+    "items": [
+     "It reaches us before we look",
+     "We stop noticing our own",
+     "It can't easily be copied",
+     "It builds up from how we live"
+    ]
+   }
+  },
+  {
+   "say": "Orla's flat smells of cardboard and someone else's cleaning spray. There's an undertone of fresh white paint. It isn't unpleasant. It's the smell of a place that has been carefully emptied of the last person, which is what we ask of a rented flat, and it leaves the next person with nothing whatever to come home to, at least through the nose.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "autumn_overlook",
+    "cap": "Cardboard and paint",
+    "sub": "Her flat"
+   }
+  },
+  {
+   "say": "Much of what makes a home smell like home is its people. And here researchers have been curious about a habit that many keep rather quiet. When somebody they love is away, they pick up a jumper or a pillowcase and breathe it in. Some people sleep in the shirt. If you've done this and thought it a bit odd, you're in a larger company than you may suppose.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A15",
+    "bg": "cafe_sunset",
+    "n": 10,
+    "title": "The smell of other people"
+   }
+  },
+  {
+   "say": "In 2006 Donald McBurney, Melanie Shoup and Sybil Streeter reported on what they called olfactory comfort. They asked people, in Pittsburgh and in Germany, whether they had smelled or slept with a partner's worn clothing during time apart. A large share said yes. Women reported it considerably more often than men, in both places.",
+   "show": {
+    "type": "study",
+    "sprite": "N14",
+    "bg": "attic_rain",
+    "who": "Donald McBurney, Melanie Shoup and Sybil Streeter",
+    "where": "Journal of Applied Social Psychology, 2006",
+    "what": "Many people reported deliberately smelling or sleeping with a partner's clothing while apart, women far more often than men"
+   }
+  },
+  {
+   "say": "These are the reported figures. Roughly two thirds of the women in the German group and nearly three quarters in Pittsburgh said they'd done it, against something like a quarter to a third of the men. These are self-reports from particular samples, and men may have been less willing to say so. Still, it's a very common bit of private behaviour.",
+   "show": {
+    "type": "bars",
+    "sprite": "A13",
+    "bg": "rooftop_dusk",
+    "title": "Kept or smelled a partner's clothes",
+    "unit": "%",
+    "bars": [
+     [
+      "Women, Germany",
+      66.0
+     ],
+     [
+      "Men, Germany",
+      29.0
+     ],
+     [
+      "Women, Pittsburgh",
+      72.0
+     ],
+     [
+      "Men, Pittsburgh",
+      26.0
+     ]
+    ]
+   }
+  },
+  {
+   "say": "A later experiment tried to test whether such a smell actually does anything. In 2018 Marlise Hofer and colleagues gave ninety-six women one of three shirts to smell without being told which: unworn, worn by a stranger, or worn by their own partner. Then came a deliberately stressful task. Those smelling their partner's shirt reported feeling less stressed, particularly if they recognised the scent.",
+   "show": {
+    "type": "study",
+    "sprite": "A05",
+    "bg": "cabin_fireplace",
+    "who": "Marlise Hofer, Hanne Collins, Ashley Whillans and Frances Chen",
+    "where": "Journal of Personality and Social Psychology, 2018",
+    "what": "Women who smelled a partner's worn shirt reported less stress around a stressful task than those given other shirts"
+   }
+  },
+  {
+   "say": "There was a second finding. Women who smelled a stranger's worn shirt showed higher levels of cortisol, a stress hormone, over the session. So an unfamiliar human smell wasn't neutral. The study tested only women with male partners, in a laboratory, and shouldn't be stretched to everyone. But it suggests the nose may be taking a quiet view on whose territory this is.",
+   "show": {
+    "type": "list",
+    "sprite": "N01",
+    "bg": "living_room_day",
+    "title": "With the stranger's shirt",
+    "items": [
+     "A stranger's smell went with higher cortisol",
+     "A partner's smell went with less reported stress",
+     "Recognising it seemed to matter",
+     "Only women were tested"
+    ]
+   }
+  },
+  {
+   "say": "That could be one reason a newly occupied place can feel faintly watchful. It may carry traces of strangers, in a carpet, in a cupboard, long after they've gone. We should be careful, since nobody has run Hofer's test on a rented flat. But people moving in so often cook something strong, wash every curtain and open every window that you wonder whether they're doing a bit of reclaiming.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "rooftop_dusk",
+    "cap": "A new building",
+    "sub": "Somebody else"
+   }
+  },
+  {
+   "say": "Mr. Pettersen's kitchen had a smell, naturally. Coffee, onions, wet wool drying near the stove, and something medicinal. None of it was Orla's. But her grandmother's house had had wet wool and coffee in it, and she thinks now that this may have been what took her shoulders down. Her nose recognised a mixture, filed it under safe, and didn't trouble her with the paperwork.",
+   "show": {
+    "type": "photo",
+    "file": "lf64_b06_01.jpg",
+    "cap": "Something that smells right"
+   }
+  },
+  {
+   "say": "That gives us a first real answer to the quick kitchen. A new place can borrow the credit of an old one. If its mixture of smells, or the pitch of a radio, or the way the light lies, resembles somewhere you were once safe, you may be welcomed before you've considered anything. It's not the kitchen you're recognising. It's a different kitchen, through it.",
+   "show": {
+    "type": "list",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "title": "The quicker route in",
+    "items": [
+     "A familiar mixture of smells",
+     "A sound pitched like an old one",
+     "Light falling a remembered way",
+     "All before any decision"
+    ]
+   }
+  },
+  {
+   "say": "She gets up from the blue chair and opens the box labelled kitchen odds. Under a garlic press and three lids without pans is a tin of the spice mix her mother used to put in lentil soup. She holds it for a while. Then she finds an onion, which has begun to sprout, and a pan, which has no matching lid, and she starts.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "living_room_day",
+    "cap": "Soup, deliberately",
+    "sub": "On the stove"
+   }
+  },
+  {
+   "say": "So the sixth belief is far too narrow. Home may be seen, but it's also breathed. We adapt to our own smell so thoroughly that it vanishes. The smell of people close to us can be comforting, and a stranger's may not be neutral. And a place that happens to resemble a safe one from long ago might get a head start that has nothing to do with its merits.",
+   "show": {
+    "type": "list",
+    "sprite": "N29",
+    "bg": "cafe_sunset",
+    "title": "The belief, revisited",
+    "items": [
+     "Home is seen, but also breathed",
+     "We lose track of our own smell",
+     "Familiar people's scent can comfort",
+     "Resemblance to old places may count"
+    ]
+   }
+  },
+  {
+   "say": "The onion is going soft, and for the first time since she moved in, the flat is beginning to smell as though a particular person is in it. But it still looks half finished. And that raises a worry she's been nursing, helped along by a great many photographs of other people's immaculate rooms: that it won't feel like home until it looks right.",
+   "show": {
+    "type": "quote",
+    "sprite": "N20",
+    "bg": "autumn_overlook",
+    "text": "It's not this kitchen you recognise. It's another one, through it.",
+    "by": "Borrowed welcome"
+   }
+  }
+ ]
+}

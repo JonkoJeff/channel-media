@@ -1,0 +1,210 @@
+{
+ "id": "lf64_b01",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "It's nearly seven on a damp evening, and Orla lets herself into the flat she's been renting for five weeks. The key still sticks. She has to lift the door a little and lean. Inside, everything is where she put it, the lamp, the blue chair, the two boxes she keeps meaning to open, and she stands in the hall with her coat still on, as though she were waiting for someone to ask her to sit down.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "Boxes",
+    "sub": "\"Still not home.\""
+   }
+  },
+  {
+   "say": "There's nothing wrong with the place. The heating works. The window looks onto a decent row of roofs. A friend who saw it on a video call said it was lovely, and meant it. Orla agrees that it's lovely. She just can't seem to arrive in it. Some part of her is still treating it like a waiting room, polite and slightly upright, with one eye on the door.",
+   "show": {
+    "type": "photo",
+    "file": "lf64_b01_01.jpg",
+    "cap": "Five weeks in"
+   }
+  },
+  {
+   "say": "Orla is an imagined person, a piano tuner who has just moved to a town on the coast to take over another tuner's round. We've made her up to keep us company. Her work takes her into other people's front rooms all week, which makes her an unusually good guide to tonight's puzzle, because some of those rooms she'd happily curl up in, and her own flat isn't one of them.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "autumn_overlook",
+    "cap": "Imagined company",
+    "sub": "Meet Orla"
+   }
+  },
+  {
+   "say": "Yesterday, for instance, she tuned an upright for a retired ferry cook called Mr. Pettersen, also invented. He offered her tea in a kitchen she had never seen. There was a dented kettle, a radio talking quietly, a cushion flattened into the shape of somebody. Within about a minute her shoulders had dropped and she'd put her elbows on his table. She noticed, and was slightly embarrassed.",
+   "show": {
+    "type": "photo",
+    "file": "lf64_b01_02.jpg",
+    "cap": "A stranger's kitchen"
+   }
+  },
+  {
+   "say": "So there's tonight's question, in its plainest form. Why did a stranger's kitchen feel more like home, in sixty seconds, than her own flat has in five weeks? You may have had both experiences. A place that took you in the moment you stepped through the door. Another where you lived for a year or more and never quite stopped feeling like a guest.",
+   "show": {
+    "type": "quote",
+    "sprite": "A20",
+    "bg": "living_room_day",
+    "text": "Why did a stranger's kitchen feel more like home than her own?",
+    "by": "Tonight's question"
+   }
+  },
+  {
+   "say": "Three questions are waiting in that hallway with her. First, what is this feeling of home actually made of, if it isn't just walls and a lease? Second, why does it seem to arrive at once in some places and refuse in others? And third, the practical one, which she'd most like answered tonight. Is there anything a person can do to help it along, or must they simply wait?",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "title": "Three questions in the hallway",
+    "items": [
+     "What is the feeling of home made of?",
+     "Why does it arrive fast in some places?",
+     "Can you help it along?"
+    ]
+   }
+  },
+  {
+   "say": "We'll do this in a particular way. We'll take twelve things that people commonly believe about home, some of which you may believe yourself, and hold each one up against what researchers have actually looked at. Some of the beliefs will survive fairly well. Some will need trimming. A few will turn out to be almost the wrong way round, and one or two nobody can honestly settle yet.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "How we'll go",
+    "sub": "Twelve common beliefs"
+   }
+  },
+  {
+   "say": "Here's where we're going. We'll ask whether home is really a building at all. We'll look at how long settling in takes, and what happens while you learn your way about. We'll find out why the first night in a new bed is so often a poor one. We'll ask what smell has to do with it, and whether a tidy, handsome room is the same thing as a homely one.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "bedroom_night",
+    "title": "Tonight, we'll explore",
+    "items": [
+     "Whether home is really a building",
+     "How long it takes to settle",
+     "Why first nights go badly",
+     "What smell has to do with it",
+     "Whether tidy means homely"
+    ]
+   }
+  },
+  {
+   "say": "Later on, we'll ask whether being allowed to move the furniture matters, whether human beings are all born to love the same kind of view, and what ceilings and curves have to do with comfort. We'll visit favourite places, third places and neighbours. We'll look honestly at homesickness and at losing a home. And at the end we'll slow right down and spend a quiet, rainy evening with Orla.",
+   "show": {
+    "type": "list",
+    "sprite": "A02",
+    "bg": "street_day",
+    "title": "And later on",
+    "items": [
+     "Whether control matters",
+     "Whether we all love one landscape",
+     "What favourite places do for us",
+     "Who else makes a place home",
+     "What happens when it is lost"
+    ]
+   }
+  },
+  {
+   "say": "You don't need to hold on to any names or dates. The first part of the evening is the curious part, where the studies are. The last part is deliberately slower, with very few facts and plenty of room between them. If you happen to be lying somewhere that already feels like home while you listen, so much the better. You can check our claims against the pillow.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "cap": "How to listen",
+    "sub": "Nothing to memorise"
+   }
+  },
+  {
+   "say": "A few honest notes before we begin. Several of the studies involve modest numbers of people, often from one town or one university. Much of the research can show that two things go together without showing that one causes the other. Home means different things in different lives, and not everyone's has been kind. And this is a video for curiosity, not medical advice. If where you live is affecting your health or safety, please talk to someone who can help.",
+   "show": {
+    "type": "list",
+    "sprite": "A05",
+    "bg": "autumn_overlook",
+    "title": "A few honest notes",
+    "items": [
+     "Many studies here are small",
+     "Much of this is correlation",
+     "Home means different things to different people",
+     "This is for curiosity, not medical advice"
+    ]
+   }
+  },
+  {
+   "say": "That deserves one more sentence. For some people the word home brings up something tense or sad, and the places that feel safe are elsewhere, a library, a friend's sofa, a particular bench. If that's you, nothing tonight requires you to feel fond of an address. When we say home, you're welcome to put in whichever place lets your shoulders down. The questions work just as well there.",
+   "show": {
+    "type": "char",
+    "sprite": "N07",
+    "bg": "cafe_sunset",
+    "cap": "A gentle word",
+    "sub": "Not every home was safe"
+   }
+  },
+  {
+   "say": "While Orla takes her coat off, you might gather two places of your own, since they'll make better company than ours. One that felt like home surprisingly quickly. One that never really did. Try to remember a single detail from each, a smell, a sound, the height of a windowsill. And notice whether anyone else was there. We'll keep returning to those two as the evening goes on.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "living_room_day",
+    "title": "Your own example",
+    "items": [
+     "A place that felt like home quickly",
+     "A place that never did",
+     "One detail you remember from each",
+     "Who else was there"
+    ]
+   }
+  },
+  {
+   "say": "Orla gets as far as the blue chair. It came with her from the old city, and it's the one thing in the room that behaves normally. She sits on the front edge of it, still holding her keys. From here she can see the boxes. One is labelled kitchen odds, in her own handwriting, and she has a suspicion that something important is in it, though she couldn't tell you what.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "cap": "The blue chair",
+    "sub": "She sits, nearly"
+   }
+  },
+  {
+   "say": "Here's a first guess, which we'll test as we go. Perhaps home isn't a property that a place either has or lacks, like a damp wall. Perhaps it's something closer to a relationship, built out of what you've done there, what you can predict there, and who you've been while you were in it. If so, Orla's flat hasn't failed. It just hasn't had much of a chance to be anything yet.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "rooftop_dusk",
+    "cap": "A first guess",
+    "sub": "Home is something you learn"
+   }
+  },
+  {
+   "say": "The French philosopher Gaston Bachelard, writing in 1958 in a book called The Poetics of Space, suggested that the chief benefit of a house is that it shelters daydreaming. It's a lovely idea, and not a research finding. But it points at something we can recognise. In a place that feels like home, your mind is allowed to wander off, because some other part of you has stopped keeping watch.",
+   "show": {
+    "type": "quote",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "text": "The house shelters daydreaming, the house protects the dreamer.",
+    "by": "Gaston Bachelard, The Poetics of Space"
+   }
+  },
+  {
+   "say": "Her first complaint, if you asked, would be the door. Her second would be that the evenings are too quiet, or the wrong sort of quiet. There's a hum from the fridge that doesn't match the hum she's used to. These seem like tiny things to put in a study of belonging. But as we'll see, the tiny things may be doing a surprising share of the work.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "cabin_fireplace",
+    "cap": "The sticking door",
+    "sub": "Her first complaint"
+   }
+  },
+  {
+   "say": "Let's begin with the belief that sits underneath most of the others, so ordinary that it hardly sounds like a belief at all. Home is a building. It's the address on your post, the place with your bed in it. If that were simply true, Orla would have been at home since the day she signed. So something doesn't add up, and it's worth finding out what.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A01",
+    "bg": "street_day",
+    "n": 1,
+    "title": "First belief: home is a building"
+   }
+  }
+ ]
+}

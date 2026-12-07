@@ -1,0 +1,184 @@
+{
+ "id": "lf65_b04",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "There's a view of gesture that goes like this. Speech is the serious part, the part that carries the message. The hands are a kind of garnish, a bit of movement scattered on top to keep the speaker from feeling stiff. Nothing important is happening in them. They could be removed, and the message would arrive just the same.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "n": 4,
+    "title": "Third belief: gesture is just decoration"
+   }
+  },
+  {
+   "say": "It's a tidy idea, and it fits a certain picture of language, in which language is words and everything else is accompaniment. For a long time, that was roughly how psychologists treated gesture. It was ignored, or filed under nervous habits. Then a handful of researchers began filming people closely and slowing the films down, and the picture changed.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "street_day",
+    "cap": "A tidy idea",
+    "sub": "Speech does the work"
+   }
+  },
+  {
+   "say": "David McNeill, who worked at the University of Chicago, published a book in 1992 called Hand and Mind. His argument was bold. Speech and gesture, he said, aren't two separate things stuck together. They are two sides of one process, two ways in which a single idea comes out into the world, one in words and one in a moving picture.",
+   "show": {
+    "type": "study",
+    "sprite": "A03",
+    "bg": "rooftop_dusk",
+    "who": "David McNeill",
+    "where": "Hand and Mind, University of Chicago Press, 1992",
+    "what": "Argued that gesture and speech come from a single process of thinking and expressing ideas"
+   }
+  },
+  {
+   "say": "To study it, McNeill and his colleagues used a rather charming method. They showed people a short animated cartoon, from the old Sylvester and Tweety series, and then asked them to retell it to someone who hadn't seen it. Everyone saw exactly the same story, so the differences in what people did with their hands could be compared fairly.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "cap": "The cartoon method",
+    "sub": "Retell what you saw"
+   }
+  },
+  {
+   "say": "And what they found, again and again, was that the hands weren't random. When a speaker said that the cat swung across the street on a rope, a hand would often arc through the air at the very moment of the word. When the cat climbed up the inside of a drainpipe, a finger would crawl upward. The hands were telling the same story as the mouth, but in another language, one made of space.",
+   "show": {
+    "type": "photo",
+    "file": "lf65_b04_01.jpg",
+    "cap": "One cartoon, many hands"
+   }
+  },
+  {
+   "say": "He also noticed that the match wasn't perfect. A speaker might say \"he goes up\" while the hand mimed climbing up the inside of something, showing a detail the sentence never mentioned. That small difference is what made McNeill suspect that gesture isn't a copy of speech. It looks more like a second view of the same thought.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "autumn_overlook",
+    "title": "What McNeill noticed",
+    "items": [
+     "Gestures matched the meaning of nearby words",
+     "They often added a detail the words left out",
+     "They landed on, or just before, the key word",
+     "They were rarely random flapping"
+    ]
+   }
+  },
+  {
+   "say": "Timing is where the case becomes hard to dismiss. When researchers measure when a hand movement peaks, it tends to land on, or slightly before, the word it goes with. It doesn't wander off and arrive a sentence late. You can see the same tight link in everyday life, if you look for it.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "who": "Pierre Feyereisen and Jacques-Dominique de Lannoy",
+    "where": "Gesture and Speech, 1991",
+    "what": "Reviewed how closely hand movements and speech are tied together in time"
+   }
+  },
+  {
+   "say": "In 1992, Palmer Morrel-Samuels and Robert Krauss measured how early gestures began relative to the words they went with. They found that the less familiar a word was, the earlier the gesture started. A rare word, harder to retrieve, seemed to let the hand start a moment sooner. It's a small result, but it hints that the two are working together as the sentence is built.",
+   "show": {
+    "type": "study",
+    "sprite": "N29",
+    "bg": "cafe_sunset",
+    "who": "Palmer Morrel-Samuels and Robert Krauss",
+    "where": "Journal of Experimental Psychology, 1992",
+    "what": "Measured how far ahead of a word a gesture begins"
+   }
+  },
+  {
+   "say": "That's a curious thing to realise. The hand sometimes begins before the word does, as though an idea were already half out of the speaker before the sentence had caught up. You may have felt it yourself. A moment when your hand started moving, and you only then found the word to go with it.",
+   "show": {
+    "type": "quote",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "text": "The hand often gets there first.",
+    "by": "A timing finding"
+   }
+  },
+  {
+   "say": "Another clue comes from people who stutter. Researchers have watched what the hands do when speech gets stuck. In work led by Rachel Mayberry in the late 1990s, the hands often paused, held in mid-air, until the speaker's words started flowing again, rather than carrying on regardless. The findings come from small groups, but they point the same way. Hands and speech seem to move as a team.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "rooftop_dusk",
+    "cap": "When speech stops",
+    "sub": "The hand waits too"
+   }
+  },
+  {
+   "say": "So there's a good deal of evidence that gestures aren't added afterwards, like icing. Many researchers now think they're produced alongside speech, by processes that overlap. That's a long way from the old view of gesture as nervous decoration.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "title": "Signs of one system",
+    "items": [
+     "Gestures time with words",
+     "They pause when speech stalls",
+     "They add things words don't say",
+     "They begin before the matching word"
+    ]
+   }
+  },
+  {
+   "say": "It's worth being precise, though. Not all hand movements are part of this pattern. Scratching your nose isn't a gesture in this sense. A thumbs-up or a wave goodbye has a fixed meaning of its own. The ones researchers mostly mean here are the movements that go with speech and seem to show something about what's being said.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "cap": "A careful note",
+    "sub": "Not every gesture"
+   }
+  },
+  {
+   "say": "Researchers often sort these into rough families. Some hand movements draw pictures of things and actions. Some point. Some are small beats that fall with the rhythm of speech, like tapping time. And some are fixed symbols, such as a thumbs up, which have a meaning in a particular culture. These families blend into one another, and nobody thinks the boundaries are sharp.",
+   "show": {
+    "type": "list",
+    "sprite": "A02",
+    "bg": "rooftop_dusk",
+    "title": "Rough families of movement",
+    "items": [
+     "Pictures of things and actions",
+     "Pointing",
+     "Small beats with the rhythm of speech",
+     "Fixed signs like thumbs up"
+    ]
+   }
+  },
+  {
+   "say": "Marit has got the groove board standing up against the table leg. She tells Jonas which side faces out, and her free hand turns palm down, then palm up, like someone flipping a card. As she says \"inside\", the hand closes inward. As she says \"outside\", it opens. It's tiny. Her hands and her words are keeping the same time without being asked to.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "cap": "In the kitchen",
+    "sub": "A second hold"
+   }
+  },
+  {
+   "say": "There's nothing about the word \"inside\" that obliges a hand to fold. Yet this is what hands often do. Meaning seems to leak from the word into the movement, or the other way round, without anyone deciding.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "cabin_fireplace",
+    "cap": "The shape of \"inside\"",
+    "sub": "Written in air"
+   }
+  },
+  {
+   "say": "So our third belief is mostly turned over. Gesture isn't a separate decoration on top of speech. In many cases the two seem to belong together, closely timed and often drawing on the same idea. And that opens the question of what the hands might be doing for the speaker, which is where we'll go next.",
+   "show": {
+    "type": "quote",
+    "sprite": "A12",
+    "bg": "street_day",
+    "text": "Words and hands are neighbours, not strangers.",
+    "by": "A way to remember it"
+   }
+  }
+ ]
+}

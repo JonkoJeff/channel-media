@@ -1,0 +1,205 @@
+{
+ "id": "lf66_b06",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Here's an experiment you could picture running in a quiet laboratory in Belgium. A volunteer sits in a comfortable chair, wearing a soft band around their chest to measure their breathing. Sensors on their fingers record the tiny changes in sweat that go with stress. They're asked to do a hard, slightly irritating task, and then something happens that the researchers want to study.",
+   "show": {
+    "type": "char",
+    "sprite": "N16",
+    "bg": "rooftop_dusk",
+    "cap": "The experiment",
+    "sub": "Take a deep breath"
+   }
+  },
+  {
+   "say": "In experiments of this kind, the researchers can compare several moments. There's a calm baseline. There's a stretch of stressful, effortful work. There's the point where a sigh happens by itself. And there's a second, deliberately created version, in which the volunteer is simply asked to take a big breath and let it out, in the style of a sigh.",
+   "show": {
+    "type": "list",
+    "sprite": "A05",
+    "bg": "cafe_sunset",
+    "title": "What the researchers could vary",
+    "items": [
+     "A calm baseline",
+     "A stressful task",
+     "A natural sigh",
+     "A requested sigh"
+    ]
+   }
+  },
+  {
+   "say": "That last version is a clever trick, because it lets the researchers separate two things. If a spontaneous sigh brings relief, is it because of the breath, or because of the feeling that caused it? If an asked-for sigh brings relief too, that's evidence the breath itself does something. It's not perfect evidence, but it tells you where to look.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "cabin_fireplace",
+    "cap": "Why a requested sigh",
+    "sub": "Is it the real thing?"
+   }
+  },
+  {
+   "say": "The same research group at KU Leuven carried out experiments along these lines, in the early 2010s. They measured breathing, skin responses and the volunteers' own reports of how they felt. Taken together, their results suggested that sighing, whether it came on its own or on request, was associated with signs of relief, such as lower arousal and feeling more relaxed.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "who": "Vlemincx and colleagues",
+    "where": "KU Leuven, studies in the early 2010s",
+    "what": "Compared spontaneous and requested sighs during and after stress, measuring breathing, skin responses and reported feelings"
+   }
+  },
+  {
+   "say": "Notice the careful wording, because the researchers were careful too. Associated with signs of relief. Not proved to cure stress. Not a dramatic change. The effects were modest, and they were found in small groups under particular conditions. But they were real enough, and consistent enough, to take seriously. The sigh does seem to do something to the way the body feels.",
+   "show": {
+    "type": "photo",
+    "file": "lf66_b06_01.jpg",
+    "cap": "A window opened"
+   }
+  },
+  {
+   "say": "Relief, not rescue. That's perhaps the right way to think about the findings. A sigh isn't a treatment, and it won't fix a hard week. But a small, quick, repeatable change in the body, one that can happen in two seconds, without equipment or effort, is a respectable thing for a breath to do.",
+   "show": {
+    "type": "quote",
+    "sprite": "A02",
+    "bg": "living_room_day",
+    "text": "Relief, not rescue.",
+    "by": "A modest summary"
+   }
+  },
+  {
+   "say": "Dalia, naturally, wants to try. She puts down her pen, takes in a big breath, adds a second little sip of air on top, and lets it all out slowly through her mouth. She does it twice. Then she checks in with herself, the way you do. \"I do feel,\" she says slowly, \"slightly less like a clenched fist.\" Piet writes it down, just in case.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "cap": "Dalia's try",
+    "sub": "A sigh on request"
+   }
+  },
+  {
+   "say": "We have to be straight about the limits. These were small groups, doing short tasks, mostly healthy volunteers. The feeling of relief was partly reported by the people themselves, which is useful but can't be measured as exactly as a heartbeat. And none of this is the same as treating anxiety or any other condition. It's about ordinary stress, ordinary breathing, and an ordinary sigh.",
+   "show": {
+    "type": "list",
+    "sprite": "N18",
+    "bg": "autumn_overlook",
+    "title": "An honest limit",
+    "items": [
+     "Small groups, short tasks",
+     "Mostly healthy volunteers",
+     "Reports of feeling are subjective",
+     "Not the same as treating anxiety"
+    ]
+   }
+  },
+  {
+   "say": "Of course, ordinary people have always known this. Almost every language has some phrase for a sigh of relief. We say it when the exam is over, when the test result is fine, when the guest finally leaves. The expression is so common that we forget it's making a claim: that the body reliably lets go at the moment the worry ends.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "autumn_overlook",
+    "cap": "The language knows",
+    "sub": "Sigh of relief"
+   }
+  },
+  {
+   "say": "And that's worth lingering on, because a sigh of relief is a very particular kind of sigh. It doesn't come when the worry is at its height. It comes when the worry ends. The breath that was held, or shallow, or tight, suddenly gets a chance to release. It's a physical echo of the end of a threat.",
+   "show": {
+    "type": "photo",
+    "file": "lf66_b06_02.jpg",
+    "cap": "When the thing is over"
+   }
+  },
+  {
+   "say": "We sigh when the pressure drops. It's a good image, and it might be close to the truth. Under strain, many of us breathe a little higher and tighter in the chest, and more shallowly. When the strain stops, the breath has room to move, and a deeper breath is the natural result. The sigh is how the body shows the strain has ended.",
+   "show": {
+    "type": "quote",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "text": "We sigh when the pressure drops.",
+    "by": "A way of seeing it"
+   }
+  },
+  {
+   "say": "But here's a twist that makes the picture less tidy. Researchers have also noticed that some sighs seem to come before relief and may help produce it, rather than only following it. It's the old chicken-and-egg problem. Does the feeling make the breath, or the breath the feeling? The honest answer is that it's probably both, running in a loop.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "A twist",
+    "sub": "The sigh before the relief"
+   }
+  },
+  {
+   "say": "Picture it as a loop, rather than a line. Strain tightens breathing. A sigh loosens it. Looser breathing feels calmer. And the calmer feeling eases the strain a little more. None of the steps need to be big for the loop to matter, and it can run in either direction, which is why a sigh can feel like both a cause and a result.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "title": "A loop, not a line",
+    "items": [
+     "Strain tightens breathing",
+     "A sigh loosens it",
+     "Looser breathing feels calmer",
+     "Calmer feeling eases the strain"
+    ]
+   }
+  },
+  {
+   "say": "Dalia, sitting in her chair, doesn't think of it as a loop. She thinks of it as a small, good thing that her body does when she's been working too hard and hasn't noticed. It's rather touching, when you think about it. A creature who keeps pushing on with a task is also fitted with a gentle, automatic way of letting go, whether or not she asked for it.",
+   "show": {
+    "type": "char",
+    "sprite": "N07",
+    "bg": "living_room_day",
+    "cap": "Dalia's evening",
+    "sub": "A small thing"
+   }
+  },
+  {
+   "say": "The advice to take a deep breath turns up everywhere, from classrooms to hospitals to football pitches. It gives people a pause before they react, and a sense of doing something. It changes the body a little. And it's something you can say to a friend without needing any equipment. The sigh research gives that old advice a bit of physical grounding, though it doesn't promise any miracles.",
+   "show": {
+    "type": "list",
+    "sprite": "A02",
+    "bg": "cafe_sunset",
+    "title": "Why \"take a deep breath\" is everywhere",
+    "items": [
+     "A pause before reacting",
+     "A sense of doing something",
+     "A change in the body",
+     "Something to share"
+    ]
+   }
+  },
+  {
+   "say": "A careful listener might raise a doubt. If people expect a sigh to bring relief, perhaps the relief is partly expectation. That's a real possibility, and it's why researchers compare conditions and measure body signals, not only what people say. The honest position is that expectation probably plays some part, the breath probably plays some part, and nobody has yet pulled the two cleanly apart.",
+   "show": {
+    "type": "char",
+    "sprite": "N23",
+    "bg": "street_day",
+    "cap": "A fair doubt",
+    "sub": "Expectation matters"
+   }
+  },
+  {
+   "say": "It's worth noticing the order in which things tend to happen. Often the body relaxes a moment before the mind catches up. The shoulders drop, the breath lengthens, and only then does a person say, \"Oh, that's better.\" Researchers who record breathing and skin responses can sometimes see the change begin before the person reports any feeling at all, which suggests that the body leads and the story follows. It's a modest finding, but it's a quietly lovely one.",
+   "show": {
+    "type": "quote",
+    "sprite": "A12",
+    "bg": "street_day",
+    "text": "Relief, in the body first.",
+    "by": "A note on the order of things"
+   }
+  },
+  {
+   "say": "And that raises the next question. We've seen that a sigh may follow stress, and perhaps help ease it. So what happens to sighing when the stress is mental, rather than physical? When a person has to concentrate, hard, against the clock? Dalia is about to find out, because the deadline is on Friday, and tomorrow is going to be a long day.",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "street_day",
+    "cap": "Setting up next",
+    "sub": "The deadline"
+   }
+  }
+ ]
+}

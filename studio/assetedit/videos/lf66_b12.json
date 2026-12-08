@@ -1,0 +1,195 @@
+{
+ "id": "lf66_b12",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "It's Friday, and the deadline has arrived. Dalia wakes early, rather pleased with herself, and discovers that she has a new habit. She's listening to breathing. On the way to the bus stop, she notices a man who lets out a huge noisy yawn, and a child who gasps at a pigeon, and a woman at the crossing who takes one long deep breath before stepping off the kerb. She wonders which of them, if any, has just sighed.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "cap": "Friday morning",
+    "sub": "Not quite a sigh"
+   }
+  },
+  {
+   "say": "It's a good question, because the world is full of breaths that look a bit like sighs. A yawn is a deep breath. A gasp is a sudden breath. A deep breath before a speech is a deliberate one. Telling them apart is a useful exercise, and it also helps us see what is special about the sigh. So let's put these neighbours side by side.",
+   "show": {
+    "type": "photo",
+    "file": "lf66_b12_01.jpg",
+    "cap": "A cat, in the morning"
+   }
+  },
+  {
+   "say": "Here's the family. The sigh is a big breath with a long slow exhale, and usually it's unplanned. The yawn is a wide-open mouth with a big stretch, the jaw pulled open, the eyes often watering. The gasp is a sudden sharp breath in, usually from surprise. And a deep breath is one you take deliberately, for a purpose, such as before a speech.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "title": "Breaths that look alike",
+    "items": [
+     "The sigh: big breath, long slow exhale",
+     "The yawn: wide-open mouth, big stretch",
+     "The gasp: sudden sharp breath in",
+     "The deliberate deep breath: chosen, controlled"
+    ]
+   }
+  },
+  {
+   "say": "Of the three, the yawn is by far the most famous mystery. For centuries people assumed that yawning was a way of taking in more oxygen, and that we yawn when we're tired or bored. But when researchers tested that idea, the results didn't fit. Changing the level of oxygen in the air didn't make people yawn more or less. So the old explanation turned out to be a good story that wasn't well supported.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "rooftop_dusk",
+    "cap": "The yawn",
+    "sub": "A famous mystery"
+   }
+  },
+  {
+   "say": "A more recent suggestion, put forward by the researchers Andrew and Gordon Gallup, in 2007, is that yawning helps to cool the brain. In their experiments, people were less likely to yawn when they were cooled, for example by breathing through the nose or holding a cool pack to the forehead. The idea is interesting, and it's still debated, so we'll treat it as a lead and not as a fact.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "cafe_sunset",
+    "who": "Andrew Gallup and Gordon Gallup",
+    "where": "Evolutionary Psychology, 2007",
+    "what": "Proposed that yawning helps cool the brain and tested it in people"
+   }
+  },
+  {
+   "say": "Whatever the cause, there's one clear difference between a yawn and a sigh. Yawns are catching. You've probably yawned in the last few minutes, at least a little, just from watching or thinking about one. Sighs don't seem to spread in the same way. They're more private. Even though other people can hear a sigh, nobody has ever caught one, not in the same sense.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "autumn_overlook",
+    "cap": "A telling difference",
+    "sub": "Yawns are catching"
+   }
+  },
+  {
+   "say": "You can catch a yawn. You can't quite catch a sigh. There's something in that. It hints that yawning has a social and perhaps a shared-alertness side that sighing lacks. A yawn runs through a room like a ripple. A sigh stays with the person who made it, though other people can read it. They're very different animals, even if the breath looks similar.",
+   "show": {
+    "type": "quote",
+    "sprite": "N23",
+    "bg": "living_room_day",
+    "text": "You can catch a yawn. You can't quite catch a sigh.",
+    "by": "A useful contrast"
+   }
+  },
+  {
+   "say": "Next, the gasp. A gasp is the opposite of a sigh in almost every respect. It's a rapid breath in, not a slow breath out. It's sharp, not soft. It comes with surprise, or fright, or delight, or sudden pain. A sigh tends to appear when something has finished, and a gasp when something has just begun. One lets go, the other takes hold.",
+   "show": {
+    "type": "photo",
+    "file": "lf66_b12_02.jpg",
+    "cap": "An autumn bench"
+   }
+  },
+  {
+   "say": "So here's a rough rule of thumb. If the movement is mostly about letting air go, slowly, it's probably a sigh. If it's mostly about pulling air in, quickly, it's probably a gasp. And if the mouth opens wide, the jaw stretches and your eyes water, that's almost certainly a yawn. They're three different tools, each one used at different moments, and each one telling us something different.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "cabin_fireplace",
+    "cap": "A rule of thumb",
+    "sub": "Out and in"
+   }
+  },
+  {
+   "say": "Another way to put it is by what each one does. A sigh finishes something. A gasp begins something. A yawn seems to shift the state of the brain, perhaps from drowsy to alert or the other way round. And a deliberate deep breath prepares for something, the way you'd draw back an arm before a throw.",
+   "show": {
+    "type": "list",
+    "sprite": "A05",
+    "bg": "street_day",
+    "title": "Telling them apart",
+    "items": [
+     "A sigh finishes something",
+     "A gasp begins something",
+     "A yawn shifts the state of the brain",
+     "A deep breath prepares something"
+    ]
+   }
+  },
+  {
+   "say": "On the bus, Dalia looks out of the window, and thinks about the woman at the kerb. That deep breath wasn't a sigh. It was a preparation. She was about to cross a busy road with a heavy bag. It's a small, clear example of how the body uses a big breath for different jobs, and how, without thinking, we usually know which is which.",
+   "show": {
+    "type": "char",
+    "sprite": "N06",
+    "bg": "street_day",
+    "cap": "Dalia on the bus",
+    "sub": "A deep breath"
+   }
+  },
+  {
+   "say": "There's one more thing to say, and it's a plain and practical one. For most people, sighing is an ordinary part of breathing. But a small number of people find that they sigh very often, and feel that they can't get a satisfying breath, or that their breathing feels hard or odd. If that sounds like you, that's a good reason to talk to a doctor, kindly and without worry.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "When to ask",
+    "sub": "A sensible limit"
+   }
+  },
+  {
+   "say": "Reasons to get it checked include sighing that comes with chest pain, breathlessness that worries you, a constant feeling that you can't get a full breath, or any sudden change in your breathing. Those aren't things for a video, or for a guess. A doctor can listen, test, and tell you what's happening, and usually there's a straightforward answer.",
+   "show": {
+    "type": "list",
+    "sprite": "N18",
+    "bg": "rooftop_dusk",
+    "title": "Worth a conversation",
+    "items": [
+     "Sighing that comes with chest pain",
+     "Breathlessness that worries you",
+     "A feeling that you can't get a full breath",
+     "Any sudden change in your breathing"
+    ]
+   }
+  },
+  {
+   "say": "If it worries you, ask. It's the simplest rule in the whole video, and perhaps the most important. Nothing we've said about sighs is a reason to doubt your own body, and nothing about ordinary sighing is a cause for alarm. But your own judgment about your own breathing deserves to be taken seriously, and a professional is the person to take it to.",
+   "show": {
+    "type": "quote",
+    "sprite": "N07",
+    "bg": "autumn_overlook",
+    "text": "If it worries you, ask.",
+    "by": "A simple rule"
+   }
+  },
+  {
+   "say": "We have a whole vocabulary of breath sounds. The huff of impatience. The tut of disapproval, which is really a click of the tongue. The ahh of satisfaction after a cold drink. The groan of effort when lifting something heavy. Each is a slightly different use of the same airway, and each carries a meaning that we absorb without ever being taught it. The sigh is only the most famous member of the family.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "title": "Other breath sounds",
+    "items": [
+     "The huff of impatience",
+     "The tut of disapproval",
+     "The ahh of satisfaction",
+     "The groan of effort"
+    ]
+   }
+  },
+  {
+   "say": "Why are yawns catching? Some researchers have linked contagious yawning to empathy, and others have found that the link is weaker than first thought. The question is still open. What seems clear is that you're more likely to catch a yawn from someone you know. A sigh doesn't do this. Which makes the sigh a more private thing, shared only by being heard.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "cafe_sunset",
+    "cap": "Why yawns spread",
+    "sub": "Still an open question"
+   }
+  },
+  {
+   "say": "The bus pulls into Dalia's stop. She steps down, takes a breath that's a little deeper than the others, and doesn't know quite why. It might have been a sigh. It might have been a preparation. She smiles to herself. Having learned all this, she finds that she's rather less sure which is which, and rather more interested.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "bedroom_night",
+    "cap": "Back to Dalia",
+    "sub": "The bus stop"
+   }
+  }
+ ]
+}

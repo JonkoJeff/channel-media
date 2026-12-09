@@ -1,0 +1,245 @@
+{
+ "id": "lf67_b01",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "It's a quarter to seven on a Thursday evening, and a slow train is pulling away from a small station, with Ines still sitting on it. She is an archivist, and she has been riding this line home from work for eleven years. Across the aisle, an older man leans forward and says, very kindly, \"Wasn't that your stop?\"",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "cap": "The wrong platform",
+    "sub": "\"Wasn't that your stop?\""
+   }
+  },
+  {
+   "say": "Ines looks out of the window and sees the platform sliding away behind the glass. She doesn't remember the last three stations at all. She remembers sitting down. She remembers opening her bag. And then there is a pleasant blur, and then there is a stranger asking her a question, and a station that has already gone.",
+   "show": {
+    "type": "photo",
+    "file": "lf67_b01_01.jpg",
+    "cap": "The window, going dark"
+   }
+  },
+  {
+   "say": "Before we go any further, a quick word about who is on this train. Ines is an imagined person, and so is the older man, whose name we'll say is Teo, a retired bus driver. We've made them up to keep us company, because tonight's subject is so small and so ordinary that it helps to watch it happen to somebody. The people are invented. The science we'll talk about is real, and we'll name it as we go.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "cabin_fireplace",
+    "cap": "Imagined company",
+    "sub": "Meet Ines and Teo"
+   }
+  },
+  {
+   "say": "\"I wasn't even thinking,\" says Ines, which is what almost everyone says in this situation. And it isn't quite true. She was thinking. She was thinking quite a lot. She just wasn't thinking about the train, or the stations, or the evening in front of her. Her mind had quietly left the carriage some time ago, and it hadn't asked her permission.",
+   "show": {
+    "type": "quote",
+    "sprite": "A20",
+    "bg": "street_day",
+    "text": "I wasn't even thinking",
+    "by": "Ines, not yet sure"
+   }
+  },
+  {
+   "say": "Here is what makes a daydream such a curious thing. Nobody decides to start one. It can run for several minutes while the body carries on perfectly well, buying tickets, climbing stairs, even riding a train. And very often we notice it only at the end, with a small jolt, when something calls us back. Almost everybody does this, from schoolchildren to grandparents, and nobody ever taught us how.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "title": "The strange thing about a daydream",
+    "items": [
+     "It begins without a decision",
+     "It can last minutes",
+     "We often notice only at the end",
+     "Almost everyone does it"
+    ]
+   }
+  },
+  {
+   "say": "Ines's book is still open on the seat beside her. She'd meant to read it. She has, in fact, been holding it for twenty minutes, and the page hasn't changed. Teo glances at it and smiles. \"I do the same with the paper,\" he says. \"Same page, half an hour. Then I look up and I'm at the terminus.\"",
+   "show": {
+    "type": "photo",
+    "file": "lf67_b01_02.jpg",
+    "cap": "The book she didn't read"
+   }
+  },
+  {
+   "say": "So tonight's question is a simple one, and it deserves a patient answer. Why does a mind that is perfectly capable of paying attention wander off without being asked? Is it a failing? Is it a kind of rest? Is it doing something useful while we're not looking? Psychologists have been asking this for a long time, and the answers are more interesting than you might expect.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "Tonight's question",
+    "sub": "Why do we drift?"
+   }
+  },
+  {
+   "say": "Here is where we're headed. We'll start with what a daydream actually is, and how often it happens. Then we'll look at what the brain is doing while the mind wanders, which turns out to be surprising. We'll ask what we tend to daydream about, and why we can sometimes look straight at something and not see it at all.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "bedroom_night",
+    "title": "Tonight, we'll explore",
+    "items": [
+     "What a daydream really is",
+     "What the brain is doing while it drifts",
+     "What we daydream about",
+     "Why we sometimes see without seeing"
+    ]
+   }
+  },
+  {
+   "say": "And later on, we'll ask the big questions. Is a wandering mind an unhappy one? Can drifting help us think of new ideas? Are there different styles of daydreaming, some kinder than others? What happens when it becomes a worry? And is there anything you can do, gently, about where your attention goes?",
+   "show": {
+    "type": "list",
+    "sprite": "A02",
+    "bg": "street_day",
+    "title": "And later on",
+    "items": [
+     "Whether a wandering mind is unhappy",
+     "Daydreams and creativity",
+     "Different styles of daydreaming",
+     "When it becomes a problem",
+     "Training your attention"
+    ]
+   }
+  },
+  {
+   "say": "There is nothing you need to memorise tonight. Let the ideas come and go. And if your own mind wanders while you listen, which, given the subject, would be perfectly natural, there's no need to rewind or feel bad about it. Think of it as a small experiment you happen to be running on yourself, with the most willing participant you'll ever find.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "cap": "How to listen",
+    "sub": "Nothing to memorise"
+   }
+  },
+  {
+   "say": "A few honest notes before we begin. Many of the studies we'll meet are small, and some used volunteers who were university students. Some of the questions are still debated by the people who study them. Brain scans are an indirect way of looking at thought. Where something is uncertain, we'll say so, and where we're not sure of a detail, we'll leave it out rather than guess.",
+   "show": {
+    "type": "list",
+    "sprite": "A05",
+    "bg": "autumn_overlook",
+    "title": "A few honest notes",
+    "items": [
+     "Many studies are small",
+     "Some questions are still debated",
+     "Brain scans are indirect",
+     "We'll say when we're unsure"
+    ]
+   }
+  },
+  {
+   "say": "One more note, and it's a gentle one. Tonight is for curiosity, not for diagnosis. If your own wandering thoughts ever feel distressing, or hard to switch off, that's worth talking over with a doctor or a counsellor, and nothing we say here replaces that. For most of us, most of the time, drifting is just part of having a mind.",
+   "show": {
+    "type": "char",
+    "sprite": "N07",
+    "bg": "cafe_sunset",
+    "cap": "A gentle word",
+    "sub": "This isn't advice"
+   }
+  },
+  {
+   "say": "Here's a small invitation. Think of the last time you drifted, perhaps on a bus, in a queue, or in the middle of a conversation. Where did your mind go? How did you find out that it had gone? Did it feel pleasant, or restless? Hold on to that example, because we'll come back to it several times tonight.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "living_room_day",
+    "title": "Your own example",
+    "items": [
+     "The last time you drifted",
+     "Where your mind went",
+     "How you noticed",
+     "Whether it felt pleasant"
+    ]
+   }
+  },
+  {
+   "say": "Back on the train, the carriage rocks gently, and the lamps above the seats have come on. Ines has relaxed a little. The next station is nine minutes away, and there's no faster way home, so there's no point in being cross. She turns to Teo and says, \"Honestly, where does it go? When I'm not here, where am I?\"",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "cap": "The carriage",
+    "sub": "Back on the train"
+   }
+  },
+  {
+   "say": "Teo shrugs. \"Nowhere useful,\" he says. \"Wool-gathering. My mother used to say it was wasted time.\" It's a very common first guess. A daydream looks like an absence, a gap in the day where nothing productive happens. If the mind is a machine, then drifting looks like the machine idling, burning fuel and going nowhere.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "rooftop_dusk",
+    "cap": "A first guess",
+    "sub": "Wasted time?"
+   }
+  },
+  {
+   "say": "But a good scientific question often begins by doubting the obvious. Is a daydream really a gap, a blank space in the working day? Or is something going on during those minutes, something the brain is doing on purpose, even if we aren't aware of the purpose? That is the question we'll test, one careful step at a time.",
+   "show": {
+    "type": "quote",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "text": "Is a daydream just a gap?",
+    "by": "The question we'll test"
+   }
+  },
+  {
+   "say": "It's worth an evening because of how much of life this covers. As we'll see, people seem to spend a surprisingly large share of their waking hours somewhere other than where they are. That affects how we feel, what we remember, how we read and how we come up with ideas. And, as with the sigh in another story, you can watch it happen in yourself, any time, for free.",
+   "show": {
+    "type": "list",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "title": "Why this is worth an evening",
+    "items": [
+     "We drift for a large part of the day",
+     "It touches mood and memory",
+     "It touches creativity",
+     "You can watch it in yourself"
+    ]
+   }
+  },
+  {
+   "say": "Ines, being an archivist, has a habit of sorting things. She says, \"Fine. If I'm going to understand this, I want definitions. Is it a daydream? Is it zoning out? Is it just a lapse? Are those different things?\" Teo laughs. \"I only know one word for it,\" he says. \"Away with the fairies.\"",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "cafe_sunset",
+    "cap": "An archivist's habit",
+    "sub": "Always filing things"
+   }
+  },
+  {
+   "say": "Let's begin with the thing itself. Before we ask what a daydream means, or whether it helps or harms, we need to know what exactly we're talking about. And researchers, it turns out, have had to be quite careful with their words, because the everyday language we use for drifting is wonderfully loose.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A01",
+    "bg": "street_day",
+    "n": 1,
+    "title": "What a daydream is"
+   }
+  },
+  {
+   "say": "Ines decides to run a small test of her own. She says, \"I'll watch my mind for one minute and see when it goes.\" She fixes her eyes on the dark window and tries to follow her own thoughts. Teo waits politely. About twenty seconds later she laughs and says, \"I was thinking about the filing cabinets again. I forgot I was watching.\"",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "Ines tries",
+    "sub": "To catch it"
+   }
+  },
+  {
+   "say": "That's a perfect first clue. Catching a daydream while it's happening is surprisingly hard, because the moment you notice it, it changes. It's a bit like trying to see the back of your own head in a mirror. The act of looking is part of what you're trying to look at. Remember that, because it will matter again when we ask how scientists measure something that hides from the person doing it.",
+   "show": {
+    "type": "quote",
+    "sprite": "A02",
+    "bg": "street_day",
+    "text": "Watching is harder than drifting",
+    "by": "Our first clue"
+   }
+  }
+ ]
+}

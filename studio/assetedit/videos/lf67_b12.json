@@ -1,0 +1,201 @@
+{
+ "id": "lf67_b12",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "The train has started to climb a long, slow hill, and the carriage has gone quiet. Ines has been wondering about something for a while, and she asks it carefully. \"Is there a point where daydreaming stops being harmless?\" Teo doesn't answer straight away. It's the sort of question that deserves a pause, and tonight's story has been, so far, a gentle one. This part needs a little more care.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "cap": "When it gets heavy",
+    "sub": "A harder question"
+   }
+  },
+  {
+   "say": "So here are a few honest words before we go on. What follows is for learning, and it is not a diagnosis, or advice about any particular person. Most daydreaming is ordinary and fine. Researchers are still working out where the line might lie, and they don't all agree. And if any of this sounds uncomfortably like your own life, a doctor or a mental health professional is the right person to talk to, and there is no shame in asking.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "title": "Before we go on",
+    "items": [
+     "This is for learning, not diagnosis",
+     "Many people drift without any trouble",
+     "Research here is still developing",
+     "If something distresses you, help exists"
+    ]
+   }
+  },
+  {
+   "say": "Let's start with something close to daydreaming, but different. Psychologists distinguish between thoughts that wander freely and thoughts that go round and round the same worry. The second kind is often called rumination, or more broadly repetitive negative thinking. It's the replay of a mistake, the same sad question asked a hundred times, the loop that doesn't get anywhere.",
+   "show": {
+    "type": "photo",
+    "file": "lf67_b12_01.jpg",
+    "cap": "The slow hand of a clock"
+   }
+  },
+  {
+   "say": "The best known name in this area is Susan Nolen-Hoeksema, a psychologist who spent years studying how people respond when they feel low. In 2008 she and two colleagues, Blair Wisco and Sonja Lyubomirsky, published a review, titled Rethinking Rumination, in the journal Perspectives on Psychological Science. As far as I understand it, their central idea was that dwelling on how bad you feel, and on why, tends to keep a low mood going, rather than easing it. It's a pattern, not a rule, and it varies a great deal from person to person.",
+   "show": {
+    "type": "study",
+    "sprite": "A05",
+    "bg": "street_day",
+    "who": "Susan Nolen-Hoeksema and colleagues",
+    "where": "Yale University and the University of California, Riverside, Perspectives on Psychological Science, 2008",
+    "what": "Reviewed research on rumination as a way of responding to distress"
+   }
+  },
+  {
+   "say": "The difference is worth putting plainly. Planning a hard conversation is one thing. Replaying it with the worst possible outcome, again and again, with no new step each time, is another. The first moves you forward, and the second tends to keep you where you are. From the inside, though, they can feel almost the same.",
+   "show": {
+    "type": "quote",
+    "sprite": "N10",
+    "bg": "cafe_sunset",
+    "text": "Going over it is not the same as working it out.",
+    "by": "The difference rumination makes"
+   }
+  },
+  {
+   "say": "\"That's what I used to do,\" says Teo, quietly. \"Go over old conversations. Never got anywhere.\" Ines nods. It's the same thing she told him a little earlier, and it makes the carriage feel smaller and warmer. There's something comforting in finding out that an uncomfortable habit is shared, and that it has a name.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "rooftop_dusk",
+    "cap": "Teo, on lying awake",
+    "sub": "Old conversations"
+   }
+  },
+  {
+   "say": "One way to tell them apart is by how they feel and how they move. A daydream tends to travel. It starts at the kitchen window and ends up on a beach. A loop returns to the same spot, with the same weight, and it rarely ends anywhere new. That is a rough guide, and not a test, but a lot of people find it helps.",
+   "show": {
+    "type": "list",
+    "sprite": "A02",
+    "bg": "cabin_fireplace",
+    "title": "How a daydream and a loop differ",
+    "items": [
+     "A daydream often moves and changes",
+     "A loop returns to the same place",
+     "A daydream can be playful",
+     "A loop tends to feel heavy"
+    ]
+   }
+  },
+  {
+   "say": "Now for the other thing, and I'd like to be careful here, because it is a topic people sometimes feel ashamed about. There are people for whom daydreaming becomes so vivid, so long, and so absorbing that it starts to push against the rest of their lives. They may spend hours in an elaborate inner world, with characters and plots that go on for months or years. It's not just pleasant escape. It takes time they wish they had for other things.",
+   "show": {
+    "type": "photo",
+    "file": "lf67_b12_02.jpg",
+    "cap": "A curtain, moving gently"
+   }
+  },
+  {
+   "say": "In 2002, a psychologist named Eli Somer, at the University of Haifa, wrote about a group of clients like this, and proposed the name maladaptive daydreaming. It was a description based on a small number of cases, and the term has since been used by a growing number of researchers. But it's important to be plain about where things stand. As far as I understand it, it isn't an official diagnosis in the standard manuals, and scientists are still debating how best to describe and measure it.",
+   "show": {
+    "type": "study",
+    "sprite": "N23",
+    "bg": "cafe_sunset",
+    "who": "Eli Somer",
+    "where": "University of Haifa, Journal of Contemporary Psychotherapy, 2002",
+    "what": "Described cases of intense, compulsive fantasy and proposed the name maladaptive daydreaming"
+   }
+  },
+  {
+   "say": "They are debating whether it should be a condition in its own right, how it relates to other difficulties like anxiety, trauma or attention problems, and how common it really is. Many people who daydream a great deal are perfectly well, and perfectly happy. What seems to matter, in the cases researchers write about, isn't the amount of daydreaming alone. It's the distress it causes, and the way it gets in the way of the life a person wants.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "cabin_fireplace",
+    "cap": "What's still being debated",
+    "sub": "Careful, open questions"
+   }
+  },
+  {
+   "say": "It helps to ask why a mind would ever fall into a loop. One common suggestion is that it is an attempt to solve something. The mind senses an unresolved problem, and keeps returning to it, in the hope of finding the missing piece. That is a sensible instinct, which simply stops working when there is nothing new to find. Seen that way, a loop isn't a sign of weakness. It's a good tool used at the wrong time, a little like searching a room for keys you already know are in the car. The kindest response is usually not to scold the search, but to change what you ask the mind to do: give it a small, concrete next step, or let it rest.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "cafe_sunset",
+    "cap": "A kinder reading",
+    "sub": "Why the mind does it"
+   }
+  },
+  {
+   "say": "That, at least, is a much kinder way to think about it. Not whether your daydreams are long or short, strange or ordinary, but whether they're getting in the way of what you want, or leaving you feeling worse. If they aren't, there's nothing to fix. If they are, then it's a good moment to seek out a little support.",
+   "show": {
+    "type": "quote",
+    "sprite": "N01",
+    "bg": "cafe_sunset",
+    "text": "The question isn't how much. It's what it costs.",
+    "by": "A gentler yardstick"
+   }
+  },
+  {
+   "say": "If you recognise something of yourself here, it doesn't mean something is wrong with you. It means you've noticed a pattern, and noticing is where most good changes begin. A doctor, a counsellor, or a psychologist can talk it through without judgement. You don't have to arrive with a diagnosis. You only have to describe what it's like.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "cap": "If you recognise this",
+    "sub": "Gently, and without panic"
+   }
+  },
+  {
+   "say": "None of that is treatment, and none of it is a promise. These are the sort of small, sensible things that are often suggested, and they sit alongside proper professional help, not in place of it. A regular routine, some company, a bit of fresh air and a trusted listener are good for most minds, wandering or not.",
+   "show": {
+    "type": "list",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "title": "Small things that people say help",
+    "items": [
+     "Talking to someone you trust",
+     "Keeping a regular sleep routine",
+     "Time outdoors and with others",
+     "Asking a professional for support"
+    ]
+   }
+  },
+  {
+   "say": "Ines is quiet for some time. Then she says, \"I think what I like about all this is that it doesn't make drifting a villain.\" Teo smiles. \"Or a hero,\" he says. \"It's more like weather.\" She turns that over. Weather. Sometimes sunny, sometimes grey, sometimes stormy. You can't stop it, but you can learn to read it, and to dress for it.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "cap": "Ines, listening",
+    "sub": "A thought she keeps"
+   }
+  },
+  {
+   "say": "It's a lovely way to hold the idea, and it's one many psychologists would recognise. A thought passing through isn't an order. It isn't a fact. It's something that happened in your mind, like a cloud crossing a field. You don't have to follow it, and you don't have to fight it. You can notice it, and let it go on its way.",
+   "show": {
+    "type": "quote",
+    "sprite": "A15",
+    "bg": "rooftop_dusk",
+    "text": "Thoughts are more like weather than commands.",
+    "by": "A way to hold them lightly"
+   }
+  },
+  {
+   "say": "At the top of the hill the train levels out, and the whole carriage seems to breathe. A man across the aisle has fallen asleep with his coat folded under his head. Outside, the sky is a deep, soft blue. Ines feels lighter, which surprises her, since the conversation has been quite serious. Maybe that is what honest conversations do, even about difficult things.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "cap": "The hill levels out",
+    "sub": "Gentle after all"
+   }
+  },
+  {
+   "say": "And there's a question that follows naturally. If a mind can drift on purpose or by accident, and if noticing is what matters, can that noticing be taught? Is there a way to keep the best of daydreaming, while keeping some say in where it goes? That is where we'll turn next.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "living_room_day",
+    "cap": "The next question",
+    "sub": "Can the habit be trained?"
+   }
+  }
+ ]
+}

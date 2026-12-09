@@ -1,0 +1,237 @@
+{
+ "id": "lf67_b03",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "The train has now been standing at the signal for several minutes. A guard's voice says something about a delay up the line, and nobody seems surprised. Ines has stopped trying to read. Teo has stopped trying to chat. And in the stillness, her mind does what minds do when they're given nothing to hold. It simply goes somewhere.",
+   "show": {
+    "type": "char",
+    "sprite": "A20",
+    "bg": "cabin_fireplace",
+    "cap": "The long wait",
+    "sub": "Red signal, still red"
+   }
+  },
+  {
+   "say": "It's worth noticing what's happening here, because it's the doorway into the next idea. The moment the task disappears, the book, the conversation, the stations to count, the mind doesn't fall silent. It doesn't sit in the dark like a lamp with the switch off. It fills the space, almost immediately, with something. And scientists noticed this long before they understood it.",
+   "show": {
+    "type": "photo",
+    "file": "lf67_b03_01.jpg",
+    "cap": "A platform at night"
+   }
+  },
+  {
+   "say": "For a long time, the common assumption was that a brain with nothing to do was a brain doing very little. If you wanted to find out how it worked, you gave it a task, and you looked at which parts lit up. Rest was just the boring baseline you subtracted from the results. And then something odd turned up in that baseline.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A01",
+    "bg": "street_day",
+    "n": 2,
+    "title": "The brain at rest"
+   }
+  },
+  {
+   "say": "When researchers began scanning people's brains with the new imaging methods of the 1990s, they kept seeing the same puzzling pattern. During demanding tasks, certain regions became less active, compared with when the volunteer was simply lying still with their eyes open. In other words, those regions seemed more active when nothing was being asked of them.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "cap": "A puzzle in the baseline",
+    "sub": "Why did rest light up?"
+   }
+  },
+  {
+   "say": "One of the best known papers on this was published in 2001 in the Proceedings of the National Academy of Sciences, led by Marcus Raichle, a neurologist at Washington University in St. Louis. The group looked back across many brain imaging studies and argued that there was a consistent set of regions that were more active during rest than during focused tasks, which suggested the brain had a kind of default mode of working.",
+   "show": {
+    "type": "study",
+    "sprite": "A02",
+    "bg": "rooftop_dusk",
+    "who": "Marcus Raichle and colleagues",
+    "where": "Washington University in St. Louis, PNAS, 2001",
+    "what": "Argued that a set of brain regions is more active at rest than during focused tasks, and called it a default mode of brain function"
+   }
+  },
+  {
+   "say": "\"But that doesn't make sense,\" says Ines. \"If I'm resting, surely my brain is resting.\" Teo raises an eyebrow. \"Is yours?\" It's a fair reply. And it's the heart of the puzzle. The brain, even when we aren't asking anything of it, uses a great deal of energy, and a considerable share of that energy seems to go to ongoing activity that nobody has requested.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "living_room_day",
+    "cap": "Ines is puzzled",
+    "sub": "Resting, but busy"
+   }
+  },
+  {
+   "say": "So, to put it plainly, researchers noticed a few things together. Some regions were more active at rest than during tasks. They quietened when attention was demanded elsewhere. They appeared to be linked into a network, with activity rising and falling together. And the whole arrangement seemed to cost the brain energy continuously, as though something important were going on.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "title": "What scientists noticed",
+    "items": [
+     "Some regions were more active at rest",
+     "They quietened during demanding tasks",
+     "They were linked to each other",
+     "They used energy all the time"
+    ]
+   }
+  },
+  {
+   "say": "Imagine a map of a large city at night, with lights that come on and go off in step with each other. Those lights might be in districts far apart, with no obvious road between them, and yet they brighten and dim together. That, roughly, is how the scans looked. A set of distant regions moving in time with one another, like parts of one neighbourhood that happened to be spread across the whole map.",
+   "show": {
+    "type": "photo",
+    "file": "lf67_b03_02.jpg",
+    "cap": "A map of connections"
+   }
+  },
+  {
+   "say": "Teo likes this picture. \"Like a route,\" he says. \"Stops that look far apart on the map, but the same bus goes through all of them.\" It's a good way to hold the idea. The network wasn't one place in the brain. It was a pattern linking several places, and it became known as the default mode network.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "cabin_fireplace",
+    "cap": "Teo's bus route",
+    "sub": "Stops that belong together"
+   }
+  },
+  {
+   "say": "In 2008, a review in the Annals of the New York Academy of Sciences by Randy Buckner, Jessica Andrews-Hanna and Daniel Schacter, all at Harvard, gathered what was then known. They described the default network as a set of regions that tend to be active when people are thinking about their own past, imagining the future or thinking about other people's minds.",
+   "show": {
+    "type": "study",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "who": "Randy Buckner, Jessica Andrews-Hanna and Daniel Schacter",
+    "where": "Harvard University, Annals of the New York Academy of Sciences, 2008",
+    "what": "Reviewed the default network, its regions and the kinds of thinking it supports"
+   }
+  },
+  {
+   "say": "That list should sound familiar. Remembering. Imagining. Thinking about other people's thoughts. These are the things people do when they let their minds wander. And that observation led researchers to a natural, though not yet proven, question: could this network be the brain's machinery for the daydream?",
+   "show": {
+    "type": "list",
+    "sprite": "A05",
+    "bg": "street_day",
+    "title": "What the network seems linked to",
+    "items": [
+     "Remembering your own past",
+     "Imagining the future",
+     "Thinking about other people",
+     "Daydreaming"
+    ]
+   }
+  },
+  {
+   "say": "It is a tempting idea, and it's worth being clear that at this point it was a guess. Two things can be active at the same time without one causing the other. To connect the network to actual daydreaming, someone needed to catch minds in the act of wandering while the brain was being scanned. And a team at Harvard found a clever way to do that.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "cap": "A natural guess",
+    "sub": "The daydream network?"
+   }
+  },
+  {
+   "say": "The paper was published in 2007 in the journal Science, by Malia Mason and her colleagues, under the title \"Wandering minds: the default network and stimulus-independent thought.\" Volunteers did a memory task in the scanner. Some versions of the task were new and demanding. Others had been practised so much that they had become automatic, leaving the volunteer's mind free to drift.",
+   "show": {
+    "type": "study",
+    "sprite": "A03",
+    "bg": "cafe_sunset",
+    "who": "Malia Mason and colleagues",
+    "where": "Harvard University, Science, 2007",
+    "what": "Had volunteers practise a task until it was automatic, then compared brain activity when their minds were free to wander"
+   }
+  },
+  {
+   "say": "The logic was neat. A brand new task uses up your attention. A practised one lets you do it on autopilot, which leaves your mind spare capacity, and spare capacity tends to be used for wandering. Afterwards the volunteers answered questions about how often their thoughts had strayed from the task, and the researchers compared those reports with what the scans showed.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "title": "The idea behind the design",
+    "items": [
+     "A new task needs attention",
+     "A practised task runs on autopilot",
+     "Spare attention goes elsewhere",
+     "Volunteers reported their thoughts afterwards"
+    ]
+   }
+  },
+  {
+   "say": "According to the paper, volunteers reported more mind wandering during the practised task than during the new one. And the default network regions were more active in those practised conditions, and more active in people who reported more wandering. Taken together, that was an early and influential piece of evidence linking the network to drifting thoughts.",
+   "show": {
+    "type": "stat",
+    "sprite": "N10",
+    "bg": "cafe_sunset",
+    "title": "The pattern they reported",
+    "big": "More wandering",
+    "label": "In the practised task, with more default network activity"
+   }
+  },
+  {
+   "say": "\"That's my number nine,\" says Teo, quite delighted. \"Twenty years of the same route. My hands drove it, and my head went for a walk.\" It's a fair example. A task that's been done thousands of times can run with remarkably little thought. And that, as far as the Harvard study suggested, is just when the wandering mind tends to move in.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "cap": "Teo's twenty years",
+    "sub": "Autopilot, again"
+   }
+  },
+  {
+   "say": "Now, some honest cautions, because this is the kind of finding that's easy to overstate. A brain scan doesn't read thoughts. It measures changes in blood flow, which are an indirect sign of activity. Volunteers' reports of what they were thinking can be imperfect. And a region being active doesn't tell you what a particular thought was about.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "title": "Three honest cautions",
+    "items": [
+     "Brain scans are indirect",
+     "Reports of thoughts can be imperfect",
+     "Active regions don't show what a thought was"
+    ]
+   }
+  },
+  {
+   "say": "Ines raises a fair objection. \"Surely not every daydream is the same,\" she says. \"Some of mine are plans, and some are old arguments, and some are just nonsense.\" She's right, and researchers agree. The network is best thought of as a team of regions that can work together in different ways, not a single dial marked daydream.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "cap": "A fair objection",
+    "sub": "Is it all one thing?"
+   }
+  },
+  {
+   "say": "Still, the broader lesson held up well. The resting brain is not a blank. It seems to run its own busy, organised activity, and that activity seems to be connected to memory, imagination and our sense of self. The mind that drifts isn't switching off. It may be switching to something else.",
+   "show": {
+    "type": "quote",
+    "sprite": "N07",
+    "bg": "rooftop_dusk",
+    "text": "Rest is not a blank",
+    "by": "A better way to see it"
+   }
+  },
+  {
+   "say": "Ines turns this over. \"So when I'm sitting here pretending to do nothing,\" she says, \"my brain isn't doing nothing.\" Teo smiles. \"Neither is mine, and I've been doing nothing for six years.\" It's a joke, but it carries the point. Doing nothing, to a brain, seems to be a rather active state.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "autumn_overlook",
+    "cap": "Ines reconsiders",
+    "sub": "Not nothing"
+   }
+  },
+  {
+   "say": "But that raises a better question than the one we started with. If the mind at rest is busy, what is it busy with? And does that busy work help us, or distract us? Neuroscientists soon found that the picture was richer, and a little more surprising, than a simple on and off switch.",
+   "show": {
+    "type": "char",
+    "sprite": "N19",
+    "bg": "cabin_fireplace",
+    "cap": "A new question",
+    "sub": "Busy doing what?"
+   }
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "id": "lf67_b10",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "So far we've been generous to the wandering mind. We've seen that it's common, that it seems to be built into the way the brain works, and that it may help with plans and with stuck problems. But a fair account has to include the other side of the ledger, because there are moments when drifting really does cost us something.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "n": 5,
+    "title": "The cost of drifting"
+   }
+  },
+  {
+   "say": "Ines remembers the page she read three times this afternoon. She has the strange, familiar feeling of having looked at every word and taken in almost none of them. \"That's the cost, isn't it?\" she says to Teo. He nods slowly. \"I did that with timetables for thirty years,\" he says. \"Only I couldn't afford to drift, so I learned to catch it.\"",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "cabin_fireplace",
+    "cap": "A lost page",
+    "sub": "Ines, a little guilty"
+   }
+  },
+  {
+   "say": "The ordinary costs are small and very familiar. Reading a paragraph without taking it in. Hearing half of what somebody told you. Making a slip on something you've done a hundred times. None of these is a disaster, but together they add up to a good deal of daily friction.",
+   "show": {
+    "type": "list",
+    "sprite": "A02",
+    "bg": "street_day",
+    "title": "Where drifting can hurt",
+    "items": [
+     "Reading with no memory of it",
+     "Missing part of what someone said",
+     "Making small errors on routine tasks",
+     "Losing track in a long meeting"
+    ]
+   }
+  },
+  {
+   "say": "How do you study something like this outside a laboratory? One clever answer is to catch people at random moments of their ordinary day, and ask them what they were doing, and what they were thinking about. That method is called experience sampling. We met a version of it earlier, with the phone app. But in the 2000s, researchers also used something much more old-fashioned: a pager, or a small palm device that beeped at random times.",
+   "show": {
+    "type": "photo",
+    "file": "lf67_b10_01.jpg",
+    "cap": "A beeper on the table"
+   }
+  },
+  {
+   "say": "In 2007, Michael Kane and his colleagues published a study in the journal Psychological Science along those lines. Volunteers carried a small device for a week. Eight times a day it beeped, and each time they answered a few questions, including whether their mind had just been wandering, and what they were doing at that moment. Before the week began, the same volunteers had also taken laboratory tests of working memory capacity, which is roughly how well a person can hold information in mind and keep distractions out.",
+   "show": {
+    "type": "study",
+    "sprite": "A05",
+    "bg": "autumn_overlook",
+    "who": "Michael Kane and colleagues",
+    "where": "University of North Carolina at Greensboro, Psychological Science, 2007",
+    "what": "Used a pocket device to sample thoughts in daily life and compared them with working memory scores"
+   }
+  },
+  {
+   "say": "If you've never met the term, think of working memory as the little workspace in your head where you hold a phone number while you dial it, or a sum while you carry the one. Some people have a larger or more controllable workspace than others, and psychologists can measure it. The question was whether that workspace would show up in how often minds wandered.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "living_room_day",
+    "cap": "What working memory has to do with it",
+    "sub": "A mental workspace"
+   }
+  },
+  {
+   "say": "Here is what they reported, in a careful nutshell. Mind wandering was common in everyday life, as we expect by now. It depended on the situation. And for people with higher working memory capacity, the wandering was lower, but mainly during activities that demanded effort or concentration. In easy, relaxed moments, the two groups looked much more alike.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "title": "What the researchers reported",
+    "items": [
+     "In daily life, mind wandering was common",
+     "It was more common in some situations than others",
+     "Higher working memory capacity went with less wandering",
+     "But mostly when the task was demanding"
+    ]
+   }
+  },
+  {
+   "say": "That's an interesting twist, and it matches our own experience. Nobody finds it hard to stay focused on something fun and easy. The test comes when a task is demanding, or dull, or both. That is where some people hold their attention, and where others find it slipping away. The authors suggested that having a better workspace helps with keeping control during those demanding moments.",
+   "show": {
+    "type": "quote",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "text": "Attention is easiest to lose when it's hardest to keep.",
+    "by": "A fair reading of the pattern"
+   }
+  },
+  {
+   "say": "It would be easy to take that too far. Working memory capacity is one factor, and a modest one, among many. People wander for plenty of other reasons. They're tired. They're worried. They're hungry or bored or thinking about the weekend. Nothing here says that anyone's mind is simply better or worse. It says that two things tend to go together in a particular kind of situation, in a group of volunteers, at one point in time.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "rooftop_dusk",
+    "cap": "A small caution",
+    "sub": "Capacity isn't everything"
+   }
+  },
+  {
+   "say": "Imagine a row of paper cups on a windowsill, each one holding a little of your attention. Demanding tasks need most of the cups. If one gets knocked over, the whole task suffers. That's an image, not a finding, but it helps explain why the same moment of drifting can be harmless while you're waiting for a kettle and costly when you're doing a complicated sum.",
+   "show": {
+    "type": "photo",
+    "file": "lf67_b10_02.jpg",
+    "cap": "A row of cups, one tipped"
+   }
+  },
+  {
+   "say": "Teo has been listening with his chin in his hand. \"When I drove,\" he says, \"the trick wasn't to stop my mind wandering. It never stopped. The trick was to notice, fast.\" Ines raises an eyebrow. \"Noticing is the whole thing?\" He thinks about it. \"Mostly. The wandering was fine. The not noticing was the problem.\"",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "cafe_sunset",
+    "cap": "Teo and the timetables",
+    "sub": "The skill of catching it"
+   }
+  },
+  {
+   "say": "There's a research tool that fits his remark rather nicely. In 1997, Ian Robertson and his colleagues described a test now known as the Sustained Attention to Response Task, usually shortened to SART. The idea is almost insultingly simple. A stream of digits appears on a screen, one after another, and you press a key for every digit except one, which you must leave alone.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "who": "Ian Robertson and colleagues",
+    "where": "Trinity College Dublin, Neuropsychologia, 1997",
+    "what": "Introduced the Sustained Attention to Response Task, a test that catches lapses of attention"
+   }
+  },
+  {
+   "say": "It's the holding back that is hard. After hundreds of easy presses, the finger gets into a rhythm, and the rhythm carries on straight through the digit you were meant to resist. The mistake is revealing. It tends to happen when attention has slipped away, and the person is running on autopilot.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "title": "How the task works",
+    "items": [
+     "Digits appear one at a time",
+     "Press for nearly all of them",
+     "Hold back for one particular digit",
+     "Slips are counted"
+    ]
+   }
+  },
+  {
+   "say": "Later researchers used this kind of task to ask people, now and then, what they had just been thinking about. As far as I understand it, errors on the task tended to go along with reports of having been somewhere else mentally, though the link is not perfect, and some wandering happens with no mistakes at all. People can drift and still press the right keys, for a while.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "What it shows",
+    "sub": "Lapses have a pattern"
+   }
+  },
+  {
+   "say": "That's worth sitting with for a moment, because it explains why the cost is sneaky. A wandering mind doesn't always announce itself with an error. Often the hands go on, the eyes go on, and the task goes on, and the only thing missing is the experience of being there. You find out later, when you can't remember the last page, or the last mile.",
+   "show": {
+    "type": "quote",
+    "sprite": "A05",
+    "bg": "street_day",
+    "text": "The mind can drift while the hands carry on.",
+    "by": "One more reason it's hard to notice"
+   }
+  },
+  {
+   "say": "Kane worked on this with a colleague, Jennifer McVay, in a paper published in 2009. As far as I understand it, they used tasks like the one with the digits, together with working memory tests, and reached a similar picture: people who struggled more to keep control of their attention tended to report more wandering, and to make more lapses. Again, this is a pattern across groups of people, and it isn't a verdict on any one person. Someone with a modest score can still read a page beautifully, and someone with a high score can still miss their stop. Both of those facts are true at once, and that is exactly why these studies are described in terms of averages and tendencies, never certainties.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "cap": "A follow-up",
+    "sub": "Jennifer McVay and Michael Kane"
+   }
+  },
+  {
+   "say": "So what is the honest verdict? It's not that drifting is bad. We've already seen that it's connected to planning and to creative incubation. It's that drifting is a trade. When the task is demanding, it tends to cost. When the task is easy, it may cost almost nothing, and may even pay. The question to ask is less whether your mind wandered, and more where it wandered, and when.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "cabin_fireplace",
+    "cap": "A fair verdict",
+    "sub": "Costs and benefits together"
+   }
+  },
+  {
+   "say": "Those are good questions for anyone to carry around. They don't ask you to stop wandering, which isn't possible. They only ask you to look at the trade you're making.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "living_room_day",
+    "title": "Questions worth asking",
+    "items": [
+     "Is this task demanding or easy?",
+     "Does a slip here matter?",
+     "Where did my mind just go?",
+     "Did I notice, or did it surprise me?"
+    ]
+   }
+  },
+  {
+   "say": "Ines writes a short line in her notebook, in her neat archivist's hand. Drifting is a trade, not a fault. She underlines \"trade\" twice. Outside, the lights of a small town slide past, and the train begins to slow. It isn't her stop yet, she checks, and checks again. Not this time. She smiles at the thought, and turns to Teo, because there's a question she's been saving. If minds wander in different ways, what kinds of daydreamers are there?",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "cap": "Ines, closing the notebook",
+    "sub": "A careful note"
+   }
+  }
+ ]
+}

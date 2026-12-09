@@ -1,0 +1,236 @@
+{
+ "id": "lf67_b02",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Ines settles back and says, \"Let me sort this properly.\" She holds up one finger. \"Daydreaming. That's the pleasant kind, with castles in it.\" A second finger. \"Zoning out. That's when you go blank and the world goes grey.\" A third. \"Mind wandering. That sounds like something a scientist would say.\" Teo nods slowly. \"Sounds about right.\"",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "cap": "Sorting the words",
+    "sub": "Three kinds of drifting"
+   }
+  },
+  {
+   "say": "She is closer to the research than she knows. In everyday speech, those three words overlap. In the research, though, the broadest term is usually mind wandering, which means attention drifting away from what you're doing, and from the outside world, toward thoughts of your own. Daydreaming is often used for the more story-like, imaginative end of that range.",
+   "show": {
+    "type": "photo",
+    "file": "lf67_b02_01.jpg",
+    "cap": "An archivist's labels"
+   }
+  },
+  {
+   "say": "Put simply, mind wandering has a few features. Your attention leaves what you were doing. Your thoughts turn inward, toward memories, plans, worries or little stories. They aren't about the moment you're actually in. And, crucially, it usually happens without you deciding. That last point, that it happens to us rather than being done by us, is what makes it so strange to study.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "title": "Mind wandering, in plain words",
+    "items": [
+     "Attention leaves the task",
+     "Thoughts turn inward",
+     "They are not about the here and now",
+     "It happens without a decision"
+    ]
+   }
+  },
+  {
+   "say": "It would be easy to think that psychologists only noticed daydreaming recently, in the age of phones and open-plan offices. But the interest is much older. In the 1960s, an American psychologist named Jerome Singer wrote a book simply called Daydreaming, and he spent a large part of his career arguing that these inner stories deserved serious scientific attention.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "cafe_sunset",
+    "cap": "A long interest",
+    "sub": "Not a new idea"
+   }
+  },
+  {
+   "say": "As far as we can tell from his writing, Singer's position was that daydreaming wasn't a defect. He saw it as a normal part of how people think about themselves, rehearse the future and keep a sense of who they are. Not everyone agreed at the time. Many people in the field preferred to measure things that could be seen from the outside, like behaviour, and a daydream is nothing if not private.",
+   "show": {
+    "type": "quote",
+    "sprite": "N07",
+    "bg": "street_day",
+    "text": "Not a waste of the mind",
+    "by": "Singer's quiet argument"
+   }
+  },
+  {
+   "say": "Ines frowns. \"But how do you measure something that happens inside someone's head, and that they don't notice while it's happening?\" It's exactly the right question. A daydream leaves no footprint. The person can't reliably report it as it starts, and by the time they remember to look, the thought has already moved on.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "cafe_sunset",
+    "cap": "The measuring problem",
+    "sub": "A private thing"
+   }
+  },
+  {
+   "say": "Over the years, researchers have tried several approaches. They've asked people to describe their day afterwards, which depends on memory. They've interrupted people during a task and asked what they were thinking. They've given people pagers or phones that go off at random moments. And more recently they've put volunteers in brain scanners. Each method has its strengths, and each has its blind spots.",
+   "show": {
+    "type": "list",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "title": "Ways researchers have tried",
+    "items": [
+     "Asking people at the end of the day",
+     "Interrupting them during a task",
+     "Beeping them at random moments",
+     "Scanning the brain"
+    ]
+   }
+  },
+  {
+   "say": "One of the best known studies used the third approach, and it used something nearly everyone already carried in their pocket. It was designed to answer a very simple question. If you stopped people at random moments during an ordinary day, and asked them what they were doing and what they were thinking about, how often would their minds be somewhere else?",
+   "show": {
+    "type": "photo",
+    "file": "lf67_b02_02.jpg",
+    "cap": "A phone, a question, a pause"
+   }
+  },
+  {
+   "say": "The study was published in 2010 in the journal Science, by Matthew Killingsworth and Daniel Gilbert, who were both at Harvard. Its title was \"A wandering mind is an unhappy mind.\" They built a phone app that contacted volunteers at random times during the day. Each time, it asked three things: how happy are you, what are you doing, and are you thinking about something other than what you're doing?",
+   "show": {
+    "type": "study",
+    "sprite": "A02",
+    "bg": "cafe_sunset",
+    "who": "Matthew Killingsworth and Daniel Gilbert",
+    "where": "Harvard University, Science, 2010",
+    "what": "Used a phone app to ask thousands of adults, at random moments, what they were doing, what they were thinking and how they felt"
+   }
+  },
+  {
+   "say": "The sample was large. According to the paper, it included around two thousand two hundred and fifty adults, and tens of thousands of these small snapshots of the day. That's a very different kind of evidence from a lab task in which students stare at a screen for twenty minutes. This was ordinary life, caught at random, in many places and in many kinds of activity.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "cap": "A big sample",
+    "sub": "Thousands of moments"
+   }
+  },
+  {
+   "say": "And the headline figure was striking. In about forty-seven percent of the samples, people reported that their minds were wandering, that they were thinking about something other than the activity they were doing at that moment. Nearly half the time. And that was true across almost every kind of activity the researchers listed, with only a few exceptions.",
+   "show": {
+    "type": "stat",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "title": "How often minds wandered",
+    "big": "About 47%",
+    "label": "Of sampled moments, thinking about something else"
+   }
+  },
+  {
+   "say": "Ines does the sum out loud. \"So of the waking hours I've had today, nearly half were spent somewhere other than where I was.\" Teo laughs. \"That explains why I can never find my glasses.\" It sounds almost absurd, and it's worth stopping to notice that you may have been drifting a little during this very sentence.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "street_day",
+    "cap": "Ines does the sum",
+    "sub": "Half a day, elsewhere"
+   }
+  },
+  {
+   "say": "Of course, we should be careful with a number like that. The people in the study were volunteers with smartphones, so they weren't a perfect picture of everyone. They reported their own thoughts, which can be imperfect. And later studies using other methods have found figures that differ from this one. The safest way to put it is that mind wandering seems to take up a very large share of waking life, perhaps around a third to a half of it.",
+   "show": {
+    "type": "list",
+    "sprite": "N23",
+    "bg": "cafe_sunset",
+    "title": "Caution about that number",
+    "items": [
+     "A phone app sample, not everyone",
+     "People report their own thoughts",
+     "The exact figure isn't a law",
+     "Different studies vary"
+    ]
+   }
+  },
+  {
+   "say": "It's also worth noticing what the study didn't claim. It told us how often minds seemed to wander, and how people felt when it happened. It didn't tell us why the mind does it, or what it's for. The authors were careful about that distinction, and we'll return to their mood findings in a later part of the evening, because they deserve more time.",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "cap": "What it didn't say",
+    "sub": "Where, not why"
+   }
+  },
+  {
+   "say": "So here is the first fact to carry with us. Drifting is not a rare lapse that strikes the unlucky or the lazy. It appears to be one of the most ordinary things a human mind does, as common as walking. And anything this common, across so many people, makes you wonder whether it's a flaw at all.",
+   "show": {
+    "type": "quote",
+    "sprite": "N09",
+    "bg": "cafe_sunset",
+    "text": "The mind is often elsewhere",
+    "by": "The first fact to hold"
+   }
+  },
+  {
+   "say": "Let's gather that together. Mind wandering means attention turning inward and away from the task. It is hard to catch while it happens. In one large phone study, people reported it in about half of the moments sampled. And the fact that it's common doesn't tell us whether it's harmful or helpful. For that, we need to look inside the head.",
+   "show": {
+    "type": "list",
+    "sprite": "A03",
+    "bg": "attic_rain",
+    "title": "What we've learned so far",
+    "items": [
+     "Mind wandering means attention turning inward",
+     "It is hard to catch in the act",
+     "People reported it in nearly half of sampled moments",
+     "Common doesn't mean useless"
+    ]
+   }
+  },
+  {
+   "say": "Teo has his own theory, and he offers it without being asked. \"When I drove the number nine,\" he says, \"I'd go for whole stretches without a thought in my head about the road. Then a stop would come up and my hands knew what to do. Twenty years. Never missed one.\" He taps his temple. \"Something's minding the shop.\"",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cafe_sunset",
+    "cap": "Teo's version",
+    "sub": "Wool-gathering, rehearsed"
+   }
+  },
+  {
+   "say": "It's a lovely phrase, and a surprisingly fair description of what researchers see. When a task is very familiar, it can run with very little attention, and the spare attention doesn't simply switch off. It tends to go somewhere. Where it goes, and what the brain is doing there, is exactly what we'll be looking at next.",
+   "show": {
+    "type": "quote",
+    "sprite": "N11",
+    "bg": "street_day",
+    "text": "Something is minding the shop",
+    "by": "Teo, accidentally scientific"
+   }
+  },
+  {
+   "say": "Ines is quiet for a moment. \"It's a strange thought,\" she says, \"that so much of what I think of as my day isn't actually spent in it.\" Teo shrugs kindly. \"Or that your day is bigger than the bit you're standing in.\" Both of those ways of seeing it are fair, and the research may help us choose between them.",
+   "show": {
+    "type": "char",
+    "sprite": "N18",
+    "bg": "living_room_day",
+    "cap": "Ines, a little unsettled",
+    "sub": "Half a life, elsewhere"
+   }
+  },
+  {
+   "say": "The train slows a little, and a red signal glows beyond the glass. Teo says, \"We'll sit here a minute, I expect.\" Ines turns her face to the window again. This time she tries not to watch her mind. She simply lets it do whatever it wants, and wonders, with some curiosity, what exactly is happening up there.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "cabin_fireplace",
+    "cap": "The train slows",
+    "sub": "A signal ahead"
+   }
+  },
+  {
+   "say": "That is where the next part of our story begins. Because when scientists started looking at brains in the early days of scanning, they stumbled on something they hadn't expected at all. It had nothing to do with daydreams, at first. It was a puzzle about what the brain does when we ask it to do nothing.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "A bridge to the brain",
+    "sub": "Inside the head"
+   }
+  }
+ ]
+}

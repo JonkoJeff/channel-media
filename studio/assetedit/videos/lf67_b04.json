@@ -1,0 +1,246 @@
+{
+ "id": "lf67_b04",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "With a soft jolt the train begins to move again, and a few passengers murmur their relief. The carriage lights shiver, steady, and settle. Ines watches the dark fields slide past. \"So the idle brain isn't idle,\" she says. \"Does that mean the daydream lives in that one network? Like a room in the house?\"",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "rooftop_dusk",
+    "cap": "The train moves",
+    "sub": "A jolt, then a glide"
+   }
+  },
+  {
+   "say": "It's a natural thing to ask, and for a time many people assumed it. The default network was found at rest, it was linked to wandering, and so the easy story was that it was the brain's daydream room, with a sign on the door. But the evidence soon became more interesting than the easy story, and a study in 2009 showed why.",
+   "show": {
+    "type": "photo",
+    "file": "lf67_b04_01.jpg",
+    "cap": "A network, pinned to a board"
+   }
+  },
+  {
+   "say": "The paper appeared in the Proceedings of the National Academy of Sciences, from a team led by Kalina Christoff at the University of British Columbia. Volunteers did a simple, rather dull task in the scanner, and every so often they were asked whether their minds had wandered. The team then looked at the brain activity from just before those moments.",
+   "show": {
+    "type": "study",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "who": "Kalina Christoff, Alan Gordon, Jonathan Smallwood, Rachelle Smith and Jonathan Schooler",
+    "where": "University of British Columbia, PNAS, 2009",
+    "what": "Combined brain scanning with thought sampling and found that both default and executive regions were active during mind wandering"
+   }
+  },
+  {
+   "say": "According to the paper, the default network regions were indeed active during wandering. But so were regions linked with executive control, the systems we normally associate with planning and focusing on goals. That was unexpected, because mind wandering had often been described as the opposite of control. The finding suggested that a wandering mind can be more busy, and more organised, than it feels.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "title": "What they reported finding",
+    "items": [
+     "Default network regions were active",
+     "So were executive control regions",
+     "Wandering was often unnoticed by the person",
+     "Both systems seemed involved"
+    ]
+   }
+  },
+  {
+   "say": "\"So the part of me that makes lists is working,\" says Ines, \"while I'm gazing out of a window, believing I'm doing nothing?\" Teo gives a low whistle. \"Sounds like two of me. One drives the bus and one looks out the window.\" It's a rough picture, but it captures why the finding mattered so much.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "cap": "Ines is surprised",
+    "sub": "The planner is awake too"
+   }
+  },
+  {
+   "say": "The authors were careful about what to make of it. A scan can show that regions are active, but not exactly what they're doing, and the findings came from a small group of volunteers doing a tedious task. Still, the idea that wandering involves several brain systems working together, and not one idle room, has held up well in later research.",
+   "show": {
+    "type": "quote",
+    "sprite": "N07",
+    "bg": "autumn_overlook",
+    "text": "A wandering mind is not a switched off one",
+    "by": "A cautious summary"
+   }
+  },
+  {
+   "say": "Later, in 2016, Kalina Christoff and several colleagues proposed a broader way of thinking about all this. They published a framework in the journal Nature Reviews Neuroscience, describing mind wandering as one kind of spontaneous thought, and they compared it to something quite specific. Picture a river, they suggested, meandering through a landscape.",
+   "show": {
+    "type": "photo",
+    "file": "lf67_b04_02.jpg",
+    "cap": "A river with a mind of its own"
+   }
+  },
+  {
+   "say": "A river isn't pushed along by a hand. It flows by itself. But it isn't wholly random either. The banks and the slope of the land shape where it can go, and it tends to spend more time in some channels than others. As we understand it, that was their picture of a drifting thought: free to move, but guided by what matters to us and by habits of mind.",
+   "show": {
+    "type": "char",
+    "sprite": "N23",
+    "bg": "street_day",
+    "cap": "Thoughts that flow",
+    "sub": "Banks and currents"
+   }
+  },
+  {
+   "say": "So what shapes a river of thought? According to the framework, several things do. What you care about and are currently worried about. The habits and associations your mind has built over the years. Whatever catches your attention, such as a sound or a smell. And how much deliberate control you're using at that moment. The proposal was that spontaneous thought lives in the space between freedom and constraint.",
+   "show": {
+    "type": "list",
+    "sprite": "A05",
+    "bg": "cabin_fireplace",
+    "title": "Two things that shape the flow",
+    "items": [
+     "Your goals and concerns",
+     "Your habits and associations",
+     "What happens to catch your attention",
+     "How much control you are using"
+    ]
+   }
+  },
+  {
+   "say": "Teo thinks of a story to fit. \"I was driving past the bakery on Lime Street,\" he says, \"and I smelled bread, and then I was thinking of my brother's wedding, and then I was somehow thinking about a hat.\" Ines laughs. \"A hat?\" \"Don't ask me. That's the river.\"",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "cap": "Teo's river",
+    "sub": "Memory to memory"
+   }
+  },
+  {
+   "say": "His example is typical. Many drifting thoughts move by association, where each idea gives rise to the next, with a smell leading to a memory and a memory leading to a feeling. It can look random from outside, but each link usually makes sense to the person who made it, if they stop to retrace it afterwards.",
+   "show": {
+    "type": "char",
+    "sprite": "N18",
+    "bg": "cafe_sunset",
+    "cap": "How one thought leads on",
+    "sub": "A chain of small links"
+   }
+  },
+  {
+   "say": "Another important paper from this period came from Jessica Andrews-Hanna and her colleagues at Harvard, published in 2010 in the journal Neuron. They looked more closely at the default network and suggested it wasn't a single block. Some parts seemed to be involved in thinking about the self and the future, and others in remembering and imagining scenes.",
+   "show": {
+    "type": "study",
+    "sprite": "N09",
+    "bg": "living_room_day",
+    "who": "Jessica Andrews-Hanna, Jay Reidler, Jorge Sepulcre, Renee Poulin and Randy Buckner",
+    "where": "Harvard University, Neuron, 2010",
+    "what": "Used scanning to examine how the default network supports spontaneous thought about the self, other people and the future"
+   }
+  },
+  {
+   "say": "In very simple terms, the picture that emerged was this. The default network may help us think about ourselves, plan for the future, recall and imagine scenes, and consider what other people might be thinking. That is a remarkably human collection of skills, and it may explain why so many of our daydreams are about people, places and tomorrow.",
+   "show": {
+    "type": "list",
+    "sprite": "A15",
+    "bg": "street_day",
+    "title": "What the default network may do",
+    "items": [
+     "Think about the self",
+     "Think about the future",
+     "Recall and imagine scenes",
+     "Consider other people's minds"
+    ]
+   }
+  },
+  {
+   "say": "Think of the junction at night, when the passenger trains have stopped. The lamps are lit and the points still click over, as the freight and the maintenance crews pass through. Nobody on the platform sees it, but a great deal is moving. That's a fair picture of the brain at rest, quietly busy in places the person never looks.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "cafe_sunset",
+    "cap": "One more image",
+    "sub": "The junction at night"
+   }
+  },
+  {
+   "say": "Notice how the story has changed. We began with the idea of a daydream room in the brain. We've ended with a team of regions that cooperate, sometimes with the planning systems joining in, to produce a stream of thought that is guided by what we care about. It's less like a room, and more like a busy railway junction.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "A map, not a room",
+    "sub": "Many regions, many jobs"
+   }
+  },
+  {
+   "say": "It's worth pausing on why this matters. If a wandering mind were simply idle, we could call it a lapse and move on. But if it's an organised process, linked to memory and planning, then judging it as laziness starts to look unfair. It also warns us against simple labels, such as good thought and bad thought, or focus and distraction, as though the brain only had two settings.",
+   "show": {
+    "type": "list",
+    "sprite": "N07",
+    "bg": "cafe_sunset",
+    "title": "Why this matters",
+    "items": [
+     "It changes how we judge drifting",
+     "It shows thought can be organised without effort",
+     "It links wandering to memory and planning",
+     "It warns against simple labels"
+    ]
+   }
+  },
+  {
+   "say": "Ines isn't ready to be fully convinced. \"But surely it isn't always helpful,\" she says. \"Some of what goes through my head at three in the morning is not organised planning.\" Teo nods. \"Mine is mostly about the gutters.\" And that's a fair point. Organised does not mean beneficial, and the research doesn't claim it does.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "living_room_day",
+    "cap": "Ines pushes back",
+    "sub": "Is it always useful?"
+   }
+  },
+  {
+   "say": "So the honest position, for now, is a balanced one. Mind wandering is not a flaw to be stamped out, and it's not a gift to be celebrated at every moment. It's a normal activity of a working brain, with costs in some situations and benefits in others. The next parts of the evening will weigh up which is which, and when.",
+   "show": {
+    "type": "char",
+    "sprite": "N19",
+    "bg": "autumn_overlook",
+    "cap": "A balanced view",
+    "sub": "Neither flaw nor gift"
+   }
+  },
+  {
+   "say": "That distinction, between organised and helpful, is worth keeping in your pocket. A system can be busy, structured and entirely sensible in its own terms, and still pull your attention away from the thing you need to do right now. Whether that's a problem depends on the moment, which is why the same drifting can be a pleasure on a train and a hazard on a road.",
+   "show": {
+    "type": "quote",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "text": "Organised does not mean helpful",
+    "by": "A caution to keep"
+   }
+  },
+  {
+   "say": "\"A junction,\" says Ines. \"That I understand. Trains going in all directions, and a signaller somewhere who isn't looking at the timetable.\" Teo laughs out loud. \"Now you're talking my language.\" The carriage rocks, and outside the window a single farmhouse light drifts by and is gone.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "Ines, thoughtfully",
+    "sub": "A junction in the head"
+   }
+  },
+  {
+   "say": "So here is the idea to keep from this part of the evening. A mind that wanders is not switched off, and it's not chaos. As far as the research shows, it's a working system, with several parts cooperating, guided by what matters to us, and running along in the background of everything else.",
+   "show": {
+    "type": "quote",
+    "sprite": "A20",
+    "bg": "cafe_sunset",
+    "text": "The drifting mind is organised",
+    "by": "The idea to keep"
+   }
+  },
+  {
+   "say": "And that leaves the question that most people actually care about. If the wandering mind is organised, and guided by our concerns, then what is it actually thinking about? The answer turns out to be rather ordinary, and rather revealing, and it's what Ines is about to find out for herself.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "autumn_overlook",
+    "cap": "What comes next",
+    "sub": "The content of the dream"
+   }
+  }
+ ]
+}

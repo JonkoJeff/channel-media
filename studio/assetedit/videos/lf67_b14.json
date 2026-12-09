@@ -1,0 +1,221 @@
+{
+ "id": "lf67_b14",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "\"Here's what I keep coming back to,\" Ines says, as the carriage rocks gently round a long bend. \"If drifting is normal, fine. But I'd like to notice it sooner. Do you think that's something you can practise?\" Teo considers this. \"I practised parking a bus,\" he says. \"That took years. Why not this?\" It's a fair comparison, and it's the question we're going to follow now.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "cap": "Can attention be trained?",
+    "sub": "Ines asks Teo"
+   }
+  },
+  {
+   "say": "To keep things honest, we'll look at one carefully designed study, and then be clear about what it can and can't tell us. After that, we'll look at a simple way of practising, with no promises attached. It's an idea worth trying gently, and not a cure for anything.",
+   "show": {
+    "type": "list",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "title": "What we're about to look at",
+    "items": [
+     "One careful study",
+     "What it measured",
+     "What it can and can't tell us",
+     "A simple way to practise"
+    ]
+   }
+  },
+  {
+   "say": "In 2013, Michael Mrazek and his colleagues, including Jonathan Schooler, whom we met earlier, published a study in Psychological Science. It was about university students. Some of them took a two-week mindfulness class. Others took a nutrition class of the same length, as a comparison. Before and after, everybody did a reading comprehension test, a working memory test, and a measure of how often their minds wandered.",
+   "show": {
+    "type": "study",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "who": "Michael Mrazek, Michael Franklin, Dawa Phillips, Benjamin Baird and Jonathan Schooler",
+    "where": "Psychological Science, 2013",
+    "what": "Tested whether two weeks of mindfulness training changed working memory, reading comprehension and mind wandering"
+   }
+  },
+  {
+   "say": "What did the mindfulness class actually involve? According to the paper, it included several sessions a week, with teaching about paying attention to the present moment, and practice in doing so, especially with the breath. The students were also asked to practise outside the sessions. It wasn't anything mysterious. At its heart, it was a repeated, patient exercise of noticing where your attention is, and bringing it back.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "The mindfulness class",
+    "sub": "What it involved"
+   }
+  },
+  {
+   "say": "Here's what they reported. Students who took the mindfulness class showed improvement on the reading comprehension test, on the working memory test, and on the measure of mind wandering during the tests. The students in the nutrition class didn't show the same changes. That's an intriguing result, and it was published in a respected journal.",
+   "show": {
+    "type": "photo",
+    "file": "lf67_b14_01.jpg",
+    "cap": "Reading, with full attention"
+   }
+  },
+  {
+   "say": "Attention may be a skill, not just a trait. That's the hopeful way of reading the study. If the changes were real, then the ability to stay with what you're doing may not be fixed at birth. It may be something that can be shaped by practice, like a muscle, or like Teo's parking.",
+   "show": {
+    "type": "quote",
+    "sprite": "N08",
+    "bg": "cabin_fireplace",
+    "text": "Attention may be a skill, not just a trait.",
+    "by": "The hopeful reading"
+   }
+  },
+  {
+   "say": "\"There you are,\" says Teo. \"Nobody is born able to put a twelve-metre bus into a space with ten centimetres to spare on either side. You do it badly, then less badly, then you stop thinking about it.\" Ines smiles. \"So the noticing gets easier.\" \"I'd say so,\" says Teo. \"Though I'm a bus driver, not a scientist.\"",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "cap": "Teo's bus",
+    "sub": "Parking, again"
+   }
+  },
+  {
+   "say": "And Teo's modesty is a good example for us, because we do need to be careful here. This was a small study. The participants were students who had volunteered, which may not reflect everybody. The training lasted only two weeks. And some later research on mindfulness has found mixed results, so the picture is not as tidy as one study might suggest.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "rooftop_dusk",
+    "cap": "A fair note of caution",
+    "sub": "Let's be careful"
+   }
+  },
+  {
+   "say": "Let's put those cautions in a list. A small group of students, only two weeks of training, volunteers who chose to take part, and later findings that are mixed. None of these means the study was wrong. They simply mean that it's one useful piece of evidence among many, and that we shouldn't build a whole philosophy of life on it.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "title": "Why we hold it lightly",
+    "items": [
+     "A small group of students",
+     "Only two weeks of training",
+     "Volunteers who chose to take part",
+     "Later findings are mixed"
+    ]
+   }
+  },
+  {
+   "say": "So what's the part we can keep? Perhaps it's the simplest one. Whatever the exact effects of any particular course, the core idea in this kind of practice is the noticing. A mind wanders. At some point, you notice that it has. You gently bring it back. Then, in time, you do it again. The noticing, and the returning, are the skill.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "cafe_sunset",
+    "cap": "Noticing is the skill",
+    "sub": "The heart of it"
+   }
+  },
+  {
+   "say": "That's closely related to an idea we met earlier, called meta-awareness, which Jonathan Schooler and colleagues described in a paper in Trends in Cognitive Sciences in 2011. It simply means knowing what your mind is doing, being aware of your own awareness. Many people drift without catching it. Practice may help some people to catch it a little sooner.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "who": "Jonathan Schooler",
+    "where": "Trends in Cognitive Sciences, 2011",
+    "what": "Described meta-awareness, the ability to notice what your own mind is doing"
+   }
+  },
+  {
+   "say": "Would you like to try a very small experiment? It takes two minutes and needs nothing at all. Sit comfortably, wherever you are, as long as it's safe to do so. Let your eyes rest on something, or close them, whichever you prefer. Then simply follow your breath as it comes and goes. There's nothing to achieve here, and no right way to do it.",
+   "show": {
+    "type": "char",
+    "sprite": "N03",
+    "bg": "cabin_fireplace",
+    "cap": "A tiny experiment",
+    "sub": "Two minutes, no promises"
+   }
+  },
+  {
+   "say": "One simple way to give the exercise a shape is to count. Breathe in, and breathe out, and count one. Breathe in, and out, and count two. Carry on up to ten, then start again at one. Sooner or later, you'll lose count. Perhaps you'll find yourself at thirty-seven, or planning dinner, or thinking about a conversation from last week. That moment is not a failure. It is the whole exercise.",
+   "show": {
+    "type": "photo",
+    "file": "lf67_b14_02.jpg",
+    "cap": "Pebbles in a row"
+   }
+  },
+  {
+   "say": "Because the moment you realise you've lost count is the very moment that practice is about. You have just caught your mind in the act. You've noticed. And all you do is begin again at one, without any scolding, and without any drama. Then it happens again, and you begin again. That small, repeated return is what the training seems to be made of.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cabin_fireplace",
+    "cap": "The moment of noticing",
+    "sub": "The important bit"
+   }
+  },
+  {
+   "say": "Ines closes her eyes for a moment, and breathes. She loses count at four, because the train announces something about a platform change. She begins again, and loses count at six, because she's thinking about the archive and a box of letters she needs to find in the morning. She starts again. When she opens her eyes, Teo is watching her with great interest. \"How was that?\" he asks. \"Quite hard,\" she says. \"But I noticed it. Both times.\"",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "cap": "Ines tries it",
+    "sub": "In the carriage"
+   }
+  },
+  {
+   "say": "The return matters more than the drift. That's perhaps the kindest way to think about all of this. We can't stop the mind from wandering, and as we've seen, we wouldn't want to stop it entirely. But we can learn to come back, a little more gently each time, and with a little less irritation at ourselves.",
+   "show": {
+    "type": "quote",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "text": "The return matters more than the drift.",
+    "by": "A kinder way to see it"
+   }
+  },
+  {
+   "say": "It's worth saying plainly what this isn't. It isn't a treatment for any condition, and nothing here is medical advice. If you find it hard to focus in a way that really troubles you, or your thoughts feel overwhelming, it's well worth talking with a doctor or a qualified professional. A two-minute counting game is simply a gentle thing to try, among many.",
+   "show": {
+    "type": "char",
+    "sprite": "N24",
+    "bg": "bedroom_night",
+    "cap": "What this isn't",
+    "sub": "No claims, no cures"
+   }
+  },
+  {
+   "say": "Here are a few small ways to practise, if you'd like to. Count ten breaths now and then. Notice when you've drifted. Return without scolding yourself. And perhaps try it while you wait for the kettle, since that's a moment that was going to be empty anyway.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "cafe_sunset",
+    "title": "Small ways to practise",
+    "items": [
+     "Count ten breaths now and then",
+     "Notice when you've drifted",
+     "Return without scolding",
+     "Try it while waiting for the kettle"
+    ]
+   }
+  },
+  {
+   "say": "\"So,\" says Teo, summing up, \"the mind goes off, you spot it, you bring it back, and you don't shout at yourself. That sounds like good driving to me.\" Ines laughs, and the carriage seems a little warmer. It's a fair summary, and a rather better one than many textbooks manage, and it leaves us with one last step to take. Notice, too, how neatly it fits what the research seems to say. Skill comes from repetition, from small corrections, and from patience with the early mistakes, whether you are parking a bus or learning to catch a wandering thought.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "street_day",
+    "cap": "Teo's verdict",
+    "sub": "A bus driver's summary"
+   }
+  },
+  {
+   "say": "Because training attention is only half the story. The other half, as we've started to suspect, is making room for the drifting we actually want. And so in the next part, we'll gather everything we've learned and ask a practical question. How might you build a day that guards your focus when it matters, and lets your mind roam freely when it doesn't?",
+   "show": {
+    "type": "char",
+    "sprite": "N17",
+    "bg": "bedroom_night",
+    "cap": "One more thing to explore",
+    "sub": "Making room"
+   }
+  }
+ ]
+}

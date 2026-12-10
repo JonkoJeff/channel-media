@@ -1,0 +1,251 @@
+{
+ "id": "lf68_b03",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "At the back of each of your eyes is a thin layer of tissue called the retina. It's where light becomes a signal the brain can use. And the retina, it turns out, holds two quite different teams of light-catching cells. One team works best in daylight. The other is built for the night. Almost everything about seeing in the dark comes down to the handover between them.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "autumn_overlook",
+    "cap": "Two kinds of cell",
+    "sub": "The back of the eye"
+   }
+  },
+  {
+   "say": "The first team are the cones. Cones give you colour and fine detail, the sharpness you use to read a page or recognise a face across a room, but they need plenty of light to work well. The second team are the rods. Rods are far more sensitive, able to respond to very faint light. But they don't tell you about colour, and the picture they give is softer and less detailed.",
+   "show": {
+    "type": "list",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "title": "The two teams",
+    "items": [
+     "Cones: colour and fine detail",
+     "Cones need plenty of light",
+     "Rods: very sensitive to faint light",
+     "Rods see no colour"
+    ]
+   }
+  },
+  {
+   "say": "Ilse likes this. \"So I can tell them there are day cells and night cells,\" she says. Maren thinks that's a fair way to put it. In bright light, the cones do most of the work. When the light fades, the rods slowly take over. And at dusk, there's a strange in-between time when both teams are working, and neither is quite in charge.",
+   "show": {
+    "type": "char",
+    "sprite": "A18",
+    "bg": "rooftop_dusk",
+    "cap": "Ilse's answer for the class",
+    "sub": "Day cells and night cells"
+   }
+  },
+  {
+   "say": "Here's the part that explains Maren's first few seconds in the dark wheelhouse. The handover isn't instant. Bright light uses up a light-sensitive pigment in the rods, and when the lights go off, that pigment has to rebuild. The cones adjust fairly quickly, but they can only do so much in dim light. The rods are slower, much slower, and they are the ones you really need at night.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "cap": "Not an instant switch",
+    "sub": "Why the first minutes are dark"
+   }
+  },
+  {
+   "say": "This slow change is called dark adaptation, and it takes longer than most people imagine. For your eyes to become close to fully sensitive in the dark, it usually takes roughly twenty to thirty minutes, and sometimes longer. In those first minutes, you're seeing with only part of your night vision. Your eyes are still getting ready.",
+   "show": {
+    "type": "stat",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "title": "Time for eyes to adapt to the dark",
+    "big": "About 20-30 min",
+    "label": "Roughly, and sometimes longer"
+   }
+  },
+  {
+   "say": "You've probably noticed this without knowing what it was. You switch off the light in your room, and at first it's completely black. A few minutes later, you can make out the outline of the door. Later still, the shape of a chair, the edge of a shelf, a faint grey window. The room hasn't changed. Your eyes have.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "bedroom_night",
+    "cap": "Why the room changes",
+    "sub": "It isn't your imagination"
+   }
+  },
+  {
+   "say": "This is why Maren is so careful with light in the wheelhouse. A quick look at a bright screen, or someone opening the cabin door with the lights on behind them, and some of that slow work is undone. Her eyes have to start part of the journey again. Night pilots, sailors and stargazers all learn to protect their dark-adapted eyes like something precious.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "cap": "Maren's careful habit",
+    "sub": "Guarding her night eyes"
+   }
+  },
+  {
+   "say": "And as the rods take over, something else quietly slips away, and that's colour.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "n": 3,
+    "title": "Where the colour goes"
+   }
+  },
+  {
+   "say": "Think of a garden at dusk. In daylight, the red flowers glow and the blue ones look soft and cool. As the light fades, something odd happens. The reds seem to darken first, almost to black, while the blues and greens hold on a little longer and can even look brighter. Then, slowly, everything drifts toward shades of grey.",
+   "show": {
+    "type": "photo",
+    "file": "lf68_b03_01.jpg",
+    "cap": "A garden losing its colours"
+   }
+  },
+  {
+   "say": "This shift in colours carries a name, the Purkinje shift. It's named after Jan Purkinje, a Czech physiologist who worked in the 19th century and described this change in how colours look as light fades. It happens because the rods respond best to bluish-green light and hardly at all to deep red. So as they take over, the reds fall into shadow first.",
+   "show": {
+    "type": "study",
+    "sprite": "A03",
+    "bg": "autumn_overlook",
+    "who": "Jan Purkinje",
+    "where": "Czech physiologist, 19th century",
+    "what": "Described how, in fading light, reds lose brightness compared with blues and greens"
+   }
+  },
+  {
+   "say": "There's an old saying that at night, all cats are grey. It sounds like folk wisdom, and it is, but it's also a fairly accurate description of rod vision. In very dim light, you're mostly seeing in shades of grey, because the cells that give you colour simply don't have enough light to work with.",
+   "show": {
+    "type": "char",
+    "sprite": "N02",
+    "bg": "cabin_fireplace",
+    "cap": "An old proverb",
+    "sub": "All cats are grey"
+   }
+  },
+  {
+   "say": "Ilse decides to try this with her class. She plans to hand out red and blue paper in a dim room, then ask the children which colour seems darker. She's quite sure most of them will choose red, and she's quite sure they'll be delighted by it. \"It's the first science lesson,\" she says, \"that I can teach with the lights off.\"",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "Ilse tries it",
+    "sub": "A classroom experiment"
+   }
+  },
+  {
+   "say": "So in the dark, you are not looking at nothing. You're looking at a softer, greyer, less detailed version of the world. That's a very different thing. The shapes are still there. The colours and the fine edges are what have gone, and as we'll see, your brain then has to guess at what's missing.",
+   "show": {
+    "type": "quote",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "text": "The dark isn't empty, it's grey",
+    "by": "What rods give you"
+   }
+  },
+  {
+   "say": "Now for the strangest part, and perhaps the most important one for fear, which is what happens at the edges of your sight.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "n": 4,
+    "title": "The edge of your vision"
+   }
+  },
+  {
+   "say": "The rods and cones aren't spread evenly. The cones crowd into the very centre of your vision, the part you use when you look straight at something. The rods are spread more toward the edges. In fact, the very centre has almost no rods at all. So in dim light, the edges of your vision can be more sensitive than the middle.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "title": "Where the rods live",
+    "items": [
+     "Cones crowd the centre of vision",
+     "Rods are spread toward the edges",
+     "The very centre has almost no rods",
+     "So the edges see faint light better"
+    ]
+   }
+  },
+  {
+   "say": "Stargazers have known this for a long time. Look straight at a very faint star, and it can seem to fade or vanish altogether. Look slightly to one side of it, and there it is again. This trick is called averted vision, and it works because, when you look a little away, the star's light falls on the part of the eye that is richer in rods.",
+   "show": {
+    "type": "photo",
+    "file": "lf68_b03_02.jpg",
+    "cap": "A sky full of faint stars"
+   }
+  },
+  {
+   "say": "Maren uses averted vision every night without ever calling it that. When she's looking for a dark buoy on dark water, she doesn't stare straight at the spot where she expects it. She lets her gaze rest slightly beside it, and the shape appears in the corner of her eye. \"My father taught me that,\" she says. \"He never told me why it worked.\"",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "cabin_fireplace",
+    "cap": "Maren uses it too",
+    "sub": "Looking beside the buoy"
+   }
+  },
+  {
+   "say": "There's a catch, though. The edges of your vision are sensitive, but they're also blurry. They're very good at noticing that something is there, or that something changed, a flicker, a darker patch, a small movement. They're much less good at telling you what it is. In the dark, you get the warning, but not the explanation.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "autumn_overlook",
+    "cap": "Sensitive, but blurry",
+    "sub": "The price of night vision"
+   }
+  },
+  {
+   "say": "And this is why the edge of your vision can seem to move at night. A coat on a door, a plant in a corner, a curtain by the window. In the side of your eye, it registers as a dark, uncertain shape. Your eyes make tiny movements all the time, so the faint signal shifts a little. Something seems to stir. You turn to look straight at it, and the centre of your vision, with its few rods, sees less, not more.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "cap": "Why the edge seems to move",
+    "sub": "A shape you can't pin down"
+   }
+  },
+  {
+   "say": "So let's gather what the eye gives you at night. It works with far less light, and it gets ready slowly. It loses most of its colour. Its picture is soft and blurred, especially in the middle. And its edges are quick to notice something, but poor at explaining what it is. That's an unusual set of tools to face the world with.",
+   "show": {
+    "type": "list",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "title": "What the eye gives you at night",
+    "items": [
+     "Less light, more slowly",
+     "Little or no colour",
+     "Soft, blurred detail",
+     "Edges that notice but can't explain"
+    ]
+   }
+  },
+  {
+   "say": "It's worth saying clearly that none of this is a fault. Your eyes aren't failing in the dark. They're switching shifts, from a day crew built for colour and detail to a night crew built for catching the faintest glimmer. Each crew is very good at its own job. The trouble only starts when we expect the night crew to see like the day crew.",
+   "show": {
+    "type": "quote",
+    "sprite": "A03",
+    "bg": "autumn_overlook",
+    "text": "Your eyes are not failing you",
+    "by": "They are switching shifts"
+   }
+  },
+  {
+   "say": "But the eye is only the beginning of the story. Something has to decide what to do with that vague, grey, half-seen information. A soft shape in the corner of your vision might be nothing, or it might be something. And that decision isn't made by your eyes, or even by your thinking mind. It's made, at least at first, by your body's alarm system.",
+   "show": {
+    "type": "char",
+    "sprite": "A18",
+    "bg": "rooftop_dusk",
+    "cap": "The eye hands over",
+    "sub": "A question for the body"
+   }
+  },
+  {
+   "say": "Remember Maren's pulse lifting in the dark wheelhouse, even though she knew she was safe? We now know that her eyes, in those first minutes, were giving her very little to work with. Next, we'll see what the body does with that little, and why, according to some careful experiments, the dark seems to make us jump more easily.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "cap": "Maren's pulse",
+    "sub": "Where we go next"
+   }
+  }
+ ]
+}

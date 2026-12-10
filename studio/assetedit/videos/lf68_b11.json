@@ -1,0 +1,250 @@
+{
+ "id": "lf68_b11",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Think about Ilse's evening, after the marking is done. The ceiling light is on in the kitchen. The television glows in the corner of the living room. Her phone lights up every few minutes with a message from a parent or a friend. And the bathroom, just before bed, is the brightest room in the house. None of it feels like much. It's simply what an evening looks like now.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "bedroom_night",
+    "cap": "The light comes inside",
+    "sub": "An evening at Ilse's"
+   }
+  },
+  {
+   "say": "For many of us, an ordinary evening is lit from several directions at once. There's the overhead light in the kitchen while we tidy up. There's the bright bathroom mirror while we brush our teeth. There's the television, and there's the small screen we hold close to our faces. Long after the sun has gone down, our eyes are still being told, quite firmly, that it's daytime.",
+   "show": {
+    "type": "list",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "title": "A typical evening's light",
+    "items": [
+     "Ceiling lights in the kitchen",
+     "A bright bathroom mirror",
+     "The television in the corner",
+     "A phone or tablet in hand"
+    ]
+   }
+  },
+  {
+   "say": "And our eyes pass that message on. Deep inside the brain, there's a kind of internal clock that keeps track of day and night, and one of the ways it tells the rest of the body that night has arrived is by releasing a hormone called melatonin. In the evening, as the light fades, melatonin levels normally begin to rise.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "cap": "The body's evening clock",
+    "sub": "A signal for night"
+   }
+  },
+  {
+   "say": "Melatonin is sometimes called the hormone of darkness, and it's a fitting name. It isn't a sleeping pill that knocks you out. It's more like a messenger, carrying a quiet note around the body that says it's night now, so it's time to slow down, cool down and prepare for rest. The darker the evening, the more clearly that note can be written.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "text": "The hormone of darkness",
+    "by": "A nickname often given to melatonin"
+   }
+  },
+  {
+   "say": "So, in plain words, melatonin tends to rise in the evening. It stays higher through the night. It falls again towards morning, as the day approaches. And it works as a signal, a sort of announcement, rather than as a switch that forces sleep. That's worth knowing, because signals can be muffled, and the main thing that muffles this one is light.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "title": "Melatonin, in plain words",
+    "items": [
+     "Rises in the evening",
+     "Stays higher through the night",
+     "Falls again towards morning",
+     "A signal for night, not a knockout"
+    ]
+   }
+  },
+  {
+   "say": "Light, reaching the eyes in the evening, acts a little like a brake on that rising tide. The brain's clock reads the light as a sign that the day isn't over yet, and melatonin can be held back. For our ancestors, around their fires, that was rarely a problem. For us, with bright rooms and glowing screens late into the night, it may be a more ordinary part of life.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "cap": "Light as a brake",
+    "sub": "A muffled message"
+   }
+  },
+  {
+   "say": "But how much light does it take? It's easy to imagine that only something dramatic would matter, like stadium floodlights or a bright screen held right up to the eyes. Surely the soft lamps in a living room, the kind you read a book by, are far too gentle to make any difference. That was exactly the kind of question researchers wanted to test.",
+   "show": {
+    "type": "photo",
+    "file": "lf68_b11_01.jpg",
+    "cap": "An ordinary evening lamp"
+   }
+  },
+  {
+   "say": "The trick was to keep it ordinary. Not a special light box, not a lab full of glaring bulbs, but the kind of light people really live with in the evening. If ordinary room light, at the ordinary time before bed, made a measurable difference to melatonin, then it would matter for almost everyone, every night, and not just for a few people in unusual situations.",
+   "show": {
+    "type": "char",
+    "sprite": "A18",
+    "bg": "rooftop_dusk",
+    "cap": "A question for the lab",
+    "sub": "Ordinary room light"
+   }
+  },
+  {
+   "say": "Can an ordinary lamp change your body's night signal? In 2011, a team led by Joshua Gooley published a study in the Journal of Clinical Endocrinology and Metabolism. Volunteers spent time in a sleep lab, with the light carefully controlled. In the hours before bedtime, they were exposed either to ordinary room light or to dim light, and the researchers measured their melatonin, again and again, through the evening and the night.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "who": "Joshua Gooley and colleagues",
+    "where": "Journal of Clinical Endocrinology and Metabolism, 2011",
+    "what": "Compared ordinary room light with dim light in the hours before bedtime, and measured melatonin"
+   }
+  },
+  {
+   "say": "The title of the paper sums up the finding quite neatly. Exposure to room light before bedtime suppressed melatonin and shortened the time it stayed raised. In room light, the evening rise of melatonin started later than it did in dim light. So the body's announcement that night had come was, in effect, delayed and cut a little short. And this was ordinary lamplight.",
+   "show": {
+    "type": "list",
+    "sprite": "A03",
+    "bg": "attic_rain",
+    "title": "What they reported",
+    "items": [
+     "In room light, melatonin was suppressed before bed",
+     "Its evening rise came later",
+     "The night-time melatonin period was shorter",
+     "Ordinary lamps were enough to do it"
+    ]
+   }
+  },
+  {
+   "say": "That's the quietly surprising part. Nobody was staring into a powerful lamp. They were simply sitting in the sort of light many of us sit in every evening without a second thought. And yet the body's night-time signal seemed to notice. It makes you look at the ceiling light in a slightly different way.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "Not a bright lab light",
+    "sub": "Just the room you sit in"
+   }
+  },
+  {
+   "say": "Of course, it's wise to hold a finding like this gently. This was one study, in a carefully controlled lab, with healthy volunteers. Real homes are messier, people differ, and melatonin is only one part of the much bigger story of sleep. But it fits a wider picture that sleep researchers have described for many years, that evening light can nudge the body's clock later.",
+   "show": {
+    "type": "quote",
+    "sprite": "A10",
+    "bg": "autumn_overlook",
+    "text": "One study is a clue, not a verdict",
+    "by": "A careful note"
+   }
+  },
+  {
+   "say": "So what might that mean for you? Not that you need to sit in total darkness from sunset onwards, or throw your lamps away. Simply that the last hour or so before bed may be a good time to let the light grow softer, lower and warmer, so that the body's quiet note about night has a better chance of being read.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "cap": "What it may mean for you",
+    "sub": "Softer evenings"
+   }
+  },
+  {
+   "say": "Some people find a few gentle habits helpful. Switching off the big overhead light later in the evening, and using a low, warm lamp instead. Turning screens down, or setting them aside a little earlier. And letting the room you sleep in be darker, with the curtains drawn and the little standby lights covered. None of this is a rule. Think of it as an invitation.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "title": "Gentle evening light habits",
+    "items": [
+     "Dim the main lights later in the evening",
+     "Prefer low, warm lamps",
+     "Turn screens down, or set them aside a little earlier",
+     "Let the room you sleep in be darker"
+    ]
+   }
+  },
+  {
+   "say": "At the school gate, parents sometimes ask Ilse a question she has heard many times. \"If my child is afraid of the dark, should we leave a light on? Or will that keep them awake?\" It's a real dilemma. On one side, there's the comfort of being able to see. On the other, there's what we've just heard about light and the body's evening signal.",
+   "show": {
+    "type": "char",
+    "sprite": "N11",
+    "bg": "cabin_fireplace",
+    "cap": "Ilse's pupils",
+    "sub": "The night-light question"
+   }
+  },
+  {
+   "say": "Ilse isn't a doctor, and she says so. But she has noticed that many families find a middle way. Not the big ceiling light, and not a bright lamp by the pillow, but a small, dim, warm glow, perhaps in the hallway with the door left a little open. Enough to see the shape of the room. Not so much that the room feels like daytime.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "cap": "Comfort and darkness",
+    "sub": "A gentle balance"
+   }
+  },
+  {
+   "say": "A light like that is a kind of compromise. It's low, and it's warm in colour, and it sits at a distance rather than shining straight into the eyes. For a child, or an adult, who feels uneasy in total darkness, it can be the difference between lying awake listening and drifting off. And a calm, settled mind is a large part of good sleep too.",
+   "show": {
+    "type": "photo",
+    "file": "lf68_b11_02.jpg",
+    "cap": "A small warm glow"
+   }
+  },
+  {
+   "say": "So it may not need to be a choice between fear and darkness. A little light that helps you feel safe enough to rest can be worth keeping, especially if it's dim and warm and out of direct view. And over time, some people find they need it less and less, as the dark becomes familiar again.",
+   "show": {
+    "type": "quote",
+    "sprite": "N10",
+    "bg": "autumn_overlook",
+    "text": "A little light that lets you rest can be worth keeping",
+    "by": "A sensible compromise"
+   }
+  },
+  {
+   "say": "Maren, as it happens, lives by a version of this every night. In her wheelhouse, the instruments are kept dim on purpose, like on many boats that travel at night. Bright light inside the cabin would ruin her eyes for the dark river outside. She'd see her own reflection in the windows instead of the water. So she keeps the light low, and lets her eyes do their work.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "cap": "Maren's wheelhouse",
+    "sub": "Dim and deliberate"
+   }
+  },
+  {
+   "say": "And that gives us a different way to think about darkness. So far tonight, we've mostly looked at the dark as something the brain watches warily. But the dark is also a signal, a quiet instruction to the body that the day is finished. Without enough of it, the body may not be told clearly that it's time to rest.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "cabin_fireplace",
+    "cap": "Darkness as a signal",
+    "sub": "Not only something to fear"
+   }
+  },
+  {
+   "say": "Let's gather that together. Melatonin tends to rise as the evening light fades. In one lab study, ordinary room light before bed held it back and shortened its night-time rise. A dim, warm light, kept low and out of direct view, can be a gentle compromise for those who need it. And darkness itself is part of how the body learns that night has come.",
+   "show": {
+    "type": "list",
+    "sprite": "A18",
+    "bg": "rooftop_dusk",
+    "title": "Gathering it together",
+    "items": [
+     "Melatonin rises as evening light fades",
+     "Ordinary room light can hold it back",
+     "A dim, warm light is a gentle compromise",
+     "Darkness helps tell the body it's night"
+    ]
+   }
+  },
+  {
+   "say": "Which leaves us with a softer question to carry into the next part of the night. If the dark is both something our brains watch carefully and something our bodies quietly need, how do we make peace with it? How do we get from flinching at the dark to welcoming it, a little more each evening? Maren and Ilse each have their own answer.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "bedroom_night",
+    "cap": "Towards friendship",
+    "sub": "A softer question"
+   }
+  }
+ ]
+}

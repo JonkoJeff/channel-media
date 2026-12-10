@@ -1,0 +1,261 @@
+{
+ "id": "lf68_b13",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "So let's slow everything down now. There's nothing more to learn tonight, and nothing you need to remember. For the rest of this hour, we're simply going to walk into the evening together, step by step, and let the dark arrive the way it always does. Gently. Without hurry. Let your shoulders drop a little, if they want to.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "autumn_overlook",
+    "cap": "The slow part of the night",
+    "sub": "An evening walk"
+   }
+  },
+  {
+   "say": "Picture the moment just after the sun has slipped below the edge of the world. The day isn't over yet. The sky still holds plenty of light, and it seems to glow from everywhere at once. There are no hard shadows any more. Everything looks soft, as if someone has turned the contrast down on the whole town.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "rooftop_dusk",
+    "cap": "The sun has gone",
+    "sub": "But the sky hasn't"
+   }
+  },
+  {
+   "say": "This in-between time has a quiet name. People who study the sky call the first part of it civil twilight. It's the stretch when the sun is gone, but there's still enough light to read a sign or find your keys. Most of us walk through it every evening without noticing. Tonight, let's notice it.",
+   "show": {
+    "type": "quote",
+    "sprite": "A03",
+    "bg": "autumn_overlook",
+    "text": "Not day, not night",
+    "by": "The in-between"
+   }
+  },
+  {
+   "say": "Ilse is out walking along the old quay, the one near the ferry landing. She has finished her marking for the day. Her coat is buttoned up to her chin, and her hands are deep in her pockets. She isn't going anywhere in particular. She is just walking, the way people walk when the day has finally let go of them.",
+   "show": {
+    "type": "char",
+    "sprite": "A18",
+    "bg": "rooftop_dusk",
+    "cap": "Ilse on the quay",
+    "sub": "Coat buttoned up"
+   }
+  },
+  {
+   "say": "The path runs beside the river. A single old lamp post stands at the bend, not yet switched on. The water is very still, and it holds the sky like a mirror. Above, the blue is deepening, little by little. It doesn't happen all at once. It happens so slowly that you can only see it if you look away and then look back.",
+   "show": {
+    "type": "photo",
+    "file": "lf68_b13_01.jpg",
+    "cap": "The path by the water"
+   }
+  },
+  {
+   "say": "Photographers have a fond name for this stretch of the evening. They call it the blue hour. It isn't really an hour, and it isn't always blue, but on a clear night it often is. The whole world seems to sink into a cool, deep colour. Buildings turn to silhouettes. Trees become dark lace against the sky.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "autumn_overlook",
+    "cap": "The blue hour",
+    "sub": "A colour that deepens"
+   }
+  },
+  {
+   "say": "Remember what happens to colour as the light goes. The warm colours fade first. Reds turn grey, then almost black. Oranges follow. Greens and blues seem to hang on a little longer, glowing faintly in the dusk. It's a small, quiet change, and you can watch it happen in a garden or a park on almost any evening.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "title": "What fades first",
+    "items": [
+     "The warm reds",
+     "Then the oranges",
+     "The greens linger",
+     "The blues stay longest"
+    ]
+   }
+  },
+  {
+   "say": "That's your eyes handing over the work, the way we talked about earlier. The cones, which love bright light and colour, are stepping back. The rods, which are made for dim light, are stepping forward. Neither of them is in a hurry. They pass the evening between them like two people sharing a long shift.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "cap": "The rods take over",
+    "sub": "A gentle handover"
+   }
+  },
+  {
+   "say": "Ilse notices that the red door of the bakery across the water has turned a dull brown. She smiles to herself. Her pupils would love that, she thinks. She makes a note to tell them on Monday. Then she lets the thought go, because it's evening, and Monday is a long way off.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "cap": "Ilse slows down",
+    "sub": "No need to rush"
+   }
+  },
+  {
+   "say": "You might try that too. Whatever was bright and loud about your day, you can let it fade the way the colours do. Not by pushing it away. Just by letting the light go out of it, little by little, until it's a soft grey shape at the edge of things. It will still be there tomorrow, if you need it.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "text": "Let it fade",
+    "by": "You don't have to hold the day"
+   }
+  },
+  {
+   "say": "As the light dims, something else happens. The world begins to sound different. Ilse can hear the water now, lapping gently against the stones of the quay. A bicycle bell rings somewhere far away. A door closes on the other bank. During the day, those sounds were there too. They were simply hidden under everything else.",
+   "show": {
+    "type": "char",
+    "sprite": "A18",
+    "bg": "autumn_overlook",
+    "cap": "Sounds getting clearer",
+    "sub": "The ear wakes up"
+   }
+  },
+  {
+   "say": "Part of that is simple. In the evening, there's often less traffic and less noise. But part of it may be that when there's less to see, we listen a little more carefully. Our attention drifts towards the ears. It's as if the senses take turns, and now, quietly, it's the ears' turn to keep us company.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "cap": "Fewer distractions",
+    "sub": "The evening hush"
+   }
+  },
+  {
+   "say": "If you like, you could listen with Ilse for a moment. Notice the sounds around you, wherever you are. Perhaps there's the hum of a fridge, or rain, or a car passing in the distance. And underneath all of that, there's your own breathing. Slow and steady. It has been there all day, waiting patiently for you to notice it.",
+   "show": {
+    "type": "list",
+    "sprite": "A03",
+    "bg": "cabin_fireplace",
+    "title": "Evening sounds to listen for",
+    "items": [
+     "Water moving slowly",
+     "A distant bell",
+     "Footsteps somewhere else",
+     "Your own breathing"
+    ]
+   }
+  },
+  {
+   "say": "Ilse stops at the railing and lets out a long breath. It makes a small cloud in the cool air, and then it's gone. She breathes in again, slowly. She doesn't count. She doesn't try to do it properly. She simply lets the air come in, and lets it go out, like the river moving under the quay.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "cap": "Ilse breathes out",
+    "sub": "A long, slow breath"
+   }
+  },
+  {
+   "say": "Behind her, the old lamp at the bend flickers and comes on. It makes a small, warm circle on the path. Outside that circle, the evening looks suddenly darker, the way it always does when a light appears. Ilse turns her back to it on purpose. She wants her eyes to keep their slow, careful work.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "autumn_overlook",
+    "cap": "The lamp flickers on",
+    "sub": "One small light"
+   }
+  },
+  {
+   "say": "It's a lovely thing to remember. If you give your eyes time, they give you more of the night. In a few minutes, the darkness that looked solid at first begins to open up. Shapes return. The far bank comes back into view. Nothing has changed out there. Only your eyes have changed.",
+   "show": {
+    "type": "quote",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "text": "Patience in the eyes",
+    "by": "The dark rewards waiting"
+   }
+  },
+  {
+   "say": "Ilse looks downstream, towards the bend where the ferry crosses. Somewhere out there, her sister Maren will soon be starting the night shift. She'll be climbing the steps to the wheelhouse, checking the lamps and the radio, and settling into her chair. Ilse doesn't wave. Maren wouldn't see her. But she thinks of her kindly all the same.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "Ilse thinks of Maren",
+    "sub": "Somewhere on the river"
+   }
+  },
+  {
+   "say": "And then, just above the roofs, the first star appears. Or perhaps it's a planet. Ilse can never tell the difference, and tonight she doesn't mind. It's a small, bright point in the deep blue, and it seems to have arrived out of nowhere. It was there all along, of course. The sky just had to become dark enough to show it.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "autumn_overlook",
+    "cap": "The first star",
+    "sub": "A small surprise"
+   }
+  },
+  {
+   "say": "That's the odd generosity of the evening. It takes away the bright colours and the busy noise. But it gives other things back. Quieter streets. Clearer sounds. The first faint stars. And a slower pace, if we let ourselves take it. For a long time, that slower pace was simply how every human evening ended.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "title": "What the dusk gives back",
+    "items": [
+     "Quieter streets",
+     "Clearer sounds",
+     "The first stars",
+     "A slower pace"
+    ]
+   }
+  },
+  {
+   "say": "Ilse turns for home. Her footsteps are soft on the path, and the river keeps her company for a while. Windows are lighting up across the town now, one by one, small yellow squares in the blue. Each one is somebody else's evening. Somebody cooking, somebody reading, somebody already yawning.",
+   "show": {
+    "type": "char",
+    "sprite": "A18",
+    "bg": "rooftop_dusk",
+    "cap": "Walking home",
+    "sub": "The quay behind her"
+   }
+  },
+  {
+   "say": "Nobody in those windows is keeping watch for lions. Nobody needs to. And yet, as the dark settles in, many of us still feel that small, old flicker of alertness we talked about earlier tonight. It's all right. It's only an ancient habit saying good evening. You can nod to it, and let it rest.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "cap": "Nothing to keep watch for",
+    "sub": "The town settling"
+   }
+  },
+  {
+   "say": "Here's a kinder way to think about the dark, if you'd like one to carry with you. Night isn't the opposite of the day. It's the same world you walked through this afternoon, simply resting. The same streets. The same river. The same trees. They've just closed their eyes for a while.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "text": "Night is just the day, resting",
+    "by": "A kinder way to see it"
+   }
+  },
+  {
+   "say": "Ilse reaches her front door and lets herself in. The hallway is quiet and dim. She doesn't switch on the big light. She leaves her coat on the hook, slips off her shoes, and stands for a moment in the hush. The evening is behind her now. Ahead of her is the night, and the soft, dark rooms of home.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "autumn_overlook",
+    "cap": "Coming indoors",
+    "sub": "The door closes softly"
+   }
+  },
+  {
+   "say": "And that's where we'll go next. Into the quiet house, into a room where the lights are low, and the day has nowhere left to follow you. You don't need to do anything to get there. Just keep listening, and keep breathing slowly, and let the night come in through the windows like a friend.",
+   "show": {
+    "type": "quote",
+    "sprite": "N01",
+    "bg": "bedroom_night",
+    "text": "The house is waiting",
+    "by": "Soft and dark and still"
+   }
+  }
+ ]
+}

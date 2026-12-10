@@ -1,0 +1,267 @@
+{
+ "id": "lf68_b07",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Long before electric light, there was fire. It's easy to think of fire only as something useful, for warmth, for cooking, for keeping animals at a distance. It was all of those things. But a fire at night also created something new. A small circle of light, in which people could sit together long after the sun had gone.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "cabin_fireplace",
+    "cap": "The first lamp",
+    "sub": "A circle of light"
+   }
+  },
+  {
+   "say": "Picture that circle for a moment. Outside it, the dark stretches away in every direction. Inside it, faces are lit in orange, and the shadows move gently with the flames. It's a scene that has been repeated, in one form or another, on countless nights of human history.",
+   "show": {
+    "type": "photo",
+    "file": "lf68_b07_01.jpg",
+    "cap": "Embers in a ring of stones"
+   }
+  },
+  {
+   "say": "Maren's wheelhouse is a bit like that circle. When the lights are dimmed, there's only the soft glow of the instruments and the small lamp over the chart table. Outside, the river is black. Inside, it's warm and close. On quiet crossings, the deckhand comes up with two cups of coffee, and they talk about anything except work.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "Maren's wheelhouse",
+    "sub": "Her own small fire"
+   }
+  },
+  {
+   "say": "You may have noticed this yourself. Conversations late in the evening often feel different from conversations at lunchtime. They wander more. People tell longer stories, remember old friends, wonder aloud about things they wouldn't mention in a busy office. It's as though the darkness outside gives permission for a slower, more personal kind of talk. And at least one researcher has looked at exactly that.",
+   "show": {
+    "type": "char",
+    "sprite": "N07",
+    "bg": "cabin_fireplace",
+    "cap": "Talk after dark",
+    "sub": "A different kind of conversation"
+   }
+  },
+  {
+   "say": "In 2014, the anthropologist Polly Wiessner published a study in the journal PNAS with a beautiful title, Embers of society. She had spent a great deal of time with the Ju/'hoansi, a hunter-gatherer people of southern Africa. She had recorded their conversations, both during the day and in the evenings around the fire. Then she compared what people actually talked about.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "autumn_overlook",
+    "who": "Polly Wiessner",
+    "where": "Proceedings of the National Academy of Sciences, 2014",
+    "what": "Recorded conversations among the Ju/'hoansi of southern Africa by day and by firelight, and compared what people talked about"
+   }
+  },
+  {
+   "say": "The difference was striking. During the day, conversation tended to be practical. People talked about work, food and plans, and, it seems, a fair amount of complaints and gossip. At night, around the fire, the talk changed. Much of it turned into stories, about people, about the past, and about the wider world beyond the camp.",
+   "show": {
+    "type": "list",
+    "sprite": "A03",
+    "bg": "cabin_fireplace",
+    "title": "Day talk and night talk",
+    "items": [
+     "By day: work, food and plans",
+     "By day: complaints and gossip",
+     "By firelight: stories",
+     "By firelight: a calmer, warmer mood"
+    ]
+   }
+  },
+  {
+   "say": "Ilse smiles at this, because it matches her week exactly. The mornings in her classroom are for spelling and numbers and lining up for lunch. But the last half hour on a Friday is for a story. The children lie on the carpet, and the room goes quiet in a different way. \"That's the best part of the week,\" she says. \"For them and for me.\"",
+   "show": {
+    "type": "char",
+    "sprite": "N18",
+    "bg": "cabin_fireplace",
+    "cap": "Ilse's favourite part",
+    "sub": "Story time"
+   }
+  },
+  {
+   "say": "Wiessner suggested that firelight did something important for human life. By stretching the day into the evening, it opened up time that wasn't needed for work. And people filled that time with stories that helped them remember, imagine and understand one another. The dark, held at a gentle distance, became a space for connection.",
+   "show": {
+    "type": "quote",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "text": "The fire turned the night into a time for stories",
+    "by": "The idea behind Embers of society"
+   }
+  },
+  {
+   "say": "It's worth pausing on what that might mean. The fire gave people evening hours that weren't needed for work. Stories told in those hours carried memories of people and places far away. The shared mood around the fire was calmer than the bustle of the day. And listening to stories, night after night, may have helped people understand one another a little better.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "title": "What firelight may have given us",
+    "items": [
+     "Time that wasn't needed for work",
+     "Stories that carry memory",
+     "A shared, calmer mood",
+     "Practice in understanding one another"
+    ]
+   }
+  },
+  {
+   "say": "But the fire wasn't the only thing that made the night feel safer. There was also the simple fact that people slept together, in groups. And a group at night has an advantage that a single sleeper doesn't. Someone is almost always a little bit awake.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "cap": "Not only stories",
+    "sub": "Who keeps watch"
+   }
+  },
+  {
+   "say": "That idea, that someone is always a little awake, sounds like a comforting guess. But a few years ago, a group of researchers actually measured it. And the result was more striking than you might expect.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "n": 9,
+    "title": "Someone is always awake"
+   }
+  },
+  {
+   "say": "In 2017, a team led by the anthropologist David Samson published a study in the Proceedings of the Royal Society B. They worked with the Hadza, a hunter-gatherer people in Tanzania. Adults in one camp wore small monitors on their wrists that tracked when they were asleep and when they were awake, over about twenty nights.",
+   "show": {
+    "type": "study",
+    "sprite": "A10",
+    "bg": "autumn_overlook",
+    "who": "David Samson and colleagues",
+    "where": "Proceedings of the Royal Society B, 2017",
+    "what": "Tracked the sleep of adults in a Hadza hunter-gatherer camp in Tanzania with wrist-worn monitors over about 20 nights"
+   }
+  },
+  {
+   "say": "The result was remarkable. Over all those nights put together, the time when every adult in the camp was asleep at the same moment came to only about eighteen minutes. For the rest of the time, at least one person was awake, or very lightly dozing.",
+   "show": {
+    "type": "stat",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "title": "Everyone asleep at once",
+    "big": "About 18 minutes",
+    "label": "In total, over about 20 nights in one Hadza camp"
+   }
+  },
+  {
+   "say": "Ilse does the sum out loud when Maren tells her. \"Twenty nights,\" she says, \"and only about eighteen minutes when everyone was asleep. That's less than one minute a night.\" It's a startling thought. In that camp, the night was almost never left completely unattended. There was nearly always someone, somewhere, half listening to the dark.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "cap": "Ilse does the sum",
+    "sub": "Eighteen minutes"
+   }
+  },
+  {
+   "say": "Why would that be? Partly because people simply differ in their sleep timing. Some are early birds and some are night owls. Older and younger adults tend to sleep at somewhat different hours. And almost everyone wakes briefly now and then. Put a group of people together, and these small differences cover the night like overlapping shifts.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "rooftop_dusk",
+    "title": "Why someone was awake",
+    "items": [
+     "Early sleepers and late sleepers",
+     "Older and younger adults differ",
+     "People wake briefly in the night",
+     "Together, the gaps are covered"
+    ]
+   }
+  },
+  {
+   "say": "The researchers suggested that this variation might once have worked like a natural night watch, a sentinel system that nobody had to organise. Nobody draws up a rota. Nobody stands guard all night with a spear. And yet, between them, the group is rarely completely unaware of what's happening around it. It's worth adding that this was one camp, studied over a few weeks, so it shows a pattern rather than a rule for all people everywhere. But it's a striking pattern all the same.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "cap": "A night watch",
+    "sub": "Without a rota"
+   }
+  },
+  {
+   "say": "Maren recognises this at once. On the long crossings, someone is always awake on the ferry, even when the passengers are dozing in their seats. \"I've never thought of it as ancient,\" she says. \"I just thought of it as my job.\" Ilse laughs softly. \"Maybe it's both.\"",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "cafe_sunset",
+    "cap": "Maren's crew",
+    "sub": "The same pattern on the boat"
+   }
+  },
+  {
+   "say": "This is one of the oldest comforts we have. When there are others nearby, the dark is shared. If something happens, someone will hear it. Someone will wake. You don't have to be the one who listens for everything, all night long.",
+   "show": {
+    "type": "quote",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "text": "Safety in numbers",
+    "by": "An old comfort"
+   }
+  },
+  {
+   "say": "And that helps explain something many people feel without quite knowing why. Being in the dark with others, in a cabin full of friends or a house with family asleep in the next room, feels very different from being in the dark alone. The darkness is exactly the same. What has changed is who is keeping watch.",
+   "show": {
+    "type": "photo",
+    "file": "lf68_b07_02.jpg",
+    "cap": "Shelters at dusk"
+   }
+  },
+  {
+   "say": "When you're alone at night, there's no group to share the listening. Every creak in the floor is yours to explain. Every distant noise is yours to judge. The old system that half expects someone else to be awake finds that nobody is. And so, perhaps, it stays a little more alert itself. That doesn't mean that sleeping alone is unsafe. For most of us, it's perfectly safe. It simply means that an old part of us may not have caught up with that fact yet.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "cap": "Alone in the dark",
+    "sub": "Every sound is yours"
+   }
+  },
+  {
+   "say": "Ilse remembers her first flat, when she moved to the city to train as a teacher. She had never slept in a home on her own before. For the first few weeks, she would lie awake listening to the pipes and the neighbours' footsteps, and once she got up to check the front door twice. \"Nothing was wrong,\" she says. \"I just felt very, very alone.\"",
+   "show": {
+    "type": "char",
+    "sprite": "N05",
+    "bg": "bedroom_night",
+    "cap": "Ilse's first flat",
+    "sub": "A quieter memory"
+   }
+  },
+  {
+   "say": "So what can we take from this? Company really does seem to calm the night. Sounds feel smaller when someone else might hear them too. When you're alone, the mind tends to listen harder, and that's not a weakness. And even a gentle voice, a story, or the knowledge that someone is within reach can soften that feeling a little.",
+   "show": {
+    "type": "list",
+    "sprite": "A03",
+    "bg": "attic_rain",
+    "title": "What this means for you",
+    "items": [
+     "Company really is calming",
+     "Shared sounds feel smaller",
+     "Alone, the mind listens harder",
+     "A familiar voice can help"
+    ]
+   }
+  },
+  {
+   "say": "Tonight, on her crossing, Maren will be the one who's awake. Below her, the passengers will doze with their coats over their knees and their bags at their feet. Most of them won't think about the dark river at all. They don't need to. Someone up in the warm little wheelhouse is keeping watch, just as someone has kept watch on countless nights before.",
+   "show": {
+    "type": "char",
+    "sprite": "N19",
+    "bg": "cabin_fireplace",
+    "cap": "Maren's crossing",
+    "sub": "Shared watch"
+   }
+  },
+  {
+   "say": "But there's one more twist to this. It turns out that when we sleep somewhere new, the brain may keep a watch of its own, even with nobody else to help. And it seems to do it in a very surprising way, with only one half of itself.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "cap": "A new place",
+    "sub": "The watch inside you"
+   }
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "id": "lf68_b05",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "So the body has its alarm, and in the dark, it seems a little readier to ring. But before we go any further, it's worth asking a simple question. What exactly is that alarm reacting to? Darkness on its own can't hurt anyone. A black room is just a room with the light taken out of it. The furniture is where it was, and the floor is still the floor.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "cap": "Not the dark itself",
+    "sub": "Something else"
+   }
+  },
+  {
+   "say": "Maren once put it plainly to her sister. \"On the river at night, I'm never afraid of the dark,\" she said. \"I'm afraid of what I can't see in it.\" Ilse thought about that for a long time afterwards. Her pupils said almost the same thing, only in smaller words. It isn't the black. It's what the black might be hiding.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "cap": "Maren's answer",
+    "sub": "What is out there"
+   }
+  },
+  {
+   "say": "And that brings us to one of the most interesting ideas in the psychology of fear. Perhaps what unsettles us at night is not darkness at all, but uncertainty. Not knowing. The quiet gap between what is there and what we can confirm is there.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "n": 7,
+    "title": "The weight of not knowing"
+   }
+  },
+  {
+   "say": "Think about what darkness actually removes. It takes away detail and colour, as we saw with the eye. It blurs distance and depth, so you can't easily tell whether a shape is near or far. It takes away the quick glance that says all is well. And it quietly removes a feeling of control, because you can no longer check things at a moment's notice.",
+   "show": {
+    "type": "list",
+    "sprite": "A03",
+    "bg": "bedroom_night",
+    "title": "What darkness takes away",
+    "items": [
+     "Detail and colour",
+     "Distance and depth",
+     "The quick glance that says all is well",
+     "A feeling of control"
+    ]
+   }
+  },
+  {
+   "say": "In 2013, two researchers at the University of Wisconsin-Madison, Dan Grupe and Jack Nitschke, published a long review in the journal Nature Reviews Neuroscience. Its title was Uncertainty and anticipation in anxiety. They gathered research suggesting that anxiety is closely tied to how we handle threats that might or might not happen. And the waiting, the not knowing, seems to play a large part in it.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "who": "Dan Grupe and Jack Nitschke",
+    "where": "University of Wisconsin-Madison, Nature Reviews Neuroscience, 2013",
+    "what": "Reviewed how uncertainty about possible threats shapes anxiety, and why anticipation can weigh so heavily"
+   }
+  },
+  {
+   "say": "You probably know this from ordinary life. The minutes before a phone call with important news can feel harder than the news itself. The sound of footsteps on the stairs can be more unsettling than seeing who is actually coming up. When something is uncertain, the mind keeps it open, turning it over, quietly preparing for several outcomes at once.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "cap": "The waiting room",
+    "sub": "Before the news"
+   }
+  },
+  {
+   "say": "In plain words, the review describes an anxious mind as one that finds uncertainty especially hard to sit with. It tends to expect bad outcomes more readily, and it keeps searching for information that would settle the matter. And at night, in the dark, that settling information is exactly what isn't available.",
+   "show": {
+    "type": "quote",
+    "sprite": "N01",
+    "bg": "bedroom_night",
+    "text": "Not knowing is its own kind of weight",
+    "by": "The idea behind the review"
+   }
+  },
+  {
+   "say": "Ilse has noticed this in her classroom. On grey winter afternoons, she sometimes reads to the children with only one small lamp switched on. Most of them love it. But one or two always glance at the dark corner behind the bookshelf. \"What's there?\" a boy asked her once. \"Nothing,\" she said. \"Just the corner.\" He nodded politely, but he kept looking.",
+   "show": {
+    "type": "char",
+    "sprite": "N18",
+    "bg": "cabin_fireplace",
+    "cap": "Ilse's reading corner",
+    "sub": "One small lamp"
+   }
+  },
+  {
+   "say": "Notice what that boy was actually doing. He wasn't really afraid of the corner itself. He was afraid of not being sure about it. Every glance was a small attempt to check, to close the question. And because the corner stayed dark, the question never quite closed. That's the heart of it. Uncertainty doesn't settle on its own. It keeps asking to be looked at.",
+   "show": {
+    "type": "char",
+    "sprite": "N19",
+    "bg": "cabin_fireplace",
+    "cap": "What the boy was doing",
+    "sub": "Checking, again and again"
+   }
+  },
+  {
+   "say": "A few years later, in 2016, a psychologist at the University of Regina in Canada, R. Nicholas Carleton, published a paper with a memorable title. It asked whether fear of the unknown might be one fear to rule them all. He argued that fear of the unknown could be one of the most basic fears we have, and that it might sit quietly beneath many other fears and worries.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "who": "R. Nicholas Carleton",
+    "where": "University of Regina, Journal of Anxiety Disorders, 2016",
+    "what": "Argued that fear of the unknown may be a basic fear that sits beneath many other fears and worries"
+   }
+  },
+  {
+   "say": "If he's right, then many fears that look different on the surface may share a root. A strange noise downstairs at night. The first evening in an unfamiliar town. Waiting for news. Looking down into deep, dark water. In each one, the frightening part isn't something we can see. It's the empty space where information should be.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "title": "Fears that may share a root",
+    "items": [
+     "A strange noise at night",
+     "A first evening in a new town",
+     "Waiting for news",
+     "Looking into deep water"
+    ]
+   }
+  },
+  {
+   "say": "It's worth being careful here. Carleton's paper was an argument built from earlier research, rather than a single experiment that settled the matter. Not every researcher would put it so strongly. But the idea fits so many everyday moments that it's easy to see why it caught on. And it explains rather neatly why a dark room can feel so different from a lit one.",
+   "show": {
+    "type": "char",
+    "sprite": "A18",
+    "bg": "attic_rain",
+    "cap": "A careful note",
+    "sub": "An argument, not a verdict"
+   }
+  },
+  {
+   "say": "There's a second part to this story, and it's about what the brain does when information is missing. It doesn't simply leave a blank, the way a page might. It fills the gap with something. And to understand how, we need to look at a newer way of thinking about how the brain works at all.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "The brain and a blank",
+    "sub": "Filling the gap"
+   }
+  },
+  {
+   "say": "In 2013, the philosopher Andy Clark, then at the University of Edinburgh, published a long paper in Behavioral and Brain Sciences with the cheerful title Whatever next? It brought together a growing idea in brain science. The brain is not a camera waiting for pictures to arrive. It's more like a prediction machine, always guessing what it is about to see, hear and feel, and then checking those guesses against what actually comes in.",
+   "show": {
+    "type": "study",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "who": "Andy Clark",
+    "where": "University of Edinburgh, Behavioral and Brain Sciences, 2013",
+    "what": "Described the brain as a prediction machine that constantly guesses what it is about to sense and checks those guesses"
+   }
+  },
+  {
+   "say": "In plain words, it goes something like this. The brain makes a best guess about the world. The senses send in evidence. Where the evidence doesn't match the guess, the guess gets updated. And here's the important part for tonight. When the evidence is weak, as it is in the dark, the guess has much more say in what we end up seeing.",
+   "show": {
+    "type": "list",
+    "sprite": "A03",
+    "bg": "attic_rain",
+    "title": "The predicting brain, in plain words",
+    "items": [
+     "The brain makes a best guess",
+     "The senses send in evidence",
+     "Mismatches update the guess",
+     "Weak evidence leaves the guess in charge"
+    ]
+   }
+  },
+  {
+   "say": "You can see a daytime version of this on a misty morning. A post at the end of a field looks for a moment like someone standing there. A bin bag by a gate looks like a sleeping dog. Then the mist thins, more evidence arrives, and the guess quietly corrects itself. At night, the mist never really lifts, so the first guess can linger.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "cap": "A misty morning",
+    "sub": "The same thing, by day"
+   }
+  },
+  {
+   "say": "Which brings us back to Maren. During her longer runs she stays in a small rented room near the ferry dock. One night she woke at around three in the morning, and there, on the back of the door, stood a tall figure with its shoulders slightly hunched. For one long second, she didn't breathe at all.",
+   "show": {
+    "type": "photo",
+    "file": "lf68_b05_01.jpg",
+    "cap": "A coat on a door"
+   }
+  },
+  {
+   "say": "Then her eyes caught up. It was her coat, the heavy one she wears in the wheelhouse, hanging from the hook where she'd left it. She laughed quietly at herself in the dark. But her heart kept racing for a good while afterwards, long after she knew perfectly well what she was looking at.",
+   "show": {
+    "type": "char",
+    "sprite": "N05",
+    "bg": "bedroom_night",
+    "cap": "One long second",
+    "sub": "Then the coat"
+   }
+  },
+  {
+   "say": "Nothing was wrong with Maren's brain. It did exactly what a predicting brain should do. It received a dim, vague outline about the height of a person, standing by a door, in a room where a person might plausibly stand. And it offered its best guess. In the light, that guess would have been corrected in a fraction of a second. In the dark, it lasted long enough to feel.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "cap": "What her brain did",
+    "sub": "A reasonable guess"
+   }
+  },
+  {
+   "say": "This happens to almost everyone. A dressing gown becomes a person. A pile of clothes on a chair becomes a crouching animal. A branch outside the window becomes someone waiting. Shapes in dim light are open to interpretation, and the brain tends to interpret them, quite quickly, as figures.",
+   "show": {
+    "type": "photo",
+    "file": "lf68_b05_02.jpg",
+    "cap": "Shapes in the half-light"
+   }
+  },
+  {
+   "say": "That's a lovely thing to understand, because it changes the meaning of the moment. When you see something in a dark room, part of what you're seeing is your own expectation. It isn't a sign that something is there. It's a sign that your brain is working hard to fill a gap, the best way it knows.",
+   "show": {
+    "type": "quote",
+    "sprite": "N10",
+    "bg": "bedroom_night",
+    "text": "In the dark, the guess speaks louder",
+    "by": "The predicting brain at night"
+   }
+  },
+  {
+   "say": "Ilse uses this gently with her pupils. When a child says there's something in the corner, she doesn't argue. She asks, \"What do you think it looks like?\" They describe it together, quite seriously. Then she switches on the lamp, and they look at what the shape really was. Over time, the children start doing it themselves, half laughing. \"It's probably the coat again.\"",
+   "show": {
+    "type": "char",
+    "sprite": "N18",
+    "bg": "cabin_fireplace",
+    "cap": "Ilse's trick",
+    "sub": "Naming the guess"
+   }
+  },
+  {
+   "say": "There's still an open question in all of this. If the brain is guessing, why does it so often guess something alive? Why a figure, and not a pile of laundry? Why something watching, rather than something harmless? The answer seems to lie far back in our past, long before bedrooms and doors and coats on hooks.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "cap": "But why a figure",
+    "sub": "A deeper question"
+   }
+  }
+ ]
+}

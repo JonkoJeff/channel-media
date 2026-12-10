@@ -1,0 +1,244 @@
+{
+ "id": "lf68_b01",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Picture a small ferry crossing a wide river late at night. In the wheelhouse, the pilot reaches over and dims every light, until the windows turn black and the water seems to disappear. She has done this a thousand times, and she knows exactly where the far bank is. And still, for a few seconds, her heart beats a little faster.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "bedroom_night",
+    "cap": "The lights go out",
+    "sub": "A pulse that knows better"
+   }
+  },
+  {
+   "say": "That small jump in the chest isn't a flaw in her, and it isn't childish. It's one of the oldest conversations in the human brain, the one between your eyes, your memory and your alarm system. Tonight, we're going to listen in on that conversation, slowly and calmly, and find out what the dark is really doing to you.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "attic_rain",
+    "cap": "Here's what's really going on",
+    "sub": "Not a silly fear"
+   }
+  },
+  {
+   "say": "Tonight, we'll explore why so many children are afraid of the night, and why adults never quite lose a trace of it. We'll look at what your eyes actually do when the light goes, and why the edge of your vision seems to move. We'll see why the body startles more easily in the dark, and why the unknown can feel heavier than any monster. And we'll visit our ancestors after sunset, before learning how to make friends with the dark again.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "title": "Tonight, we'll explore",
+    "items": [
+     "Why so many children fear the night",
+     "What your eyes do when the light goes",
+     "Why the body startles more in the dark",
+     "Why the unknown feels so heavy",
+     "What our ancestors faced after sunset",
+     "How to make friends with the dark"
+    ]
+   }
+  },
+  {
+   "say": "Our pilot has a name. She's Maren, and she's imagined, a character we'll use tonight to make the science feel less like a textbook. Maren steers a small night ferry across a river, back and forth, until the early hours of the morning. She loves the work, and she loves the quiet. And she has never fully understood why the moment the lights go off still asks something of her.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "cap": "Meet Maren",
+    "sub": "An imagined pilot"
+   }
+  },
+  {
+   "say": "Maren has a sister, Ilse, who is also imagined. Ilse teaches at a primary school, with a class of small children who have very strong opinions about the dark. Some of them won't walk down the corridor if its light is off. Some of them ask her, quite seriously, what lives under the stairs. Ilse answers every question with patience, and lately she has started to wonder what the honest answers are.",
+   "show": {
+    "type": "char",
+    "sprite": "N02",
+    "bg": "cabin_fireplace",
+    "cap": "Meet Ilse",
+    "sub": "Her sister, the teacher"
+   }
+  },
+  {
+   "say": "On the river, the night is very large. The far bank is a thin line of lights, and the water in between is simply black. From the wheelhouse, Maren can see the shapes of the buoys only when the ferry's beam happens to find them. Everything else is something she knows rather than something she sees. And that difference, between knowing and seeing, turns out to matter a great deal.",
+   "show": {
+    "type": "photo",
+    "file": "lf68_b01_01.jpg",
+    "cap": "The river after midnight"
+   }
+  },
+  {
+   "say": "Here's the puzzle we'll keep returning to. Maren knows the river is safe, and her thinking mind is completely calm. And yet another part of her reacts as if something might be out there. How can one person hold both of those at once? Before this part of the night is over, you'll have the first piece of the answer.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "text": "Knowing is not the same as seeing",
+    "by": "The quiet puzzle of tonight"
+   }
+  },
+  {
+   "say": "Before we go any further, here are a few honest notes, so you know what kind of evening this is going to be.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "n": 1,
+    "title": "A few honest notes"
+   }
+  },
+  {
+   "say": "Maren and Ilse are imagined, though the science around them is real. Many of the studies we'll meet were small, or done with particular groups of people, so we'll hold their findings gently. Fear of the dark is very personal, and it comes in many sizes. And nothing tonight is medical advice. If fear is making your life hard, a doctor or a therapist is the right person to talk to.",
+   "show": {
+    "type": "list",
+    "sprite": "A10",
+    "bg": "living_room_day",
+    "title": "Honest notes",
+    "items": [
+     "Maren and Ilse are imagined",
+     "Many studies here are small",
+     "Fear is personal and varied",
+     "This is not medical advice"
+    ]
+   }
+  },
+  {
+   "say": "You don't need to concentrate tonight. If your mind drifts, let it drift. If you fall asleep halfway through, that's perfectly fine, because the later part of this video is slower and quieter on purpose. Think of it as sitting beside someone in a warm room, while the night comes down softly outside the window.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "cap": "How to listen",
+    "sub": "No need to stay awake"
+   }
+  },
+  {
+   "say": "Back in the wheelhouse, Maren's routine is always the same. She checks the instruments, she glances at the chart, and then she turns the lights down so her eyes can see the water instead of her own reflection in the glass. It's a practical habit that every night pilot learns sooner or later. A bright cabin makes the outside world vanish.",
+   "show": {
+    "type": "photo",
+    "file": "lf68_b01_02.jpg",
+    "cap": "The wheelhouse, dimmed"
+   }
+  },
+  {
+   "say": "In those first seconds after the lights go down, Maren is almost blind. The windows are flat and dark, and her instruments glow faintly. Then, little by little, the river comes back: a pale ripple, the edge of a buoy, the faint line where the sky meets the bank. Her eyes are changing, and we'll look at exactly how a little later tonight.",
+   "show": {
+    "type": "char",
+    "sprite": "A18",
+    "bg": "rooftop_dusk",
+    "cap": "The first few seconds",
+    "sub": "Blind for a moment"
+   }
+  },
+  {
+   "say": "Ilse calls her one evening, before a shift. \"One of my pupils asked me today why the dark is scary,\" she says, \"and I realised I didn't really know.\" Maren laughs softly. \"I steer through it every night, and I don't know either.\" They agree to find out together, and that is how this whole evening begins.",
+   "show": {
+    "type": "char",
+    "sprite": "N18",
+    "bg": "cafe_sunset",
+    "cap": "Ilse on the phone",
+    "sub": "A question from class"
+   }
+  },
+  {
+   "say": "It's tempting to think of fear of the dark as something we grow out of, like a fear of thunder or of the bath drain. But many adults will quietly admit that a dark house still feels different from a lit one. A noise at night sounds louder. A shadow on the landing takes a moment longer to make sense. Most of us simply learn not to mention it.",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "cap": "Not just children",
+    "sub": "A grown-up version"
+   }
+  },
+  {
+   "say": "That grown-up unease is worth taking seriously, because it has a very long history. Long before there were houses, streetlights and locks on doors, people spent a large part of every day in darkness. The brain you're using right now was shaped during those nights. So when you feel a flicker of unease in a dark room, you're feeling something very old.",
+   "show": {
+    "type": "quote",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "text": "A feeling with a history",
+    "by": "Older than houses"
+   }
+  },
+  {
+   "say": "Tonight, it will help to keep three ideas in mind. First, in the dark your eyes really do see less, and they see differently. Second, your mind doesn't like gaps, so it fills them with guesses. Third, your body's alarm system seems to wake up more easily when the light goes. Each of these is useful on its own, and together they make the dark feel like much more than an absence of light.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "autumn_overlook",
+    "title": "Three things meet in the dark",
+    "items": [
+     "Eyes that see less",
+     "A mind that fills the gaps",
+     "An alarm that wakes more easily"
+    ]
+   }
+  },
+  {
+   "say": "And that brings us back to Maren's puzzle. How can she know the river is safe and still feel her pulse rise? Part of the answer is that the brain doesn't work at a single speed. Some parts react very quickly, before the slower, thinking parts have finished checking the facts. In the dark, with so much less to see, that quick reaction simply has more room.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "Back to the puzzle",
+    "sub": "Two speeds in one mind"
+   }
+  },
+  {
+   "say": "That might sound unsettling, but it's actually rather reassuring. The quick reaction isn't there to torment you. It's a guard that would rather check a hundred harmless shadows than miss one real danger. Once you understand how it works, you can thank it quietly, and then gently tell it that everything is alright.",
+   "show": {
+    "type": "char",
+    "sprite": "A20",
+    "bg": "rooftop_dusk",
+    "cap": "A reassuring thought",
+    "sub": "The alarm is on your side"
+   }
+  },
+  {
+   "say": "Here's a thought to keep nearby as the evening goes on. The room around you doesn't change when the light goes out. The chair is still a chair, and the door is still a door. What changes is how much of it reaches you. Almost everything we'll talk about tonight lives in that small gap between what is there and what you can see.",
+   "show": {
+    "type": "quote",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "text": "The dark is not empty, only unseen",
+    "by": "A thought to keep nearby"
+   }
+  },
+  {
+   "say": "Ilse thinks about her class. Some of her pupils sleep with a light on. Some want the door left open exactly a hand's width. One little boy insists that his teddy bear stands guard all night. \"They're all inventing ways to feel safe,\" she tells Maren. \"That's actually quite clever of them.\" It is clever, and researchers have noticed the same thing.",
+   "show": {
+    "type": "char",
+    "sprite": "N11",
+    "bg": "cabin_fireplace",
+    "cap": "Ilse's classroom",
+    "sub": "Small inventors of safety"
+   }
+  },
+  {
+   "say": "The first questions Ilse wants answered are simple ones. Is her class unusual? Or are night-time fears something that almost every child goes through? And when children are afraid at night, what exactly is it that frightens them? Researchers have asked children and their parents exactly these questions, and the answers are more striking than you might expect.",
+   "show": {
+    "type": "list",
+    "sprite": "A05",
+    "bg": "autumn_overlook",
+    "title": "What Ilse wants to know",
+    "items": [
+     "Is my class unusual?",
+     "How many children feel this?",
+     "What exactly are they afraid of?"
+    ]
+   }
+  },
+  {
+   "say": "Maren pulls away from the landing. Its lights slide slowly behind her, and the black water opens up ahead. Her pulse lifts, just a little, the way it always does, and she lets it. While the ferry finds its way across, we'll start with the children, and with what happens when you simply ask them what frightens them at night.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "The ferry leaves the bank",
+    "sub": "Into the dark water"
+   }
+  }
+ ]
+}

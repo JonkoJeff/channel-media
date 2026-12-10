@@ -1,0 +1,241 @@
+{
+ "id": "lf68_b09",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "So part of the brain keeps a quiet watch on the first night somewhere new. That sounds sensible enough: a strange room, strange sounds, a little extra care. But when Maren tells her sister about it over the phone, Ilse goes quiet for a moment. \"Some of my pupils,\" she says, \"seem to keep that watch every single night. And not only children.\" It's a fair point, and it brings us to a gentler, more personal question.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "cabin_fireplace",
+    "cap": "A watch that won't stand down",
+    "sub": "Ilse's question"
+   }
+  },
+  {
+   "say": "So far, we've been talking about a feeling that almost everyone knows, the little prickle of unease when the lights go out. But for some people, the feeling is much bigger than a prickle. It can fill the whole evening, and sometimes the whole night. Let's spend a little time with them now, carefully and kindly.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A13",
+    "bg": "rooftop_dusk",
+    "n": 11,
+    "title": "When it is more than unease"
+   }
+  },
+  {
+   "say": "It helps to separate three words that we often use as if they meant the same thing. Fear is usually described as a response to something here and now, like a sudden noise in the hall. Anxiety is a longer, vaguer unease about what might happen. And a phobia is a fear that is out of proportion to the actual danger, and that starts to get in the way of ordinary life.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "title": "Three words that often get mixed up",
+    "items": [
+     "Fear: a response to something here and now",
+     "Anxiety: a longer unease about what might come",
+     "Phobia: a fear out of proportion that gets in the way of life"
+    ]
+   }
+  },
+  {
+   "say": "Most of us sit somewhere comfortably in the middle. We might prefer the landing light left on, or walk a little faster across a dark car park. We might check the back door twice before bed. That isn't a disorder. It's the old smoke detector we met earlier, doing its slightly overeager job, and then quieting down again once we're inside and the kettle is on.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "cap": "Where most of us sit",
+    "sub": "Somewhere in the middle"
+   }
+  },
+  {
+   "say": "There is a name that sometimes gets used for the more intense version. Nyctophobia comes from the Greek word for night, and people use it for a strong, lasting fear of the dark. You won't usually find it as a separate diagnosis in the clinical manuals. Clinicians tend to describe it under the broader heading of a specific phobia, which simply means a phobia of one particular thing or situation.",
+   "show": {
+    "type": "quote",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "text": "Nyctophobia",
+    "by": "A name for an intense fear of the dark"
+   }
+  },
+  {
+   "say": "In plain words, clinicians tend to look for a handful of things. The fear is strong, and it shows up reliably, almost every time. It's out of proportion to the actual danger. The person avoids the situation, or gets through it with real distress. It has lasted a long time, not just a rough week. And it causes real trouble in daily life, with sleep, with school or work, or with the people around them.",
+   "show": {
+    "type": "list",
+    "sprite": "A03",
+    "bg": "attic_rain",
+    "title": "A specific phobia, in plain words",
+    "items": [
+     "The fear is strong and comes back reliably",
+     "It is out of proportion to the real danger",
+     "The situation is avoided, or endured with distress",
+     "It lasts a long time, not just a bad week",
+     "It disrupts sleep, work, school or relationships"
+    ]
+   }
+  },
+  {
+   "say": "Think of someone who can't fall asleep unless every lamp in the flat is burning. Someone who turns down an evening invitation because the walk home would be in the dark. Someone who lies awake for hours, listening, long after the house has gone still. For them, the dark isn't a mild unease that comes and goes. It has quietly started to shape their days, and their nights.",
+   "show": {
+    "type": "photo",
+    "file": "lf68_b09_01.jpg",
+    "cap": "A small light left on"
+   }
+  },
+  {
+   "say": "If that sounds familiar, it's worth saying clearly that there is nothing shameful in it. It isn't a sign of weakness, and it isn't childish. It's the same ancient alarm system that all of us carry, simply turned up louder and left on for longer. The difference between ordinary unease and a phobia is mostly a matter of degree, and of how much it costs you.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "Not a weakness",
+    "sub": "A matter of degree"
+   }
+  },
+  {
+   "say": "Ilse thinks of a boy in her class last winter. He was bright and funny in the daytime, but he dreaded the school's overnight trip so much that he talked about it for weeks. He asked her, more than once, whether the lights in the sleeping room would stay on. She told him she would find out, and she did. Small, honest answers like that seemed to help him more than any speech about being brave.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "Ilse's classroom",
+    "sub": "The boy by the window"
+   }
+  },
+  {
+   "say": "Being afraid of the dark as a child is far more common than most parents think. In the work by Peter Muris and colleagues, published in 2001, roughly three in four children between the ages of 4 and 12 reported some kind of night-time fear. Most of those fears were mild. A child who is wary of the dark is, statistically speaking, a very ordinary child.",
+   "show": {
+    "type": "stat",
+    "sprite": "A18",
+    "bg": "attic_rain",
+    "title": "Children with night-time fears",
+    "big": "Roughly 3 in 4",
+    "label": "In one study, of children aged 4 to 12"
+   }
+  },
+  {
+   "say": "The encouraging part is what tends to happen next. For most children, night-time fears seem to fade with age. They soften as children grow, as they learn what the noises in the house really are, and as they gather a long record of nights that ended perfectly well. The fear that filled a five-year-old's bedroom often barely registers for the same person at fifteen.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "cap": "Growing out of it",
+    "sub": "The usual path"
+   }
+  },
+  {
+   "say": "But not every child simply grows out of it, and some adults carry it with them. So what helps? In 2007, a team of researchers, including Neville King, Eleonora Gullone and Peter Muris, published a review in the journal Clinical Psychology Review. They gathered what was known about treating children's night-time fears, and they looked honestly at how strong that evidence really was.",
+   "show": {
+    "type": "study",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "who": "Gordon, King, Gullone, Muris and Ollendick",
+    "where": "Clinical Psychology Review, 2007",
+    "what": "Reviewed how children's night-time fears have been treated, and how strong that evidence really is"
+   }
+  },
+  {
+   "say": "The approaches they described were mostly gentle and practical. Gradual exposure, which means meeting the dark in small, manageable steps rather than all at once. Coping skills, like calm self-talk and slow breathing. Small rewards for small brave steps. And parents closely involved, supporting the child rather than pushing or dismissing. The thread running through all of it was patience, and practice.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "title": "Approaches the review described",
+    "items": [
+     "Gradual, gentle steps into the dark",
+     "Coping skills, like calm self-talk and slow breathing",
+     "Small rewards for small brave steps",
+     "Parents involved and supportive"
+    ]
+   }
+  },
+  {
+   "say": "The thinking behind gradual exposure is simple, even if doing it isn't always easy. Each time you stay with a little bit of darkness, and nothing bad happens, the brain collects a small piece of new evidence. Over many nights, those pieces add up. The alarm doesn't have to be argued with. It slowly learns, from experience, that it's allowed to stand down.",
+   "show": {
+    "type": "quote",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "text": "Step by step, the dark becomes familiar",
+    "by": "The idea behind gradual exposure"
+   }
+  },
+  {
+   "say": "The review was also honest about its limits. The authors pointed out that many of the studies were small, and that the field needed a modern, well-designed randomised trial, which is even in the title of their paper. So the fair summary is this. Gentle, step-by-step approaches are the usual starting point, and they make good sense, but the research behind them for night-time fears is still growing.",
+   "show": {
+    "type": "char",
+    "sprite": "A18",
+    "bg": "cabin_fireplace",
+    "cap": "An honest caveat",
+    "sub": "The evidence is still growing"
+   }
+  },
+  {
+   "say": "It's also worth noticing what the gentle approaches leave out. They don't involve being shut in a pitch-black room and told to get over it. They don't involve teasing, or being told that a fear is silly. Being rushed or mocked tends to teach the alarm the opposite lesson, that the dark really is a place where bad things happen. Small steps, taken with someone kind nearby, ask far less of a frightened brain.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "cap": "What tends not to help",
+    "sub": "Pushing too hard"
+   }
+  },
+  {
+   "say": "Ilse, for her part, didn't need a trial to see what helped her boy. She let him choose a little torch for the trip. They practised as a whole class, sitting for a minute with the blinds drawn and the lights off, telling each other what they could still see. By the end of the week, he was the one who asked to flick the light switch, with a grin on his face.",
+   "show": {
+    "type": "photo",
+    "file": "lf68_b09_02.jpg",
+    "cap": "Stars cut from card"
+   }
+  },
+  {
+   "say": "Adults rarely talk about this, which is a shame, because quite a few of us quietly carry a grown-up version. It might show up as a radio left on all night, or a phone screen glowing beside us, or a habit of staying up until sheer tiredness wins. None of those is wrong in itself. But if the habits have become a careful fence around the dark, it can help to notice that, gently and without judgement.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "bedroom_night",
+    "cap": "The grown-up version",
+    "sub": "Quiet habits"
+   }
+  },
+  {
+   "say": "For adults, the picture is much the same. If a fear of the dark is costing you sleep night after night, if it keeps you from going places, or if it comes with panic that feels overwhelming, then it's worth speaking to your doctor or to a qualified therapist. That isn't an overreaction. Fears like this are well understood, and support is usually available.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "cap": "When to ask for help",
+    "sub": "A gentle signpost"
+   }
+  },
+  {
+   "say": "And a quiet reminder, since we're on the subject. Everything you hear tonight is meant for curiosity and comfort. It isn't medical advice, and it can't replace a conversation with someone who knows you and your situation. If anything here touches something heavy for you, please take it as a kind nudge to reach out to a professional.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "text": "This is not medical advice",
+    "by": "A gentle reminder"
+   }
+  },
+  {
+   "say": "Maren, listening to all this, places herself honestly on the scale. Her pulse still lifts a little when the wheelhouse goes dark. But it settles again within a minute or two, and she has never once turned down a night shift because of it. \"So I'm ordinary,\" she says. Ilse laughs softly. \"Wonderfully ordinary.\" And most of us, it seems, are exactly that.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "cap": "Maren's own scale",
+    "sub": "Wonderfully ordinary"
+   }
+  },
+  {
+   "say": "Then Maren says something that makes her sister pause. \"You know, I meet real darkness every night out on the water. Most people almost never do.\" She's right, and that opens a different side of the story. Because for many of us now, the question isn't how dark our nights are. It's whether we still have any proper darkness at all.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "cap": "A bridge to the sky",
+    "sub": "Where has the dark gone?"
+   }
+  }
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "id": "lf68_b06",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "To understand why the guessing brain so often sees a figure, it helps to travel a long way back. For almost all of human history, there were no street lamps, no switches and no glowing screens. When the sun went down, the night was truly dark, lit only by the moon, the stars and whatever fire people could keep going. And in that darkness, our ancestors were not alone.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "cap": "A long way back",
+    "sub": "Before the lamps"
+   }
+  },
+  {
+   "say": "Many of the animals that hunted large mammals were, and still are, most active after sunset. Big cats in particular see far better in low light than we do. For a person walking home late, or resting out in the open, the night was not only unfamiliar. At times, it was genuinely dangerous.",
+   "show": {
+    "type": "photo",
+    "file": "lf68_b06_01.jpg",
+    "cap": "Dusk on the savanna"
+   }
+  },
+  {
+   "say": "Maren thinks about this sometimes when she steps out onto the deck at night. The river is safe. The boat is sound, and she knows every buoy on the route. And yet something in her scans the dark water and the black banks without being asked. \"It's like an old habit,\" she once told Ilse. \"One that's much older than me.\"",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "Maren on the deck",
+    "sub": "An older kind of watchfulness"
+   }
+  },
+  {
+   "say": "And it makes sense that such a habit would exist. We are, at heart, daytime animals. We lean heavily on our eyes, and as we saw earlier, our eyes lose colour and detail when the light goes. Many of the animals that once hunted in the dark had no such problem. So for most of our history, the night was a time when we were at our weakest, and they were at their strongest.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "rooftop_dusk",
+    "cap": "Daytime animals",
+    "sub": "Poorly equipped for the night"
+   }
+  },
+  {
+   "say": "One of the clearest pieces of evidence for that old habit comes from a modern study of a very old danger. It isn't about bedrooms or classrooms at all. It's about the African night, and about the moon.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "n": 8,
+    "title": "Lions and the moon"
+   }
+  },
+  {
+   "say": "In 2011, the ecologist Craig Packer and his colleagues, working from the University of Minnesota, published a study in the journal PLoS ONE. They looked at records of lion attacks on people in Tanzania, gathered over many years. Their question was simple and rather chilling. When do lions attack people, and does the moon make any difference?",
+   "show": {
+    "type": "study",
+    "sprite": "A10",
+    "bg": "autumn_overlook",
+    "who": "Craig Packer and colleagues",
+    "where": "University of Minnesota, PLoS ONE, 2011",
+    "what": "Studied records of lion attacks on people in Tanzania and how they related to the time of night and the phase of the moon"
+   }
+  },
+  {
+   "say": "The pattern was fairly clear. Most of the attacks happened at night, and many of them, it seems, in the evening hours, when people were still out and about. And the moon did appear to matter. Attacks were more common in the darkest evenings, in the days just after the full moon.",
+   "show": {
+    "type": "list",
+    "sprite": "A03",
+    "bg": "autumn_overlook",
+    "title": "What they found",
+    "items": [
+     "Most attacks came after dark",
+     "Many in the evening hours",
+     "More in the darkest evenings",
+     "The moon seemed to matter"
+    ]
+   }
+  },
+  {
+   "say": "Why after the full moon, and not during it? The researchers offered a neat explanation. In the days after the full moon, the moon rises later each evening. That leaves the first hours after sunset dark, just when people are still walking home, cooking or talking outside. So it may be darkness at a busy time of day, more than darkness itself, that mattered most.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "cap": "Why after the full moon",
+    "sub": "A dark first hour"
+   }
+  },
+  {
+   "say": "Maren nods slowly when she hears this, because she knows the moon's timetable better than most people. On the river, she notices which evenings are bright and which ones stay black until late. \"After the full moon,\" she says, \"the first part of the night is the darkest stretch of my shift. I've always felt it, without knowing why.\" Now she has a small piece of the reason.",
+   "show": {
+    "type": "char",
+    "sprite": "N07",
+    "bg": "cabin_fireplace",
+    "cap": "Maren knows the moon",
+    "sub": "A boatwoman's timetable"
+   }
+  },
+  {
+   "say": "The authors suggested that findings like these might help explain why fear of the dark, and our long fascination with the moon, run so deep. For a long stretch of human history, a dark evening was not just uncomfortable. In some places, it was when people were most likely to be hunted.",
+   "show": {
+    "type": "quote",
+    "sprite": "N09",
+    "bg": "autumn_overlook",
+    "text": "A real danger behind an old fear",
+    "by": "The lion study, in short"
+   }
+  },
+  {
+   "say": "Ilse frowns when Maren tells her this. \"So my children are right to be afraid?\" Maren smiles. \"Not of the classroom corner,\" she says. \"But maybe their fear isn't silly. It's just a very old answer to a question nobody asks any more.\" Ilse likes that. She decides she'll remember it the next time a child looks nervously at the window.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "Ilse, unsettled",
+    "sub": "Then thoughtful"
+   }
+  },
+  {
+   "say": "There's another piece to this puzzle. A brain that guesses can make two quite different kinds of mistakes. It can think something is there when it isn't. Or it can think nothing is there when something is. And those two mistakes don't cost the same at all.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "cap": "The cost of being wrong",
+    "sub": "Two kinds of mistakes"
+   }
+  },
+  {
+   "say": "Picture it like this. A false alarm means you jump at a shadow that turns out to be a coat. It costs you a racing heart and a moment of embarrassment. A miss means you shrug off a shape that turns out to be a lion. For our ancestors, that could cost everything. When the costs are so lopsided, it makes sense to lean towards the cheaper mistake.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "title": "Two ways to be wrong",
+    "items": [
+     "A false alarm: you flinch at nothing",
+     "A miss: you ignore a real danger",
+     "One costs a moment of fear",
+     "The other could cost everything"
+    ]
+   }
+  },
+  {
+   "say": "In 2005, the psychiatrist Randolph Nesse, then at the University of Michigan, wrote about this in the journal Evolution and Human Behavior. He gave the idea a memorable name, the smoke-detector principle. His argument was that the body's defences, like fear and anxiety, are often tuned to go off more readily than strictly necessary. A false alarm costs little. Missing a real threat can cost a great deal.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "who": "Randolph Nesse",
+    "where": "University of Michigan, Evolution and Human Behavior, 2005",
+    "what": "Described the smoke-detector principle: defences tuned to give many false alarms, because a missed threat can cost far more"
+   }
+  },
+  {
+   "say": "Think of the smoke alarm in your own kitchen. It goes off when you burn the toast. That's annoying, but nobody would want an alarm that politely waits until the whole house is full of smoke. We put up with the false alarms because the alternative is far worse. Nesse suggested that our fear system may work in a similar way.",
+   "show": {
+    "type": "photo",
+    "file": "lf68_b06_02.jpg",
+    "cap": "A plain smoke alarm"
+   }
+  },
+  {
+   "say": "Ilse laughs at this, because her own smoke alarm is famous in the family. It goes off almost every time she makes toast on a Sunday morning. \"So my brain is like my kitchen,\" she says. \"Loud, a little dramatic, and secretly on my side.\" Maren agrees that this is about right.",
+   "show": {
+    "type": "char",
+    "sprite": "N18",
+    "bg": "living_room_day",
+    "cap": "Burnt toast",
+    "sub": "Ilse knows that sound"
+   }
+  },
+  {
+   "say": "A few years earlier, in 2000, the psychologists Martie Haselton and David Buss had described a related idea in the Journal of Personality and Social Psychology. They called it error management theory. In simple terms, it says that when two kinds of error carry very different costs, evolution may have shaped our minds to lean towards the cheaper one, even if that means being wrong more often.",
+   "show": {
+    "type": "study",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "who": "Martie Haselton and David Buss",
+    "where": "Journal of Personality and Social Psychology, 2000",
+    "what": "Proposed error management theory: when two errors have unequal costs, minds may be biased toward the cheaper one"
+   }
+  },
+  {
+   "say": "You can probably think of everyday moments that look like this. Stepping back from a stick on a path because, for a split second, it looked like a snake. Hearing a knock at the door that turns out to be nothing. Getting up to check the door one more time. Each one costs a little time or a little fear. And each one is the kind of mistake a cautious mind is willing to make.",
+   "show": {
+    "type": "list",
+    "sprite": "A03",
+    "bg": "cabin_fireplace",
+    "title": "The cheaper mistake, in everyday life",
+    "items": [
+     "Mistaking a stick for a snake",
+     "Hearing a knock that wasn't there",
+     "Checking the door one more time",
+     "Small costs, in exchange for safety"
+    ]
+   }
+  },
+  {
+   "say": "Put the two ideas together, and a picture starts to form. A mind that, in the dark, sees figures where there are only shapes, and jumps at sounds that turn out to be nothing, is not a broken mind. It may be a mind shaped by a very long history in which caution paid, and carelessness sometimes didn't.",
+   "show": {
+    "type": "quote",
+    "sprite": "N01",
+    "bg": "rooftop_dusk",
+    "text": "Better many false alarms than one missed lion",
+    "by": "The logic of a cautious mind"
+   }
+  },
+  {
+   "say": "And that answers the question we left open. When Maren's brain saw a tall shape by the door, it guessed person, not coat. Not because it was foolish, but because, for most of our past, guessing person and being wrong was the safer of the two mistakes. The racing heart was simply the price of that caution.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "bedroom_night",
+    "cap": "Back to the coat",
+    "sub": "Why a figure"
+   }
+  },
+  {
+   "say": "So what does this mean for you, on an ordinary night? It means that a jump at a noise, or a flicker of unease in a dark hallway, has deep and understandable roots. False alarms are part of the design, not a fault. A racing heart isn't proof that anything is wrong. And knowing that can make it a little easier to notice the alarm, and let it settle on its own.",
+   "show": {
+    "type": "list",
+    "sprite": "A03",
+    "bg": "cabin_fireplace",
+    "title": "What this means for you",
+    "items": [
+     "Night fears have old roots",
+     "False alarms are part of the design",
+     "A racing heart isn't proof of danger",
+     "You can notice the alarm and let it pass"
+    ]
+   }
+  },
+  {
+   "say": "Ilse has already decided how she'll explain this to her class. \"Your brain has a very keen guard dog,\" she plans to tell them. \"It barks at lots of things, even when there's nothing there. That's its job. It would rather bark at a coat than miss a burglar.\" She thinks the children will like that. And she suspects some of the parents might find it useful too.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "cafe_sunset",
+    "cap": "Ilse's new explanation",
+    "sub": "A kinder story for the children"
+   }
+  },
+  {
+   "say": "But there's one more thing worth noticing. Our ancestors didn't just endure the dark with pounding hearts. They found ways to make it safer and, over time, even pleasant. And two of those ways were wonderfully simple. A fire, and each other.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "cap": "Not only racing hearts",
+    "sub": "What kept people safe"
+   }
+  }
+ ]
+}

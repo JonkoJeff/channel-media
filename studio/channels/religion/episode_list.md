@@ -48,3 +48,4 @@ Deel 4 — Hindu epics
 305. The Great War (Mahabharata: The War of the Cousins)
 306. The Churning of the Ocean (Samudra Manthan)
 307. The Golden Cage (early life of the Buddha)
+308. The Four Encounters (the four sights and the Great Departure of the Buddha)

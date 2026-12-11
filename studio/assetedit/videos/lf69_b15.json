@@ -1,0 +1,242 @@
+{
+ "id": "lf69_b15",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Let's let the day go now, slowly. There is nothing left to work out, and nothing to remember. We'll simply walk through a quiet evening, one gentle step at a time.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "n": 15,
+    "title": "The evening settles"
+   }
+  },
+  {
+   "say": "Imagine the end of a day in a small town. The shops have closed, and the street is damp from an afternoon shower. A few windows are lit, yellow and soft. Somewhere, a door shuts, and the sound carries a long way in the cool air. The town isn't silent. It's simply settling, like someone sitting down after a long walk.",
+   "show": {
+    "type": "photo",
+    "file": "lf69_b15_01.jpg",
+    "cap": "The street at dusk"
+   }
+  },
+  {
+   "say": "Linnea walks home from the station, and for once she leaves her headphones in her bag. She doesn't want to record anything. She only wants to hear. Her footsteps are slow and even. Her coat rustles a little. Somewhere ahead of her, a cat jumps off a wall, and the sound is as small and clear as a dropped pin.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "cap": "Linnea walks home",
+    "sub": "Without her headphones"
+   }
+  },
+  {
+   "say": "There's a particular pleasure in listening without any purpose. You don't need to remember what you hear, or name it, or do anything with it. The sounds arrive, and they leave, like small waves. And your attention, which has worked all day, can finally rest on the shore.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "text": "Nothing to capture",
+    "by": "Only to hear"
+   }
+  },
+  {
+   "say": "Far off, there is a soft hum, the sum of a thousand small things: a distant road, a fridge in a kitchen, a heating pipe. It isn't loud, and it asks nothing of her. She lets it be a kind of floor beneath the other sounds, something to stand on. Hearing it, she feels the muscles of her shoulders soften, one by one.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "cap": "The hum of the town",
+    "sub": "Soft, distant, steady"
+   }
+  },
+  {
+   "say": "A few sounds you might hear on such a walk. Your own footsteps, steady as a clock. A gate that swings closed. A television murmuring behind a curtain. A bird settling in a hedge. A faraway bell. You don't need to listen to all of them. Let them come, and let them go, and let your breathing find its own pace.",
+   "show": {
+    "type": "list",
+    "sprite": "N11",
+    "bg": "living_room_day",
+    "title": "Sounds of an evening",
+    "items": [
+     "Let them come and go"
+    ]
+   }
+  },
+  {
+   "say": "At the end of the street, there is a lamp in a window. It's Osvald's. He has left it on for her, as he has done for years, though she is long past needing it. She sees it from far away, small and warm, and her steps become a little slower, as if the light were pulling her gently in.",
+   "show": {
+    "type": "char",
+    "sprite": "N23",
+    "bg": "cafe_sunset",
+    "cap": "Osvald waiting",
+    "sub": "A lamp in the window"
+   }
+  },
+  {
+   "say": "Inside, the house is quiet in the way houses are quiet when two people in them are content. The kettle has cooled. The blanket is folded at the end of the sofa. The only sound is the clock in the hall, ticking, patient and kind. It was the first sound Linnea ever learned, and it is one she will never forget.",
+   "show": {
+    "type": "photo",
+    "file": "lf69_b15_02.jpg",
+    "cap": "A blanket and a lamp"
+   }
+  },
+  {
+   "say": "They drink their tea without talking. Steam rises from the cups, and somewhere, in a corner, the old clock ticks. There is no need for a single word, and the quiet isn't awkward. It's simply the sound of two people who know each other. Linnea feels her breath lengthen, and her hands grow warm around the cup.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "Tea, and nothing else",
+    "sub": "A slow cup"
+   }
+  },
+  {
+   "say": "Some silences are the best kind of company. They hold no questions. They ask nothing, and offer nothing but presence. If you've had an evening like that, you'll know how lightly the hours pass. And you'll know that nothing in the world has been missed.",
+   "show": {
+    "type": "quote",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "text": "The quiet between two people",
+    "by": "A kind that needs no words"
+   }
+  },
+  {
+   "say": "Later, the house goes to bed. A stair creaks as Osvald climbs, slowly. A tap runs and stops. A door closes softly, and then another. Each sound is small, and each one is the house saying, in its own way, that the day is over. You can almost hear it breathe out.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "bedroom_night",
+    "cap": "The house at night",
+    "sub": "A few small sounds"
+   }
+  },
+  {
+   "say": "As you listen, you might let your body settle too. Let your forehead smooth. Let your jaw soften, and your tongue rest. Let your shoulders drop, a little lower than you thought they could. Let your hands lie open. Let your breathing be as slow as it likes. There's nothing to do, and nowhere you need to be.",
+   "show": {
+    "type": "list",
+    "sprite": "N18",
+    "bg": "cabin_fireplace",
+    "title": "Letting the body settle",
+    "items": [
+     "Slowly, from top to bottom"
+    ]
+   }
+  },
+  {
+   "say": "In the quiet, Linnea notices the thin sound again, high and faint. It doesn't worry her now. She thinks of it as her ears keeping her company, a small lamp left on in the dark. She doesn't push it away, and she doesn't follow it. She simply lets it sit beside her, like a cat at the end of the bed.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "cap": "A thin sound, and let it be",
+    "sub": "The tone in the quiet"
+   }
+  },
+  {
+   "say": "If you hear a sound like that tonight, you can do the same. You don't have to fight it, or figure it out. Let your attention rest on the slow rise and fall of your breath, or on the weight of your body against the bed. The sound is allowed to be there. It only doesn't need to be the centre.",
+   "show": {
+    "type": "quote",
+    "sprite": "A03",
+    "bg": "bedroom_night",
+    "text": "Let it be there",
+    "by": "And let your attention rest elsewhere"
+   }
+  },
+  {
+   "say": "Take a slow breath in through your nose, as gently as you can. Hold it for just a moment, softly. Now let it out, slower than you took it in, as if you were fogging a window. And again: in, easily, and out, longer. Each breath is a small wave, and each one carries a little of the day away.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "cafe_sunset",
+    "cap": "A breath for the evening",
+    "sub": "In, and out"
+   }
+  },
+  {
+   "say": "As the breath goes out, let go of one thing. The things you meant to do today and didn't. The sentence you wish you'd said differently. The worry that was never really yours to hold tonight. Let each of them go, like a leaf on a slow river. They'll find their own way, and you can find yours.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "What you can let go of",
+    "items": [
+     "One thing at a time"
+    ]
+   }
+  },
+  {
+   "say": "In the town, lights go out one by one. The street grows still, the pavements shine under the lamps, and the damp air smells faintly of rain. A single car crosses the far end of the road and fades. For a long moment there's nothing at all except the soft, ordinary sound of a place that has gone to rest.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "The town sleeps",
+    "sub": "Lights, one by one"
+   }
+  },
+  {
+   "say": "It may help to remember that the quiet is on your side. It isn't a test, or an emptiness waiting to trouble you. It's the quiet of a world that is done with its work. You're allowed to rest in it, exactly as you are, with whatever sounds your body brings.",
+   "show": {
+    "type": "quote",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "text": "The quiet is on your side",
+    "by": "A thought to carry"
+   }
+  },
+  {
+   "say": "Listen, now, to the room you're in. The soft pressure of the air. The faint ticking of something cooling. A distant sound that comes and goes. You don't have to name any of them. Just let each one arrive, and let it pass, the way clouds do on a quiet day.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "cap": "The sounds of the room",
+    "sub": "One by one"
+   }
+  },
+  {
+   "say": "If you'd like something to listen to, here are a few gentle things. The sound of your own slow breath. A soft hum somewhere in the house. The faint, steady beat of your pulse, if you can find it. The small settling sounds of the night. Choose one, and stay with it, and let the rest drift out of focus.",
+   "show": {
+    "type": "list",
+    "sprite": "N19",
+    "bg": "living_room_day",
+    "title": "Gentle things to listen for",
+    "items": [
+     "If you'd like to"
+    ]
+   }
+  },
+  {
+   "say": "And now, let everything slow a little more. Your words, if you speak them in your mind. Your thoughts, if there are any. The pace at which you move your attention from one sound to the next. There's no hurry anywhere. The night is long, and it's looking after you.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "street_day",
+    "cap": "Slower now",
+    "sub": "Even slower"
+   }
+  },
+  {
+   "say": "There's no hurry at all. The hours of the night are very patient. They'll pass with or without your help, carrying you along like a slow, wide river, and the morning will arrive when it's ready, not before. You only have to be here, and breathe, and let the quiet hold you.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "There's no hurry",
+    "by": "The night is long"
+   }
+  },
+  {
+   "say": "In the last part of the evening, we'll go very quietly indeed, back to the booth and to the garden bench, and to the sound of a clock that taught a little girl how to listen. Stay as long as you like. And if you are already sliding into sleep, that's exactly where you're meant to be.",
+   "show": {
+    "type": "char",
+    "sprite": "N13",
+    "bg": "bedroom_night",
+    "cap": "Into the last part",
+    "sub": "Softer still"
+   }
+  }
+ ]
+}

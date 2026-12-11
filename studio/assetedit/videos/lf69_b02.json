@@ -1,0 +1,234 @@
+{
+ "id": "lf69_b02",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Let's start with the belief that silence is simply nothing, and with the room people built to prove it. It's a very strange place.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N22",
+    "bg": "conspiracy_board",
+    "n": 2,
+    "title": "The quietest room"
+   }
+  },
+  {
+   "say": "Imagine a chamber with walls, floor and ceiling covered in long foam wedges, so that a sound that hits them is soaked up instead of bouncing back. The whole room is then built like a box inside a box, so that traffic, wind and footsteps can't reach it. This is called an anechoic chamber, which simply means a room without echoes. And it's as close to silence as engineers know how to build.",
+   "show": {
+    "type": "photo",
+    "file": "lf69_b02_01.jpg",
+    "cap": "Walls made of wedges"
+   }
+  },
+  {
+   "say": "In 2015, reports said that an anechoic chamber at Microsoft's campus near Seattle had been recognised by Guinness as the quietest place in the world. It measured about minus 20 decibels, which is well below the faintest sound most people can hear. The previous record holder, a chamber in Minneapolis, had measured about minus 13. These numbers are real, but they come from news reports of the record, so we hold them loosely.",
+   "show": {
+    "type": "study",
+    "sprite": "A04",
+    "bg": "attic_rain",
+    "who": "Guinness World Records, reported 2015",
+    "where": "Microsoft, Redmond, Washington",
+    "what": "A chamber measured at about minus 20 decibels"
+   }
+  },
+  {
+   "say": "How can a sound level be less than zero? It helps to know that zero on the decibel scale isn't the absence of sound. It was chosen to sit near the faintest sound a young, healthy ear can pick up. So a negative number just means quieter than that. In these rooms, the air itself is so still that the quiet is below what ears were built to notice.",
+   "show": {
+    "type": "char",
+    "sprite": "N14",
+    "bg": "bedroom_night",
+    "cap": "Minus twenty?",
+    "sub": "What a negative decibel means"
+   }
+  },
+  {
+   "say": "To put it in context, here are rough, rounded everyday levels. Near zero is the faintest sound a healthy ear can detect. A very quiet bedroom at night is often described as around 30. Ordinary conversation sits around 60. And heavy city traffic is around 85. These are approximate, and real rooms vary. But they show how far an anechoic chamber sits below anything we meet at home.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "title": "Rough loudness, in everyday terms",
+    "items": [
+     "Near zero: the faintest sounds we can hear",
+     "About 30: a very quiet bedroom at night",
+     "About 60: ordinary conversation",
+     "About 85: heavy city traffic"
+    ]
+   }
+  },
+  {
+   "say": "Linnea's booth isn't anything like that. It's quiet, certainly, much quieter than her flat. But it has a ventilation fan, a fridge in the corridor, and a building that ticks as it cools. When she records room tone, she is recording the sound of a place that can never fully stop. And she has come to like it, because that faint hum is the sound of a real room.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "cap": "Linnea's booth",
+    "sub": "Not that quiet"
+   }
+  },
+  {
+   "say": "Every room has its own voice, even when nobody is in it. A kitchen hums, a church sighs, a garage ticks. Film crews record this room tone for a minute on every set, because without it, the edit would jump from a living room to a dead one. Silence on screen is almost always a recording of a room being quiet, not an absence of sound.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "text": "Every room has a voice",
+    "by": "Room tone"
+   }
+  },
+  {
+   "say": "So is there such a thing as true silence? In everyday life, almost nowhere. Even in the quietest rooms, there are sounds that no wall can stop: the movement of air molecules, the tiny noise of the microphone, and, as we'll see in a moment, the noise of your own body. Silence, in the way we use the word, is less a place than a level.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "living_room_day",
+    "cap": "So is true silence real?",
+    "sub": "Almost nowhere"
+   }
+  },
+  {
+   "say": "In an ordinary bedroom at night, the quiet is made of many small things. A refrigerator cycles two rooms away. A pipe knocks as the heating cools. A car passes on a distant road, and the building settles. We don't notice most of them, because the brain learns quickly which sounds are safe. They fade into a background we call quiet.",
+   "show": {
+    "type": "photo",
+    "file": "lf69_b02_02.jpg",
+    "cap": "The bedroom after midnight"
+   }
+  },
+  {
+   "say": "That's what we mean when we say a place is quiet. We don't mean there's nothing there. We mean that the background has dropped below the level where it demands attention. The same house can feel peaceful at noon and noisy at three in the morning, even though the sounds haven't changed. What has changed is how much of them we are paying attention to.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "street_day",
+    "cap": "The great background",
+    "sub": "What we mean by quiet"
+   }
+  },
+  {
+   "say": "There's a famous story about a composer called John Cage. In 1951, as he told it later, he went into an anechoic chamber at Harvard expecting to hear silence. Instead, he heard two sounds, one high and one low. An engineer told him, so the story goes, that the high one was his nervous system and the low one was his blood in circulation.",
+   "show": {
+    "type": "char",
+    "sprite": "N23",
+    "bg": "cabin_fireplace",
+    "cap": "An old story",
+    "sub": "Cage in a quiet room"
+   }
+  },
+  {
+   "say": "Cage said that this experience convinced him that there is no such thing as silence, only sounds that we have yet to notice. We know the story largely from his own telling, and details of such stories can drift over seventy years. But the idea inside it has held up well. Even when a room is silent, a listener is not.",
+   "show": {
+    "type": "quote",
+    "sprite": "A03",
+    "bg": "attic_rain",
+    "text": "There is no silence",
+    "by": "As Cage told it"
+   }
+  },
+  {
+   "say": "So how does the first belief fare? That silence is simply nothing. Quiet rooms always have a sound. The quietest rooms ever built are still not empty, because we bring our own sounds with us. And what we call silence is mostly a drop in level that our attention then fills. So the belief is mostly a myth, but a very understandable one.",
+   "show": {
+    "type": "list",
+    "sprite": "N29",
+    "bg": "cafe_sunset",
+    "title": "The first verdict",
+    "items": [
+     "Is silence nothing?"
+    ]
+   }
+  },
+  {
+   "say": "Across town, Osvald is listening to his own quiet. His house isn't an anechoic chamber. There's the tick of the wall clock, the refrigerator, a branch against the window. But on top of all of that, there's the thin sound he mentioned to his daughter. He wonders whether it is one of those unnoticed sounds, or something quite different.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cafe_sunset",
+    "cap": "Osvald, listening",
+    "sub": "A different kind of quiet"
+   }
+  },
+  {
+   "say": "It's a fair question, and it's the one that will take up much of the evening. Is that ringing coming from outside him, from the room? Or is it coming from inside, from his ears or his brain? To find out, we first have to understand how the brain handles a sound that isn't there at all.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "Where does that sound come from?",
+    "sub": "A fair question"
+   }
+  },
+  {
+   "say": "Here's something to keep nearby. Hearing isn't a microphone, passively recording. It's closer to a conversation, in which the brain constantly predicts what it expects to hear, and checks the world against those expectations. That active listening is what makes music beautiful, and conversation easy. It's also what makes a quiet room surprisingly lively.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "text": "Hearing is an active thing",
+    "by": "A thought to keep nearby"
+   }
+  },
+  {
+   "say": "Linnea sets up a small sound level meter in the booth, and it settles on a low number. The room is, by every measure, quiet. Yet in her headphones, the thin sound hasn't gone away. It tells us that the sound she hears and the number on the meter are not the same thing. One is a measurement of air. The other is a measurement of a listener.",
+   "show": {
+    "type": "char",
+    "sprite": "N19",
+    "bg": "living_room_day",
+    "cap": "Linnea checks again",
+    "sub": "The meter says quiet"
+   }
+  },
+  {
+   "say": "A short list of what keeps a quiet room humming. The building itself, which ticks and settles as the temperature changes. The machines we forget about, such as a refrigerator, a boiler or a fan. The world outside, filtering in through walls and windows as a low, steady murmur. And, of course, the people in the room, whose breath and clothing make small sounds of their own.",
+   "show": {
+    "type": "list",
+    "sprite": "N19",
+    "bg": "living_room_day",
+    "title": "Why a quiet room is never silent",
+    "items": [
+     "Four everyday sources"
+    ]
+   }
+  },
+  {
+   "say": "Linnea teaches her trainees to listen in layers. First, the loud thing, the thing everybody hears. Then the second layer, which is the hum under it. Then the third, the faint, high detail beneath that. Most people, she says, stop at the first layer. A good listener keeps going, and the room gets bigger with every layer they find.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "street_day",
+    "cap": "Linnea's lesson",
+    "sub": "Listening past the obvious"
+   }
+  },
+  {
+   "say": "That's a habit worth borrowing. In a quiet place, listening isn't a single act. It's a descent through layers, each one fainter than the one before. Somewhere near the bottom, you find the sounds of your own body. And somewhere past that, you find the edge of what ears can do, where the brain starts adding things of its own.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "text": "Listening has layers",
+    "by": "A habit worth having"
+   }
+  },
+  {
+   "say": "That edge is a strange place. Sounds that are barely there can be real, or imagined, and the listener can't always tell which. Researchers who test hearing in quiet booths know this well, and design their tests so that a person's guesses and expectations don't count as hearing. It's a humbling thought: at the very edge, even the listener isn't sure.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "cafe_sunset",
+    "cap": "Where the edge is",
+    "sub": "Between hearing and imagining"
+   }
+  },
+  {
+   "say": "That gap, between the air and the listener, is the first big clue of the evening. The brain doesn't wait for sound to arrive. It keeps listening on its own, reaching into the quiet for something to hear. In the next part of our evening, we'll look at what that reaching looks like when researchers watch it happen.",
+   "show": {
+    "type": "char",
+    "sprite": "A20",
+    "bg": "rooftop_dusk",
+    "cap": "The first clue",
+    "sub": "Listening goes on inside"
+   }
+  }
+ ]
+}

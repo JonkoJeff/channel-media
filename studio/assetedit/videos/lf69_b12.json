@@ -1,0 +1,265 @@
+{
+ "id": "lf69_b12",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "The tenth belief is that when we fall asleep, we stop hearing. It feels true, because we don't remember sounds from the night. But the sleeping brain is a better listener than we think.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A03",
+    "bg": "bedroom_night",
+    "n": 12,
+    "title": "The listening sleeper"
+   }
+  },
+  {
+   "say": "Think of a bedroom in the small hours. A house settling, a pipe knocking once, a faint car on the road. Most of the time, you sleep through all of it, and you wake in the morning with no memory of any sound. It feels as if the ears were switched off. But what actually happened is rather more interesting.",
+   "show": {
+    "type": "photo",
+    "file": "lf69_b12_01.jpg",
+    "cap": "A bedroom at two in the morning"
+   }
+  },
+  {
+   "say": "The ears don't close during sleep. They go on delivering signals to the brain all night, and the brain goes on receiving them. What changes is how it responds. During sleep, the brain filters out sounds that are familiar and harmless, and keeps its attention open for the ones that might matter. It's less like a door being locked and more like a very sleepy guard.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "Not switched off",
+    "sub": "Filtered, not closed"
+   }
+  },
+  {
+   "say": "That's a useful picture. A guard who is dozing doesn't wake for every footstep. They sleep through the clock and the kettle. But a certain kind of sound, a sudden crash, or a name, or a baby's cry, brings them straight up. The guard has learned what matters, and sleeps lightly on exactly those things.",
+   "show": {
+    "type": "quote",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "text": "A sleepy guard, not a locked door",
+    "by": "A way to picture it"
+   }
+  },
+  {
+   "say": "There's an old saying that a miller wakes when the mill stops. The idea is that a sound that has always been there becomes background, and its absence stands out. We should say that this is folklore rather than a measured finding. But it fits what we know about the brain: it's keenly interested in change, and a sudden silence is a change.",
+   "show": {
+    "type": "char",
+    "sprite": "N13",
+    "bg": "bedroom_night",
+    "cap": "Why a sudden quiet wakes us",
+    "sub": "The mill that stopped"
+   }
+  },
+  {
+   "say": "A few general tendencies are worth knowing. Sounds that are sudden and sharp tend to disturb sleep more than steady ones. Sounds with meaning, like your own name or a baby's cry, tend to cut through more easily. Familiar sounds are filtered out over time. And the same sound may wake you on one night and not on another, depending on how deeply you sleep.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "title": "What the sleeping brain pays attention to",
+    "items": [
+     "Tendencies, not rules"
+    ]
+   }
+  },
+  {
+   "say": "Researchers in a sleep laboratory wanted to know which sounds in a hospital ward disturb sleep. Volunteers slept while recordings of hospital noise were played, and their brain waves were monitored. They reported that the most disturbing sounds were not always the loudest. Short, sharp electronic sounds, which rise quickly, were among those that most often produced signs of arousal.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "who": "Buxton and colleagues, published in 2012",
+    "where": "Sleep laboratory, Harvard and Brigham and Women's Hospital, USA",
+    "what": "Volunteers slept while recorded hospital sounds played"
+   }
+  },
+  {
+   "say": "In one comparison that was widely reported, electronic equipment sounds at around forty decibels disturbed the sleeping brain more often than a much louder helicopter recording at seventy. It sounds backwards, but it isn't. The brain is a pattern detector, and a sharp, rising beep carries the signal of an alarm, while a steady roar can be filed away as background.",
+   "show": {
+    "type": "char",
+    "sprite": "N03",
+    "bg": "neon_alley_rain",
+    "cap": "A surprising comparison",
+    "sub": "Quiet but sharp"
+   }
+  },
+  {
+   "say": "Hospitals are a good place to see this, because they are full of beeps. A patient trying to rest is surrounded by small, sharp, repeating sounds that were designed to be noticed. Of course they're noticed. The study suggests that where you can, making those sounds softer, slower or less abrupt may help sleep more than turning the volume down on everything else.",
+   "show": {
+    "type": "photo",
+    "file": "lf69_b12_02.jpg",
+    "cap": "A small green light in a dark room"
+   }
+  },
+  {
+   "say": "That's how we might sum it up. Even in sleep, the brain asks of each sound: does this matter? If it's steady and familiar, the answer is no. If it's sharp, new or meaningful, the answer may be yes. It's a very economical system, and a sensible one. It lets us sleep through a storm and wake at a whisper.",
+   "show": {
+    "type": "quote",
+    "sprite": "A18",
+    "bg": "bedroom_night",
+    "text": "The brain asks, does this matter?",
+    "by": "Even in sleep"
+   }
+  },
+  {
+   "say": "You may remember, from another evening, the story of the first night in a new place. Some research suggests that one half of the brain stays a little more watchful, and responds more to unusual sounds. If that's right, it's another example of the same principle. The sleeping brain doesn't stop listening. It adjusts how closely, according to how safe the place feels.",
+   "show": {
+    "type": "char",
+    "sprite": "N28",
+    "bg": "attic_rain",
+    "cap": "A callback",
+    "sub": "Guarding the first night"
+   }
+  },
+  {
+   "say": "Does this mean silence is best for sleep? Not necessarily. It means that a bedroom with fewer sudden, sharp, unfamiliar sounds is easier to sleep in. Steady sounds, like a fan or soft rain, can sometimes make a room feel quieter by hiding the sharp ones. Some people sleep best in silence, others like a gentle hum. Both are reasonable.",
+   "show": {
+    "type": "list",
+    "sprite": "N05",
+    "bg": "bedroom_night",
+    "title": "Why quiet matters for sleep",
+    "items": [
+     "A balanced view"
+    ]
+   }
+  },
+  {
+   "say": "Linnea lives in a building with thin walls. At eleven, someone's microwave beeps. At midnight, a door clicks. At four, a pipe bangs as the heating begins. The loudest thing in the building is rarely the problem. It's the small, sharp ones, the ones that arrive without warning. She has started to run a soft fan, and she says her nights have changed.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "street_day",
+    "cap": "Linnea's neighbours",
+    "sub": "A noisy building"
+   }
+  },
+  {
+   "say": "That's useful to know, though we should keep it modest. It's one person's experience, and not a study. But it fits the lab results. If you sleep poorly because of noise, it may help to think about sharpness and surprise rather than only volume. And if you've suffered from poor sleep for a long time, it's worth speaking to a doctor, since many things affect sleep.",
+   "show": {
+    "type": "quote",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "text": "It's the sharp sounds that wake us",
+    "by": "A small practical thought"
+   }
+  },
+  {
+   "say": "For Osvald, the quiet house at night is the very problem. When all the sounds stop, the thin tone is the loudest thing in the room. Many people with a faint ringing say that a little background sound helps them settle: a fan, a soft radio, a bowl of rain. The ear has something to do, and the tone steps back.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cafe_sunset",
+    "cap": "Osvald's nights",
+    "sub": "The quiet that rings"
+   }
+  },
+  {
+   "say": "There's a short list of things people use for this. A quiet fan or air purifier. A soft recording of rain or a stream. A radio turned very low, on something calm. A bedside machine made for the purpose. None of this is a treatment, and if a tone worries you, a hearing professional can suggest what suits you. But a gentle background is a very ordinary comfort.",
+   "show": {
+    "type": "list",
+    "sprite": "N23",
+    "bg": "living_room_day",
+    "title": "A soft background",
+    "items": [
+     "Things people use"
+    ]
+   }
+  },
+  {
+   "say": "It's a nice irony. Some people need quiet to sleep, and others need a little sound. The first kind fears the sharp noise, and the second fears the empty silence. Both are managing the same listening brain, from opposite ends. Neither is doing it wrong. They have simply found where their own comfortable level sits.",
+   "show": {
+    "type": "char",
+    "sprite": "N19",
+    "bg": "cabin_fireplace",
+    "cap": "Two kinds of quiet",
+    "sub": "Sleeping and listening"
+   }
+  },
+  {
+   "say": "That's a good lesson from the whole evening. There isn't one correct amount of silence for everybody. A listener who spends all day in noise may need more of it, and a listener in a silent flat may need less. The right amount is the one that lets your brain feel safe, rested and interested, and it changes from week to week.",
+   "show": {
+    "type": "quote",
+    "sprite": "A20",
+    "bg": "rooftop_dusk",
+    "text": "There is no single right amount of quiet",
+    "by": "An honest conclusion"
+   }
+  },
+  {
+   "say": "There is an old observation that people tend to wake more easily to sounds that mean something to them, such as their own name, than to sounds of the same loudness that mean nothing. We have only the broad idea to go on tonight, and not a particular study, so we should treat it as a general tendency. But it matches everyday life: a parent wakes to a whisper from a child, and sleeps through a lorry.",
+   "show": {
+    "type": "char",
+    "sprite": "N21",
+    "bg": "cabin_fireplace",
+    "cap": "The names we answer",
+    "sub": "Meaning cuts through"
+   }
+  },
+  {
+   "say": "It makes sense for a brain to work this way. A sleeping person can't attend to every sound, so the brain keeps a tiny list of what matters: the people you love, the sounds of danger, the things you have trained yourself to notice. Everything else goes through a sort of filter. That's why a parent wakes for the baby and a clockmaker for a clock that has stopped.",
+   "show": {
+    "type": "list",
+    "sprite": "A09",
+    "bg": "attic_rain",
+    "title": "Why meaning matters",
+    "items": [
+     "A sensible design"
+    ]
+   }
+  },
+  {
+   "say": "So the tenth belief: that we stop hearing when we sleep. No. The sleeping brain keeps listening, filters most things, and wakes for the sharp and the meaningful. Sleep isn't deafness. It's a different kind of listening, a quieter one, with a very particular idea of what counts as important.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "street_day",
+    "cap": "The tenth belief, weighed",
+    "sub": "Do we stop hearing in sleep?"
+   }
+  },
+  {
+   "say": "Let's gather all ten. Silence is nothing: mostly myth. The brain switches off in quiet: myth. A ringing means damage: mostly myth. Silence always relaxes: half true. Awkward silence is a bad sign: mostly myth. We can't bear our thoughts: more complicated. Silence grows brain cells: unproven. Quiet is everywhere: mostly myth. Sleepers don't hear: myth.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "The full scoreboard",
+    "items": [
+     "Ten beliefs, one evening"
+    ]
+   }
+  },
+  {
+   "say": "Notice what these myths have in common. Each treats silence as a thing, a fixed object with one meaning. The research keeps pointing the other way. Silence is a space where the brain keeps doing what it does: listening, predicting, adjusting. What we feel in it depends on what we bring. It's less a substance and more a stage.",
+   "show": {
+    "type": "char",
+    "sprite": "N18",
+    "bg": "cafe_sunset",
+    "cap": "A pattern",
+    "sub": "What the myths share"
+   }
+  },
+  {
+   "say": "It's a thought worth taking to bed with you. The quiet of the evening is a stage, and you and your brain are on it. Sometimes it's a lullaby, sometimes a held breath. There's no silence without a listener. And a listener who understands the stage can sit in it more calmly.",
+   "show": {
+    "type": "quote",
+    "sprite": "A05",
+    "bg": "street_day",
+    "text": "Silence is a stage, not a thing",
+    "by": "A thought to keep nearby"
+   }
+  },
+  {
+   "say": "Before we begin the slow part of the evening, there's one more door to open. It leads to a place where silence has been used on purpose, by people who understood it very well: the world of music. It's a short walk from here, and it begins with a piece of music that has no notes.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "One more door",
+    "sub": "Silence in music"
+   }
+  }
+ ]
+}

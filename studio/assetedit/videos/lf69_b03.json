@@ -1,0 +1,237 @@
+{
+ "id": "lf69_b03",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "The second belief is that your brain switches off when the sound does. If that were true, a silent gap in a favourite song would be a blank. It isn't.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A04",
+    "bg": "bedroom_night",
+    "n": 3,
+    "title": "When the sound stops"
+   }
+  },
+  {
+   "say": "Think of a song you know by heart. Now imagine someone cutting out two seconds from the middle of it, just before the chorus. If you've ever heard that happen, you'll know what comes next. You hear the chorus anyway, a ghost of it, sitting in the gap. The music carries on inside your head, whether or not the speakers do.",
+   "show": {
+    "type": "char",
+    "sprite": "N22",
+    "bg": "attic_rain",
+    "cap": "The missing bar",
+    "sub": "A song you know well"
+   }
+  },
+  {
+   "say": "It's a very ordinary experience, and it hides a curious fact. During the gap, the physical world delivers nothing at all. No pressure waves reach the ear. Yet something is being heard. Researchers wanted to know where that something lives, so they asked people to listen to music in a brain scanner, and then they quietly took pieces of it away.",
+   "show": {
+    "type": "photo",
+    "file": "lf69_b03_01.jpg",
+    "cap": "The groove between the tracks"
+   }
+  },
+  {
+   "say": "In the study, listeners lay in a scanner while hearing a mix of familiar and unfamiliar songs, with and without lyrics. The researchers replaced short stretches, a few seconds long, with silence. In the gaps of the familiar songs, parts of the auditory cortex became more active than in the gaps of songs that were unfamiliar. Listeners also reported hearing the music carry on, but only in the songs they knew.",
+   "show": {
+    "type": "study",
+    "sprite": "N14",
+    "bg": "attic_rain",
+    "who": "Kraemer and colleagues, published in Nature, 2005",
+    "where": "Dartmouth College, USA",
+    "what": "Silent gaps in familiar songs"
+   }
+  },
+  {
+   "say": "So the auditory cortex, the part of the brain that handles hearing, was active when there was nothing to hear. It was filling the gap from memory. This was a small study, and it showed activity rather than proof of any one mechanism, so we shouldn't stretch it. But it fits a picture we'll see again and again tonight: the brain keeps listening, and it keeps supplying what it expects.",
+   "show": {
+    "type": "char",
+    "sprite": "A06",
+    "bg": "street_day",
+    "cap": "What that means",
+    "sub": "The cortex was singing"
+   }
+  },
+  {
+   "say": "Brains fill in missing pieces all the time. A familiar tune continues across a gap. A friend's voice is guessed from half a word in a noisy bar. A familiar face is recognised in poor light. Filling in is not a mistake. It's how a mind with limited information makes a coherent world, and it's usually very good at it.",
+   "show": {
+    "type": "list",
+    "sprite": "N13",
+    "bg": "conspiracy_board",
+    "title": "The brain's habit",
+    "items": [
+     "What it fills in"
+    ]
+   }
+  },
+  {
+   "say": "There's another classic way to show this, and it's older. In 1970, a researcher named Richard Warren published a short paper in the journal Science. He played people a recorded sentence in which one speech sound had been removed and replaced with a cough. Listeners tended to hear the sentence as complete, and many couldn't say where the cough had been.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "A cough in the sentence",
+    "sub": "Another way to see it"
+   }
+  },
+  {
+   "say": "This became known as phonemic restoration. The brain doesn't just receive speech, it repairs it, using context and expectation to rebuild what's missing. You've done it every time you followed a sentence through a passing lorry. It's helpful, and it also means that what we hear is partly what we expect to hear. Quiet gives that expectation a great deal of room.",
+   "show": {
+    "type": "quote",
+    "sprite": "N23",
+    "bg": "living_room_day",
+    "text": "The brain repairs the gap",
+    "by": "Phonemic restoration"
+   }
+  },
+  {
+   "say": "Anyone who has tuned an old radio will know the sound between stations. It's mostly hiss, and yet people often say they heard a voice in it, or a snatch of music. The brain, given noise and a hint of a pattern, can build a signal. Quiet rooms work a little like that, only the hiss is much fainter and the pattern is much more personal.",
+   "show": {
+    "type": "photo",
+    "file": "lf69_b03_02.jpg",
+    "cap": "The radio between stations"
+   }
+  },
+  {
+   "say": "Linnea thinks about the thin sound in her headphones. If the brain can supply a missing chorus, could it supply other things too? She leans back and listens harder. The sound has a pitch, she decides, somewhere high. She hums it quietly, and it sits just where her voice would be if she stretched toward the top of it.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "cap": "Linnea listens again",
+    "sub": "Where the sound might live"
+   }
+  },
+  {
+   "say": "Here we should be careful, though. Hearing a missing chorus is not the same as hearing a ringing in quiet. One is a memory being replayed. The other seems to come from the way hearing itself is wired. They have something in common, which is that the brain makes sound without any air carrying it, but they are different stories. We'll get to the second one very soon.",
+   "show": {
+    "type": "char",
+    "sprite": "N11",
+    "bg": "cafe_sunset",
+    "cap": "A fair caution",
+    "sub": "Not the same thing"
+   }
+  },
+  {
+   "say": "So let's collect what we have. The brain doesn't switch off in silence. Gaps are filled from memory, at least for familiar sounds. And what we think we hear is shaped by what we expect to hear. None of this is magic. It's the ordinary behaviour of a prediction machine that never stops working, even when the world stops giving it material.",
+   "show": {
+    "type": "list",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "title": "What the research shows so far",
+    "items": [
+     "The brain doesn't switch off",
+     "Gaps are filled from memory",
+     "Expectation shapes what we hear"
+    ]
+   }
+  },
+  {
+   "say": "Linnea sees this at work every week. When she cuts a line of speech for the radio, the editor in her head sometimes hears a breath that isn't on the track. And a gap that's one fifth of a second too long feels like a stumble, though the waveform is perfectly clean. Her whole craft depends on knowing that listeners hear more than the recording contains.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "living_room_day",
+    "cap": "Linnea's editing room",
+    "sub": "The cut that felt wrong"
+   }
+  },
+  {
+   "say": "That's worth keeping nearby. The ear collects, but the mind decides. In busy sound, the ear has a lot to say and the mind mostly follows it. In quiet, the ear has very little to say, and the mind speaks up. A silent room, then, is where we hear our own listening most clearly.",
+   "show": {
+    "type": "quote",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "text": "The ear hands over to the mind",
+    "by": "A thought to keep nearby"
+   }
+  },
+  {
+   "say": "Osvald once repaired clocks by listening for the thing that wasn't there: a tick that came a fraction late, a beat that was missing from a rhythm. He didn't see it first, he heard the gap. It's the same skill. The ear is trained, and the mind knows what belongs in the silence between ticks. A good listener is partly a good predictor.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "Osvald's clocks",
+    "sub": "Listening for something missing"
+   }
+  },
+  {
+   "say": "Here are three everyday examples of filling in. A word half heard in a noisy room, completed by the sentence around it. A melody that carries on across a gap in the music. A familiar face recognised in dim light from a mere outline. In each case, the brain isn't inventing from nothing. It's using what it already knows to finish what it was given.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "title": "Three ways the brain fills in",
+    "items": [
+     "Everyday examples"
+    ]
+   }
+  },
+  {
+   "say": "Filling in is efficient. If a brain had to wait for every sound to arrive complete, conversation would be slow and music would be clumsy. By predicting, it can run a little ahead of the world, and keep up with fast speech. It's like a good reader, whose eyes move ahead of the sentence. The price is that, sometimes, the prediction takes over.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "cafe_sunset",
+    "cap": "Why filling in helps",
+    "sub": "An efficient mind"
+   }
+  },
+  {
+   "say": "Many researchers now describe perception this way: not a window onto the world, but a best guess, constantly checked against the senses. When the senses have a lot to say, the guess stays close to the world. When they have almost nothing to say, as in a quiet room, the guess has more freedom. That's one way of seeing why silence can feel so full.",
+   "show": {
+    "type": "quote",
+    "sprite": "A03",
+    "bg": "bedroom_night",
+    "text": "Perception is partly prediction",
+    "by": "A thought from the research"
+   }
+  },
+  {
+   "say": "One evening, Linnea is cutting an interview, and the speaker's voice drops away for half a word. She plays it back, and hears the whole word, clearly. She plays it again, and the gap is there, plain on the screen. Her ears had mended it before she knew. She smiles at the cleverness of it, and a little at the cheek.",
+   "show": {
+    "type": "char",
+    "sprite": "N13",
+    "bg": "attic_rain",
+    "cap": "Linnea and the missing word",
+    "sub": "A small moment"
+   }
+  },
+  {
+   "say": "So what does this tell us about quiet? That the brain doesn't wait for sound. That it supplies expectations when there's little to hear. That it can fill a gap with memory. And that a listener in a quiet room is doing a good deal of work, even though, from the outside, they look as if they're resting.",
+   "show": {
+    "type": "list",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "title": "What this tells us about quiet",
+    "items": [
+     "A short summary"
+    ]
+   }
+  },
+  {
+   "say": "Weighing the second belief: does the brain switch off when the sound does? No. In quiet, the brain keeps listening, and it fills gaps from what it knows. What it hears there may be memory, expectation, or its own activity. This sets up the question that has been waiting at the back of the room all evening: what about the ringing?",
+   "show": {
+    "type": "list",
+    "sprite": "N19",
+    "bg": "cafe_sunset",
+    "title": "Belief two, weighed",
+    "items": [
+     "Does the brain switch off?"
+    ]
+   }
+  },
+  {
+   "say": "So now we can ask it properly. If the brain keeps listening when the room goes quiet, what happens when it listens hard and finds nothing? It turns out that someone asked exactly that, more than seventy years ago, using a very quiet room and a group of volunteers. Their result surprised many people, and it surprised the volunteers most of all.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "street_day",
+    "cap": "The ringing",
+    "sub": "Next, the ringing"
+   }
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "id": "lf69_b06",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "The fourth belief is that in a quiet enough room, you would hear nothing at all. People who have stood in the quietest rooms say it's the opposite.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N27",
+    "bg": "living_room_day",
+    "n": 6,
+    "title": "The loudest thing in the room"
+   }
+  },
+  {
+   "say": "Linnea gets an invitation she has waited years for. A university lab near the city has an anechoic chamber, and a researcher has offered her an hour inside. She brings her headphones, a notebook and her father's old pocket watch, which she tucks into her coat. She is excited, and more nervous than she expected to be.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "cap": "A visit to the chamber",
+    "sub": "Linnea is invited"
+   }
+  },
+  {
+   "say": "The chamber sits at the end of a corridor, behind a door as thick as a vault. Inside, the floor is a mesh of cables stretched over a bed of foam wedges, and the walls are lined with more. The researcher explains the rules: sit still, don't wander, and if you feel unwell, call out. Then the door closes, and the sounds of the building vanish.",
+   "show": {
+    "type": "photo",
+    "file": "lf69_b06_02.jpg",
+    "cap": "A corridor, then a heavy door"
+   }
+  },
+  {
+   "say": "Before she goes in, the researcher tells Linnea the rules. Stay seated, because the floor is a net of cables over foam, and it can be hard to balance without any echoes. Bring a torch if the lights are off. And if the experience becomes uncomfortable, say so, and the door will open. Many people, she says, are surprised how much they need the sense of a room.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "cap": "The researcher's rule",
+    "sub": "A short safety talk"
+   }
+  },
+  {
+   "say": "There's a good reason for that. We use many senses to stay upright, and hearing plays a small part. The echoes in an ordinary room tell the brain where the walls are, which helps us feel placed. Take them away, and, together with the lack of any visual cue in the dark, some visitors feel unsteady. It's not a danger, only an odd absence.",
+   "show": {
+    "type": "list",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "title": "Why balance feels odd",
+    "items": [
+     "Hearing helps us stand"
+    ]
+   }
+  },
+  {
+   "say": "In the first minute, Linnea describes a feeling that people often report in such rooms: a kind of pressure in the ears, as if the air had gone dense. It isn't pressure in the physical sense. Her ears are being offered no cues at all, and the brain, which uses reflected sound to work out where it is in a room, has nothing to bounce off.",
+   "show": {
+    "type": "char",
+    "sprite": "N22",
+    "bg": "neon_alley_rain",
+    "cap": "The first minute",
+    "sub": "A strange pressure"
+   }
+  },
+  {
+   "say": "That detail is real, and it matters. In an ordinary room, your brain constantly uses tiny echoes to sense the size of the space and where the walls are. Take the echoes away, and the room feels oddly unreal, or even boundless. Visitors to such chambers often describe the quiet as eerie and unnatural, rather than peaceful, which is what news reports of the record-holding chamber said.",
+   "show": {
+    "type": "quote",
+    "sprite": "A04",
+    "bg": "attic_rain",
+    "text": "A room without echoes feels strange",
+    "by": "The brain uses echoes to sense space"
+   }
+  },
+  {
+   "say": "After a few minutes, Linnea begins to hear herself. Her breath, which she had never really listened to. A soft thud that she realises is her pulse. The faint creak of her jaw when she swallows. And a low rushing, which she thinks might be blood moving past her ear. In a room with nothing to compete with them, her own body has become the loudest thing there.",
+   "show": {
+    "type": "char",
+    "sprite": "N14",
+    "bg": "bedroom_night",
+    "cap": "Then the body speaks",
+    "sub": "Sounds from inside"
+   }
+  },
+  {
+   "say": "None of this is mysterious. A body is full of moving parts. The heart pushes blood through vessels that run close to the ear, so that pulse and flow can be heard in a very quiet room. Breathing moves air through the nose and throat. Muscles creak, joints click, the stomach gurgles. In daily life, we never hear any of it, because the world is louder, and the brain filters it out.",
+   "show": {
+    "type": "photo",
+    "file": "lf69_b06_01.jpg",
+    "cap": "The oldest sounds we know"
+   }
+  },
+  {
+   "say": "There's a short list of what a person typically hears of themselves in very quiet places. Their own heartbeat. Their breathing. Swallowing and the small clicks of the jaw. A soft rush of blood near the ear. And, for many people, a faint tone or hiss of the kind we met earlier. None of these are alarming, and they've been there all along.",
+   "show": {
+    "type": "list",
+    "sprite": "A18",
+    "bg": "cabin_fireplace",
+    "title": "Sounds you carry with you",
+    "items": [
+     "In the quietest room"
+    ]
+   }
+  },
+  {
+   "say": "This brings us back to the composer from before. His high and low sounds, if the story is right, were exactly this: the nervous system and the blood. He had walked in expecting nothing and found a living body, with its own faint music. As he told it, the lesson wasn't about the chamber at all. It was that silence was a point of view, not a place.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "cap": "Cage's two sounds",
+    "sub": "The story again"
+   }
+  },
+  {
+   "say": "There is always something to hear, as long as there is somebody listening. That may be the most useful way to think of silence. It isn't a property of the world. It's a property of how much attention we give to the world, and how loud the world is, compared with ourselves. When the world drops away, we become the sound.",
+   "show": {
+    "type": "quote",
+    "sprite": "N23",
+    "bg": "cabin_fireplace",
+    "text": "There is always something to hear",
+    "by": "A thought to keep nearby"
+   }
+  },
+  {
+   "say": "How do people feel in these rooms? The honest answer is: it varies. Some find it deeply peaceful. Others feel dizzy, uneasy or disoriented, and leave early. A few report the sense of being watched, or of hearing things that aren't there. We don't have careful numbers on this for the quietest rooms, only visitors' accounts, so we should treat them as stories, not statistics.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "cap": "Does it feel good?",
+    "sub": "Different people, different answers"
+   }
+  },
+  {
+   "say": "Stories from people who've spent time in such rooms include a few common threads. A heightened awareness of their own heartbeat and breathing. A loss of the sense of space. A faint ringing or hiss. A feeling of calm in some people and of unease in others. We can't say how often any of this happens, but it fits what we know about hearing, so it's reasonable.",
+   "show": {
+    "type": "list",
+    "sprite": "N29",
+    "bg": "cafe_sunset",
+    "title": "What visitors tend to describe",
+    "items": [
+     "Accounts, not measurements"
+    ]
+   }
+  },
+  {
+   "say": "Why might some people feel uneasy? One reason is that an ear that has nothing to listen to may turn up its sensitivity. Another is that the brain, as we'll see later, treats quiet as ambiguous: is it the peace after a storm, or the stillness before one? In a room with no information at all, the second reading can creep in.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "street_day",
+    "cap": "Why unease?",
+    "sub": "The brain that likes company"
+   }
+  },
+  {
+   "say": "Silence isn't one feeling. It's an empty frame that we fill with our mood, our circumstances and our history. In a quiet garden after lunch, it's peace. In a dark corridor, it's a held breath. The sound level can be exactly the same. What changes is what we expect to happen next, and how safe we feel.",
+   "show": {
+    "type": "quote",
+    "sprite": "A03",
+    "bg": "bedroom_night",
+    "text": "Silence is ambiguous",
+    "by": "Calm or watchful"
+   }
+  },
+  {
+   "say": "Linnea stays the full hour. Near the end, she takes out her father's pocket watch and holds it close to her ear. The tick is astonishingly clear, a small bright thing in a vast soft room. She laughs aloud, and the laugh sounds oddly flat and close, as if the room had swallowed its echo. Then she sits very still, and simply listens to herself.",
+   "show": {
+    "type": "char",
+    "sprite": "N19",
+    "bg": "living_room_day",
+    "cap": "Linnea's hour",
+    "sub": "A strange gift"
+   }
+  },
+  {
+   "say": "In her notebook, she writes down a few lines. I could hear my pulse at about the thirty-minute mark. The tone I thought belonged to my booth was here too, so it's mine. Silence isn't empty, it's full of me. And finally: I was braver than I thought. We can say these are her words, in her imagined story, but they match what many real visitors report.",
+   "show": {
+    "type": "list",
+    "sprite": "N11",
+    "bg": "cafe_sunset",
+    "title": "What she wrote in her notebook",
+    "items": [
+     "Linnea's own notes"
+    ]
+   }
+  },
+  {
+   "say": "When the door opens, the building rushes back in. Footsteps, a distant lift, a radiator. It sounds enormous. Linnea laughs, and the researcher laughs too. \"Everyone does that,\" she says. \"The first thing people say afterwards is how loud the world is.\" It's a lovely reminder that our sense of quiet is always relative to what we've just heard.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "street_day",
+    "cap": "The door opens",
+    "sub": "Back to noise"
+   }
+  },
+  {
+   "say": "Quiet is relative. The same room sounds noisy after a day in a library, and silent after a morning in a market. Our hearing, remember, adjusts its gain to what we've just been listening to. So the quiet you feel in a room depends partly on the room, and partly on the ears you bring into it, and where those ears have been.",
+   "show": {
+    "type": "quote",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "text": "Quiet is relative",
+    "by": "A thought to keep nearby"
+   }
+  },
+  {
+   "say": "So the fourth belief: that in a quiet enough room, you hear nothing. The research and the visitors agree it's the opposite. In a very quiet room you hear yourself: heart, breath, blood, and sometimes a faint tone. It's not a failing of the room, and it isn't a sign of illness. It's what a living body sounds like when nothing else is loud.",
+   "show": {
+    "type": "char",
+    "sprite": "A20",
+    "bg": "cafe_sunset",
+    "cap": "What the myth gets wrong",
+    "sub": "The belief, weighed"
+   }
+  },
+  {
+   "say": "Osvald, hearing the story, has a thought. \"So the quiet house at night is a small chamber,\" he says. \"No wonder I hear the ringing then.\" Linnea nods. \"And no wonder it's worse when you're tired and worried, because the gain and your attention are both turned up.\" He thinks about this, and smiles. Then he asks what to do with all this quiet.",
+   "show": {
+    "type": "char",
+    "sprite": "N18",
+    "bg": "cafe_sunset",
+    "cap": "Osvald's turn",
+    "sub": "A question about night"
+   }
+  },
+  {
+   "say": "It's the right question, and we should ask it honestly. Is silence good for us? Is it relaxing, as people say, or does it unsettle us? Does it help the brain, or is that a wishful idea? Over the next stretch, we'll look at some of the best evidence: a famous experiment with music and pauses, and a study of silence in the hippocampus of mice.",
+   "show": {
+    "type": "list",
+    "sprite": "A15",
+    "bg": "street_day",
+    "title": "A question for the evening",
+    "items": [
+     "What is silence good for?"
+    ]
+   }
+  },
+  {
+   "say": "First, though, an experiment that surprised its own authors. It asked what happens to the body when music stops. You might guess that the body relaxes most during the calm music. What the researchers found was a little different, and it tells us something real about the quiet that follows sound.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "cap": "The pause that rests",
+    "sub": "A famous experiment"
+   }
+  }
+ ]
+}

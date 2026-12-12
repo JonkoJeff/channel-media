@@ -1,0 +1,274 @@
+{
+ "id": "lf70_b09",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "How many people react this strongly to everyday sounds? Let's look at a few careful attempts to find out.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "n": 17,
+    "title": "How common is it?"
+   }
+  },
+  {
+   "say": "Many early surveys on misophonia were done with university students, simply because students are easy to reach. Questionnaires are handed out in lecture halls or sent by email. It's a practical way to start, though students are younger than the general population, and more likely to be living in shared spaces, so the results need careful interpretation.",
+   "show": {
+    "type": "photo",
+    "file": "lf70_b09_01.jpg",
+    "cap": "A lecture hall"
+   }
+  },
+  {
+   "say": "In 2014, Monica Wu, Adam Lewin, Tanya Murphy and Eric Storch published a study in the Journal of Clinical Psychology. They surveyed nearly five hundred undergraduate students in the United States about their reactions to certain sounds, and how much those reactions affected their lives. It was one of the first studies to try to put a number on misophonia.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "who": "Wu, Lewin, Murphy and Storch, 2014",
+    "where": "University of South Florida, USA; Journal of Clinical Psychology",
+    "what": "Misophonia symptoms in a sample of undergraduates"
+   }
+  },
+  {
+   "say": "They found that around one in five of the students reported symptoms strong enough to count as clinically significant, meaning the reactions noticeably affected their lives. That's a striking figure. It doesn't mean one in five people would be diagnosed with misophonia. But it suggests that strong reactions to certain sounds are far from rare.",
+   "show": {
+    "type": "stat",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "title": "Students reporting clinically significant symptoms",
+    "big": "About 1 in 5",
+    "label": "in this US undergraduate sample"
+   }
+  },
+  {
+   "say": "As always, a few cautions. This was one group of students at one university, and the questionnaire was an early one. Students also live in particularly noisy, crowded conditions, which might raise their scores. And a questionnaire measures what people report, not what a clinician would find. So we'll hold the number as a sign that the experience is common, rather than as a precise count.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "street_day",
+    "cap": "How to read it",
+    "sub": "One group, one questionnaire"
+   }
+  },
+  {
+   "say": "A more recent study, led by Silia Vitoratou at King's College London and published in 2023, looked at a sample of adults in the United Kingdom, designed to be more like the general population than a lecture hall. Participants answered a questionnaire about trigger sounds, how strongly they reacted, and how it affected them.",
+   "show": {
+    "type": "study",
+    "sprite": "N27",
+    "bg": "living_room_day",
+    "who": "Vitoratou and colleagues, 2023",
+    "where": "King's College London, UK; PLOS ONE",
+    "what": "Misophonia in a sample of UK adults"
+   }
+  },
+  {
+   "say": "In this study, around eighteen percent of the adults met the threshold the researchers had set for misophonia. That's remarkably close to the student figure. The researchers also reported that many people with misophonia hadn't known there was a name for what they experienced. For a lot of people, it seems, this is a familiar feeling without a label.",
+   "show": {
+    "type": "stat",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "title": "Adults in the sample meeting the threshold",
+    "big": "About 18%",
+    "label": "in this UK study"
+   }
+  },
+  {
+   "say": "Other studies have found lower figures, and some higher. That's not because anyone is being careless. It's because there's no single agreed cut-off between being annoyed by a sound and having misophonia. Draw the line high, and fewer people qualify. Draw it lower, and many more do. All of the figures agree on one thing, though. Hanne is far from alone.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "Why numbers differ",
+    "sub": "It depends where you draw the line"
+   }
+  },
+  {
+   "say": "That's perhaps the most comforting finding of all. Something that feels like a private oddity may be shared by many people around you. On a crowded train, in a busy office, around a large family table, there may well be others with a tight jaw, quietly enduring a sound that nobody else seems to notice.",
+   "show": {
+    "type": "quote",
+    "sprite": "A03",
+    "bg": "cafe_sunset",
+    "text": "Not rare, just quiet",
+    "by": "A common, private experience"
+   }
+  },
+  {
+   "say": "For a long time, one of the problems with research on misophonia was that different teams defined it in different ways. So, in the early twenty twenties, a group of experts tried to agree.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "n": 18,
+    "title": "Agreeing on a definition"
+   }
+  },
+  {
+   "say": "In 2022, a panel of researchers and clinicians, with Susan Swedo as first author, published a consensus definition of misophonia in the journal Frontiers in Neuroscience. They worked through a structured process of discussion and voting, aiming for a description that researchers and clinicians in different countries could share.",
+   "show": {
+    "type": "study",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "who": "Swedo and colleagues, 2022",
+    "where": "An international expert panel; Frontiers in Neuroscience",
+    "what": "A consensus definition of misophonia"
+   }
+  },
+  {
+   "say": "In plain words, the panel described misophonia as a disorder of decreased tolerance to specific sounds, or things associated with them. The sounds trigger strong negative emotional, physical and behavioural responses that wouldn't be seen in most other people. Trigger sounds are often made by people, especially mouth and nose sounds. And for it to count, the reactions should meaningfully affect a person's life.",
+   "show": {
+    "type": "list",
+    "sprite": "N29",
+    "bg": "cabin_fireplace",
+    "title": "The consensus, in plain words",
+    "items": [
+     "A reduced tolerance to specific sounds",
+     "Strong emotional and physical reactions",
+     "Often triggered by sounds people make",
+     "Reactions that affect daily life"
+    ]
+   }
+  },
+  {
+   "say": "A shared definition might sound like paperwork, but it matters. It means a study in one country can be compared with a study in another. It means clinicians can talk to each other, and to patients, using the same words. And it gives people like Hanne something solid to point to, when they want to explain that their experience is recognised.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "rooftop_dusk",
+    "cap": "Why it helps",
+    "sub": "A shared language"
+   }
+  },
+  {
+   "say": "It's worth adding that the panel didn't settle every question. They agreed on how to describe misophonia, but not on exactly what causes it, or how best to treat it. Those questions are still being researched. Misophonia is a young field, and much of what we know comes from the last fifteen years or so.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "text": "Still a young field",
+    "by": "Many questions open"
+   }
+  },
+  {
+   "say": "In the meantime, questionnaires like the ones in these studies have been refined and tested. Some now ask not only which sounds bother a person, but how they react, emotionally and physically, and how often they leave rooms or avoid situations because of sound. Those details help researchers separate mild annoyance from something that really affects a person's life.",
+   "show": {
+    "type": "photo",
+    "file": "lf70_b09_02.jpg",
+    "cap": "Survey forms"
+   }
+  },
+  {
+   "say": "Hanne, curious, finds a version of one of these questionnaires online, and answers it honestly. Chewing, yes. Breathing, sometimes. Pen clicks at work, yes. How strong is the reaction? Strong, at least with Ruben. Does it affect her life? A little. She skips some family meals. By the end, she suspects she's somewhere in the middle of the spectrum.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "Hanne fills one in",
+    "sub": "An evening experiment"
+   }
+  },
+  {
+   "say": "So let's gather what the numbers suggest. Strong reactions to specific sounds seem to be common, perhaps around one in five people in some samples, depending on how it's measured. Many people have never heard the word for it. Estimates vary because definitions vary. And, since 2022, researchers have at least agreed on a common description to build on.",
+   "show": {
+    "type": "list",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "title": "What the numbers suggest",
+    "items": [
+     "Strong sound reactions are common",
+     "Many people have no name for it",
+     "Estimates vary with definitions",
+     "A shared definition now exists"
+    ]
+   }
+  },
+  {
+   "say": "If you've recognised yourself in any of this tonight, here's a quiet reassurance. Whatever you feel when someone chews beside you, you're in large company. Many people feel the same, many have felt it for years, and researchers are now paying real attention. It's not a weakness, and it's not something you have to keep hidden.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "cabin_fireplace",
+    "cap": "A quiet reassurance",
+    "sub": "You are in good company"
+   }
+  },
+  {
+   "say": "And if your reactions are severe, if they're affecting your relationships, your work, or how you feel about yourself, it may be worth talking to a doctor, an audiologist or a psychologist who knows about misophonia. Research on treatment is still early, and we'll touch on it later tonight. But nobody should have to struggle with it entirely alone.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "text": "And if it's severe",
+    "by": "Help is worth seeking"
+   }
+  },
+  {
+   "say": "So we know that misophonia is real, and common. The next question is what's happening in the brain when a trigger sound arrives. Is it like the chalkboard wince, or something quite different? In 2017, the same Newcastle team we met earlier put people with and without misophonia into a scanner, and played them trigger sounds.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "cafe_sunset",
+    "cap": "What's happening inside?",
+    "sub": "The brain in a scanner again"
+   }
+  },
+  {
+   "say": "It's worth noting how quickly this field has moved. Only a couple of decades ago, there was no name, no definition and no questionnaire. Now there are several questionnaires, tested on thousands of people, and a consensus description that researchers can share. Each step makes the numbers a little more trustworthy, and the experience a little easier to talk about.",
+   "show": {
+    "type": "quote",
+    "sprite": "N01",
+    "bg": "living_room_day",
+    "text": "Questionnaires keep improving",
+    "by": "Better tools, better answers"
+   }
+  },
+  {
+   "say": "Surveys suggest that misophonia isn't limited to one kind of person. It's reported by women and men, by younger and older adults, and by people of many backgrounds. Some studies have found differences between groups, but the findings aren't always consistent, so we won't lean on any of them tonight. What does seem consistent is that many people say it started young.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "title": "Who seems to report it",
+    "items": [
+     "Women and men",
+     "Young and older adults",
+     "People of many backgrounds",
+     "Often from childhood"
+    ]
+   }
+  },
+  {
+   "say": "When Hanne tells Ruben about the numbers, he's quiet for a moment. Then he admits something. There's one sound he can't stand: the sound of someone sniffing, over and over, on a train. It makes him want to leave the carriage. He'd never thought of it as anything in particular. Hanne laughs, and says that perhaps fussy runs in the family.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "living_room_day",
+    "cap": "Ruben's surprise",
+    "sub": "He has a trigger too"
+   }
+  },
+  {
+   "say": "That's a common discovery. Many people who would never describe themselves as having misophonia have at least one sound that gets under their skin in an unreasonable way. A sniff, a click, a slurp. For most, it's a passing irritation. For some, it's much more. But almost everyone can recognise a small version of the feeling, which may help us be kinder to those for whom it is large.",
+   "show": {
+    "type": "quote",
+    "sprite": "A10",
+    "bg": "autumn_overlook",
+    "text": "Most of us have one",
+    "by": "A small version, at least"
+   }
+  },
+  {
+   "say": "So let's follow them there next. Hanne closes her laptop, and the room falls quiet except for the soft rain. She thinks about the one in five, and about all those other people on all those other sofas. And for the first time, the thought of Ruben's crisps makes her smile.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "rooftop_dusk",
+    "cap": "Toward the scanner",
+    "sub": "A brain that reacts differently"
+   }
+  }
+ ]
+}

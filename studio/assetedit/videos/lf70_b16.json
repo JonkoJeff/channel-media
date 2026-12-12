@@ -1,0 +1,274 @@
+{
+ "id": "lf70_b16",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Let's let the day go now. There's nothing more to learn, and nothing to hold onto. We'll simply sit for a while in a quiet room, where someone is tuning an old piano.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "n": 31,
+    "title": "A piano at dusk"
+   }
+  },
+  {
+   "say": "It's the end of the afternoon, and Hanne has one last job. An old upright piano, in an old house, at the end of a quiet lane. The owner has gone out for a walk and left her a key. The house smells faintly of wood polish and tea. Through the window, the light is turning from gold to grey.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "cap": "An old house",
+    "sub": "The last job of the day"
+   }
+  },
+  {
+   "say": "Hanne lifts the lid and folds back the front panel. Inside, the felt hammers wait in a long row, and the strings run down into the dark, lit by her small lamp. She has seen thousands of pianos like this one. Each one is a little different, the way each voice is a little different. She takes a moment, just to look.",
+   "show": {
+    "type": "photo",
+    "file": "lf70_b16_01.jpg",
+    "cap": "Inside the piano"
+   }
+  },
+  {
+   "say": "She sits on the stool and settles. Her shoulders drop a little. Her breathing slows. There's no hurry tonight. You can let your own shoulders drop too, if you like, wherever you are. Let your hands rest. Let your jaw soften. There's nothing you need to do, and nowhere you need to be.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "Settling in",
+    "sub": "Nothing to hurry"
+   }
+  },
+  {
+   "say": "Breathe in slowly, through your nose, and let the breath go, just as slowly. There's no right way to do it. Just let the air come in and go out, a little slower than before. And as you breathe, imagine the quiet house around Hanne, the last light in the window, and the first soft note she's about to play.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "text": "Breathe in slowly, and let it go",
+    "by": "A gentle beginning"
+   }
+  },
+  {
+   "say": "She presses a single key, low in the piano. The note is round and warm. It fills the room, and then, very slowly, it fades away. She waits until it's almost gone. Then she listens to what's left: the faint hum of the strings still trembling, and beneath it, the quiet of the house.",
+   "show": {
+    "type": "quote",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "text": "The first note",
+    "by": "Low and round"
+   }
+  },
+  {
+   "say": "Now she plays a note in the middle of the keyboard. Each of these notes has two or three strings, meant to sound exactly the same. But tonight, two of them have drifted apart. They're very close, almost together, and when they sound at once, they make a slow, gentle wobble. Wah, wah, wah. Like a soft heartbeat in the note.",
+   "show": {
+    "type": "char",
+    "sprite": "A18",
+    "bg": "living_room_day",
+    "cap": "Two strings",
+    "sub": "Almost together"
+   }
+  },
+  {
+   "say": "Hanne picks up her tuning hammer and fits it onto the pin. She doesn't rush. She plays the note again, and listens to the wobble. Then she turns the pin, so slightly that you'd barely see her hand move. The wobble slows. She turns again, a hair's breadth. Slower still.",
+   "show": {
+    "type": "photo",
+    "file": "lf70_b16_02.jpg",
+    "cap": "The tuning hammer"
+   }
+  },
+  {
+   "say": "Wah, wah. Wah. The pulse in the note grows longer and longer, like someone breathing more and more slowly as they fall asleep. You might let your own breath slow along with it. In, and a long, easy out. In, and out. The wobble slows. The breath slows. Everything is easing toward stillness.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "cap": "Slower and slower",
+    "sub": "Like a breath"
+   }
+  },
+  {
+   "say": "And then, all at once, the wobble is gone. The two strings agree. The note is clean, and calm, and still, like the surface of a pond when the wind drops. Hanne smiles a small smile. This is the moment she loves most. She lets the note ring, and fade, and fade, until there's nothing left but the quiet.",
+   "show": {
+    "type": "quote",
+    "sprite": "A10",
+    "bg": "autumn_overlook",
+    "text": "And then, stillness",
+    "by": "The strings agree"
+   }
+  },
+  {
+   "say": "She moves on to the next note, and the next. There's no need to finish quickly. Each note is its own small world: a wobble, a gentle turn, and a settling into stillness. Outside, a blackbird sings a few last phrases in the garden. A car passes far away, softly, and is gone.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "cap": "One note at a time",
+    "sub": "No need to finish"
+   }
+  },
+  {
+   "say": "The old house seems to listen along with her. The floorboards creak once, settling as the evening cools. A clock in the hall ticks softly. None of these sounds bother Hanne. They belong to the house, and to the evening. They're steady, and gentle, and they ask nothing of her.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "street_day",
+    "text": "The house listens too",
+    "by": "Old wood and quiet"
+   }
+  },
+  {
+   "say": "Let's try something gentle together. Imagine each sound in the room, one at a time, and let it pass. The note, ringing and fading. The blackbird, a few phrases, then quiet. The clock, softly ticking. And your own breath, coming and going. Each one arrives, and each one leaves, and you don't need to hold onto any of them.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "rooftop_dusk",
+    "title": "Let each sound pass",
+    "items": [
+     "The note",
+     "The blackbird",
+     "The clock",
+     "Your own breath"
+    ]
+   }
+  },
+  {
+   "say": "You might notice, now, that your body is settling a little, like a string coming into tune. A small tightness here, a small tightness there, gradually easing. You don't need to force it. Just notice where you feel tense, and let that place soften, a little at a time, the way Hanne turns the pin.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "The body settles",
+    "sub": "Like a tuned string"
+   }
+  },
+  {
+   "say": "Let your forehead smooth out. Let the small muscles around your eyes relax. Let your eyelids feel heavy, if they want to. Let your cheeks soften, and your jaw. Your tongue can rest gently in your mouth. There's nothing to say, and nothing to hear that you need to answer.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "title": "Softening, one place at a time",
+    "items": [
+     "Forehead",
+     "Eyes",
+     "Cheeks",
+     "Jaw"
+    ]
+   }
+  },
+  {
+   "say": "Let your shoulders sink a little lower. Let your arms feel heavy, and warm. Let your hands rest, palms soft, fingers loose. If any thought arrives, that's fine. Let it ring like a note, and fade. You don't need to follow it anywhere. It'll pass on its own.",
+   "show": {
+    "type": "quote",
+    "sprite": "A10",
+    "bg": "autumn_overlook",
+    "text": "Your shoulders and hands",
+    "by": "Heavy and warm"
+   }
+  },
+  {
+   "say": "Back in the old house, the last light has gone from the window. Hanne switches on a second lamp, and the room turns amber. She's nearly finished. Only a few notes are left. She plays them slowly, one by one, turning, listening, waiting for each wobble to slow down and disappear.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "cap": "The last of the light",
+    "sub": "Evening comes in"
+   }
+  },
+  {
+   "say": "When the last note is done, she plays a few chords, to hear the piano as a whole. Then a simple, slow tune, the kind of melody you might hum to a sleepy child. The notes come out clean and calm. The old piano sounds younger than it did an hour ago, as if it, too, has had a rest.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "cap": "A simple tune",
+    "sub": "To test the piano"
+   }
+  },
+  {
+   "say": "Just for now, everything in the room is in tune. The strings. The house. The evening. And maybe, a little, you. It won't last forever. Pianos drift, and so do we. But that's all right. Drifting is natural, and coming back into tune, slowly, gently, is something we can do again and again.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "text": "Everything in tune",
+    "by": "Just for now"
+   }
+  },
+  {
+   "say": "Hanne closes the front panel, and lowers the lid softly, so it makes barely a sound. She packs her hammer and her fork into their cloth. She leaves a short note for the owner on the kitchen table. Then she switches off the lamps, one by one, and stands for a moment in the dark, quiet house.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "cap": "The lid comes down",
+    "sub": "Softly"
+   }
+  },
+  {
+   "say": "She steps out into the lane and locks the door behind her. The air is cool and soft on her face. A few stars are coming out over the rooftops. Her footsteps sound slow and even on the path. She isn't in any hurry. The day's work is done, and the night is just beginning.",
+   "show": {
+    "type": "quote",
+    "sprite": "A18",
+    "bg": "living_room_day",
+    "text": "Out into the lane",
+    "by": "Cool night air"
+   }
+  },
+  {
+   "say": "It's a short walk home, past a few lit windows and a sleeping garden. Somewhere a dog barks once, and then settles. A gate clicks shut. Hanne breathes in the cool air, and lets it out slowly. She's thinking about nothing in particular. Just the walk, the stars, and the quiet street.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "street_day",
+    "cap": "Toward home",
+    "sub": "A short walk"
+   }
+  },
+  {
+   "say": "Notice how every sound in Hanne's quiet room has an ending. The note rings, and fades. The blackbird sings, and stops. The floorboard creaks, once. Every sound has an ending, and we don't need to chase any of them. When a sound goes, you can let it go with it.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "text": "Every sound has an ending",
+    "by": "Let it go when it goes"
+   }
+  },
+  {
+   "say": "Let your whole body feel heavy now, from the top of your head to the tips of your toes. Heavy and still, sinking a little into whatever is holding you, the bed, the chair, the sofa. You're held. You don't need to hold yourself up any more tonight. Let the support beneath you do the work.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "cap": "Your whole body",
+    "sub": "Heavy and still"
+   }
+  },
+  {
+   "say": "Imagine your body as a string at rest, after a long day of being played. Nothing more to sound. Nothing more to do. Just quiet, and stillness, and the soft hum of a room settling into night. Let yourself rest like that, for as long as you like.",
+   "show": {
+    "type": "quote",
+    "sprite": "A10",
+    "bg": "autumn_overlook",
+    "text": "Like a string at rest",
+    "by": "Nothing to play"
+   }
+  },
+  {
+   "say": "Rest here for a while, if you like. Let your breathing stay slow. Let your body stay heavy. There's one last gentle part of our evening to come, a warm kitchen, a quiet night, and the soft sound of rain. You can drift on toward it, or drift off before we get there. Either is fine.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "Rest a while",
+    "sub": "Before the last part"
+   }
+  }
+ ]
+}

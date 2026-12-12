@@ -1,0 +1,268 @@
+{
+ "id": "lf70_b05",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Knowing which features make a sound unpleasant is one thing. Seeing what the brain does with them is another. So let's step inside a scanner.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "n": 8,
+    "title": "The brain behind the wince"
+   }
+  },
+  {
+   "say": "A brain scanner is a large, humming machine with a narrow bed that slides into a tunnel. Lying inside, wearing headphones over ear protection, a volunteer can hear sounds while the machine tracks changes in blood flow in the brain. Busier areas need more oxygen, and the scanner picks up those changes as a kind of map of activity.",
+   "show": {
+    "type": "photo",
+    "file": "lf70_b05_01.jpg",
+    "cap": "The scanner room"
+   }
+  },
+  {
+   "say": "In 2012, Sukhbinder Kumar and his colleagues published a study in the Journal of Neuroscience. A small group of volunteers listened to seventy-four different sounds while lying in a scanner, and rated how unpleasant each one was. The team wanted to separate two things the brain might be doing: describing what a sound is like, and judging how bad it feels.",
+   "show": {
+    "type": "study",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "who": "Kumar, von Kriegstein, Friston and Griffiths, 2012",
+    "where": "Newcastle University and University College London, UK; Journal of Neuroscience",
+    "what": "Features versus feelings in unpleasant sounds"
+   }
+  },
+  {
+   "say": "Which sounds came out worst? According to the researchers' published ranking, the most unpleasant was a knife scraped on a bottle, followed by a fork on a glass, and chalk on a blackboard. Several other scraping and screeching sounds were close behind. Notice how ordinary the objects are. Kitchen things, classroom things. Nothing exotic, and nothing loud by the standards of a building site.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "title": "Rated among the worst",
+    "items": [
+     "A knife on a bottle",
+     "A fork on a glass",
+     "Chalk on a blackboard"
+    ]
+   }
+  },
+  {
+   "say": "At the other end of the scale, among the sounds people rated as most pleasant, the team listed applause, a baby laughing, flowing water, and thunder. Thunder is a lovely surprise. It's loud, low and rumbling, and it can be startling. But many people find it comforting, especially from inside a warm house. Loudness, once again, isn't the same as unpleasantness.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "title": "Rated among the most pleasant",
+    "items": [
+     "Applause",
+     "A baby laughing",
+     "Flowing water",
+     "Thunder"
+    ]
+   }
+  },
+  {
+   "say": "In the scanner, the researchers looked closely at two regions. One was the auditory cortex, the part of the brain that analyses sound, picking apart its pitches and rhythms. The other was the amygdala, a small, almond-shaped structure deep in each side of the brain that's involved in emotion, especially in noticing things that might matter for our safety or comfort.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "cap": "Two regions in conversation",
+    "sub": "The ear's cortex and the amygdala"
+   }
+  },
+  {
+   "say": "What they reported was striking. Activity in the amygdala tracked how unpleasant people found the sounds. And the pattern of connections suggested that the amygdala wasn't just receiving information from the auditory cortex. It seemed to be sending signals back, as if the emotional judgement of a sound were feeding into the way it was being heard.",
+   "show": {
+    "type": "quote",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "text": "The feeling talks back to the hearing",
+    "by": "A two-way conversation"
+   }
+  },
+  {
+   "say": "That's an important idea, so let's slow down with it. We often imagine that hearing works like a recording device. The ear picks up sound, the brain describes it, and only then do we decide how we feel. This study hints at something more tangled. Feelings may shape the hearing itself, turning up the brain's attention to the parts of a sound it has judged to be bad.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "street_day",
+    "cap": "Why that matters",
+    "sub": "Hearing is not neutral"
+   }
+  },
+  {
+   "say": "As with so much tonight, it's worth reading carefully. This was one study, with a small number of volunteers, and a scanner shows patterns of activity, not thoughts. The authors offered a model of how the regions might influence each other, and it's a plausible one. But the details of how emotion and hearing work together are still being explored.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "living_room_day",
+    "cap": "A cautious reading",
+    "sub": "One small study"
+   }
+  },
+  {
+   "say": "The team also looked at which features of the sounds predicted the amygdala's response. In their analysis, the most unpleasant sounds tended to combine energy in higher frequencies with a certain pattern of slow fluttering in loudness. It fits the earlier findings well. A band of upper-middle pitches, and a ragged, wavering texture, seemed to carry the sounds people liked least.",
+   "show": {
+    "type": "stat",
+    "sprite": "A03",
+    "bg": "cafe_sunset",
+    "title": "The features linked to the worst ratings",
+    "big": "High frequencies plus slow flutter",
+    "label": "in the brain's own map of the sound"
+   }
+  },
+  {
+   "say": "Let's put this together in a simple picture, one we can carry through the rest of the evening.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "n": 9,
+    "title": "What and how bad"
+   }
+  },
+  {
+   "say": "When a sound arrives, the brain seems to be answering two questions almost at once. What is this sound? Is it a voice, a fork, a car, the wind? And how bad is it for me? Should I lean in, ignore it, or pull away? The auditory cortex is deeply involved in the first question. The amygdala and its neighbours seem deeply involved in the second.",
+   "show": {
+    "type": "list",
+    "sprite": "A15",
+    "bg": "rooftop_dusk",
+    "title": "Two questions the brain asks",
+    "items": [
+     "What is this sound?",
+     "How bad is it for me?"
+    ]
+   }
+  },
+  {
+   "say": "Usually these two answers stay fairly separate. But with the worst sounds, they seem to blend. The judgement \"this is bad\" may sharpen the brain's focus on the very features that made it bad. That might be part of why a scraping fork seems to grow louder in our minds than it really is, and why it can be so hard to stop noticing.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "cap": "When the answers mix",
+    "sub": "Feeling changes hearing"
+   }
+  },
+  {
+   "say": "Hanne knows a gentle version of this. When she sits down at a piano that's slightly out of tune, she can't stop hearing it. A single sour note in a chord feels like a stone in her shoe. Her clients often can't hear it at all. For them, the piano sounds fine. For Hanne, the brain has judged that note as wrong, and now it keeps pointing to it.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "rooftop_dusk",
+    "cap": "Hanne's out-of-tune piano",
+    "sub": "A small sourness"
+   }
+  },
+  {
+   "say": "That raises an interesting possibility. People who have trained their ears for years, musicians, tuners, sound engineers, may hear details that others miss. And hearing more detail might sometimes mean being bothered by more detail. It's not proven, and plenty of musicians are perfectly relaxed about everyday noise. But it's a reasonable question, and one Hanne has often asked herself.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "bedroom_night",
+    "text": "Trained ears hear more",
+    "by": "And may mind more"
+   }
+  },
+  {
+   "say": "Ruben, meanwhile, offers the opposite case. His brain has heard the scrape of a spatula on a hot plate thousands of times, with nothing bad following. In terms of our two questions, it seems to have answered \"how bad is it?\" with a calm \"not at all\", and stopped paying much attention. That's habituation again, the same process that quiets the startle.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cafe_sunset",
+    "cap": "Ruben's kitchen",
+    "sub": "A brain that has filed sounds away"
+   }
+  },
+  {
+   "say": "Think, too, about how water appears on the pleasant list. The patter of rain on a window, a stream over stones, a full glass being poured. These are sounds that, for most of human history, meant something good: drinking water nearby, shelter from a storm. Whether that history explains our liking is hard to prove. But it's a pleasing thought on a rainy evening.",
+   "show": {
+    "type": "photo",
+    "file": "lf70_b05_02.jpg",
+    "cap": "Rain and water"
+   }
+  },
+  {
+   "say": "That brings us to something the scanner can only partly capture. Sounds carry meaning. A baby laughing tells us that someone small is happy. Applause tells us that something went well. A fork on a plate doesn't mean anything frightening, but scraping sounds in general can signal friction, damage, something wearing away. The brain may be reacting to meaning as well as to frequencies.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "Meaning matters too",
+    "sub": "What a sound tells us"
+   }
+  },
+  {
+   "say": "So, when a sound lands as pleasant or unpleasant, many things seem to be involved together. Its pitches and texture, the raw acoustic shape. What sounds like that usually mean in our world. What we've learned to expect from it, as in the chalkboard study where knowing made it worse. And how we're already feeling, calm or tired or tense. A wince is never only about the sound.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "title": "Why some sounds win or lose",
+    "items": [
+     "Their pitches and texture",
+     "What they usually mean",
+     "What we've learned to expect",
+     "How we feel already"
+    ]
+   }
+  },
+  {
+   "say": "There's one feature that keeps coming back, in the chalkboard work, in the laboratory ratings, and in the scanner. An uneven flutter in loudness, a raggedness, and in its fastest form a harshness. It turns out that there's one human sound that uses this feature more than any other, and that our brains seem specially tuned to notice. It's the sound of a scream.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "The flutter we keep meeting",
+    "sub": "A clue worth following"
+   }
+  },
+  {
+   "say": "A scream is designed, in a sense, to be impossible to ignore. Long before language, a cry of alarm or pain could bring others running, or send them running away. If any sound has been shaped by evolution to grab our attention, it's this one. And in 2015, a team of researchers set out to discover exactly how it does it.",
+   "show": {
+    "type": "quote",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "text": "The sound we cannot ignore",
+    "by": "Not for nothing"
+   }
+  },
+  {
+   "say": "Let's gather the scanner findings before we move on. The amygdala's activity rose with how unpleasant a sound was judged to be. It seemed to send signals back toward the areas that analyse sound. Scraping kitchen sounds were rated among the worst, while thunder, flowing water, applause and a baby's laugh were rated among the most pleasant. A small study, but a vivid picture.",
+   "show": {
+    "type": "list",
+    "sprite": "A10",
+    "bg": "autumn_overlook",
+    "title": "What the scanner suggested",
+    "items": [
+     "The amygdala tracked unpleasantness",
+     "It seemed to signal back to hearing areas",
+     "Scraping kitchen sounds rated worst",
+     "Thunder and water rated pleasant"
+    ]
+   }
+  },
+  {
+   "say": "At home, Hanne fills the kettle and waits for it to boil. As it builds, the sound rises toward a hiss, then a rumble, then a click. She has never minded it. It means tea is coming. A kettle, she thinks, has some of the same high hiss as the sounds she hates, and yet her brain has filed it under comfort. Meaning, once again, seems to win.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "cabin_fireplace",
+    "cap": "Hanne's evening",
+    "sub": "A kettle and a choice"
+   }
+  },
+  {
+   "say": "So let's follow them next. Don't worry, it will be a calm conversation about a loud subject. Hanne is driving home, the windscreen wipers beating slowly. Ruben is closing the cafe, turning the chairs upside down on the tables, one by one, with a soft wooden knock.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "cafe_sunset",
+    "cap": "Toward the scream",
+    "sub": "A quieter chapter than it sounds"
+   }
+  }
+ ]
+}

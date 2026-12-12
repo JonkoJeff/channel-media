@@ -1,0 +1,272 @@
+{
+ "id": "lf70_b03",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "For many people, no sound captures the idea of a wince better than fingernails on a blackboard. So let's start there, with an experiment that set out to take that sound apart.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "n": 4,
+    "title": "The chalkboard"
+   }
+  },
+  {
+   "say": "Most of us have a memory of it, even if blackboards have largely disappeared from classrooms. A teacher's nail catching the edge of the board, or a stick of chalk held at the wrong angle, producing a high, skittering squeal. A whole room of children would clap their hands over their ears. It's a sound that seems to bypass reason entirely.",
+   "show": {
+    "type": "photo",
+    "file": "lf70_b03_01.jpg",
+    "cap": "An empty classroom board"
+   }
+  },
+  {
+   "say": "In the mid nineteen eighties, three researchers in the United States, Lynn Halpern, Randolph Blake and James Hillenbrand, decided to treat that reaction seriously. They wanted to know exactly which part of a sound like that makes it so hard to bear. Is it how high it is? How loud? How long it lasts? Or something else entirely?",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "Three researchers",
+    "sub": "A serious look at a silly question"
+   }
+  },
+  {
+   "say": "Their paper, published in 1986 in the journal Perception and Psychophysics, was titled Psychoacoustics of a Chilling Sound. In it, volunteers listened to a collection of everyday sounds and rated how unpleasant each one was. Some were pleasant, some neutral, and some deliberately nasty. The researchers then looked at which ones came out worst.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "who": "Halpern, Blake and Hillenbrand, 1986",
+    "where": "Published in Perception and Psychophysics",
+    "what": "Which part of a chilling sound makes us shudder?"
+   }
+  },
+  {
+   "say": "The sound that topped their list wasn't, in fact, fingernails on a board. It was something very close: a three-pronged garden tool, scraped across a slab of slate. To anyone who has heard both, the family resemblance is obvious. It's a dry, scratching, screeching sound, with a jittery quality that makes it hard to sit still while it plays.",
+   "show": {
+    "type": "photo",
+    "file": "lf70_b03_02.jpg",
+    "cap": "A garden tool and a slab of slate"
+   }
+  },
+  {
+   "say": "Here's where the experiment became clever. Once they had their worst sound, the researchers used filters to remove different parts of it. A filter, in this sense, is a way of stripping out particular pitches, the way you might take one colour out of a photograph. Then they played the altered versions to listeners again, and asked how unpleasant they were now.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "Taking the sound apart",
+    "sub": "A neat trick"
+   }
+  },
+  {
+   "say": "Most people, asked to guess, would say the problem is the high, shrill part of the sound, the squeal at the top. That seems obvious. It sounds piercing, after all. So the natural prediction was that if you cut away the highest pitches, the sound should become much more bearable. It's a sensible guess. It also turned out to be wrong.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "text": "The obvious guess",
+    "by": "It must be the high, shrill part"
+   }
+  },
+  {
+   "say": "When the researchers filtered out the high frequencies, listeners still found the sound nearly as unpleasant as before. The shrill top was not what made people shudder. But when the middle range of pitches was removed, the sound became noticeably less awful. The trouble, it seemed, sat lower down than anyone expected, in a band of pitches we'll look at more closely soon.",
+   "show": {
+    "type": "stat",
+    "sprite": "N29",
+    "bg": "cabin_fireplace",
+    "title": "Removing the highest pitches",
+    "big": "Barely helped",
+    "label": "the sound stayed almost as unpleasant"
+   }
+  },
+  {
+   "say": "Think about how odd that is. The part of the sound that seems the most piercing wasn't the part that hurt. The unpleasantness lived somewhere in the middle of the sound, among pitches that, on their own, wouldn't seem dramatic at all. It was an early hint that our reaction to a sound isn't simply about how harsh it seems at first hearing.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "street_day",
+    "cap": "A surprising result",
+    "sub": "The middle, not the top"
+   }
+  },
+  {
+   "say": "The researchers also offered a speculation about why this might be. They noticed that the sound's pattern looked a little like the warning cries of some primates, and wondered whether our dislike might be an echo of an old alarm. It was an intriguing idea. They presented it as a possibility, not a finding, and later researchers have questioned it.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "A guess about why",
+    "sub": "The warning-call idea"
+   }
+  },
+  {
+   "say": "Why the doubt? For one thing, the resemblance to primate calls was a loose comparison, rather than a careful match. For another, many sounds that people find awful don't sound much like warning cries at all. And, as we'll see later tonight, what we expect a sound to be, and what we've learned about it, can change how unpleasant it feels. An old alarm may be part of the story, but it isn't the whole of it.",
+   "show": {
+    "type": "list",
+    "sprite": "A03",
+    "bg": "cafe_sunset",
+    "title": "Why the idea is doubted",
+    "items": [
+     "The match to warning calls is loose",
+     "Many unpleasant sounds don't resemble them",
+     "Learning and expectation also matter"
+    ]
+   }
+  },
+  {
+   "say": "There's a lovely footnote to this experiment, one that the researchers themselves seem to have enjoyed.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "n": 5,
+    "title": "A prize for an odd question"
+   }
+  },
+  {
+   "say": "In 2006, Halpern, Blake and Hillenbrand were awarded an Ig Nobel Prize in acoustics, for their research on why people dislike the sound of fingernails scraping on a blackboard. The Ig Nobel Prizes are a light-hearted award for research that first makes people laugh, and then makes them think. And this work does both.",
+   "show": {
+    "type": "study",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "who": "The Ig Nobel Prize in Acoustics, 2006",
+    "where": "Awarded at Harvard University, USA",
+    "what": "For research into why people dislike the sound of fingernails on a blackboard"
+   }
+  },
+  {
+   "say": "It's worth pausing on that idea. It's easy to smile at scientists playing recordings of garden tools and slate to volunteers in headphones. But the question underneath is a serious one. How does a brain decide that a sound is bad? And why do we feel it in our teeth and spines, rather than simply noting that it's unpleasant?",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "living_room_day",
+    "text": "First laugh, then think",
+    "by": "The spirit of the prize"
+   }
+  },
+  {
+   "say": "Hanne remembers a teacher from her first school, a cheerful woman who wrote at speed, chalk clacking against the board. Every now and then, the chalk would catch and squeal, and the whole class would groan. The teacher would apologise and snap the chalk in half, which, for reasons nobody understood, usually stopped the squeal. Hanne has always wondered why.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "rooftop_dusk",
+    "cap": "Hanne's chalk memory",
+    "sub": "A classroom long ago"
+   }
+  },
+  {
+   "say": "There's a likely explanation. A squeal like that comes from what physicists call stick-slip motion. The chalk grips the board, slips, grips again, and slips again, very rapidly, setting up a vibration. A long stick held at a shallow angle vibrates easily, like a tuning fork. Snap it shorter, or change the angle, and that vibration is harder to keep going.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "cafe_sunset",
+    "cap": "Why breaking the chalk helps",
+    "sub": "A matter of vibration"
+   }
+  },
+  {
+   "say": "Stick-slip is behind a surprising number of sounds, pleasant and unpleasant alike. Chalk squealing on a board. A wet finger rubbed round the rim of a glass. A door hinge that needs oil. Polystyrene squeaking against cardboard as a parcel is unpacked. And, in its most beautiful form, a violin bow drawn across a string. The same physics, from a groan to a melody.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "title": "Sounds made by stick-slip",
+    "items": [
+     "Chalk on a board",
+     "A wet finger on glass",
+     "A squeaky door hinge",
+     "Polystyrene on cardboard",
+     "A violin bow on a string"
+    ]
+   }
+  },
+  {
+   "say": "That's a useful clue. If a violin and a squeaky hinge are made in a similar way, why does one bring people to tears of joy and the other set their teeth on edge? Part of the answer is control. A skilled violinist shapes the vibration into a steady, rich tone. A hinge or a stick of chalk produces something ragged and uneven, with pitches that jump around unpredictably.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "cap": "Same physics, different feeling",
+    "sub": "Why the violin is lovely"
+   }
+  },
+  {
+   "say": "So the source of a sound isn't the whole story. It's the detailed shape of it, which pitches are present, how steady they are, how they rise and fall, that seems to decide whether we lean in or flinch away. To find out which details matter most, researchers needed more sounds, more listeners, and better tools for looking inside the sound.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "bedroom_night",
+    "text": "The difference is in the detail",
+    "by": "Not the source, but the shape"
+   }
+  },
+  {
+   "say": "For a couple of decades after 1986, the chalkboard study was quoted far more often than it was repeated. It was a famous curiosity. Then, in the late two thousands and early twenty tens, new groups of researchers returned to the question with modern methods. They wanted to know, much more precisely, where in the range of pitches unpleasantness lives.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "street_day",
+    "cap": "Years later",
+    "sub": "The question returns"
+   }
+  },
+  {
+   "say": "Before we leave the classroom, let's gather what the chalkboard taught us. The worst sound in that early study was a garden tool scraped on slate. Cutting out its highest pitches barely helped. The middle range seemed to matter more. And the idea that we're hearing an old primate alarm is a guess, an interesting one, but still only a guess.",
+   "show": {
+    "type": "list",
+    "sprite": "A15",
+    "bg": "street_day",
+    "title": "What the chalkboard taught us",
+    "items": [
+     "The worst sound was a garden tool on slate",
+     "Cutting the high pitches barely helped",
+     "The middle range mattered more",
+     "The warning-call idea is only a guess"
+    ]
+   }
+  },
+  {
+   "say": "It's worth saying that this was a small study, with a modest group of volunteers and a handful of sounds. Yet it has cast a long shadow. It's still quoted in textbooks, in articles and in conversations at dinner tables, largely because its central finding was so unexpected. The part of the sound we blame isn't quite the part that does the damage.",
+   "show": {
+    "type": "quote",
+    "sprite": "N01",
+    "bg": "rooftop_dusk",
+    "text": "A small study, a long shadow",
+    "by": "Why it is still quoted"
+   }
+  },
+  {
+   "say": "When Hanne tells Ruben about the experiment, he shrugs. In his kitchen, he says, there are a hundred scraping sounds an hour. Spatulas on steel, knives on boards, metal pans dragged across a hob. He hears them, but they don't bother him. Hanne wonders aloud whether he has simply got used to them. Ruben suggests, with a grin, that she has simply got fussy.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "cap": "Ruben is unimpressed",
+    "sub": "A cook's ear"
+   }
+  },
+  {
+   "say": "They may both be partly right. People who are surrounded by a sound every day often grow used to it, the way the startle fades with repetition. And people differ in how sensitive they are to particular sounds in the first place. A sibling pair can sit at the same table and hear the same fork, and have quite different evenings. We'll meet that difference again soon.",
+   "show": {
+    "type": "quote",
+    "sprite": "A10",
+    "bg": "autumn_overlook",
+    "text": "Perhaps both are right",
+    "by": "Habit and sensitivity"
+   }
+  },
+  {
+   "say": "So let's follow them. We'll leave the classroom, and step into laboratories in Britain and in Germany, where researchers gave volunteers dozens of unpleasant sounds and asked them to rate each one. Hanne, in her car between appointments, turns the radio down. Ruben, at the cafe, is scraping the grill clean, and doesn't hear a thing.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "living_room_day",
+    "cap": "Toward the unpleasant zone",
+    "sub": "Narrowing it down"
+   }
+  }
+ ]
+}

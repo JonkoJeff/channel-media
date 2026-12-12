@@ -1,0 +1,258 @@
+{
+ "id": "lf70_b02",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Let's start with the quickest thing your body ever does in response to a sound. It happens so fast that, by the time you notice it, it's already over.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "n": 2,
+    "title": "The fastest reaction"
+   }
+  },
+  {
+   "say": "Imagine you're reading quietly in the evening, and a door down the hall slams shut in a gust of wind. Before you have time to think the word \"door\", your eyes have blinked, your shoulders have jerked up, and your heart has jumped. Only afterwards do you realise what happened. That lightning reaction has a name. It's called the acoustic startle reflex.",
+   "show": {
+    "type": "photo",
+    "file": "lf70_b02_01.jpg",
+    "cap": "A door in a draughty hall"
+   }
+  },
+  {
+   "say": "A reflex is a response that doesn't wait for your permission. Like pulling your hand from something hot, the startle runs along a short, fast route through the brainstem, the old part of the brain at the top of the spinal cord. It doesn't need the thinking parts of the brain to agree. It just fires, protectively, and lets the rest of you catch up.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "A reflex, not a decision",
+    "sub": "The body moves first"
+   }
+  },
+  {
+   "say": "Some of the earliest careful studies of the startle were made by two American psychologists, Carney Landis and William Hunt. In a book called The Startle Pattern, published in 1939, they described filming people with high-speed cameras at the moment a gun was fired nearby. Slowed down, the film showed a similar ripple of movement again and again, starting with a blink.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "who": "Landis and Hunt, The Startle Pattern, 1939",
+    "where": "United States",
+    "what": "Filming the body's reaction to a sudden bang"
+   }
+  },
+  {
+   "say": "In their descriptions, the pattern tends to begin with a blink, and then spread down the body. The head pulls forward, the shoulders lift, the arms bend and the hands tense, a little like a body curling to protect itself. Not every person shows every part of it, and some parts fade quickly. But the blink is remarkably reliable, so reliable that researchers still use it to measure the startle today.",
+   "show": {
+    "type": "list",
+    "sprite": "N29",
+    "bg": "cabin_fireplace",
+    "title": "The startle pattern",
+    "items": [
+     "A blink",
+     "The head pulls forward",
+     "The shoulders rise",
+     "The arms and hands tense"
+    ]
+   }
+  },
+  {
+   "say": "Why would a body need such a reflex? A sudden loud sound, in the world our ancestors lived in, might have meant a falling branch, a rock slide, or a predator breaking through the undergrowth. A body that flinched first and asked questions later might have had a small advantage. The blink protects the eyes. The hunched shoulders protect the neck. It's a very old kind of caution.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "street_day",
+    "cap": "Why we have it",
+    "sub": "An early warning"
+   }
+  },
+  {
+   "say": "Because sound reaches us from every direction, even from behind and in the dark, hearing works a little like a guard at the door. It keeps listening while we read, while we cook, even while we sleep. And when something sudden arrives, that guard doesn't stop to write a report. It simply pulls the alarm and lets the rest of the house wake up.",
+   "show": {
+    "type": "quote",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "text": "The ear never fully sleeps",
+    "by": "A guard at the door"
+   }
+  },
+  {
+   "say": "There's a second half to the startle story, and it's a reassuring one. If the same sudden sound happens again and again, and nothing bad follows, the startle usually shrinks. Researchers call this habituation. It's why people who live by a railway stop flinching at every train, and why the first fireworks on a festival night are the most jarring.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "cap": "Getting used to it",
+    "sub": "Habituation"
+   }
+  },
+  {
+   "say": "The startle isn't fixed. It tends to fade with repetition. It tends to be bigger when a person is already anxious or on edge, a finding that researchers who study fear have described many times. A faint warning sound just before the bang can make the reflex smaller. And many people notice that when they're exhausted, little sounds make them jump more than usual.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "title": "What changes the startle",
+    "items": [
+     "Getting used to the sound",
+     "Feeling anxious or on edge",
+     "Being warned just before",
+     "Being very tired"
+    ]
+   }
+  },
+  {
+   "say": "Hanne knows the startle well. On a tuning day, she might be bent close to a piano when a child in the house drops a book, or a kettle switches off with a click. She jumps, laughs, and goes back to work. Those moments pass in a breath. They don't leave her irritated or uneasy. And that, she has noticed, is very different from the feeling she gets on the sofa beside her brother.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "cap": "Hanne on a tuning day",
+    "sub": "Listening for wrongness"
+   }
+  },
+  {
+   "say": "How quick is the startle? Researchers who measure the startle blink report that it can begin within a small fraction of a second after a sudden loud sound, well before we could consciously decide to do anything. The exact timing depends on the person and the sound. But the point is simple. The startle is over before the mind has properly noticed what it heard.",
+   "show": {
+    "type": "stat",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "title": "How quickly a startle blink can begin",
+    "big": "Fractions of a second",
+    "label": "far faster than a conscious thought"
+   }
+  },
+  {
+   "say": "Now let's look at the difference that sits at the centre of tonight, the difference between jumping at a sound and wincing at one.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N27",
+    "bg": "living_room_day",
+    "n": 3,
+    "title": "A startle is not a wince"
+   }
+  },
+  {
+   "say": "A startle is usually triggered by something sudden and loud. A wince can be triggered by something quite quiet, like a fork on a plate. A startle is over in a moment, while the unpleasant feeling of a wince can linger. And a startle is mostly about surprise. You can startle someone with almost any sudden sound. A wince seems to be about the particular character of the sound itself.",
+   "show": {
+    "type": "list",
+    "sprite": "A05",
+    "bg": "street_day",
+    "title": "Startle versus wince",
+    "items": [
+     "Startle: sudden and loud",
+     "Wince: often quiet",
+     "Startle: over in a moment",
+     "Wince: can linger",
+     "Startle: about surprise",
+     "Wince: about the sound itself"
+    ]
+   }
+  },
+  {
+   "say": "Here's a simple way to tell them apart. If you know a door is about to slam, you can usually brace yourself, and the startle shrinks. But if you know someone is about to drag chalk the wrong way across a board, knowing doesn't help much. Many people say it makes it worse. Whatever is going on in a wince, it isn't only surprise.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "cap": "A test you can do",
+    "sub": "Expected but still awful"
+   }
+  },
+  {
+   "say": "Hanne's tools are made for tiny differences. A tuning lever that turns a pin by a hair's breadth. Rubber mutes to silence one string while she listens to its neighbour. A tuning fork that rings one steady note. Her whole craft is about hearing things that most people never notice. And yet the sounds that bother her most aren't subtle at all. They're crude, scraping, chewing sounds.",
+   "show": {
+    "type": "photo",
+    "file": "lf70_b02_02.jpg",
+    "cap": "Tools for tiny differences"
+   }
+  },
+  {
+   "say": "So something else is going on. Some sounds seem to slip past the guard at the door and reach somewhere more personal. They make us shudder, clench our teeth, or feel a brief disgust. To find out what, researchers needed a sound that almost everyone agreed was awful, and they needed to take it apart, piece by piece.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "street_day",
+    "cap": "Some sounds go deeper",
+    "sub": "Not just surprising"
+   }
+  },
+  {
+   "say": "And there was an obvious candidate. A sound so famous for being unpleasant that many people react to the very phrase, even if they haven't heard it for years. Fingernails down a blackboard. In the nineteen eighties, three American researchers decided to find out, scientifically, what made that sound so hard to bear.",
+   "show": {
+    "type": "quote",
+    "sprite": "A03",
+    "bg": "rooftop_dusk",
+    "text": "The sound everyone knows",
+    "by": "Even if they've never heard it"
+   }
+  },
+  {
+   "say": "Think of how often the startle visits you in a normal week. A phone buzzing on a wooden table. A pan lid sliding off the counter. Someone calling your name from behind while you're absorbed in a book. Each one produces a little jolt, a blink, a lifted shoulder, and then it's gone. Most of the time we laugh, and forget it within a minute.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "rooftop_dusk",
+    "cap": "The startle in daily life",
+    "sub": "Small jumps, quickly forgotten"
+   }
+  },
+  {
+   "say": "If we look at the startle as a small piece of protective design, its parts make sense. The blink shields the eyes. The rising shoulders and forward head guard the neck. The tensing limbs brace the body against a fall. And, just as importantly, attention is pulled sharply toward the sound, so that the next few moments are spent working out whether there is anything to worry about.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "title": "What the startle protects",
+    "items": [
+     "The eyes",
+     "The neck",
+     "The balance of the body",
+     "Attention, pulled toward the sound"
+    ]
+   }
+  },
+  {
+   "say": "After a startle, the body usually settles quickly. The heart, which may have quickened, slows again. The muscles let go. If the sound turns out to be nothing, a door, a dropped spoon, the whole system resets, often with a small laugh. That quick return to calm is one of the clearest differences from a wince, which can leave a person irritated, uneasy or tense for much longer.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "cap": "After the jolt",
+    "sub": "The body settles"
+   }
+  },
+  {
+   "say": "So the startle is about possible danger, and it's fast and fleeting. But a wince seems to carry a different message. It's less \"look out!\" and more \"I don't want this anywhere near me.\" That's a feeling closer to disgust or discomfort than to fear. And to understand it, we need to stop looking at sudden sounds, and start looking at particular ones.",
+   "show": {
+    "type": "quote",
+    "sprite": "N01",
+    "bg": "living_room_day",
+    "text": "Not every reaction is about danger",
+    "by": "A different kind of signal"
+   }
+  },
+  {
+   "say": "Hanne, being a careful listener, keeps a small notebook. On one page she has drawn two columns. In the first, she lists sounds that make her jump: the dog next door, a car backfiring, the oven timer. In the second, she lists sounds that make her wince: a knife on a plate, the squeak of a wet finger on glass, her brother's crisps. The second list, she notices, is much quieter.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "Hanne's notebook",
+    "sub": "Two columns"
+   }
+  },
+  {
+   "say": "So let's walk into an old classroom. The chairs are stacked, the windows are dark, and a long blackboard runs across the wall. Hanne, who still remembers the chalk dust of her primary school, shudders slightly at the thought. Ruben, of course, says he never minded it at all.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "Onward",
+    "sub": "To the chalkboard"
+   }
+  }
+ ]
+}

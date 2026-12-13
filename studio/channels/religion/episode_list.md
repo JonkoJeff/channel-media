@@ -50,3 +50,4 @@ Deel 4 — Hindu epics
 307. The Golden Cage (early life of the Buddha)
 308. The Four Encounters (the four sights and the Great Departure of the Buddha)
 309. The Middle Way (the Buddha's teachers, years of austerity and the road to the Bodhi tree)
+310. The Awakening (the night under the Bodhi tree)

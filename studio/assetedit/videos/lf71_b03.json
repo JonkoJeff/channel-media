@@ -1,0 +1,236 @@
+{
+ "id": "lf71_b03",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "By the late nineteen fifties, psychologists had a picture of attention that was wonderfully simple. The mind, they suggested, has a doorway, and only so much can pass through at once.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N23",
+    "bg": "cabin_fireplace",
+    "n": 3,
+    "title": "The narrow doorway"
+   }
+  },
+  {
+   "say": "In 1958, Donald Broadbent published a book called Perception and Communication. Broadbent had worked on problems faced by people who must listen to several messages at once, such as those handling radio traffic. He proposed that information from the senses is held very briefly, and then a filter selects one channel to be processed further.",
+   "show": {
+    "type": "study",
+    "sprite": "A10",
+    "bg": "bedroom_night",
+    "who": "Donald Broadbent, Perception and Communication, 1958",
+    "where": "United Kingdom",
+    "what": "A filter before meaning"
+   }
+  },
+  {
+   "say": "You can picture an old telephone switchboard. Many lines are ringing, but the operator can only plug into one conversation at a time. In Broadbent's picture, the filter picks its line using simple physical features, such as which ear the sound came from, or how high or low the voice is. Only what passes the filter gets understood.",
+   "show": {
+    "type": "photo",
+    "file": "lf71_b03_02.jpg",
+    "cap": "Like a switchboard"
+   }
+  },
+  {
+   "say": "It was a sensible idea, and it explained Cherry's results neatly. The ignored ear is a line that isn't plugged in. So its words are never understood. But physical features, which are used to choose between lines, are noticed, which is why people catch a change from a man to a woman. One tidy model, and the puzzle seemed to be solved.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "cap": "Why it made sense",
+    "sub": "It fit the facts"
+   }
+  },
+  {
+   "say": "Laid out step by step, the model was easy to hold in the head. Everything arrives. It waits for a brief moment in a kind of holding area. A filter picks one channel, based on simple features of the sound. And only that channel moves on to be recognised as words with meaning. The rest fades away unread.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "title": "The filter model",
+    "items": [
+     "Everything arrives at the senses",
+     "It is held for a brief moment",
+     "A filter picks one channel",
+     "Only that channel is understood"
+    ]
+   }
+  },
+  {
+   "say": "But some researchers wondered about a sneaky test. What if the meaning of a message didn't stay politely in one ear? What if a sentence began on the left, hopped to the right, and hopped back again? If the filter only cares about which ear a sound comes from, a listener should follow the ear, and lose the sentence.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "living_room_day",
+    "text": "But what about a story that jumps ears?",
+    "by": "An awkward test"
+   }
+  },
+  {
+   "say": "In 1960, two Oxford students, Gray and Wedderburn, tried something like this. Listeners heard items alternating between the ears. In one version, the pieces could form a phrase such as \"Dear Aunt Jane,\" with some words arriving on one side and some on the other, mixed in with numbers. Many listeners put the phrase back together, following the meaning across the ears.",
+   "show": {
+    "type": "study",
+    "sprite": "A18",
+    "bg": "rooftop_dusk",
+    "who": "Gray and Wedderburn, Quarterly Journal of Experimental Psychology, 1960",
+    "where": "United Kingdom",
+    "what": "Dear Aunt Jane, split between two ears"
+   }
+  },
+  {
+   "say": "That was awkward for the simplest version of the filter. To know that \"Aunt\" belongs after \"Dear,\" some of the meaning on both sides must have been available. The doorway, it seemed, could be steered by sense, as well as by place. Not completely, and not without effort, but enough to make the tidy model look a little too tidy.",
+   "show": {
+    "type": "photo",
+    "file": "lf71_b03_01.jpg",
+    "cap": "The doorway is not so simple"
+   }
+  },
+  {
+   "say": "It's worth asking why there would be a filter at all. Broadbent's answer was that the later parts of the mind can only handle so much. Without selection, everything would arrive together and compete. On this view, not hearing the other voice isn't a fault. It's the price of being able to understand the first one properly.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "What the filter protects",
+    "sub": "Too much at once"
+   }
+  },
+  {
+   "say": "These weren't idle questions in the years after the Second World War. People working with radios and aircraft often faced several voices at once, and a missed message could matter a great deal. Knowing which features help a listener separate voices had direct use in designing how warnings and messages should sound.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "cafe_sunset",
+    "cap": "A radio room",
+    "sub": "Where the question was practical"
+   }
+  },
+  {
+   "say": "Emil knows this feeling from dinner. His daughter is telling a story on his left, and his grandson keeps adding to it from the right. When he can follow the thread of meaning, he manages quite well, hopping back and forth. When he loses the thread, each voice becomes a separate jumble, and he can't stitch them together.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "cafe_sunset",
+    "cap": "A guest at dinner",
+    "sub": "Following the thread"
+   }
+  },
+  {
+   "say": "That's a small but important lesson. We don't only pick a voice by where it is or how it sounds. We also pick it by whether it makes sense with what came before. Meaning is one of the threads the brain uses to hold a voice together. A predictable sentence in a noisy room is far easier to follow than a string of unrelated words.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "text": "Meaning helps us listen",
+    "by": "Not only direction"
+   }
+  },
+  {
+   "say": "So already we have several clues working together. Where the voice comes from. How high or low it is. Its accent, its speed, its rhythm. And whether the next word fits the last one. A good listener in a good room has all of these at once. Take some away, and the job gets harder very quickly.",
+   "show": {
+    "type": "list",
+    "sprite": "N29",
+    "bg": "rooftop_dusk",
+    "title": "Clues that hold a voice together",
+    "items": [
+     "Where it comes from",
+     "How high or low it is",
+     "Its accent and rhythm",
+     "Whether it makes sense"
+    ]
+   }
+  },
+  {
+   "say": "Nadia meets a form of this whenever two orders are called at once. One person is calling table numbers on her left, another is calling dishes on her right. If the two fit together, table six, the lamb, table two, the tart, her mind happily zips them into pairs. If they don't, she has to stop everyone and start again.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "cap": "A kitchen version",
+    "sub": "Numbers over the pass"
+   }
+  },
+  {
+   "say": "There's something charming in the Aunt Jane result. Nobody asked those listeners to assemble a greeting. Their minds found one lying in pieces and put it together because it was there to be put together. We reach for sense almost greedily. That habit helps us enormously in noise, and now and then it leads us a little astray.",
+   "show": {
+    "type": "quote",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "text": "The mind likes a sentence",
+    "by": "It will reach for one"
+   }
+  },
+  {
+   "say": "It's also a nice example of how science tends to move. Someone proposes a clear, bold idea that makes definite predictions. Because it is clear, others can think of a way to test it. The test shows where it fails, and the next idea is a little less tidy and a little more true. Broadbent's filter did its job well by being testable.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "living_room_day",
+    "cap": "How science moves",
+    "sub": "A tidy idea, tested"
+   }
+  },
+  {
+   "say": "And the filter wasn't thrown away entirely. It's still a good rough map of an everyday fact: we can't fully take in several streams of speech at once. Try reading a message while someone tells you directions, and you'll meet the narrow doorway yourself. The question was never whether there's a limit, only how and where it works.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "rooftop_dusk",
+    "cap": "Still useful",
+    "sub": "A rough map"
+   }
+  },
+  {
+   "say": "And there was still one stubborn observation that the filter couldn't explain well. If meaning on the ignored side is never read, then your own name, spoken into the wrong ear, should slide past like any other word. A name has no special pitch. It doesn't arrive from a special place. It is just a word. Or so the model would suggest.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "living_room_day",
+    "cap": "The part that still didn't fit",
+    "sub": "A name in the wrong ear"
+   }
+  },
+  {
+   "say": "It may help to keep two questions apart in your mind. Where does the choosing happen, early or late? And what can slip past it? You can be unsure about the first and still make progress on the second. The rest of the evening mostly follows the second question, because that's where your name lives.",
+   "show": {
+    "type": "quote",
+    "sprite": "A12",
+    "bg": "rooftop_dusk",
+    "text": "Two questions to carry",
+    "by": "Where and what"
+   }
+  },
+  {
+   "say": "It's an easy question to ask and a satisfying one to test. Keep people busy shadowing in one ear. Then, without warning, slip their own name into the other. If the filter is as strict as it looked, they should notice nothing at all. A young psychologist in Oxford set out to check, and his result became one of the best known findings in the study of attention.",
+   "show": {
+    "type": "quote",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "text": "So does your name get through?",
+    "by": "The test everyone remembers"
+   }
+  },
+  {
+   "say": "Nadia has her own version of the test. At a tasting last spring, she was carefully explaining a sauce to a fussy client when someone behind her said, \"That's Nadia's recipe, isn't it?\" She lost her place mid-sentence. She hadn't been listening behind her at all. Or at least, she didn't think she had been.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "cap": "Nadia at a tasting",
+    "sub": "A moment of doubt"
+   }
+  },
+  {
+   "say": "Before we go and meet that experiment, take a slow breath. We've already learned something. Your brain doesn't simply hear everything and understand it all. It chooses. It uses place, pitch and sense to make its choice. And what it sets aside is not wholly silenced, merely left mostly unread. The question of your name lives right in that word, mostly.",
+   "show": {
+    "type": "char",
+    "sprite": "N02",
+    "bg": "autumn_overlook",
+    "cap": "A short breath",
+    "sub": "Before the name"
+   }
+  }
+ ]
+}

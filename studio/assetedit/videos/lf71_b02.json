@@ -1,0 +1,254 @@
+{
+ "id": "lf71_b02",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "To find out how we follow one voice, the first researchers did something simple and clever. They gave people two voices at once and asked them to chase just one.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A02",
+    "bg": "living_room_day",
+    "n": 2,
+    "title": "Two voices, two ears"
+   }
+  },
+  {
+   "say": "In 1953, Colin Cherry published a set of experiments on recognising speech with one ear and with two. Cherry was an engineer interested in communication, and he wanted to know what it is that lets a listener separate messages. His tools were tape recordings, headphones, and patient volunteers willing to repeat speech aloud as it arrived.",
+   "show": {
+    "type": "study",
+    "sprite": "A18",
+    "bg": "living_room_day",
+    "who": "Colin Cherry, Journal of the Acoustical Society of America, 1953",
+    "where": "United Kingdom and United States",
+    "what": "One ear to follow, one ear to ignore"
+   }
+  },
+  {
+   "say": "In one kind of test, he mixed two recorded messages, spoken by the same person, onto a single tape, and asked listeners to pull one of them apart from the other. This turned out to be very hard. People could often manage it, but only by playing the tape again and again, writing down a few words at a time, and using their sense of which words were likely to follow.",
+   "show": {
+    "type": "photo",
+    "file": "lf71_b02_01.jpg",
+    "cap": "Voices on tape"
+   }
+  },
+  {
+   "say": "That last detail matters. When the sound alone isn't enough, we lean on our knowledge of language. If a sentence begins, \"Would you like a cup of,\" your mind has already set out the likely endings. You don't need to hear every sound clearly, because you are partly predicting them. Cherry's listeners were doing that with great effort.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "cafe_sunset",
+    "cap": "The sense of what comes next",
+    "sub": "Language helps"
+   }
+  },
+  {
+   "say": "Then he changed one thing. Instead of mixing the two messages together, he sent one into the left ear and the other into the right. And suddenly the task became easy. Listeners could follow one message and set the other aside almost without trouble. Simply having the voices arrive in different places was enough to let the brain keep them apart.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "text": "Then he split the voices between the ears",
+    "by": "And everything changed"
+   }
+  },
+  {
+   "say": "The method that made this famous is called shadowing. A different message plays in each ear. You are told to follow one of them and repeat it out loud, word by word, a fraction of a second behind the speaker, like an echo. Shadowing is demanding. It takes most of your attention, which is exactly why researchers like it. It keeps you busy in one ear.",
+   "show": {
+    "type": "list",
+    "sprite": "A05",
+    "bg": "rooftop_dusk",
+    "title": "Shadowing",
+    "items": [
+     "A voice plays in each ear",
+     "You pick one",
+     "You repeat it aloud as it arrives",
+     "The other ear is left alone"
+    ]
+   }
+  },
+  {
+   "say": "Imagine doing it now. In your right ear, a calm voice is reading about the migration of birds. In your left ear, another voice is reading a recipe for soup. You repeat the birds, without pausing, without falling behind. Your mouth is full of birds. The soup carries on beside you, perfectly audible, going into your left ear at the same volume.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "bedroom_night",
+    "cap": "Try imagining it",
+    "sub": "A busy mouth, a busy mind"
+   }
+  },
+  {
+   "say": "Afterwards, someone takes off the headphones and asks you a question. What was the other voice talking about? And here's the remarkable thing. You would probably not be able to say. You might know that someone was speaking there. But the soup, the onions, the simmering, would most likely be gone, as if they had never arrived.",
+   "show": {
+    "type": "quote",
+    "sprite": "N29",
+    "bg": "cabin_fireplace",
+    "text": "What did the other voice say?",
+    "by": "The question at the end"
+   }
+  },
+  {
+   "say": "The passages used for shadowing are often deliberately plain, or sometimes dense and difficult. The point isn't to entertain anyone. It's to keep the listener's attention fully occupied, so that anything noticed from the other ear has had to get through on its own strength. A thrilling story in the main ear would be a different experiment.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "Why researchers like dull passages",
+    "sub": "Keeping people busy"
+   }
+  },
+  {
+   "say": "So the design is rather cunning. One ear is given a job that leaves almost nothing over. The other is given material and no instructions at all. Then the experimenter finds out what crossed the gap anyway. It's a way of asking the brain what it does when it believes it isn't being asked anything.",
+   "show": {
+    "type": "quote",
+    "sprite": "A15",
+    "bg": "cabin_fireplace",
+    "text": "A busy ear and a spare ear",
+    "by": "Set up on purpose"
+   }
+  },
+  {
+   "say": "Cherry asked his listeners about the ignored ear, and the pattern was striking. They could generally tell that something like speech had been there. They tended to notice physical changes, such as a switch from a man's voice to a woman's voice, or the speech being replaced by a simple tone. The big, rough features of the sound got through.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "title": "What listeners usually noticed",
+    "items": [
+     "That there was speech",
+     "A change from a man's voice to a woman's",
+     "A steady tone replacing the voice"
+    ]
+   }
+  },
+  {
+   "say": "But what the voice was saying mostly did not. Listeners could not report words or the subject of the message. In one variation, the speaker in the ignored ear switched from English into German, read by the same Englishman, and the listeners didn't report the change. Speech played backwards mostly passed too, though some said there was something a bit odd about it.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "autumn_overlook",
+    "title": "What they usually missed",
+    "items": [
+     "The words themselves",
+     "The topic",
+     "A switch into German",
+     "Speech played backwards, mostly"
+    ]
+   }
+  },
+  {
+   "say": "Think about what that suggests. The ignored voice was clearly reaching the ear. Its pitch and its rough character were being noticed somewhere. But its meaning seemed to be left at the door. It was as though the brain checked the shape of the sound, saw that it came from the wrong side, and didn't bother reading the letter inside.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "cap": "A filter somewhere",
+    "sub": "The first clue"
+   }
+  },
+  {
+   "say": "It's worth remembering how modest these studies were. A few listeners, a few tapes, a pair of headphones. Nothing like the large samples we'd hope for now. And the conditions were unusual, since at a real party nobody pipes one conversation neatly into your left ear. Still, the basic picture has held up well enough that researchers kept building on it for decades.",
+   "show": {
+    "type": "photo",
+    "file": "lf71_b02_02.jpg",
+    "cap": "A quiet laboratory"
+   }
+  },
+  {
+   "say": "Volunteers in shadowing studies often find the first minute hard and then settle into a rhythm. The voice you're following pulls you along, and you stop noticing that you're speaking. It's a little like walking down stairs without watching your feet. The other ear is still being filled with sound the whole time, politely ignored.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "cap": "A turn at the headphones",
+    "sub": "What it might feel like"
+   }
+  },
+  {
+   "say": "It's easy to hear the word ignored and imagine silence. But nothing has been switched off. If you stopped shadowing and simply turned your attention to the other ear, the recipe would be there at once, clear as day. The difference between the two voices is entirely in what you're doing, not in what's arriving.",
+   "show": {
+    "type": "quote",
+    "sprite": "A02",
+    "bg": "living_room_day",
+    "text": "Ignored is not the same as silent",
+    "by": "The sound is still there"
+   }
+  },
+  {
+   "say": "At a real party, of course, both ears hear everyone. Your companion's voice and the stranger's voice reach left and right together, only mixed a little differently. So the brain can't simply choose an ear. It has to choose a voice, using every clue it can find, which is a much cleverer piece of work than the headphone test asks for.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "cafe_sunset",
+    "cap": "Meanwhile, at a real party",
+    "sub": "No tidy ears"
+   }
+  },
+  {
+   "say": "Emil has been given this test, more or less, by his two great grandchildren, who like to tell him different things at the same moment, one on each side. He picks one, nods to the other, and later has to confess that he knows nothing whatsoever about the second story, which apparently concerned a very important snail.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "cap": "Emil's version",
+    "sub": "Two grandchildren"
+   }
+  },
+  {
+   "say": "So from a small set of tape experiments came four ideas that still shape the subject. Following one voice is an active skill. Hearing voices from different places helps enormously. Some rough features of the ignored voice are still noticed. And its meaning, most of the time, is not. Hold on to the words \"most of the time\".",
+   "show": {
+    "type": "list",
+    "sprite": "A05",
+    "bg": "rooftop_dusk",
+    "title": "What Cherry's work suggested",
+    "items": [
+     "Following one voice is a skill",
+     "Difference in place helps enormously",
+     "Rough features of the other voice are noticed",
+     "Its meaning mostly is not"
+    ]
+   }
+  },
+  {
+   "say": "Nadia knows this experience from work. She'll be listening closely to a client explaining a change to the menu, while her assistant tells a story right beside her. Later the assistant says, \"Funny, wasn't it?\" and Nadia has no idea what was funny. She can say the assistant was talking. She could probably say she sounded cheerful. The story itself is gone.",
+   "show": {
+    "type": "char",
+    "sprite": "N02",
+    "bg": "living_room_day",
+    "cap": "Nadia recognises it",
+    "sub": "The story she didn't hear"
+   }
+  },
+  {
+   "say": "It's tempting to think of attention as turning one voice up and the others down, and that's partly true. But Cherry's listeners suggest something more. Attention also seems to decide which sounds get fully read, turned into words and ideas, and which ones stay as mere noise with a pitch and a direction. That decision happens so smoothly that we rarely catch it happening.",
+   "show": {
+    "type": "quote",
+    "sprite": "A03",
+    "bg": "cabin_fireplace",
+    "text": "Attention is not a volume knob alone",
+    "by": "It decides what gets read"
+   }
+  },
+  {
+   "say": "This left a puzzle that would occupy psychologists for years. If the meaning of the ignored voice doesn't get through, where exactly is the gate that stops it? Very early, before the brain even tries to recognise words? Or much later, after everything has been understood and then thrown away? And if there is a gate, how on earth does your own name get past it?",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cafe_sunset",
+    "cap": "A puzzle left open",
+    "sub": "So where is the gate?"
+   }
+  },
+  {
+   "say": "The first clear answer came from a British psychologist who had a talent for building tidy models of the mind. His idea was that the brain has a filter, a narrow doorway that only lets one stream through at a time. It's a simple and elegant idea, and as we'll see, it was not quite right. But the way it was wrong turned out to be very useful.",
+   "show": {
+    "type": "quote",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "text": "A voice on the other side",
+    "by": "Where we go next"
+   }
+  }
+ ]
+}

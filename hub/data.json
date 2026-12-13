@@ -1,24 +1,60 @@
 {
- "updated": "2026-12-12T20:29Z",
- "checked_at": "2026-12-12T20:29Z",
+ "updated": "2026-12-13T19:46Z",
+ "checked_at": "2026-12-13T19:46Z",
  "channels": [
   {
    "key": "default",
    "id": "UCynthMQNy9uDsuHcewQDERg",
    "title": "Brain After Dark",
-   "viewCount": 2533,
+   "viewCount": 2558,
    "subscriberCount": 9,
-   "videoCount": 353
+   "videoCount": 356
   }
  ],
  "videos": [
+  {
+   "channel": "Brain After Dark",
+   "id": "8OtJj_-G-LA",
+   "title": "What the Dark Really Does to Your Brain",
+   "published": "2026-12-13 19:00",
+   "duration": "PT2H22M34S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "seconds": 8554,
+   "type": "Long"
+  },
+  {
+   "channel": "Brain After Dark",
+   "id": "tGxVa8imjJQ",
+   "title": "How to Start a Hard Conversation #shorts",
+   "published": "2026-12-13 11:00",
+   "duration": "PT39S",
+   "views": 4,
+   "likes": 0,
+   "comments": 0,
+   "seconds": 39,
+   "type": "Short"
+  },
+  {
+   "channel": "Brain After Dark",
+   "id": "bFGMhmgaUGo",
+   "title": "Do Hungry Couples Fight More? #shorts",
+   "published": "2026-12-12 22:30",
+   "duration": "PT58S",
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "seconds": 58,
+   "type": "Short"
+  },
   {
    "channel": "Brain After Dark",
    "id": "0u73IEgQa18",
    "title": "The Science of a Good Apology #shorts",
    "published": "2026-12-12 20:00",
    "duration": "PT45S",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "seconds": 45,
@@ -30,7 +66,7 @@
    "title": "Why We Daydream Without Meaning To",
    "published": "2026-12-12 19:00",
    "duration": "PT2H12M35S",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "seconds": 7955,
@@ -42,7 +78,7 @@
    "title": "Does Contact Between Groups Reduce Prejudice? #shorts",
    "published": "2026-12-12 17:00",
    "duration": "PT50S",
-   "views": 0,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "seconds": 50,
@@ -90,7 +126,7 @@
    "title": "The Canvassing Study That Was Retracted #shorts",
    "published": "2026-12-11 20:00",
    "duration": "PT55S",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "seconds": 55,
@@ -474,7 +510,7 @@
    "title": "The Oldest Reverse Psychology Trick in Fiction #shorts",
    "published": "2026-12-05 11:00",
    "duration": "PT40S",
-   "views": 12,
+   "views": 16,
    "likes": 0,
    "comments": 0,
    "seconds": 40,
@@ -574,42 +610,6 @@
    "likes": 0,
    "comments": 0,
    "seconds": 42,
-   "type": "Short"
-  },
-  {
-   "channel": "Brain After Dark",
-   "id": "c4ohL_EBqJk",
-   "title": "What Happens When You Talk in Your Sleep",
-   "published": "2026-12-03 19:00",
-   "duration": "PT2H1M47S",
-   "views": 14,
-   "likes": 0,
-   "comments": 0,
-   "seconds": 7307,
-   "type": "Long"
-  },
-  {
-   "channel": "Brain After Dark",
-   "id": "s7Kl3haP4wU",
-   "title": "The White Bear Experiment That Explains Your Worries #shorts",
-   "published": "2026-12-03 17:00",
-   "duration": "PT47S",
-   "views": 6,
-   "likes": 0,
-   "comments": 0,
-   "seconds": 47,
-   "type": "Short"
-  },
-  {
-   "channel": "Brain After Dark",
-   "id": "wO6MzULHeaU",
-   "title": "One Sentence That Makes Advice Easier to Hear #shorts",
-   "published": "2026-12-03 14:00",
-   "duration": "PT47S",
-   "views": 1,
-   "likes": 0,
-   "comments": 0,
-   "seconds": 47,
    "type": "Short"
   }
  ],
@@ -1070,6 +1070,13 @@
    "thumb": "https://raw.githubusercontent.com/JonkoJeff/channel-media/main/studio/renders/lf70/thumb.png"
   },
   {
+   "id": "lf71",
+   "title": "Why We Hear Our Name in a Noisy Room",
+   "scheduled": "2026-12-16T20:00+02:00",
+   "length": null,
+   "thumb": "https://raw.githubusercontent.com/JonkoJeff/channel-media/main/studio/renders/lf71/thumb.png"
+  },
+  {
    "id": "mn01",
    "title": "How Money Really Works, Explained",
    "scheduled": "2026-10-12T18:55+02:00",
@@ -1355,20 +1362,20 @@
    "scheduled": "2026-12-15T20:00+02:00",
    "length": null,
    "thumb": "https://raw.githubusercontent.com/JonkoJeff/channel-media/main/studio/channels/religion/thumbs/309.jpg"
+  },
+  {
+   "id": "rel310",
+   "title": "The Awakening",
+   "scheduled": "2026-12-16T20:00+02:00",
+   "length": null,
+   "thumb": "https://raw.githubusercontent.com/JonkoJeff/channel-media/main/studio/channels/religion/thumbs/310.jpg"
   }
  ],
  "in_progress": [],
  "approved": false,
- "views24": -70,
+ "views24": -9,
  "subs24": 0,
  "schedule": [
-  {
-   "status": "gepland",
-   "title": "Why We Daydream Without Meaning To",
-   "time": "20:00",
-   "length": null,
-   "date": "2026-12-12"
-  },
   {
    "status": "gepland",
    "title": "What the Dark Really Does to Your Brain",
@@ -1391,9 +1398,10 @@
    "date": "2026-12-15"
   },
   {
-   "status": "open",
-   "title": "nog leeg \u00b7 de machine vult dit automatisch",
-   "time": "17:00",
+   "status": "gepland",
+   "title": "Why We Hear Our Name in a Noisy Room",
+   "time": "20:00",
+   "length": null,
    "date": "2026-12-16"
   },
   {
@@ -1407,19 +1415,25 @@
    "title": "nog leeg \u00b7 de machine vult dit automatisch",
    "time": "17:00",
    "date": "2026-12-18"
+  },
+  {
+   "status": "open",
+   "title": "nog leeg \u00b7 de machine vult dit automatisch",
+   "time": "17:00",
+   "date": "2026-12-19"
   }
  ],
- "metricool_used": 80,
+ "metricool_used": 82,
  "workflows": {
   "render-long.yml": {
    "status": "completed",
    "conclusion": "success",
-   "at": "2026-12-12T09:08Z"
+   "at": "2026-12-13T08:26Z"
   },
   "stats.yml": {
    "status": "in_progress",
    "conclusion": null,
-   "at": "2026-12-12T20:28Z"
+   "at": "2026-12-13T19:45Z"
   },
   "trends.yml": {
    "status": "completed",
@@ -1429,12 +1443,12 @@
   "screenshots.yml": {
    "status": "completed",
    "conclusion": "success",
-   "at": "2026-12-12T09:05Z"
+   "at": "2026-12-13T08:23Z"
   },
   "youtube.yml": {
    "status": "completed",
    "conclusion": "success",
-   "at": "2026-12-11T23:48Z"
+   "at": "2026-12-12T22:33Z"
   },
   "upscale.yml": {
    "status": "completed",

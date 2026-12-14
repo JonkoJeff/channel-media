@@ -1,0 +1,234 @@
+{
+ "id": "lf72_b01",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Pick a plain word. Spoon will do. Say it once, and it arrives complete: the cool metal, the little clink against a bowl, the drawer it lives in. Now say it again. Spoon. Spoon. Spoon. Keep going, and somewhere around the twentieth time something slips. The sound is still there, and your mouth is still making it, but the thing it pointed to has quietly wandered off.",
+   "show": {
+    "type": "char",
+    "sprite": "N07",
+    "bg": "cabin_fireplace",
+    "cap": "One ordinary word",
+    "sub": "Said too many times"
+   }
+  },
+  {
+   "say": "What's left is a strange little noise. It begins with a hiss, pops at the lips, and slides away at the end. You may find yourself wondering whether that could really be what people call the object in the drawer. It was perfectly sensible a minute ago. You have known it since you were very small. And now it sounds like something a bird might say.",
+   "show": {
+    "type": "quote",
+    "sprite": "N22",
+    "bg": "bedroom_night",
+    "text": "Is that really a word?",
+    "by": "The odd moment"
+   }
+  },
+  {
+   "say": "Tonight, we'll explore why that happens. We'll meet the people who first bothered to write it down, more than a century ago. We'll see what happens when researchers try to measure something so slippery. We'll hear words that seem to change into other words, look at letters until they come apart, and find out why the meaning, happily, always finds its way home.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "title": "Tonight, we'll explore",
+    "items": [
+     "Why a word can turn into noise",
+     "The people who first wrote it down",
+     "What the laboratory has measured",
+     "Words that change shape in your ear",
+     "Staring until letters fall apart",
+     "Why the meaning always comes home"
+    ]
+   }
+  },
+  {
+   "say": "Our companion this evening is Tamsin, who is imagined, a character we'll use to keep the science close to everyday life. Tamsin paints signs by hand. Shop fronts, café boards, the gold letters on a window. Today she is lettering a bakery, and the word she has been working on since breakfast is bread. She has sketched it, traced it, filled it and outlined it.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "cap": "Meet Tamsin",
+    "sub": "An imagined sign painter"
+   }
+  },
+  {
+   "say": "By the middle of the afternoon she steps back onto the pavement to check her work, and something is wrong. The word looks odd. She counts the letters. They're all there, in the right order. She reads it under her breath. Still, for a long moment, those five shapes refuse to mean anything warm or edible at all. They're just five shapes, standing in a row.",
+   "show": {
+    "type": "photo",
+    "file": "lf72_b01_01.jpg",
+    "cap": "Where the trouble starts"
+   }
+  },
+  {
+   "say": "She hasn't. She knows she hasn't. But the feeling is convincing enough that she takes out her phone and checks the spelling of a word she could have written when she was five. That small act, looking up something you certainly know, is one of the funniest signs that this thing has happened to you.",
+   "show": {
+    "type": "quote",
+    "sprite": "N14",
+    "bg": "conspiracy_board",
+    "text": "Have I spelled it wrong?",
+    "by": "Tamsin, on the pavement"
+   }
+  },
+  {
+   "say": "Tamsin has a neighbour called Hollis, imagined too. For many years he announced trains at a small station, and he has said the word platform more often than most people say their own name. He tells her it happened to him on long shifts. Halfway through an announcement, platform would turn into a silly, flapping sound, and he would have to hurry on before it got any sillier.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "cap": "Meet Hollis",
+    "sub": "A retired station announcer"
+   }
+  },
+  {
+   "say": "When people describe the experience, they tend to mention a handful of things. The sound goes hollow or comical. The written shape looks doubtful, as if a letter had been swapped. The meaning seems distant, something you have to reach for. And there's often a tiny jolt of surprise, because a thing you never think about has suddenly asked to be noticed.",
+   "show": {
+    "type": "list",
+    "sprite": "A05",
+    "bg": "living_room_day",
+    "title": "What people describe",
+    "items": [
+     "The sound goes hollow",
+     "The spelling looks wrong",
+     "The meaning seems far away",
+     "A small jolt of surprise"
+    ]
+   }
+  },
+  {
+   "say": "It's natural to imagine that a word's meaning sits inside it, like a sweet in a wrapper, or neatly beside it, as in a dictionary. If that were so, saying the word again should change nothing. The entry for spoon doesn't fade because you read it twice. The fact that repetition can do something to it suggests meaning is not stored the way ink is. It has to be made, each time, by a busy brain.",
+   "show": {
+    "type": "photo",
+    "file": "lf72_b01_02.jpg",
+    "cap": "Where the meaning is supposed to live"
+   }
+  },
+  {
+   "say": "That's the thought we'll follow through the evening. A word is a signal. The meaning is what your brain does when the signal arrives. Usually the doing is so quick and smooth that the two seem to be a single thing. Repetition gently pries them apart, and for a moment you get to see the join.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "Meaning is something your brain does",
+    "by": "The idea for tonight"
+   }
+  },
+  {
+   "say": "Before we go further, here are a few honest notes, so you know what kind of evening this will be.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A03",
+    "bg": "cafe_sunset",
+    "n": 1,
+    "title": "A few honest notes"
+   }
+  },
+  {
+   "say": "Tamsin and Hollis are imagined, though the research we'll meet around them is real. A good deal of it involved small groups of volunteers, often students, so we'll hold the findings gently. Researchers still argue about exactly where in the mind the effect lives, and some of the older work would not be done the same way today. And nothing here is medical advice.",
+   "show": {
+    "type": "list",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "title": "Honest notes",
+    "items": [
+     "Tamsin and Hollis are imagined",
+     "Many studies here are small",
+     "Researchers still debate the cause",
+     "This is not medical advice"
+    ]
+   }
+  },
+  {
+   "say": "It's also worth saying early that this is an ordinary thing. Words going strange after many repetitions is a common experience, and children often discover it on purpose, shouting banana until it becomes hilarious. On its own, it's a quirk of a healthy mind. If words or familiar places suddenly feel strange out of nowhere, again and again, that's something to mention to a doctor.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "autumn_overlook",
+    "cap": "Nothing to fix",
+    "sub": "A normal little quirk"
+   }
+  },
+  {
+   "say": "You're welcome to try it as we go, very softly, with any small word you like. Or you can simply lie back and let Tamsin and Hollis do the repeating for you. Either way works. The word will not be harmed. It may be a little dazed for a minute or two, and then it will sit up, shake itself, and go back to meaning exactly what it always meant.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "text": "Try it if you like",
+    "by": "Or simply listen"
+   }
+  },
+  {
+   "say": "Every job has a word like this. A dentist says open. A lifeguard says walk. A cashier says next, hundreds of times, until it stops being an invitation and becomes a small bark. Teachers report it with their own pupils' names, usually the name of whichever child is up to something. The more central a word is to your day, the more chances it gets to come unstuck.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Words we say all day",
+    "sub": "Trade words"
+   }
+  },
+  {
+   "say": "Some people try it with their own name, and find it surprisingly unsettling. You have answered to those syllables all your life. Say them twenty times into a quiet room and they can start to sound like someone else's, or like no one's. It passes quickly, and you are just as much yourself afterwards. But it is a vivid reminder that even a name is a sound we have agreed to hear as somebody.",
+   "show": {
+    "type": "quote",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "text": "Your own name",
+    "by": "A favourite experiment at home"
+   }
+  },
+  {
+   "say": "People swapping stories often find that some words go strange faster than others. Short ones can be repeated quickly, so they pile up fast. Words with an unusual spelling or a squelchy sound seem eager to fall apart. That's only casual observation, though, not a measured ranking, so take it lightly. What matters is that almost any word can do it, given a quiet minute and a willing mouth.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "title": "Words that seem to go quickly",
+    "items": [
+     "Short words",
+     "Words you stop and listen to",
+     "Words with odd shapes or sounds",
+     "Words said fast without a break"
+    ]
+   }
+  },
+  {
+   "say": "Tamsin, standing on the pavement with paint on her thumb, does the sensible thing without thinking about it. She looks away. She watches a bus go past, says hello to a dog, and drinks some cold tea from a flask. When she turns back to the window, bread is bread again, golden and plain, and she can hardly remember what was supposed to be wrong with it.",
+   "show": {
+    "type": "photo",
+    "file": "lf72_b01_01.jpg",
+    "cap": "Back at the window"
+   }
+  },
+  {
+   "say": "That quick recovery is part of the puzzle and part of the comfort. Whatever repetition does, it doesn't last. No one has to relearn a word after saying it too often. You need only do something else for a little while, and the meaning settles back into place as if it had merely stepped out of the room to stretch its legs.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "cap": "So quick to mend",
+    "sub": "A few seconds away"
+   }
+  },
+  {
+   "say": "So here is what any good explanation has to manage. It must say why meaning can thin in a matter of seconds, why the sound itself can stay perfectly clear while this happens, and why everything is restored so soon afterwards. That is a lot to ask of one small quirk, and it has kept some very patient people busy for a long time.",
+   "show": {
+    "type": "quote",
+    "sprite": "N25",
+    "bg": "conspiracy_board",
+    "text": "What would a mind need, to do that?",
+    "by": "Before we begin"
+   }
+  },
+  {
+   "say": "If you do want a word of your own, choose something short and concrete. Lamp. Door. Milk. Words you can picture work nicely, because you'll notice the picture thinning. Hold it lightly in the back of your mind. We'll come back to it now and then, and at the end of the night you can check that it still works.",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "rooftop_dusk",
+    "cap": "Keep one word handy",
+    "sub": "Your own test word"
+   }
+  }
+ ]
+}

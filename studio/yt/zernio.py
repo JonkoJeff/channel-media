@@ -232,6 +232,14 @@ elif cmd == "remedia":   # a = video id: replace the video files of its still-sc
         if key == vid: body["content"] = open(os.path.join(R, vid, "description.txt")).read()
         call("PUT", f"/posts/{pid}", body); _, p = call("GET", f"/posts/{pid}"); q = p.get("post", p)
         print(f"::notice::{key}: media replaced, status {q.get('status')} {q.get('scheduledFor')}, url ok {any(x.get('url') == ps['publicUrl'] for x in q.get('mediaItems', []))}")
+elif cmd == "redesc":   # a = video id: push renders/<id>/description.txt to its still-scheduled long post (text only; media, time and title untouched)
+    vid = sys.argv[2]; res = json.load(open(os.path.join(R, vid, "result.json"))); yt_account("religion" if vid.startswith("rel") else "crazyfacts"); pid = res["zernio_id"]
+    _, p = call("GET", f"/posts/{pid}"); old = p.get("post", p)
+    if old.get("status") != "scheduled": sys.exit(f"::error::{vid}: status {old.get('status')}, not changed")
+    text = open(os.path.join(R, vid, "description.txt")).read()
+    call("PUT", f"/posts/{pid}", {"content": text}); _, p = call("GET", f"/posts/{pid}"); q = p.get("post", p)
+    same = [x.get("url") for x in q.get("mediaItems", [])] == [x.get("url") for x in old.get("mediaItems", [])]
+    print(f"::notice::{vid}: {q.get('status')} {old.get('scheduledFor')} -> {q.get('scheduledFor')}, media unchanged {same}, text ok {str(q.get('content')).strip() == text.strip()}, platforms {json.dumps([(x.get('platform'), (x.get('platformSpecificData') or {}).get('title')) for x in q.get('platforms', [])])}")
 elif cmd == "media":   # a = video id: show what media its long post and Shorts hold on Zernio (read-only)
     res = json.load(open(os.path.join(R, sys.argv[2], "result.json"))); yt_account("religion" if sys.argv[2].startswith("rel") else "crazyfacts")
     for key, pid in [(sys.argv[2], res.get("zernio_id"))] + sorted((s, x.get("zernio_id")) for s, x in res.get("shorts_posted", {}).items()):

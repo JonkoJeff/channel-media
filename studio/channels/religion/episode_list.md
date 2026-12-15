@@ -52,3 +52,4 @@ Deel 4 — Hindu epics
 309. The Middle Way (the Buddha's teachers, years of austerity and the road to the Bodhi tree)
 310. The Awakening (the night under the Bodhi tree)
 311. The First Sermon (the road to Varanasi and the turning of the wheel of Dharma at the Deer Park)
+312. The Fire Sermon (the Kassapa brothers, the sermon on burning at Gayasisa, and the meeting with Bimbisara, Sariputta and Moggallana)

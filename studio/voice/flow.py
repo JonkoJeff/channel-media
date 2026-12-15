@@ -14,12 +14,38 @@ def takes(text):
     return out
 
 
+HEAVY = re.compile(r"\b(fear|afraid|terrif\w*|panic|grief|griev\w*|loss|lost|alone|lonely|death|died|dead|tears?|cry|crying|heartbreak\w*|devastat\w*|suffer\w*|trauma\w*|shame|guilt|betray\w*|abandon\w*|dark|silence|never)\b", re.I)
+LIGHT = re.compile(r"\b(joy|joyful|happy|laugh\w*|love|loved|hope|delight\w*|wonder\w*|surpris\w*|amazing|incredible|beautiful|warm|free|alive|win|won)\b", re.I)
+
+
+def expr(sent):
+    """Expressive delivery (owner 15 Dec 2026: more emotion in the voice). Returns (speed multiplier, pitch ratio, gain dB, extra lead-in pause s).
+    Questions lift, exclamations push, short punch lines slow down with a beat before them, heavy words (fear, loss, death) sink and slow, light words (joy, love, wonder) brighten."""
+    s = sent.strip(); sp, r, g, lead = 1.0, 1.0, 0.0, 0.0
+    if s.endswith("?"): sp, r = sp * 1.03, r * 1.03
+    if s.endswith("!"): sp, r, g = sp * 1.05, r * 1.04, g + 1.5
+    if len(s) < 45 and not s.endswith("?"): sp, r, g, lead = sp * 0.93, r * 0.99, g + 1.0, 0.25
+    if "..." in s or "\u2026" in s: sp *= 0.92
+    h, l = len(HEAVY.findall(s)), len(LIGHT.findall(s))
+    if h > l: sp, r, g = sp * 0.94, r * 0.985, g + 0.8
+    elif l > h: sp, r = sp * 1.02, r * 1.02
+    return sp, r, min(g, 2.0), lead
+
+
+def shape(k, a, r, g):
+    """Pitch shift by resampling (duration was compensated by the speed passed to Kokoro) + gain."""
+    if abs(r - 1) > 0.002: a = np.interp(np.arange(0, len(a) - 1, r), np.arange(len(a)), a).astype(np.float32)
+    return (a * 10 ** (g / 20)).astype(np.float32)
+
+
 def say(k, text, voice, speed, seed, pause=0.6, takes_out=None):
     """k = kokoro_tts module; seed makes the variation repeatable (same text -> same audio)."""
     out, t = [], 0.0   # t = running time; takes_out (optional list) receives (start, end, text) of every spoken take = exact caption timing
     for ci, sent in enumerate(takes(text)):
         rng = np.random.default_rng(seed + ci)
-        a = k.speak(sent[:420], voice, speed * float(rng.uniform(0.97, 1.03)))
+        sp, r, g, lead = expr(sent)
+        a = shape(k, k.speak(sent[:420], voice, speed * sp / r * float(rng.uniform(0.97, 1.03))), r, g)
+        if lead: out.append(np.zeros(int(lead * k.SR), np.float32)); t += lead
         nz = np.nonzero(np.abs(a) > 0.01)[0]
         if len(nz): a = a[max(0, nz[0] - 400):nz[-1] + 900].copy()
         f = int(0.012 * k.SR)

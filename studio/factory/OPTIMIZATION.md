@@ -1,0 +1,7 @@
+# Optimisation per video (owner 15 Dec 2026: show what changes in every video; full freedom to test)
+One line per video: id | what changed vs the previous | metric to compare after 7 days (views, avg view duration) | verdict.
+Rule: every new long video changes at least ONE thing (voice, thumbnail, B-roll, pacing, banners). Keep what raises retention/views, revert what does not.
+
+| video | change | compare | verdict |
+|---|---|---|---|
+| first BAD long + BTT episode rendered after 15 Dec | Voice emotion (flow.expr): questions lift, punch lines slower with a beat, heavy words (fear/loss/death) sink and slow, light words (joy/wonder) brighten, "!" pushed; pitch by resampling, gain up to +2 dB | avg view duration vs lf68-lf72 / rel305-rel312 | running |

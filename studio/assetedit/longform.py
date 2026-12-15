@@ -77,7 +77,9 @@ def voice(v):
         for ci, sent in enumerate(chunks):
             rng = np.random.default_rng(zlib.crc32(v["id"].encode()) + i * 97 + ci)  # slight, repeatable variation per take
             base = 0.88 if calm else v.get("speed", 1.0)
-            a = k.speak(sent, "am_onyx+bm_lewis+bm_lewis" if calm else v.get("voice", "am_puck"), base * float(rng.uniform(0.97, 1.03)))   # 15 Oct owner: calm (Brain After Dark) = "mid D": 1/3 am_onyx + 2/3 bm_lewis, speed 0.88, pitch 0.97, warm EQ
+            import flow; sp, r, g, lead = flow.expr(sent)   # 15 Dec owner: more emotion (question lift, punch lines, heavy/light words)
+            a = flow.shape(k, k.speak(sent, "am_onyx+bm_lewis+bm_lewis" if calm else v.get("voice", "am_puck"), base * sp / r * float(rng.uniform(0.97, 1.03))), r, g)
+            if lead: out.append(np.zeros(int(lead * k.SR), np.float32)); t += lead   # 15 Oct owner: calm (Brain After Dark) = "mid D": 1/3 am_onyx + 2/3 bm_lewis, speed 0.88, pitch 0.97, warm EQ
             nz = np.nonzero(np.abs(a) > 0.01)[0]; a = a[max(0, nz[0] - 400):nz[-1] + 900].copy()
             f = int(0.012 * k.SR); a[:f] *= np.linspace(0, 1, f); a[-f:] *= np.linspace(1, 0, f)
             # pause depends on how the take ends: question/colon longer, long take longer, small random jitter

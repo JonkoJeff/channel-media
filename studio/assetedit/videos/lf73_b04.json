@@ -1,0 +1,242 @@
+{
+ "id": "lf73_b04",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Ines has a notebook of sentences she's tried. Some turned to song within a handful of repeats. Others stayed obstinately plain, however many times they went round. She'd put it down to luck. But luck is what we call a pattern we haven't spotted yet, and researchers have been trying to spot this one.",
+   "show": {
+    "type": "char",
+    "sprite": "N13",
+    "bg": "bedroom_night",
+    "cap": "The picky phrases",
+    "sub": "Some sing, some don't"
+   }
+  },
+  {
+   "say": "Several studies have pointed at the sound of the phrase. A phrase seems more ready to sing if the pitch stays fairly steady within each syllable, rather than sliding. If the rhythm is regular. If the jumps between syllables land near the steps of a musical scale. And perhaps if the delivery isn't rushed. None of these is a rule, but they're good bets.",
+   "show": {
+    "type": "list",
+    "sprite": "A05",
+    "bg": "cafe_sunset",
+    "title": "Ingredients researchers have suggested",
+    "items": [
+     "Steady pitch within each syllable",
+     "A clear, regular rhythm",
+     "Pitch jumps that land on musical steps",
+     "Not too fast"
+    ]
+   }
+  },
+  {
+   "say": "One of the clearest attempts comes from Adam Tierney, Aniruddh Patel and Mara Breen, who published a paper in 2018 with the pleasingly direct title, acoustic foundations of the speech to song illusion. They measured the sound of a large set of short phrases, and asked which measurements predicted the ones that listeners heard as songlike after repeating.",
+   "show": {
+    "type": "study",
+    "sprite": "N14",
+    "bg": "attic_rain",
+    "who": "Adam Tierney, Aniruddh Patel and Mara Breen, Journal of Experimental Psychology: General, 2018",
+    "where": "United Kingdom and United States",
+    "what": "Acoustic foundations of the speech-to-song illusion"
+   }
+  },
+  {
+   "say": "Think of what that involves. Dozens of phrases, each pulled apart into numbers about its pitch and its timing. Then listeners, each judging how songlike a phrase became. Then the research team lines up the numbers and the judgments, hunting for any property that tends to go with a phrase turning to song.",
+   "show": {
+    "type": "photo",
+    "file": "lf73_b04_01.jpg",
+    "cap": "An empty music stand"
+   }
+  },
+  {
+   "say": "As we understand the findings, two kinds of property stood out. One was how steady the pitch stayed within each syllable, which made the syllable more note-like. The other was how regular the timing was, which gave the whole phrase a sense of beat. Phrases with both tended to turn more readily than those with neither.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "text": "What stood out",
+    "by": "Steadiness and rhythm"
+   }
+  },
+  {
+   "say": "Imagine two speakers saying the same word. One holds the vowel at a nearly flat pitch, almost the way you'd hold a note. The other swoops, dropping through the vowel like a slide whistle. Which one is easier to hum along with? The steady one, of course. It offers the ear a pitch to stand on. The swoop offers only a slope.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "cabin_fireplace",
+    "cap": "A sliding voice",
+    "sub": "Why slides block the song"
+   }
+  },
+  {
+   "say": "Ines looks back over her own notebook with this in mind. The sentences that had sung were flat and level, almost chanted, said in the careful voice of someone reading from a card. The ones that didn't were lively, full of lifts and drops, spoken by people who were clearly excited. Excitement, it seems, is the enemy of tune.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "cap": "Ines checks her notebook",
+    "sub": "The sentences that sang"
+   }
+  },
+  {
+   "say": "That's a curious consequence. The most expressive speech, the sort that carries feeling in its melody, is the hardest to turn into song. It's already doing something with its pitch, using it for meaning, and the ear won't let go of that job. A plain, level voice has given up its pitches, and the brain can borrow them.",
+   "show": {
+    "type": "quote",
+    "sprite": "N01",
+    "bg": "autumn_overlook",
+    "text": "Expressive speech resists",
+    "by": "An odd consequence"
+   }
+  },
+  {
+   "say": "Another paper, from 2014, by Simone Falk, Tamara Rathcke and Simone Dalla Bella, took a different route. They asked about rhythm. If a phrase has a beat, and listeners can tap along with it, does that help it become song? They found that timing mattered, and that how a phrase aligned with a steady pulse was part of what made it musical.",
+   "show": {
+    "type": "study",
+    "sprite": "A03",
+    "bg": "attic_rain",
+    "who": "Simone Falk, Tamara Rathcke and Simone Dalla Bella, Journal of Experimental Psychology: Human Perception and Performance, 2014",
+    "where": "Europe",
+    "what": "When speech sounds like music"
+   }
+  },
+  {
+   "say": "So they looked at whether listeners could find a beat in the phrase, how even the syllables were spaced, and how the whole thing lined up with a pulse. Phrases that gave the listener something to tap to were the ones that tended to turn. This matches the feeling you have when a sentence starts to swing.",
+   "show": {
+    "type": "list",
+    "sprite": "A20",
+    "bg": "living_room_day",
+    "title": "Tapping along",
+    "items": [
+     "What the studies looked at",
+     "Whether listeners could find a beat",
+     "How even the syllables were",
+     "How the phrase lined up with a pulse"
+    ]
+   }
+  },
+  {
+   "say": "A related question is speed. Does a phrase need to be said at a particular pace to take on a tune? The honest answer is that nobody is certain, though a moderate pace seems friendlier than a gabble.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N29",
+    "bg": "cafe_sunset",
+    "n": 8,
+    "title": "Not too fast, not too slow"
+   }
+  },
+  {
+   "say": "A syllable has to last long enough for the ear to hear a pitch in it. If it flashes past too quickly, it's just a click of consonant and a blur. Slow it down a little, and a pitch emerges. That might be part of why Tobias's announcements sing most when he says them slowly, at the end of a long shift.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "cap": "Why pace matters",
+    "sub": "Time to hear the note"
+   }
+  },
+  {
+   "say": "Think of a river crossed by flat stones. If they're regularly spaced and level, you can hop from one to the next without thinking, almost like playing notes. If they're jagged, uneven, or too far apart, you pick your way through, one wary step at a time. A phrase that sings is a path of level, evenly spaced stones.",
+   "show": {
+    "type": "photo",
+    "file": "lf73_b04_02.jpg",
+    "cap": "Stepping stones"
+   }
+  },
+  {
+   "say": "That's a picture, not a proof, but it captures the intuition. The phrases that become songs lay a path of stable pitches at fairly regular intervals. The phrases that resist are bumpy with slides and surprises. Neither is better. They're just doing different jobs, one for carrying feeling, the other, perhaps, for carrying a tune.",
+   "show": {
+    "type": "quote",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "text": "Level stones",
+    "by": "Level voices"
+   }
+  },
+  {
+   "say": "Tobias has a favourite announcement, the final stop of the evening route. It's said in a low, flat voice, a tone of the day winding down. Terminus. All change, please. It rarely fails to sing in his head on the way home. He's never connected it to science, but the science would approve.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "cafe_sunset",
+    "cap": "Tobias's favourite stop",
+    "sub": "A level announcement"
+   }
+  },
+  {
+   "say": "There's also the in-between case, and it's the one most of us meet. A phrase that nearly sings, but not quite. It has a little tune in it, a hint of rhythm, but too many slides and hurries to settle. You can feel it wanting to be a song and failing, and each repeat tugs it a little further, until some listeners tip over the edge and others never do.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "autumn_overlook",
+    "cap": "A phrase that nearly sings",
+    "sub": "Almost, but not quite"
+   }
+  },
+  {
+   "say": "We want to be careful not to give invented numbers, so we'll just say that the 2018 study worked with many short phrases, a good number more than any single listener could sensibly judge in one sitting, and that the broad pattern held across them. The details of how many phrases and listeners are in the paper itself.",
+   "show": {
+    "type": "stat",
+    "sprite": "N14",
+    "bg": "conspiracy_board",
+    "title": "Researchers tested phrases",
+    "big": "Many",
+    "label": "Tierney, Patel and Breen, 2018"
+   }
+  },
+  {
+   "say": "So a picture emerges. A phrase ripe for song is level in pitch, regular in rhythm, and not too rushed. A phrase that resists is sliding, lively, and uneven. It does not mean the first sort is more musical, only that it sits nearer to music already. It means it's closer to what music already looks like, so the brain needs only a nudge to cross the border.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "A picture is emerging",
+    "sub": "A phrase ripe for song"
+   }
+  },
+  {
+   "say": "And the nudge is repetition. By repeating the phrase exactly, you let the pitches stand out against the backdrop of sound. The sameness lets the ear treat them as notes. And as you've heard the meaning many times, attention stops being busy with the sense and moves over to the sound. That shift in attention may be the most important ingredient of all.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Why the nudge matters",
+    "items": [
+     "The sound is already near music",
+     "Repetition makes the pitches stand out",
+     "Sameness lets the ear treat them as notes",
+     "Attention shifts from meaning to sound"
+    ]
+   }
+  },
+  {
+   "say": "We'll see in the next stretch that this shift of attention is exactly where the argument begins. Is the change in the sound? In the brain? In what the listener chooses to focus on? The experiments we've heard about show that it happens. They're less sure about the full story of how.",
+   "show": {
+    "type": "quote",
+    "sprite": "N22",
+    "bg": "attic_rain",
+    "text": "Attention shifts",
+    "by": "From what it says to how it sounds"
+   }
+  },
+  {
+   "say": "So far, then, we have an accident in a studio, a careful experiment that showed the effect was real, and a handful of clues about which phrases sing. We have a phrase that must be repeated exactly, said steadily, with a rhythm you could tap. That's a good deal for one evening, and we've only just begun.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "A gentle checkpoint",
+    "sub": "Where we are"
+   }
+  },
+  {
+   "say": "Next, we'll try to follow the song inside the listener. What is the brain doing when it hears speech and, a few repeats later, hears music? That is where the story gets both more interesting and less certain.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N25",
+    "bg": "bedroom_night",
+    "n": 9,
+    "title": "Where it happens in the head"
+   }
+  }
+ ]
+}

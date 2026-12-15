@@ -1,0 +1,228 @@
+{
+ "id": "lf73_b01",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Somewhere in your life, a perfectly ordinary sentence has started to sing. Maybe it was an announcement at a train station, or a stranger's remark, or a line you were rehearsing for a phone call. You said it, or heard it, again and again, and at some point it stopped being a sentence and became a little tune. Nobody wrote it. Nobody asked it to. It just changed its mind about what it was.",
+   "show": {
+    "type": "char",
+    "sprite": "N07",
+    "bg": "cabin_fireplace",
+    "cap": "A sentence on repeat",
+    "sub": "Someone said it only once"
+   }
+  },
+  {
+   "say": "The strange thing is that the sound itself never changed. The same syllables came out in the same order, at the same speed, in the same voice. Yet a moment earlier it was a message, something to understand and answer. And now it's something closer to a melody, with a rise here, a dip there, a little bounce you could tap your finger to.",
+   "show": {
+    "type": "quote",
+    "sprite": "N22",
+    "bg": "bedroom_night",
+    "text": "When did that happen?",
+    "by": "The odd moment"
+   }
+  },
+  {
+   "say": "Tonight, we'll explore how that happens. We'll meet the researcher who noticed it by accident, and the careful experiments that followed. We'll find out why some sentences turn into songs and others stubbornly refuse. We'll visit mothers and lullabies, playground rhymes, and the odd little tunes that stick in your head. And near the end, we'll let everything go quiet.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "title": "Tonight, we'll explore",
+    "items": [
+     "Why a spoken phrase can start to sing",
+     "The accident that revealed it",
+     "What the experiments found",
+     "Why some sentences never turn",
+     "Mothers, lullabies and playground rhymes",
+     "Why songs stay in the memory",
+     "What to do when a tune won't leave"
+    ]
+   }
+  },
+  {
+   "say": "Let's begin with someone. Ines is an imagined radio editor, and she's sitting in a small spare room at the top of her house, with rain on the roof and a cup of tea going cold beside the keyboard. She spends her days cutting speech: trimming breaths, closing gaps, tidying the places where a guest said um. Tonight she's working late, and something has gone slightly wrong.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "cap": "Meet Ines",
+    "sub": "An imagined radio editor"
+   }
+  },
+  {
+   "say": "She is trying to fix a single sentence. A guest on tomorrow's programme said it slightly too fast, so Ines has marked it, copied it, and set it to play on a loop so she can hear exactly where it trips. The sentence plays. And plays. She leans back, listening with her eyes half shut, the way editors do, hearing the shape of the thing rather than its meaning.",
+   "show": {
+    "type": "photo",
+    "file": "lf73_b01_01.jpg",
+    "cap": "Ines at her desk"
+   }
+  },
+  {
+   "say": "By the ninth or tenth time round, she stops hearing a sentence. She hears a rhythm, then a rise and fall, and then, quite plainly, a tune. She finds she has started to hum along, quietly, matching the pitch. She stops, embarrassed in the empty room. Then she presses play again, just to see whether it will still sing. It does.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "cap": "The loop",
+    "sub": "Round and round"
+   }
+  },
+  {
+   "say": "Ines didn't touch the recording. She didn't add an effect or lift a note. If anyone asked, she would say she'd done nothing at all, except listen, and listen again. And that, as it turns out, is the whole secret. Repeat the right words enough times, and the listening itself does the composing.",
+   "show": {
+    "type": "quote",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "text": "I didn't change a thing",
+    "by": "Ines, in our imagination"
+   }
+  },
+  {
+   "say": "Across the road lives Tobias, an imagined bus driver with thirty years of early mornings behind him. Like Ines, he knows what it is to hear the same few sentences over and over. Next stop, Marlow Street. Please move down inside the bus. This vehicle terminates here. By the end of a long shift, those lines are less like language and more like a tune in his head.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "living_room_day",
+    "cap": "Meet Tobias",
+    "sub": "An imagined bus driver"
+   }
+  },
+  {
+   "say": "Tobias has noticed that he sings the announcements to himself without meaning to. Not the words, exactly, but the shape of them. A little fall on the street name, a lift on the word please. He's never decided to do it. He once tried to stop, and found it harder than he'd expected, like trying not to tap a foot to a song on the radio.",
+   "show": {
+    "type": "list",
+    "sprite": "A15",
+    "bg": "autumn_overlook",
+    "title": "What Tobias hears all day",
+    "items": [
+     "Next stop announcements",
+     "Doors closing chimes",
+     "Passengers asking the same question",
+     "His own voice answering"
+    ]
+   }
+  },
+  {
+   "say": "Neither of them thinks this is remarkable. We all have these small moments and wave them away. But a handful of researchers have taken them seriously, and they've found that this everyday wobble, between speaking and singing, is a doorway into how the brain listens. So we'll borrow Ines and Tobias for the evening, as a way of keeping our feet on the ground.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "rooftop_dusk",
+    "cap": "Two people, one habit",
+    "sub": "Ines and Tobias"
+   }
+  },
+  {
+   "say": "Two honest notes before we go further. First, this is a field where the experiments are mostly small and carried out with listeners who volunteer, often students, so we'll say so when the evidence is thin. Second, Ines and Tobias are invented. The studies we describe are real, but the people at the desk and behind the wheel are our own imagining.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "text": "Two honest notes",
+    "by": "Before we begin"
+   }
+  },
+  {
+   "say": "If you've ever listened to us talk about words wearing thin when you say them too many times, this is the next door along the same corridor. There, repeating a word seemed to drain the meaning out of it. Here, repeating a whole phrase seems to fill it with music. Same trick, strangely opposite results.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "cafe_sunset",
+    "cap": "If you've heard us before",
+    "sub": "A neighbouring idea"
+   }
+  },
+  {
+   "say": "So here is the question we'll carry through the night. When a sentence turns into a song, what has actually changed? Not the sound, as we've said. So it must be something in the listener, and that is a far more interesting place to look.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "n": 1,
+    "title": "A question for the dark"
+   }
+  },
+  {
+   "say": "Back in the spare room, Ines lets the loop run on while the rain taps along. She's an experienced listener, and she has a faint, professional suspicion that she's being fooled. Editors learn to distrust their own ears late at night. She opens a blank note on her screen and writes a single line: why does it do that?",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "Back in the room",
+    "sub": "Ines presses play"
+   }
+  },
+  {
+   "say": "Across the road, a light goes on in Tobias's kitchen. He sets his cap on the table beside a folded timetable, and without noticing, he begins to murmur the first stop of tomorrow's route. Next stop, Marlow Street. He hears the little dip in it and smiles, and says it again, to be sure.",
+   "show": {
+    "type": "photo",
+    "file": "lf73_b01_02.jpg",
+    "cap": "Tobias's early start"
+   }
+  },
+  {
+   "say": "It's a pleasing thought that two people, in two lit windows, are puzzling over the same thing without knowing it. Why do some phrases catch a tune and others don't? Why does repetition do this? And why does it feel so much like finding something, rather than making something?",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "living_room_day",
+    "cap": "A shared mystery",
+    "sub": "The same question, two kitchens"
+   }
+  },
+  {
+   "say": "Later we'll meet a rating scale that researchers use to catch the moment this happens. Listeners are asked to judge a phrase from one, which means it sounds entirely like speech, to five, which means it sounds entirely like singing. It's a simple scale, and yet it turns out to be enough to show something rather surprising.",
+   "show": {
+    "type": "stat",
+    "sprite": "N14",
+    "bg": "conspiracy_board",
+    "title": "The scale we'll meet",
+    "big": "1 to 5",
+    "label": "A listener's rating, from plainly speech to plainly song"
+   }
+  },
+  {
+   "say": "Here's how the evening will run. We'll start with the accident that began it all. Then we'll look at the experiments, one at a time, and what makes a phrase ready to sing. We'll visit the way we talk to babies, the rhymes children chant, and the songs that carry memory. After that, a short look at tunes that won't leave, and then, slowly, we'll wind down.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "cap": "The plan for tonight",
+    "sub": "A gentle road"
+   }
+  },
+  {
+   "say": "There's nothing to memorise tonight, and no quiz at the end. If you drift off in the middle, the facts will still be true in the morning. Let the voice be a kind of background hum, which is rather fitting, given what we're about to discuss. Make yourself comfortable, and we'll begin with a woman, a recording studio, and a phrase that sometimes behaves so strangely.",
+   "show": {
+    "type": "quote",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "text": "Nothing here needs hurrying",
+    "by": "An invitation"
+   }
+  },
+  {
+   "say": "If you like, there's a little experiment you can try along the way. Pick a short sentence that you hear often, a phrase from your day. Say it aloud a few times, evenly, the same way each time, and listen to its shape instead of its meaning. You don't need to force anything. Just notice whether it begins to lean toward a tune.",
+   "show": {
+    "type": "char",
+    "sprite": "A20",
+    "bg": "living_room_day",
+    "cap": "Something to try",
+    "sub": "A very small experiment"
+   }
+  },
+  {
+   "say": "Most discoveries are planned. This one, as far as we can tell from the telling of it, was not. It happened in a studio, to a psychologist, in the middle of ordinary work.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N25",
+    "bg": "bedroom_night",
+    "n": 2,
+    "title": "The accident"
+   }
+  }
+ ]
+}

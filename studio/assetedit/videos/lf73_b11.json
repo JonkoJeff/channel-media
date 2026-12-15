@@ -1,0 +1,287 @@
+{
+ "id": "lf73_b11",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Here's a small test you can do without any equipment. Read out a long string of digits, and ask a friend to say them back. Short strings are easy. Somewhere past a certain length, the digits begin to spill, and no amount of wishing will hold them.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A12",
+    "bg": "rooftop_dusk",
+    "n": 22,
+    "title": "How much fits in a moment"
+   }
+  },
+  {
+   "say": "In 1956, the psychologist George Miller published a paper whose title is one of the most quoted in the field: the magical number seven, plus or minus two. He pointed out that across many kinds of tasks, people seemed to manage about seven items at once. But the real insight, which people often forget, was about how we get around that limit.",
+   "show": {
+    "type": "study",
+    "sprite": "N01",
+    "bg": "living_room_day",
+    "who": "George Miller, Psychological Review, 1956",
+    "where": "United States",
+    "what": "The magical number seven, plus or minus two"
+   }
+  },
+  {
+   "say": "Miller's word for the trick was recoding. If you can bundle several small items into one larger item, you have effectively stretched what fits. Letters become a word. Words become a phrase. Digits become a pattern you recognise. What counts as one item depends on how well you've learned to package it.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "text": "Recoding",
+    "by": "Miller's word for it"
+   }
+  },
+  {
+   "say": "The tricks are familiar once you list them. Grouping digits into short runs. Turning strings of letters into words you know. Using rhythm and pauses to mark where one group ends. And linking items into a story, so that each one points to the next. Most of these work better when spoken aloud, and some work better when sung.",
+   "show": {
+    "type": "list",
+    "sprite": "A05",
+    "bg": "autumn_overlook",
+    "title": "Ways people bundle things",
+    "items": [
+     "Grouping digits into threes and fours",
+     "Turning letters into words",
+     "Using a rhythm to mark the groups",
+     "Linking items to a story"
+    ]
+   }
+  },
+  {
+   "say": "Later work suggests the true figure may be lower than Miller's seven when people can't bundle at all. In 2001, Nelson Cowan reviewed the evidence in a paper that argued the limit for fresh, unbundled items may be nearer four. There's still debate about the exact number, which is a polite way of saying that psychologists are still arguing about it over coffee.",
+   "show": {
+    "type": "photo",
+    "file": "lf73_b11_01.jpg",
+    "cap": "A short list"
+   }
+  },
+  {
+   "say": "Four, or thereabouts. The point isn't the number, but what it implies. If we can only hold a few things at once, then anything long must be chopped into pieces and hung on something. A rhythm is among the cheapest things to hang them on, because the ear gives it to us for free.",
+   "show": {
+    "type": "stat",
+    "sprite": "A02",
+    "bg": "rooftop_dusk",
+    "title": "Cowan's estimate for unbundled items",
+    "big": "About 4",
+    "label": "Cowan, 2001, and still debated"
+   }
+  },
+  {
+   "say": "Tobias has a phone number he reads out whenever he's asked, and he reads it in the same way each time, with a little lift after the third digit and a slight pause after the sixth. Listen closely and you'd find that it has a tune, of sorts, three notes up and one down at the end. He didn't plan that. His voice found it, and it stuck.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "living_room_day",
+    "cap": "Tobias reads out a number",
+    "sub": "A phone number"
+   }
+  },
+  {
+   "say": "The pause is part of the number. If you try to say it with the pauses in other places, it feels wrong, as though the digits had been moved while you weren't looking. This is chunking in action, and it's so ordinary that we only notice it when someone gets it wrong, reading a number in a rush with all the breaks in the wrong places.",
+   "show": {
+    "type": "quote",
+    "sprite": "A15",
+    "bg": "cafe_sunset",
+    "text": "The pause is part of the number",
+    "by": "A small observation"
+   }
+  },
+  {
+   "say": "Look around and you'll find the little tunes everywhere. Phone numbers, as we've said. Postcodes and addresses that people recite the same way every time. Shopping lists, murmured down the aisle, each item with its own falling note. And directions, where the voice lifts on each landmark and drops at the turning.",
+   "show": {
+    "type": "list",
+    "sprite": "A10",
+    "bg": "autumn_overlook",
+    "title": "Everyday things we say in a little tune",
+    "items": [
+     "Phone numbers",
+     "Postcodes and addresses",
+     "Shopping lists",
+     "Directions to a turning"
+    ]
+   }
+  },
+  {
+   "say": "There's a particular melody that appears when we recite a list, and you can hear it if you listen for it. Each item rises slightly, and the last one falls. It's a pattern linguists have noticed in many languages, and it works as a signal: more is coming, until the fall says that's all.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N09",
+    "bg": "cabin_fireplace",
+    "n": 23,
+    "title": "A list with a tune"
+   }
+  },
+  {
+   "say": "Rise, rise, rise, fall. Bread, milk, eggs, tea. If you say the list that way, a listener knows when it's over without being told. The falling note acts like a full stop in speech. And if you stop on a rise, the listener waits, expecting more, as though you'd left a step off the stairs.",
+   "show": {
+    "type": "quote",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "text": "Rise, rise, rise, fall",
+    "by": "The shape of a list"
+   }
+  },
+  {
+   "say": "There's a silent agreement here between the speaker and the listener. The speaker uses a small rising tune to say keep going, and a falling one to say that's it. The listener, without thinking, uses the tune to decide when to start paying attention to the next thing. It's a kind of music, doing the work of punctuation.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Why the shape helps",
+    "sub": "A silent agreement"
+   }
+  },
+  {
+   "say": "Linguists who study intonation have described this pattern in a number of languages, though the exact shape differs from one to another. In English, the rising and falling tune of a series is one of the most recognisable features of ordinary speech. It's worth saying, though, that how it's used varies with the speaker, the mood, and the setting.",
+   "show": {
+    "type": "study",
+    "sprite": "A03",
+    "bg": "autumn_overlook",
+    "who": "Linguists describing intonation of lists",
+    "where": "Many languages",
+    "what": "The rising and falling tune of a series"
+   }
+  },
+  {
+   "say": "There's a good reason that old-fashioned telephones stayed in hallways. A number was something you carried from a page to a dial, in a short walk, and it needed to survive the journey. People would say it under their breath all the way. The tune of the number was a little bag to carry it in.",
+   "show": {
+    "type": "photo",
+    "file": "lf73_b11_02.jpg",
+    "cap": "A telephone in a hallway"
+   }
+  },
+  {
+   "say": "You may know the feeling of carrying a thing across a room and forgetting it on the way. Someone tells you a number, and you repeat it softly as you walk. If a person speaks to you on the way, the number is gone. The rhythm was holding it, and an interruption broke the rhythm.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cafe_sunset",
+    "cap": "Carrying a thing across the room",
+    "sub": "A familiar worry"
+   }
+  },
+  {
+   "say": "Psychologists call this rehearsal: saying something over to yourself to keep it from fading. It's essentially a loop. Which means that every time you repeat a number to yourself under your breath, you're doing a small version of what Ines is doing on her screen. A sound goes round, and round, and begins to take on a shape.",
+   "show": {
+    "type": "quote",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "text": "Rehearsal",
+    "by": "A word from the textbooks"
+   }
+  },
+  {
+   "say": "It's worth noticing what makes the loop work. It needs something to say, whether aloud or silently. It's easier with a steady rhythm. It breaks down when interrupted. And it only goes on as long as there's a reason to keep it going, which is why the number you needed vanishes the moment you no longer do.",
+   "show": {
+    "type": "list",
+    "sprite": "N29",
+    "bg": "rooftop_dusk",
+    "title": "What a rehearsal loop tends to need",
+    "items": [
+     "Something to say aloud or in your head",
+     "A steady rhythm",
+     "Few interruptions",
+     "A reason to keep going"
+    ]
+   }
+  },
+  {
+   "say": "Some people keep a small habit of reading numbers to themselves in a made-up rhythm, a sort of home-made song. It makes a long number lighter to carry. It's not scientific in any sense, only a habit, but it sits very comfortably alongside what we know about chunking and rehearsal.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "cap": "A caller's trick",
+    "sub": "A tidy habit"
+   }
+  },
+  {
+   "say": "Not every sing-song kind of speech is private. In markets, on streets and in auction rooms, there are voices trained to turn ordinary information into a rhythm that carries across a crowd.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A20",
+    "bg": "cabin_fireplace",
+    "n": 24,
+    "title": "Voices that sing while they sell"
+   }
+  },
+  {
+   "say": "Street cries are one of the oldest examples. Sellers in many towns developed calls with a recognisable tune, so that a customer could tell what was on offer from a few notes drifting through a window. The words might be simple, a single name of a food or a service, but the melody did the advertising, and it carried further than speech would.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "rooftop_dusk",
+    "cap": "The street cry",
+    "sub": "A very old tradition"
+   }
+  },
+  {
+   "say": "Heard before it is understood. That's what a good street cry does. A person can recognise the call before they've caught a single word, because the tune says who is out there. It's an excellent example of a phrase becoming a song in order to be heard, and to be remembered.",
+   "show": {
+    "type": "quote",
+    "sprite": "A05",
+    "bg": "living_room_day",
+    "text": "Heard before it is understood",
+    "by": "A notion"
+   }
+  },
+  {
+   "say": "Fast speakers of other kinds do something similar. Sports commentators, announcers at stations, people calling out numbers at an event. They fall into a rhythm, with regular beats and pitches, because it lets them speak quickly and still be followed. The listener hangs on the rhythm, and the words fall into the gaps.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "cap": "Auctioneers and announcers",
+    "sub": "Rhythm in fast talk"
+   }
+  },
+  {
+   "say": "When you look at how these speakers manage it, there's a pattern. They keep a steady beat. They keep to a small range of notes. They repeat familiar patterns. And they leave short, regular pauses, in which the listener can catch up. Strip those away, and what's left would be harder to follow, even at the same speed.",
+   "show": {
+    "type": "list",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "title": "What fast, clear speakers tend to do",
+    "items": [
+     "Keep a steady beat",
+     "Use a small range of notes",
+     "Repeat familiar patterns",
+     "Leave short, regular pauses"
+    ]
+   }
+  },
+  {
+   "say": "Tobias, in his own small way, does this at the depot every morning. When he calls the stops, he doesn't speak as he would in conversation. He says them in a plainer, steadier voice, with a regular fall at the end of each name. Passengers who have never heard him before know when he's finished.",
+   "show": {
+    "type": "char",
+    "sprite": "N07",
+    "bg": "cabin_fireplace",
+    "cap": "Tobias at the depot",
+    "sub": "Announcements"
+   }
+  },
+  {
+   "say": "Plain, steady, repeated. That's what public voices have in common. It's a bit like a lullaby in a way, though a much more businesslike one. And it brings us back to the question that started Ines's evening: if speech can so easily be given a tune, what exactly is it that stops it from sounding like music all the time?",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "rooftop_dusk",
+    "text": "Plain, steady, repeated",
+    "by": "What public voices have in common"
+   }
+  },
+  {
+   "say": "The answer seems to be attention. In ordinary conversation, we listen for meaning, and let the melody go by unnoticed. When the meaning has been collected, as in a looped sentence, or when the situation asks us to notice sound, the tune comes forward. It was always there, waiting for us to turn our heads.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "living_room_day",
+    "cap": "Where the line falls",
+    "sub": "An open question"
+   }
+  }
+ ]
+}

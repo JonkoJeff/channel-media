@@ -1,17 +1,41 @@
 {
- "updated": "2026-12-16T00:58Z",
- "checked_at": "2026-12-16T00:57Z",
+ "updated": "2026-12-16T15:51Z",
+ "checked_at": "2026-12-16T15:51Z",
  "channels": [
   {
    "key": "default",
    "id": "UCynthMQNy9uDsuHcewQDERg",
    "title": "Brain After Dark",
-   "viewCount": 2586,
+   "viewCount": 2599,
    "subscriberCount": 9,
-   "videoCount": 366
+   "videoCount": 368
   }
  ],
  "videos": [
+  {
+   "channel": "Brain After Dark",
+   "id": "VDcW5yNB-Hc",
+   "title": "When Prophecy Fails: Why Beliefs Survive #shorts",
+   "published": "2026-12-16 14:00",
+   "duration": "PT44S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "seconds": 44,
+   "type": "Short"
+  },
+  {
+   "channel": "Brain After Dark",
+   "id": "kGDyK6I6-2Y",
+   "title": "Expressive Writing: The Pennebaker Experiment #shorts",
+   "published": "2026-12-16 11:00",
+   "duration": "PT58S",
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "seconds": 58,
+   "type": "Short"
+  },
   {
    "channel": "Brain After Dark",
    "id": "PMUlFbFoPUo",
@@ -78,7 +102,7 @@
    "title": "The Five Stages of Grief: What a Study Found #shorts",
    "published": "2026-12-14 20:00",
    "duration": "PT52S",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "seconds": 52,
@@ -587,30 +611,6 @@
    "comments": 0,
    "seconds": 47,
    "type": "Short"
-  },
-  {
-   "channel": "Brain After Dark",
-   "id": "rWMy77hA6oo",
-   "title": "What Pigeons Teach Us About Refreshing a Feed #shorts",
-   "published": "2026-12-06 14:00",
-   "duration": "PT51S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "seconds": 51,
-   "type": "Short"
-  },
-  {
-   "channel": "Brain After Dark",
-   "id": "lR9OMBmupiM",
-   "title": "Why You Never Reach the End of the Feed #shorts",
-   "published": "2026-12-06 11:00",
-   "duration": "PT52S",
-   "views": 3,
-   "likes": 0,
-   "comments": 0,
-   "seconds": 52,
-   "type": "Short"
   }
  ],
  "planned": [
@@ -1086,9 +1086,16 @@
   {
    "id": "lf73",
    "title": "Why Some Phrases Turn Into Songs",
-   "scheduled": "2026-12-18T20:00+02:00",
+   "scheduled": "2026-12-18T19:00:00.000Z",
    "length": null,
    "thumb": "https://raw.githubusercontent.com/JonkoJeff/channel-media/main/studio/renders/lf73/thumb.png"
+  },
+  {
+   "id": "lf74",
+   "title": "Why Your Brain Fills In the Gaps",
+   "scheduled": "2026-12-19T20:00+02:00",
+   "length": null,
+   "thumb": "https://raw.githubusercontent.com/JonkoJeff/channel-media/main/studio/renders/lf74/thumb.png"
   },
   {
    "id": "mn01",
@@ -1397,6 +1404,13 @@
    "scheduled": "2026-12-18T20:00+02:00",
    "length": null,
    "thumb": "https://raw.githubusercontent.com/JonkoJeff/channel-media/main/studio/renders/rel312/thumb.jpg"
+  },
+  {
+   "id": "rel313",
+   "title": "The Buddha Comes Home",
+   "scheduled": "2026-12-19T20:00+02:00",
+   "length": null,
+   "thumb": "https://raw.githubusercontent.com/JonkoJeff/channel-media/main/studio/renders/rel313/thumb.jpg"
   }
  ],
  "in_progress": [],
@@ -1421,14 +1435,15 @@
   {
    "status": "gepland",
    "title": "Why Some Phrases Turn Into Songs",
-   "time": "20:00",
+   "time": "19:00",
    "length": null,
    "date": "2026-12-18"
   },
   {
-   "status": "open",
-   "title": "nog leeg \u00b7 de machine vult dit automatisch",
-   "time": "17:00",
+   "status": "gepland",
+   "title": "Why Your Brain Fills In the Gaps",
+   "time": "20:00",
+   "length": null,
    "date": "2026-12-19"
   },
   {
@@ -1450,17 +1465,17 @@
    "date": "2026-12-22"
   }
  ],
- "metricool_used": 86,
+ "metricool_used": 88,
  "workflows": {
   "render-long.yml": {
    "status": "completed",
    "conclusion": "success",
-   "at": "2026-12-15T09:59Z"
+   "at": "2026-12-16T12:04Z"
   },
   "stats.yml": {
    "status": "in_progress",
    "conclusion": null,
-   "at": "2026-12-16T00:56Z"
+   "at": "2026-12-16T15:50Z"
   },
   "trends.yml": {
    "status": "completed",
@@ -1470,12 +1485,12 @@
   "screenshots.yml": {
    "status": "completed",
    "conclusion": "success",
-   "at": "2026-12-15T08:17Z"
+   "at": "2026-12-16T08:52Z"
   },
   "youtube.yml": {
    "status": "completed",
    "conclusion": "success",
-   "at": "2026-12-15T02:23Z"
+   "at": "2026-12-16T02:30Z"
   },
   "upscale.yml": {
    "status": "completed",

@@ -53,3 +53,4 @@ Deel 4 — Hindu epics
 310. The Awakening (the night under the Bodhi tree)
 311. The First Sermon (the road to Varanasi and the turning of the wheel of Dharma at the Deer Park)
 312. The Fire Sermon (the Kassapa brothers, the sermon on burning at Gayasisa, and the meeting with Bimbisara, Sariputta and Moggallana)
+313. The Buddha Comes Home (the return to Kapilavatthu: Suddhodana, Yasodhara, Nanda, Rahula and Upali)

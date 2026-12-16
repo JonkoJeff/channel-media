@@ -261,6 +261,16 @@
    }
   },
   {
+   "say": "A message comes back that says only fine. In a cheerful voice it means lovely, see you then. In a tired voice it means I can't think just now. In a cross voice it means something else entirely. The letters can't tell you which, so you supply the voice yourself, often from your own mood. It can help to read it once more in the kindest voice you know that person to have, and then, if it still matters, simply to ask them.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "rooftop_dusk",
+    "cap": "The reply that says fine",
+    "sub": "One word, many voices"
+   }
+  },
+  {
    "say": "We've watched gaps get filled without our noticing. But some gaps we notice very well, and they won't leave us alone.",
    "show": {
     "type": "chapter",

@@ -255,6 +255,16 @@
    }
   },
   {
+   "say": "You unpack the shopping and find a jar of something you've never cooked with. Why did you buy it? An answer turns up straight away: you'd been meaning to try it, it was on offer, it goes with rice. Any of these may be so. You might also have picked it up because it sat at the height of your hand while you were thinking about something else. That explanation is just as ordinary, and it's the one we seldom offer, because it doesn't sound like a reason.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "Why did I buy this?",
+    "sub": "An answer arrives at once"
+   }
+  },
+  {
    "say": "And if we fill gaps about ourselves this freely, imagine what we do with a short message from someone else.",
    "show": {
     "type": "chapter",

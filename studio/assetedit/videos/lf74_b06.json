@@ -245,6 +245,16 @@
    }
   },
   {
+   "say": "Someone tidies the kitchen and the spoons now live one drawer to the left. For a week or two your hand goes to the old place, opens it, and pauses over the tea towels. You knew. You'd been told. But the hand works from the pattern it has practised, and the news hasn't quite reached it. Then one morning you go to the right drawer without a thought, and if someone moved the spoons back, you'd be caught all over again. Updating takes a few surprises, and that's a perfectly reasonable price.",
+   "show": {
+    "type": "char",
+    "sprite": "A04",
+    "bg": "bedroom_night",
+    "cap": "The drawer that moved",
+    "sub": "Reaching where it used to be"
+   }
+  },
+  {
    "say": "So far, expectation has sometimes led us astray. Now let's see what happens when it goes missing, and a perfectly clear paragraph turns into fog.",
    "show": {
     "type": "chapter",

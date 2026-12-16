@@ -1,0 +1,258 @@
+{
+ "id": "lf74_b06",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Imagine someone flashes playing cards at you, very briefly, and asks you to name each one. Easy enough. But slipped into the deck are a few impossible cards. A six of spades printed in red. A four of hearts printed in black. Nobody mentions them. What do you think you'd say?",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "cap": "A deck with something wrong",
+    "sub": "Look quickly"
+   }
+  },
+  {
+   "say": "In 1949, Jerome Bruner and Leo Postman did exactly this. They showed ordinary and trick cards for tiny fractions of a second, then gradually for longer. Ordinary cards were recognised quite quickly. The trick cards generally needed noticeably longer before people could say what was really there.",
+   "show": {
+    "type": "study",
+    "sprite": "A03",
+    "bg": "living_room_day",
+    "who": "Jerome Bruner and Leo Postman",
+    "where": "Published in 1949",
+    "what": "Trick playing cards shown for very short times"
+   }
+  },
+  {
+   "say": "The wrong answers are the treasure. Many people simply reported a normal card, confidently, changing the colour or the suit so the two agreed. Some reported odd blends, as if red and black had mixed into something brownish or purple. And a few became flustered, unsure even of things that were quite ordinary.",
+   "show": {
+    "type": "list",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "title": "What people said instead",
+    "items": [
+     "Named it as a normal card",
+     "Changed the suit to fit the colour",
+     "Changed the colour to fit the suit",
+     "Reported a muddle like brown or purple"
+    ]
+   }
+  },
+  {
+   "say": "Think about what that means. A black heart didn't arrive and then get argued with. For many viewers it arrived already corrected, as a perfectly good spade or a perfectly good red heart. The expectation didn't comment on the experience. It helped to build it.",
+   "show": {
+    "type": "quote",
+    "sprite": "N09",
+    "bg": "autumn_overlook",
+    "text": "The card was corrected",
+    "by": "Before it was seen"
+   }
+  },
+  {
+   "say": "Once a person finally spotted that something was odd, later trick cards tended to be much easier for them. That fits our whistles nicely. When the frame changes to include the possibility of a black heart, the black heart can be seen. Before that, the finisher kept tidying it away.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Then something clicks",
+    "sub": "Now you see them"
+   }
+  },
+  {
+   "say": "It's an old study with a modest number of participants, run with the equipment of its day, so hold the details lightly. It has stayed in textbooks because it shows something many later researchers have explored: what we're ready to see affects how quickly and accurately we see it.",
+   "show": {
+    "type": "stat",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "title": "One study, small and old",
+    "big": "1949",
+    "label": "Treat it as a vivid demonstration rather than a precise measurement"
+   }
+  },
+  {
+   "say": "Lay a black heart on the table where you can stare at it as long as you like, and there's no mystery. You see it at once. The trouble comes when time is short and the view is poor. That's when there's most room for expectation to complete the picture, and least chance to check.",
+   "show": {
+    "type": "photo",
+    "file": "lf74_b06_01.jpg",
+    "cap": "The one that doesn't belong"
+   }
+  },
+  {
+   "say": "It's a fairly consistent recipe. A brief glimpse. Poor light or poor sound. A very familiar setting. And no particular reason to look twice. Think of glancing at a jacket on a chair at night and seeing a seated figure, then putting the light on and finding a jacket. The room hasn't changed. The information has.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "title": "When expectation gets the upper hand",
+    "items": [
+     "The glimpse is very brief",
+     "The light or sound is poor",
+     "The situation is highly familiar",
+     "Nothing warns you to look twice"
+    ]
+   }
+  },
+  {
+   "say": "Kwame once set a puzzle and, testing it late at night, wrote in an answer that was one letter off. He checked the crossing word and made it fit. Then the next. By midnight he had an entire corner that agreed with itself beautifully and was completely wrong, all to protect one confident first guess.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "cap": "Kwame's wrong word",
+    "sub": "An imagined grid"
+   }
+  },
+  {
+   "say": "That's worth noticing, because it's how a small filled in detail can grow. Once something is in the square, we tend to read the next clue in its light. We don't go back and test it, because it no longer feels like a guess. It feels like part of the grid, something to build on.",
+   "show": {
+    "type": "quote",
+    "sprite": "A03",
+    "bg": "autumn_overlook",
+    "text": "A wrong piece makes neighbours",
+    "by": "The quiet spread"
+   }
+  },
+  {
+   "say": "A related pattern turned up in 1960, when Peter Wason gave people three numbers, two, four, six, and asked them to discover the rule behind them by proposing other sets. Many proposed only sets that would fit their own hunch, heard yes each time, and announced a rule that was too narrow. The real rule was simply increasing numbers.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "who": "Peter Wason",
+    "where": "A rule discovery task published in 1960",
+    "what": "People tended to test guesses in ways that would confirm them"
+   }
+  },
+  {
+   "say": "Two, four, six invites you to fill in a rule straight away, even numbers going up by two. It takes a deliberate effort to propose something that ought to fail, like five, four, three, to see where the edges really are. A guess you never try to break can feel proven forever.",
+   "show": {
+    "type": "stat",
+    "sprite": "N09",
+    "bg": "cabin_fireplace",
+    "title": "The starting clue",
+    "big": "2 4 6",
+    "label": "The real rule was any three numbers in increasing order"
+   }
+  },
+  {
+   "say": "Odile has a habit that would've pleased Wason. Before she commits to the riverbank, she asks what she'd expect to find if she were wrong. Traces of a different colour at the edge of the gap, perhaps, or a line in an old photograph. She looks for those on purpose. Only then does she pick up the brush.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "cap": "Trying to break it",
+    "sub": "A restorer's habit"
+   }
+  },
+  {
+   "say": "You can borrow it in four steps. Name the guess, so that you know it is one. Ask what you'd expect to see if it were false. Go and look for that first. And whatever you find, hold the answer a little loosely, since new information has a right to change it.",
+   "show": {
+    "type": "list",
+    "sprite": "A04",
+    "bg": "conspiracy_board",
+    "title": "A simple way to test a filled gap",
+    "items": [
+     "Name the guess out loud",
+     "Ask what would show it wrong",
+     "Look for that thing first",
+     "Hold the answer loosely"
+    ]
+   }
+  },
+  {
+   "say": "There's a kinder attitude hiding here too. When something doesn't fit, it's tempting to treat it as noise, or a mistake, or someone being difficult. But the black heart is the most informative card in the deck. Surprise is your best chance to learn that the finisher has been working from an old pattern.",
+   "show": {
+    "type": "quote",
+    "sprite": "N22",
+    "bg": "attic_rain",
+    "text": "Surprise is information",
+    "by": "Not an insult"
+   }
+  },
+  {
+   "say": "Still, let's not be too hard on expectation. A person with no patterns at all would have to work out every object from scratch, every morning. A deck is nearly always a normal deck. The finisher's bet is a good bet. It's only that good bets still lose now and then.",
+   "show": {
+    "type": "char",
+    "sprite": "N13",
+    "bg": "bedroom_night",
+    "cap": "A word in defence",
+    "sub": "Patterns are precious"
+   }
+  },
+  {
+   "say": "So we deal again, knowing a little more. In the right mood you'll probably spot the odd card. On a busy evening, half listening, you might well turn it into an ordinary one. Both are you. The difference lies less in your character than in how much time and doubt the moment allows.",
+   "show": {
+    "type": "photo",
+    "file": "lf74_b06_01.jpg",
+    "cap": "Dealing again"
+   }
+  },
+  {
+   "say": "A quieter version happens with unfamiliar words. A new name or a rare term can be read, again and again, as a similar one you already know. Somebody may go for years saying a word slightly wrong to themselves, until they hear it aloud. The familiar shape had been filling in for the real one.",
+   "show": {
+    "type": "char",
+    "sprite": "N25",
+    "bg": "conspiracy_board",
+    "cap": "The word you don't know",
+    "sub": "Becomes one you do"
+   }
+  },
+  {
+   "say": "Everyday life deals plenty of black hearts. A bus stop moves a few steps and people queue at the old spot. A form changes one box. A friend cuts her hair and someone talks to her for ten minutes before noticing. The old pattern was good enough, right up until it wasn't.",
+   "show": {
+    "type": "list",
+    "sprite": "N14",
+    "bg": "attic_rain",
+    "title": "Where the wrong card hides",
+    "items": [
+     "A changed password",
+     "A moved bus stop",
+     "An updated form",
+     "A friend's new haircut"
+    ]
+   }
+  },
+  {
+   "say": "It's easy to feel foolish when this happens. But look at what you were doing. You were saving effort on something that had been the same a hundred times. The hundred and first was different. A mind that rechecked everything would never miss the change, and would also never leave the house.",
+   "show": {
+    "type": "quote",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "text": "Not stupidity",
+    "by": "Efficiency meeting change"
+   }
+  },
+  {
+   "say": "This is why teams that care about mistakes often ask someone new to look, or have one person check another's work without being told what they expect. The newcomer hasn't learned yet which card ought to be there. For a little while, that innocence is worth more than experience.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "cabin_fireplace",
+    "cap": "A second pair of eyes",
+    "sub": "Naive ones"
+   }
+  },
+  {
+   "say": "Expectation doesn't only turn things gloomy. If you expect warmth from someone, a gruff greeting can arrive as affection, which it may well be. We extend this to people we love all the time, completing their short words generously. It's a lovely habit, provided we notice on the rare day when something really is wrong.",
+   "show": {
+    "type": "char",
+    "sprite": "A04",
+    "bg": "bedroom_night",
+    "cap": "The same trick in kindness",
+    "sub": "Expecting the good"
+   }
+  },
+  {
+   "say": "So far, expectation has sometimes led us astray. Now let's see what happens when it goes missing, and a perfectly clear paragraph turns into fog.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N22",
+    "bg": "conspiracy_board",
+    "n": 7,
+    "title": "The key that unlocks a paragraph"
+   }
+  }
+ ]
+}

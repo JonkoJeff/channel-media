@@ -1,0 +1,259 @@
+{
+ "id": "lf74_b09",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "You arrive for a psychology experiment, and you're asked to wait in a graduate student's office while someone checks the laboratory. You sit. There's a desk, a few odds and ends, the usual things. After a short while you're taken to another room, and only then are you asked to list what was in the office.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "autumn_overlook",
+    "cap": "Wait here a moment",
+    "sub": "Says the experimenter"
+   }
+  },
+  {
+   "say": "This was the design William Brewer and James Treyens reported in 1981. The waiting was the experiment. People tended to remember things that belonged in an office, like a desk and a chair. They often missed unexpected items. And some of them reported things that a sensible office ought to have, but this one didn't, such as books.",
+   "show": {
+    "type": "study",
+    "sprite": "A15",
+    "bg": "cabin_fireplace",
+    "who": "William Brewer and James Treyens",
+    "where": "Published in 1981",
+    "what": "Memory for the contents of an office"
+   }
+  },
+  {
+   "say": "Of course an academic's office had books. It's the most natural thing in the world, so natural that a person could report them without any feeling of guessing. The schema for office, the general pattern, offered its usual furniture, and memory accepted the delivery without checking the label.",
+   "show": {
+    "type": "quote",
+    "sprite": "A02",
+    "bg": "cafe_sunset",
+    "text": "Of course there were books",
+    "by": "There weren't"
+   }
+  },
+  {
+   "say": "A general pattern can keep what it expects, let slip what it doesn't, and add what ought to be there. It isn't quite that simple, because very odd objects can also be remembered well, precisely because they jar. A skull on a desk may stick. The dull gaps are filled with the usual.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "title": "What the pattern can do",
+    "items": [
+     "Keep what it expects",
+     "Lose what it doesn't",
+     "Add what ought to be there",
+     "Make unusual things stand out sometimes"
+    ]
+   }
+  },
+  {
+   "say": "Look at any desk and then close your eyes. What was there? You may be certain of the pen. Is that because you saw a pen, or because desks have pens? From the inside, the two answers can feel identical, which is why this little study has been taught for so long.",
+   "show": {
+    "type": "photo",
+    "file": "lf74_b09_01.jpg",
+    "cap": "A desk and its expectations"
+   }
+  },
+  {
+   "say": "Try your own hallway from memory. The coat hooks, the mat, the thing you drop keys into. How many coats are on the hooks right now? Which way does the mat's pattern run? You may find that you have a fine picture of a hallway, and a much thinner record of today's hallway.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "bedroom_night",
+    "cap": "Your own front hall",
+    "sub": "Test yourself gently"
+   }
+  },
+  {
+   "say": "The same tendency shows up with simple word lists. In 1995 Henry Roediger and Kathleen McDermott, building on earlier work by James Deese, read people words like bed, rest, tired and dream. The word sleep was never said. Many people recalled it anyway, and often reported that they clearly remembered hearing it.",
+   "show": {
+    "type": "study",
+    "sprite": "A03",
+    "bg": "living_room_day",
+    "who": "Henry Roediger and Kathleen McDermott",
+    "where": "Published in 1995",
+    "what": "A word never presented was often falsely remembered"
+   }
+  },
+  {
+   "say": "Listen. Bed, rest, tired, dream, pillow, night. Every word leans the same way, towards a centre that's left empty. The mind gathers the theme and can set the missing word in the middle of the wheel. It's a very reasonable word to add. It just wasn't there.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "title": "Listen to the list",
+    "items": [
+     "Bed",
+     "Rest",
+     "Tired",
+     "Dream",
+     "Pillow",
+     "Night"
+    ]
+   }
+  },
+  {
+   "say": "What makes these findings humbling is the vividness. People don't say I suppose sleep was probably there. Some say they can almost hear it. So the feeling of a clear recollection, lovely as it is, can't on its own settle whether something happened.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "text": "Vivid is not the same as true",
+    "by": "A hard lesson"
+   }
+  },
+  {
+   "say": "Kwame left his shopping list at home. He recalls it confidently: bread, butter, jam, coffee. His partner checks the note on the fridge. Bread, coffee, soap, lemons. The butter and jam came from the general idea of breakfast. The soap and lemons, belonging to no pattern, vanished without a trace.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "autumn_overlook",
+    "cap": "Kwame and the shopping",
+    "sub": "An imagined list"
+   }
+  },
+  {
+   "say": "Kwame is invented, and so is his shopping, but you may recognise him. The things we lose are often the odd ones out, and the things we add are often the very typical ones. A list on paper doesn't care what usually goes with bread, which is exactly why it's useful.",
+   "show": {
+    "type": "stat",
+    "sprite": "N29",
+    "bg": "cabin_fireplace",
+    "title": "Items Kwame added from the pattern",
+    "big": "2",
+    "label": "Butter and jam, in our imagined example"
+   }
+  },
+  {
+   "say": "The risk is greatest where life repeats. Routines, familiar rooms, weekly meetings, the drive you've done a thousand times. When today resembles every other day, the general version can stand in for the particular one. Did I lock the door? Well, you always lock the door, and that's the trouble.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "When the usual can stand in for the actual",
+    "items": [
+     "Daily routines",
+     "Familiar rooms",
+     "Regular meetings",
+     "Habitual journeys"
+    ]
+   }
+  },
+  {
+   "say": "Some people find it helps to make the moment stand out. Say out loud, I'm locking the door, it's raining, I'm holding a lemon. It sounds silly, and that's rather the point. A slightly silly moment is less likely to dissolve into all the other identical ones.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "rooftop_dusk",
+    "cap": "Making today particular",
+    "sub": "A tiny trick"
+   }
+  },
+  {
+   "say": "And if you still wonder about the door, go easy on yourself. That wobble is what you'd expect from a mind that files the usual under usual. If checking ever starts to take over your days and causes real distress, that's worth talking over with a doctor, who can help.",
+   "show": {
+    "type": "quote",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "text": "Be kind about the doubt",
+    "by": "It's ordinary"
+   }
+  },
+  {
+   "say": "Odile keeps a simple rule for her studio. Before and after each session, she photographs the painting. She doesn't trust her memory of how large a loss was at the start of the week, because she's seen it shrink and grow in recollection, depending on how the work was going.",
+   "show": {
+    "type": "photo",
+    "file": "lf74_b09_01.jpg",
+    "cap": "Objects and assumptions"
+   }
+  },
+  {
+   "say": "A photograph, a note or a list isn't a sign that your mind is poor. It's an acknowledgement of what your mind is for. It was never built mainly to archive the contents of offices. It was built to know roughly what offices are like, and to get on with things.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "bedroom_night",
+    "cap": "Records aren't an insult",
+    "sub": "They're a kindness"
+   }
+  },
+  {
+   "say": "Usually roughly is plenty. You don't need an exact inventory to sit down and work. The skill is spotting the occasions when the particular matters, a dose, a date, a promise, a signature, and on those occasions not letting the usual answer for the actual.",
+   "show": {
+    "type": "quote",
+    "sprite": "N07",
+    "bg": "cabin_fireplace",
+    "text": "Usually roughly is plenty",
+    "by": "And sometimes not"
+   }
+  },
+  {
+   "say": "You might hope that knowing a lot protects you. It helps in many ways, because an expert's patterns are finer, and unusual things catch their attention. But richer patterns can also fill gaps more convincingly. The more you know about what usually happens, the more fluently you can suppose that it did.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "rooftop_dusk",
+    "cap": "Experts have patterns too",
+    "sub": "Richer ones"
+   }
+  },
+  {
+   "say": "And schemas earn their keep. They let you find the stapler in a stranger's office, behave sensibly in a waiting room you've never seen, take in new facts by hanging them on old hooks, and notice the one thing that doesn't belong. Without them every room would be a puzzle.",
+   "show": {
+    "type": "list",
+    "sprite": "A20",
+    "bg": "cafe_sunset",
+    "title": "Where a schema helps you",
+    "items": [
+     "Finding things quickly",
+     "Knowing how to behave",
+     "Learning new details faster",
+     "Noticing what's out of place"
+    ]
+   }
+  },
+  {
+   "say": "It's the same shelf that holds your memories and now and then swaps one out for a lookalike. We can't keep the holding and refuse the swapping. What we can do is remember that a neat, typical detail deserves a second glance precisely because it is so neat and typical.",
+   "show": {
+    "type": "quote",
+    "sprite": "A05",
+    "bg": "autumn_overlook",
+    "text": "The same shelf",
+    "by": "Holds and replaces"
+   }
+  },
+  {
+   "say": "Odile once described her own studio to an insurer from memory. Brushes, jars, the big lamp, two easels. There's one easel. The second had lived there for years and left last spring. In her general idea of the room it was still standing by the window, patiently holding nothing.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "cap": "Odile's inventory",
+    "sub": "An imagined check"
+   }
+  },
+  {
+   "say": "The office study holds a lesson for anyone who reports what they've seen. The people weren't trying to impress or deceive. They were doing their best to help, and their best included a sensible guess. Good intentions don't remove the filling. Sometimes a wish to be helpful and complete encourages it.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "rooftop_dusk",
+    "cap": "What the experimenter saw",
+    "sub": "A lesson for watchers"
+   }
+  },
+  {
+   "say": "The mind doesn't only fill holes in the middle of things. It also quietly extends them outward, past the frame.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N18",
+    "bg": "autumn_overlook",
+    "n": 10,
+    "title": "Beyond the edge of the picture"
+   }
+  }
+ ]
+}

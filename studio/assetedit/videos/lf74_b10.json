@@ -1,0 +1,257 @@
+{
+ "id": "lf74_b10",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Look at a close up photograph, a few bins beside a fence, say, filling most of the frame. Put it away. A little while later, draw what you saw. Most of us would be confident about the job. There's a fence, there are the bins, what could go wrong?",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "bedroom_night",
+    "cap": "A photo, then a sketch",
+    "sub": "Draw what you saw"
+   }
+  },
+  {
+   "say": "In 1989, Helene Intraub and Michael Richardson reported that people tended to draw more than the picture showed. More fence on each side. The whole of an object that had been cut off by the frame. More ground beneath it. Their memory of the view had stretched outward. It's known as boundary extension.",
+   "show": {
+    "type": "study",
+    "sprite": "N09",
+    "bg": "living_room_day",
+    "who": "Helene Intraub and Michael Richardson",
+    "where": "Published in 1989",
+    "what": "People remembered close up scenes as wider views"
+   }
+  },
+  {
+   "say": "It's as though, between looking and remembering, the camera took a polite step backwards. Nobody decided to add the extra fence. It came along with the understanding that a fence continues, that a bin has a bottom, and that the world does not stop where a photograph does.",
+   "show": {
+    "type": "quote",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "text": "The camera seemed to step back",
+    "by": "Without moving"
+   }
+  },
+  {
+   "say": "The additions weren't wild. Nobody added a giraffe. They put in more of what was already implied: background, completed edges, a bit more space around things. That's what makes it so hard to catch. A good extension looks exactly like something you might well have seen.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "title": "What was added outside the frame",
+    "items": [
+     "More background",
+     "Completed edges of objects",
+     "More space around the main thing",
+     "All in keeping with the scene"
+    ]
+   }
+  },
+  {
+   "say": "You might think this takes days, as with Bartlett's retellings. Later work by Intraub and others found it can appear very quickly, after only a brief break in viewing. The mind seems to begin treating a picture as a window onto a larger place almost at once.",
+   "show": {
+    "type": "stat",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "title": "When it can begin",
+    "big": "Fast",
+    "label": "Later studies found the effect after only a brief interruption in viewing"
+   }
+  },
+  {
+   "say": "And that may be the heart of it. You don't experience the world as a series of cropped cards. Your eyes can only take in part of a room at once, and you turn your head and find more room. So a view is treated as a sample of something bigger, and the mind sketches what lies just beyond.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "cap": "A window, not a card",
+    "sub": "How scenes are treated"
+   }
+  },
+  {
+   "say": "Later research has shown that the picture isn't always stretched. With some images, especially wide views, memory can shift the other way and pull the edges in. Scientists are still working out which scenes do which, so it's fairest to say that remembered edges move, often outward for close ups.",
+   "show": {
+    "type": "photo",
+    "file": "lf74_b10_01.jpg",
+    "cap": "Where the print ends"
+   }
+  },
+  {
+   "say": "In 2020, Wilma Bainbridge and Chris Baker tested a large and varied set of photographs and found both directions, depending on the image. It's a nice reminder that a tidy effect in a textbook often turns out to have more corners when someone looks at many more examples.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Wilma Bainbridge and Chris Baker",
+    "where": "Published in 2020",
+    "what": "Some scenes stretched in memory and others contracted"
+   }
+  },
+  {
+   "say": "Researchers, after all, have their own version of our problem. A striking result with one kind of picture invites the mind to fill in that all pictures behave that way. The remedy is the same as Odile's. Go and look at what's actually in the space, rather than at what seems bound to be there.",
+   "show": {
+    "type": "quote",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "text": "Science fills gaps too",
+    "by": "And then checks"
+   }
+  },
+  {
+   "say": "Maybe you've searched an old photo for someone you were certain stood at the side, and found the picture stopped just before them. Or remembered a shot from a film as sweeping, and found it was mostly one face. The remembered scene had room in it that the recorded one never offered.",
+   "show": {
+    "type": "list",
+    "sprite": "N18",
+    "bg": "living_room_day",
+    "title": "Places you may meet stretched edges",
+    "items": [
+     "A holiday view that was smaller in person",
+     "A childhood room you revisit",
+     "A photo you were sure showed more",
+     "A scene from a film"
+    ]
+   }
+  },
+  {
+   "say": "Revisiting a childhood room is a different matter, mostly to do with your own size having changed, so let's not credit boundary extension for that one. It's a good example, though, of how easily a neat explanation slides into a gap. It sounded right, didn't it? It's worth asking what else would explain it.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "cap": "The childhood room",
+    "sub": "Bigger in memory"
+   }
+  },
+  {
+   "say": "Kwame saw a bicycle lying on a pavement, close up, on his way to buy bread. Asked about it that evening, he describes the whole street: parked cars, a post box, a tree. Some of that he may have seen. Some of it is simply what streets have, laid around the bicycle to give it somewhere to be.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cafe_sunset",
+    "cap": "Kwame describes a street",
+    "sub": "An imagined witness"
+   }
+  },
+  {
+   "say": "We seem to dislike a floating detail. A bicycle without a street, a sentence without a speaker, a feeling without a cause. The mind builds each one a little house. That makes things understandable and easy to hold. It also means the walls and windows may not all be original.",
+   "show": {
+    "type": "quote",
+    "sprite": "A01",
+    "bg": "cabin_fireplace",
+    "text": "A detail needs somewhere to live",
+    "by": "So we build it a house"
+   }
+  },
+  {
+   "say": "If anyone ever asks you what happened, you can sort your answer. This I saw. This was probably around it. Keep the two apart, and don't let a probably get promoted just because someone seems to want a fuller picture. It's a simple courtesy to the truth.",
+   "show": {
+    "type": "list",
+    "sprite": "A20",
+    "bg": "living_room_day",
+    "title": "A fair way to report what you saw",
+    "items": [
+     "Say what was in front of you",
+     "Say what was probably around it",
+     "Keep the two apart",
+     "Don't promote a probably"
+    ]
+   }
+  },
+  {
+   "say": "Odile's landscape has lost a strip along one side as well, where an old frame covered it. She feels a strong wish to carry the river on. The painting seems to ask for it. She has learned to notice that wish, to enjoy it, and to leave the strip quiet until there's some evidence.",
+   "show": {
+    "type": "photo",
+    "file": "lf74_b10_01.jpg",
+    "cap": "Edges of a print"
+   }
+  },
+  {
+   "say": "Before we move on, it's worth a moment of gratitude. Because of this habit, the world feels continuous. The room behind your head hasn't vanished. The road goes on past the windscreen's edge. You walk through a life that feels whole, although you only ever sample it a patch at a time.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "rooftop_dusk",
+    "cap": "What completion gives us",
+    "sub": "A continuous world"
+   }
+  },
+  {
+   "say": "That wholeness is something your mind contributes. Most of the time it matches the world well enough that you never have reason to ask. We're asking tonight only because it's a pleasure to catch a helpful thing at work, the way you might watch someone skilled fold a shirt.",
+   "show": {
+    "type": "quote",
+    "sprite": "N07",
+    "bg": "cafe_sunset",
+    "text": "Whole is a feeling we make",
+    "by": "And mostly a good one"
+   }
+  },
+  {
+   "say": "Something similar may happen across time. Think of last week. You probably have a few clear moments and a sense that the rest was ordinary. You don't experience blank days. The stretches between are covered by a general idea of what your week is like, quietly standing in for what actually went on.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "Time has gaps too",
+    "sub": "Smoothed over"
+   }
+  },
+  {
+   "say": "The moments that do stand out are often the new ones, the emotional ones, the breaks in routine and the ones you've already told as a story. The rest isn't necessarily gone, and a good cue can sometimes bring a piece back. But much of it was never stored in fine detail.",
+   "show": {
+    "type": "list",
+    "sprite": "N27",
+    "bg": "living_room_day",
+    "title": "What tends to stand out",
+    "items": [
+     "Something new",
+     "Something emotional",
+     "A break in routine",
+     "A story you retold"
+    ]
+   }
+  },
+  {
+   "say": "If you'd like to catch this, write a single line each evening about something particular. Not the day in general. The smell on the stairs, the odd thing a stranger said. Read a month back and you'll find small stones, the sort no amount of clever supposing could ever have produced.",
+   "show": {
+    "type": "quote",
+    "sprite": "N10",
+    "bg": "autumn_overlook",
+    "text": "A diary of one line",
+    "by": "Cheap and surprising"
+   }
+  },
+  {
+   "say": "Many holidays end up as about three pictures and a mood. The mood then paints the remainder. A good trip becomes sunny throughout, a bad one seems to have rained all week. If you find the old photos, there may be a perfectly grey afternoon in the happy one, looking rather pleased with itself.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "cap": "The holiday in three pictures",
+    "sub": "And all the rest"
+   }
+  },
+  {
+   "say": "You might like to test this one kindly on yourself. Take a photo of something on your table, close up. This evening, sketch it from memory, then compare. Don't mind the quality of the drawing. Just look at how much table you gave it. If there's more room around the cup than the camera allowed, you've met the effect in person.",
+   "show": {
+    "type": "quote",
+    "sprite": "N29",
+    "bg": "living_room_day",
+    "text": "Said for sound, not for show",
+    "by": "A small test"
+   }
+  },
+  {
+   "say": "So far the gaps have been in sights, sounds and scenes. The next ones are inside you, in the answer to a simple question: why did you do that?",
+   "show": {
+    "type": "chapter",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "n": 11,
+    "title": "Reasons supplied afterwards"
+   }
+  }
+ ]
+}

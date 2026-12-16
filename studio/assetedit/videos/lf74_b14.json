@@ -1,0 +1,263 @@
+{
+ "id": "lf74_b14",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "We began with a half heard sentence that arrived whole, and a question. Who finished it? By now you have the answer. You did, or at least some quick and practised part of you did, using everything you've ever learned about how sentences, rooms and people usually go.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "cafe_sunset",
+    "cap": "Back to the beginning",
+    "sub": "Who finished it?"
+   }
+  },
+  {
+   "say": "We've seen edges nobody drew and static carried across a square. Sounds restored behind noise, and whistles that turned into words. Readers who skipped what they expected. Stories reshaped, offices stocked with books, views extended past the frame. And reasons, and tones of voice, supplied where none had been observed.",
+   "show": {
+    "type": "list",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "title": "What we found",
+    "items": [
+     "Shapes can be seen that nobody drew",
+     "Sounds can be heard that weren't there",
+     "Predictable words slip past unread",
+     "Memories are rebuilt",
+     "Reasons and tones get supplied"
+    ]
+   }
+  },
+  {
+   "say": "I hope you'll agree that finisher is a fairer word than liar. The same habit that added books to an office lets you follow your friend across a noisy room. You wouldn't want to lose it. You might just want to know it's there, especially on the days when it matters.",
+   "show": {
+    "type": "quote",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "text": "A finisher, not a fraud",
+    "by": "Still true"
+   }
+  },
+  {
+   "say": "So, first habit, look for the seam. When something matters, ask what you actually saw or heard. Then ask what you added. She didn't reply: that arrived. She's angry with me: that you added. Saying it in those two halves takes a few seconds and can change a whole evening.",
+   "show": {
+    "type": "list",
+    "sprite": "N29",
+    "bg": "autumn_overlook",
+    "title": "First habit, find the seam",
+    "items": [
+     "Ask what you actually saw or heard",
+     "Ask what you added",
+     "Say the added part out loud"
+    ]
+   }
+  },
+  {
+   "say": "Say a colleague walks past without greeting you. What arrived is a person walking past. What got added might be a slight, a grudge, a plan to leave you out. The added part may even turn out to be right. But now you know it's a guess, and a guess invites a friendly question instead of a cold shoulder.",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "rooftop_dusk",
+    "cap": "An example at work",
+    "sub": "Small and ordinary"
+   }
+  },
+  {
+   "say": "Second, when the particulars matter, record them early. Notes made at the time, a photo before and after, a line confirming the plan. And mark your doubts. I think it was Tuesday. That little I think is one of the most honest things in any language, and it keeps the square open.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "title": "Second habit, record early",
+    "items": [
+     "Notes at the time",
+     "Photos before and after",
+     "Confirm plans in writing",
+     "Mark what you're unsure of"
+    ]
+   }
+  },
+  {
+   "say": "Those two words aren't weakness. They're a label on the repair. People who use them aren't less reliable. Often they're more so, because when they do say I'm sure, you know it means something a bit more than it usually would.",
+   "show": {
+    "type": "quote",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "text": "I think",
+    "by": "Two very useful words"
+   }
+  },
+  {
+   "say": "Third, try to break your favourite completion, gently. What would I expect to see if I were wrong? Has anyone looked at this without hearing my version first? Would I read it this way from a stranger, or from someone I adore? If the answer changes with the person, much of it is coming from you.",
+   "show": {
+    "type": "list",
+    "sprite": "A20",
+    "bg": "living_room_day",
+    "title": "Third habit, try to break it",
+    "items": [
+     "What would show me wrong",
+     "Has anyone looked separately",
+     "What would I think if the person were a stranger"
+    ]
+   }
+  },
+  {
+   "say": "Fourth, remember that others are finishing your sentences too. Tell them what you're talking about before the details. Name the thing instead of saying it. Put the warmth into words when the message is only words. You'll leave less blank canvas for their worst afternoon to paint on.",
+   "show": {
+    "type": "char",
+    "sprite": "N07",
+    "bg": "autumn_overlook",
+    "cap": "Fourth, frame for others",
+    "sub": "Fill their gaps kindly"
+   }
+  },
+  {
+   "say": "And fifth, forgive the patch. When you discover that the coat was blue, or that the slight was a head cold, there's no need to feel foolish. Your mind did what minds do, and then something better arrived. That's the whole arrangement working as well as it can.",
+   "show": {
+    "type": "quote",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "text": "Fifth, forgive the patch",
+    "by": "Yours and theirs"
+   }
+  },
+  {
+   "say": "One gentle note. Everything tonight concerns ordinary filling in. If someone is hearing voices or seeing things that others don't, or losing stretches of memory, or if a sudden change in sight or understanding appears, that's a different matter, and it's important to see a doctor, promptly if it's sudden.",
+   "show": {
+    "type": "char",
+    "sprite": "N18",
+    "bg": "cabin_fireplace",
+    "cap": "When to seek help",
+    "sub": "A gentle note"
+   }
+  },
+  {
+   "say": "Odile found her evidence in the end. An old, faded photograph in the owner's attic shows the riverbank, and on it, where the gap now is, a small flat stone she would never have guessed. Not a continuation of the grass at all. She paints it in fine strokes that anyone up close can tell apart.",
+   "show": {
+    "type": "photo",
+    "file": "lf74_b14_01.jpg",
+    "cap": "Odile's finished repair"
+   }
+  },
+  {
+   "say": "She sits back and thinks about the grass she nearly painted. It would have looked entirely right. No visitor would ever have questioned it. And the stone would have been gone for good, replaced by something more probable. The world has a habit of being slightly more particular than our completions.",
+   "show": {
+    "type": "quote",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "text": "The stone nobody would have guessed",
+    "by": "Why we look"
+   }
+  },
+  {
+   "say": "Kwame, for his part, sets a new puzzle with one clue whose obvious answer is wrong. It fits the squares. It fits the clue, almost. Only the crossing word reveals the trouble. He likes to imagine a solver pausing, pencil lifted, and saying, hang on, did I see that or did I supply it?",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "rooftop_dusk",
+    "cap": "Kwame's solvers",
+    "sub": "An imagined last clue"
+   }
+  },
+  {
+   "say": "If you'd like the whole night in your pocket, here it is. What did I really get? What did I fill in? How could I find out? And, just as important, does it need finding out at all? Many patches are harmless, and life is too short to inspect every one.",
+   "show": {
+    "type": "list",
+    "sprite": "A15",
+    "bg": "cafe_sunset",
+    "title": "Questions to carry into tomorrow",
+    "items": [
+     "What did I really get",
+     "What did I fill in",
+     "How could I find out",
+     "Does it need finding out at all"
+    ]
+   }
+  },
+  {
+   "say": "You're allowed to leave some gaps as they are. What a stranger thought of your coat. Why the shop assistant sighed. How a party seemed to people who've already forgotten it. Not every square needs a letter, and an empty one, noticed calmly, asks surprisingly little of you.",
+   "show": {
+    "type": "quote",
+    "sprite": "A02",
+    "bg": "living_room_day",
+    "text": "Some gaps can stay",
+    "by": "A permission"
+   }
+  },
+  {
+   "say": "Odile rinses her brushes. The painting reads as a whole from across the room, and tells the truth from up close. That seems a decent aim for a mind as well: whole enough to live in, honest enough to show, when someone looks carefully, where the guessing begins.",
+   "show": {
+    "type": "photo",
+    "file": "lf74_b14_01.jpg",
+    "cap": "Tools put away"
+   }
+  },
+  {
+   "say": "If you'd like to practise somewhere harmless, try it on a walk. You hear half a sentence from a passing couple, and a whole drama assembles itself. Enjoy it. Then count the words you actually heard. It might be six. All the rest, the quarrel, the history, the ending, came from you.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "bedroom_night",
+    "cap": "A game for the walk home",
+    "sub": "If you like"
+   }
+  },
+  {
+   "say": "Let's also be clear about what we haven't said. This isn't a reason to distrust everything you perceive. It isn't a licence to tell someone else their memory is worthless. It isn't a flaw to be cured, and for most of us, on most days, it isn't a medical matter at all.",
+   "show": {
+    "type": "list",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "title": "What this is not",
+    "items": [
+     "Not a reason to distrust everything",
+     "Not a reason to dismiss other people",
+     "Not a flaw to cure",
+     "Not a clinical matter for most of us"
+    ]
+   }
+  },
+  {
+   "say": "The aim is something like this: sure enough to act, unsure enough to learn. You cross the road on your best picture of the traffic, and you look again as you go. You trust your friend, and you still ask what she meant. Confidence and checking can live in the same house.",
+   "show": {
+    "type": "quote",
+    "sprite": "N29",
+    "bg": "cabin_fireplace",
+    "text": "Sure enough to act",
+    "by": "Unsure enough to learn"
+   }
+  },
+  {
+   "say": "There's one more habit that costs nothing. When someone tells you something and you feel you've got it already, ask one more question. What happened then? How did that feel? What did she say exactly? You'll often find that the story you'd completed for them was not quite the story they were living.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "A habit for the dinner table",
+    "sub": "Ask one more thing"
+   }
+  },
+  {
+   "say": "In the end, good listening may be largely this, leaving the gap open long enough for the other person to fill it themselves. It's harder than it sounds. The finisher is quick and eager. But a pause of a few seconds is often all it takes for something true and unexpected to arrive.",
+   "show": {
+    "type": "quote",
+    "sprite": "N18",
+    "bg": "rooftop_dusk",
+    "text": "Listening is leaving room",
+    "by": "A last thought"
+   }
+  },
+  {
+   "say": "The questions are put away now. For the rest of the time, there's nothing to work out, just two quiet rooms and the end of a long day.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "n": 15,
+    "title": "The evening settles"
+   }
+  }
+ ]
+}

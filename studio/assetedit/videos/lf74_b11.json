@@ -1,0 +1,268 @@
+{
+ "id": "lf74_b11",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Someone asks why you chose the blue mug this morning. You have an answer ready before you've thought about it. It's bigger. It keeps the tea warm. You like blue. The answer comes so smoothly that it never occurs to either of you to ask whether that was really what happened.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "cafe_sunset",
+    "cap": "Why that one?",
+    "sub": "An easy question"
+   }
+  },
+  {
+   "say": "In 1977, Richard Nisbett and Timothy Wilson described a simple demonstration. Passers by were invited to judge items of clothing laid out on a table, including pairs of stockings that were in fact identical. The pairs on the right tended to be chosen more often, the rightmost by nearly four to one over the leftmost.",
+   "show": {
+    "type": "study",
+    "sprite": "A03",
+    "bg": "cabin_fireplace",
+    "who": "Richard Nisbett and Timothy Wilson",
+    "where": "Published in 1977",
+    "what": "Shoppers chose among identical stockings and explained why"
+   }
+  },
+  {
+   "say": "When asked why, people talked about the knit, the sheerness, the stretch. Nobody offered the position. When it was suggested to them, they denied it, sometimes with a worried look, as though the person asking was a little odd. The reasons they gave were sensible reasons about stockings. They just couldn't have been the whole story.",
+   "show": {
+    "type": "stat",
+    "sprite": "N20",
+    "bg": "autumn_overlook",
+    "title": "Right end against left end",
+    "big": "4 to 1",
+    "label": "Roughly how strongly the rightmost identical stockings were preferred"
+   }
+  },
+  {
+   "say": "Nisbett and Wilson argued that when people explain their behaviour, they often draw on ordinary theories about why anyone would do such a thing, and not on direct observation of their own workings. The explanation fills the gap with something plausible. And plausible is what makes it feel true.",
+   "show": {
+    "type": "quote",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "text": "A reasonable reason",
+    "by": "Not necessarily the real one"
+   }
+  },
+  {
+   "say": "The ready made reason tends to be built from what usually causes such things, from what a sensible person would say, from what fits our picture of ourselves, and from whatever's visible at the moment of asking. It's a decent kit of parts. It just isn't a window onto the machinery.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "title": "Where ready made reasons come from",
+    "items": [
+     "What usually causes this",
+     "What a sensible person would say",
+     "What fits my idea of myself",
+     "What I can see in front of me"
+    ]
+   }
+  },
+  {
+   "say": "This shouldn't be stretched into the claim that we know nothing about ourselves. You know plenty that outsiders don't, about what you're feeling, what you were thinking about, your history. Later researchers have disputed how far the original argument reaches. The narrower point is solid enough: the causes of a choice aren't always visible to the chooser.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "autumn_overlook",
+    "cap": "Not useless self knowledge",
+    "sub": "A fair balance"
+   }
+  },
+  {
+   "say": "Some of the most vivid examples come from Michael Gazzaniga's work with patients whose two brain hemispheres had been surgically separated to treat severe epilepsy. In one well known case, the speaking left side was shown a chicken claw, while the other side was shown a snowy scene. Each of the patient's hands then picked a related picture.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "cafe_sunset",
+    "who": "Michael Gazzaniga and colleagues",
+    "where": "Studies of split brain patients",
+    "what": "The speaking hemisphere explained actions it had not been told about"
+   }
+  },
+  {
+   "say": "One hand picked a chicken, to go with the claw. The other picked a shovel, to go with the snow. Asked why, the speaking side, which knew nothing about the snow, didn't say I don't know. It explained that the claw goes with the chicken, and you need a shovel to clean out the chicken shed.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "title": "What happened in the famous case",
+    "items": [
+     "One hand chose a chicken",
+     "The other chose a shovel",
+     "Asked why, he explained the claw",
+     "Then said the shovel was for the chicken shed"
+    ]
+   }
+  },
+  {
+   "say": "It came quickly and it hung together. Gazzaniga came to talk of an interpreter in the left hemisphere, something that weaves a story around whatever it finds. These are unusual brains after unusual surgery, so we should be cautious. But it's hard not to recognise a little of our own mug explanation in it.",
+   "show": {
+    "type": "quote",
+    "sprite": "A03",
+    "bg": "rooftop_dusk",
+    "text": "It didn't hesitate",
+    "by": "That's the point"
+   }
+  },
+  {
+   "say": "Perhaps you remember the experiments where people defended a choice they had never made, after a sleight of hand swapped the pictures. We've told that one on the channel before. It belongs in this family: an outcome is handed to someone, and reasons grow up around it, fresh and fluent.",
+   "show": {
+    "type": "photo",
+    "file": "lf74_b11_01.jpg",
+    "cap": "Four pairs, one choice"
+   }
+  },
+  {
+   "say": "An interviewer asks Kwame how he came up with his favourite clue. He tells a lovely story about a walk by a canal. Later, leafing through an old notebook, he finds the clue drafted on a train, weeks before that walk. The canal had simply seemed like the kind of place where a good clue would arrive.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "autumn_overlook",
+    "cap": "Kwame and the clue",
+    "sub": "An imagined interview"
+   }
+  },
+  {
+   "say": "Nothing made him doubt it, because the story fit him. He likes canals. He does think while walking. An explanation that matches our idea of ourselves slides into place with no friction at all, and friction is the main thing that would make us stop and check.",
+   "show": {
+    "type": "quote",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "text": "The story fits, so it stays",
+    "by": "How it happens"
+   }
+  },
+  {
+   "say": "When a reason matters, you can loosen it gently. What happened just before? What was around me? Was I tired or hungry? If a stranger did the same, what would I guess? And what else could explain it? You may end up with several possible causes, which is often the truthful answer.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "cafe_sunset",
+    "title": "Questions that loosen the story",
+    "items": [
+     "What happened just before",
+     "What was around me",
+     "Would I predict this in a stranger",
+     "What else could explain it"
+    ]
+   }
+  },
+  {
+   "say": "Try, now and then, saying, I'm not sure why I did that. It's a disarming sentence in a disagreement. It leaves room for the other person to mention something you hadn't seen, like the fact that you'd been short with everyone since lunch. A finished explanation has no room for that.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "rooftop_dusk",
+    "cap": "Saying I'm not sure",
+    "sub": "It disarms"
+   }
+  },
+  {
+   "say": "Odile notices that she explains her brush choices to visitors with great assurance. This one for the fine grain, that one for the soft edge. Then she realises she often just takes the brush nearest her right hand. Some of her reasons are expertise. Some are furniture that expertise arrived in afterwards.",
+   "show": {
+    "type": "photo",
+    "file": "lf74_b11_01.jpg",
+    "cap": "The one on the right"
+   }
+  },
+  {
+   "say": "It may soften how we hear other people as well. When a friend gives a reason that seems off, they're not necessarily hiding the truth. They may be doing what you do, reaching for a sensible account of something they didn't watch happen. You can disagree with the account without calling them dishonest.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "living_room_day",
+    "cap": "Be gentle with others",
+    "sub": "They're completing too"
+   }
+  },
+  {
+   "say": "So perhaps treat your reasons as sketches. Useful, often close, open to revision. That isn't a gloomy way to live. It's roomy. If you aren't obliged to know exactly why you did everything, you're free to get curious about it instead of defending it.",
+   "show": {
+    "type": "quote",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "text": "A reason is a sketch",
+    "by": "Not a transcript"
+   }
+  },
+  {
+   "say": "A related thing can happen with moods. You feel uneasy, and the uneasiness goes looking for a reason. It finds the last email, or something your partner said, or the state of the kitchen. The feeling was real. The cause you've attached to it may simply have been the nearest thing standing about.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "cafe_sunset",
+    "cap": "Feelings in need of a cause",
+    "sub": "The same move"
+   }
+  },
+  {
+   "say": "Before settling on a grand explanation, it can be worth checking the plain ones. Did you sleep? Have you eaten? Has it been a long, noisy day? Are you coming down with something? Is there a small unfinished thing nagging? None is guaranteed to be the answer, but each is cheap to check.",
+   "show": {
+    "type": "list",
+    "sprite": "N01",
+    "bg": "rooftop_dusk",
+    "title": "Ordinary causes worth checking first",
+    "items": [
+     "Too little sleep",
+     "Hunger or thirst",
+     "A long noisy day",
+     "Feeling unwell",
+     "Something left unfinished"
+    ]
+   }
+  },
+  {
+   "say": "We like to think the reason comes first and the feeling follows, and often it does. Sometimes the order is reversed, and the reason is written afterwards to suit. Allowing for that possibility doesn't dismiss the feeling. It only stops you from acting on the first explanation that volunteers.",
+   "show": {
+    "type": "quote",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "text": "Feeling first, reason second",
+    "by": "Sometimes"
+   }
+  },
+  {
+   "say": "In a disagreement, it can help to treat both accounts of why as sketches. Here's what I think was going on with me, though I might have it wrong. Here's what I guessed about you. Laid side by side, two honest sketches usually get further than two sworn statements.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "autumn_overlook",
+    "cap": "A kinder argument",
+    "sub": "Two sketches"
+   }
+  },
+  {
+   "say": "When there's a choice of explanations, we often reach for a flattering one. I snapped because the matter was important, not because I was hungry. I bought it for its quality, not because it was at eye level. No scheming is required. The nicer colour is simply nearest to the brush when we turn to paint.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "The reason we'd like",
+    "sub": "Flattering paint"
+   }
+  },
+  {
+   "say": "None of this calls for putting yourself on trial. A question asked like a prosecutor gets a defensive answer, even from your own mind. Asked like a naturalist, I wonder what set that off, it tends to get a longer and more interesting one, with room in it for two or three causes at once.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "text": "Curiosity, not a trial",
+    "by": "A gentler tone"
+   }
+  },
+  {
+   "say": "And if we fill gaps about ourselves this freely, imagine what we do with a short message from someone else.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "cafe_sunset",
+    "n": 12,
+    "title": "The tone that wasn't in the message"
+   }
+  }
+ ]
+}

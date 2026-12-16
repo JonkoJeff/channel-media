@@ -1,0 +1,267 @@
+{
+ "id": "lf74_b04",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Imagine a short recording of thin whistles, sliding up and down over one another. It sounds like a science fiction console, or a few confused birds. Nothing about it suggests a person. Now imagine someone tells you it's a sentence. You play it again, and you may begin to catch something, a rhythm, a syllable, perhaps a word.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "cap": "Whistles and chirps",
+    "sub": "Or is it?"
+   }
+  },
+  {
+   "say": "In 1981, Robert Remez and his colleagues published this. They traced the main resonances of a spoken sentence, the moving bands that shape vowels and consonants, and replaced each with a single pure tone that followed the same path. Three whistles, roughly, standing in for an entire human voice. It's called sine wave speech.",
+   "show": {
+    "type": "study",
+    "sprite": "A01",
+    "bg": "rooftop_dusk",
+    "who": "Robert Remez, Philip Rubin, David Pisoni and Thomas Carrell",
+    "where": "Published in Science, 1981",
+    "what": "Speech rebuilt from three changing pure tones"
+   }
+  },
+  {
+   "say": "People who weren't told anything often heard science fiction sounds or whistles. People who were told they'd hear synthetic speech were much more often able to report the words. The signal was identical. What differed was the listener's idea of what kind of thing it was.",
+   "show": {
+    "type": "list",
+    "sprite": "N22",
+    "bg": "bedroom_night",
+    "title": "What listeners reported",
+    "items": [
+     "Some heard odd electronic noises",
+     "Some heard bird like whistles",
+     "Told it was speech, many could report words"
+    ]
+   }
+  },
+  {
+   "say": "That's a remarkable lever. A single sentence of instruction, this is someone talking, and the same whistles can reorganise into language. The information needed was partly there in the sound all along. But without the right frame, the mind didn't go looking for it, and so it stayed hidden.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "text": "Told what to listen for",
+    "by": "Everything changes"
+   }
+  },
+  {
+   "say": "Look at a picture of a sound on a screen and you can see how much a voice contains, and how little of it those three whistles keep. No breath, no buzz of the throat, none of the grain that makes a voice belong to a person. Just the movement of a few peaks. Yet the movement can be enough.",
+   "show": {
+    "type": "photo",
+    "file": "lf74_b04_01.jpg",
+    "cap": "The shape of a voice"
+   }
+  },
+  {
+   "say": "In 1995, Robert Shannon and colleagues stripped speech down another way. They kept how loudness rose and fell over time in a few broad frequency bands, and filled those bands with noise. With only about three or four bands, listeners could understand a great deal of speech. It sounds like a harsh whisper through a fan.",
+   "show": {
+    "type": "study",
+    "sprite": "N01",
+    "bg": "autumn_overlook",
+    "who": "Robert Shannon and colleagues",
+    "where": "Published in Science, 1995",
+    "what": "Speech understood from a few noisy frequency bands"
+   }
+  },
+  {
+   "say": "Think of how extravagant an ordinary voice is by comparison. It carries far more detail than the bare minimum. That spare detail is part of why you can follow someone through a closed door or a poor phone line. Lose a lot, and there's still enough for a knowledgeable listener to build with.",
+   "show": {
+    "type": "stat",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "title": "Surprisingly little is needed",
+    "big": "3",
+    "label": "Or so noisy frequency bands carried much of the message in the 1995 study"
+   }
+  },
+  {
+   "say": "Researchers working with this kind of degraded speech often play a trick on visitors. First you hear the noisy version, and it's a muddle. Then you hear the clear sentence. Then the noisy version again. This time the words seem to jump out, obvious as anything, and you wonder how you ever missed them.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "The pop out",
+    "sub": "A moment you can feel"
+   }
+  },
+  {
+   "say": "In 2005, Matthew Davis, Ingrid Johnsrude and their colleagues studied how people learn to understand this noisy speech. Listeners improved with practice, and they improved faster when they were given the clear or written sentence, so that they knew what the noise was saying as they heard it. Knowing the answer helped them tune their ears.",
+   "show": {
+    "type": "study",
+    "sprite": "A03",
+    "bg": "attic_rain",
+    "who": "Matthew Davis, Ingrid Johnsrude and colleagues",
+    "where": "Published in 2005",
+    "what": "Knowing the sentence helped people learn to understand noisy speech"
+   }
+  },
+  {
+   "say": "Here's the part I find most haunting, in a pleasant way. After the pop, it's very hard to hear the muddle again. Your knowledge has been stirred into the sound. It no longer feels like you're guessing what the noise says. It feels like the noise is simply saying it, clearly, and always was.",
+   "show": {
+    "type": "quote",
+    "sprite": "N29",
+    "bg": "cafe_sunset",
+    "text": "You can't easily unhear it",
+    "by": "The guess sticks"
+   }
+  },
+  {
+   "say": "Ordinary life is full of little versions. Someone tells you what a mumbled lyric says, and you can't stop hearing it. Someone says a colleague is unfriendly, and a neutral good morning sounds cold. A friend mentions mice, and every creak becomes small feet. A frame arrives first, and then the evidence seems to agree with it.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "title": "Where this shows up",
+    "items": [
+     "A lyric someone points out",
+     "A rumour heard before a meeting",
+     "A label given before you meet someone",
+     "A warning before a strange noise"
+    ]
+   }
+  },
+  {
+   "say": "Let's be careful not to stretch this too far. Hearing words in degraded speech is not the same process as judging a colleague, and the studies of one don't prove anything about the other. What they share is a shape worth noticing: what you expect can change what an unclear signal seems to mean.",
+   "show": {
+    "type": "char",
+    "sprite": "A20",
+    "bg": "autumn_overlook",
+    "cap": "A gentle caution",
+    "sub": "Speech is not rumour"
+   }
+  },
+  {
+   "say": "That gives us a small question to carry around. When something ambiguous suddenly seems very clear, ask who told you what to hear. Sometimes the answer is nobody, and the clarity is well earned. Sometimes it was a comment over lunch that you'd half forgotten, still quietly doing its work.",
+   "show": {
+    "type": "quote",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "text": "Who told you first?",
+    "by": "A useful question"
+   }
+  },
+  {
+   "say": "Odile has had a version of this at work. A colleague once remarked that a dark shape in a painting looked like a dog. From then on she could see nothing but a dog, ears and all. When an imaging scan later showed a bundle of cloth, she needed several minutes of hard looking before the dog would leave.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "cafe_sunset",
+    "cap": "Odile and the X ray",
+    "sub": "An imagined afternoon"
+   }
+  },
+  {
+   "say": "The signal and the story are hard to separate once they've met. That's true of whistles that turn into words and of brown paint that turns into a spaniel. It's one reason careful examiners often try to look before they're told what to expect, and write down what they see first.",
+   "show": {
+    "type": "photo",
+    "file": "lf74_b04_01.jpg",
+    "cap": "Signal and story"
+   }
+  },
+  {
+   "say": "It's a habit anyone can borrow. Look or listen once without the commentary. Note what you picked up, however vague. Then hear the other person's version, and compare. You won't stop your mind from completing things. But you'll have one sketch made before the frame arrived, which is something to check against.",
+   "show": {
+    "type": "list",
+    "sprite": "A10",
+    "bg": "living_room_day",
+    "title": "What helps before someone tells you",
+    "items": [
+     "Look or listen once on your own",
+     "Note what you actually picked up",
+     "Then hear the other view",
+     "Compare the two"
+    ]
+   }
+  },
+  {
+   "say": "We've seen the finisher fill a cough, settle a doubtful consonant and pull sentences out of whistles. Kwame would tell you it's even busier when you read. There's a popular claim that you can jumble the letters in every word and read just as easily. It's a delightful claim, and it's only partly true.",
+   "show": {
+    "type": "char",
+    "sprite": "N18",
+    "bg": "cabin_fireplace",
+    "cap": "Ears to eyes",
+    "sub": "The page is next"
+   }
+  },
+  {
+   "say": "This work with stripped down speech has a practical side. Noisy band speech is often used to give people with normal hearing a rough idea of the thin signal that some cochlear implant users receive. It's only a rough likeness. But it helps explain why learning to hear with a new device can take time and practice.",
+   "show": {
+    "type": "char",
+    "sprite": "N07",
+    "bg": "cafe_sunset",
+    "cap": "Voices for some listeners",
+    "sub": "A practical side"
+   }
+  },
+  {
+   "say": "Many implant users describe speech becoming clearer over weeks and months. That's a listener's brain learning what to make of a sparse signal. It's a good reminder that understanding is never only in the ear, and that someone working to follow you may be doing a great deal of quiet building.",
+   "show": {
+    "type": "quote",
+    "sprite": "A05",
+    "bg": "rooftop_dusk",
+    "text": "Learning to hear",
+    "by": "Effort that others don't see"
+   }
+  },
+  {
+   "say": "If you're talking with someone who's working with less signal, small things help. Face them. Say what the topic is before you dive in. If a sentence doesn't land, try different words, since new words give new clues. And turn down whatever's clattering behind you.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Kindnesses for a sparse signal",
+    "items": [
+     "Face the person",
+     "Say the topic first",
+     "Rephrase rather than only repeat",
+     "Reduce background noise"
+    ]
+   }
+  },
+  {
+   "say": "Some people go hunting for hidden messages in noise, in records played backwards or the hiss of a radio. Kwame's uncle was one. The trick, you can now guess, is that he always announced the phrase first. Everyone nodded. Nobody who heard it cold ever reported quite the same thing.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "autumn_overlook",
+    "cap": "Kwame's hidden messages",
+    "sub": "A tempting hobby"
+   }
+  },
+  {
+   "say": "It's worth saying that this is mostly a gift. A caption helps you make sense of a blurry old photograph. A programme note helps you follow an opera in a language you don't speak. The frame lets you find structure that's truly there. The only care needed is when the frame is a guess wearing a confident voice.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "A frame can help, too",
+    "by": "Not only mislead"
+   }
+  },
+  {
+   "say": "In galleries, Odile has taken to looking before she reads the label. She gives the picture a minute with no title and no date. Then she reads, and notices what changes. A figure she took for resting turns out to be mourning, and suddenly the shoulders look entirely different, though not one brush stroke has moved.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cafe_sunset",
+    "cap": "Odile's labels",
+    "sub": "Look first, read second"
+   }
+  },
+  {
+   "say": "Let's look at a famous email about scrambled words, where it really came from, and what careful testing found.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N01",
+    "bg": "bedroom_night",
+    "n": 5,
+    "title": "Reading past the mistakes"
+   }
+  }
+ ]
+}

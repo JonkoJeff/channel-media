@@ -1,0 +1,274 @@
+{
+ "id": "lf74_b12",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Your phone lights up with a single word. Fine. That's all. No face, no voice, no pause, no raised eyebrow. And yet within a second or two you may know exactly how it was meant. Cold. Annoyed. Or perfectly cheerful and in a hurry. Which one you know depends rather a lot on your day.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "autumn_overlook",
+    "cap": "One word",
+    "sub": "Fine."
+   }
+  },
+  {
+   "say": "A written message keeps the words and loses the music, the pitch, the timing and the face that would normally tell you how to take them. That's a large gap, right in the part we care about most. And as we've seen, the finisher does not care for large gaps.",
+   "show": {
+    "type": "quote",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "text": "Text keeps the words",
+    "by": "And drops the music"
+   }
+  },
+  {
+   "say": "In 2005, Justin Kruger, Nicholas Epley and their colleagues studied this with email. People wrote statements meant to be sarcastic or serious. Senders expected their partners to get the tone right about seventy eight percent of the time. The readers actually did so about fifty six percent of the time, not far above a coin toss.",
+   "show": {
+    "type": "study",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "who": "Justin Kruger, Nicholas Epley, Jason Parker and Zhi Wen Ng",
+    "where": "Published in 2005",
+    "what": "Senders overestimated how well tone came through by email"
+   }
+  },
+  {
+   "say": "The part that stings is that readers, too, tended to believe they'd understood. So the sender thinks the tone was obvious, the receiver thinks the tone was obvious, and they may have two different tones in mind. No alarm sounds on either side.",
+   "show": {
+    "type": "bars",
+    "sprite": "N01",
+    "bg": "living_room_day",
+    "title": "Expected against actual",
+    "unit": "%",
+    "bars": [
+     [
+      "Sender expected",
+      78.0
+     ],
+     [
+      "Reader achieved",
+      56.0
+     ]
+    ]
+   }
+  },
+  {
+   "say": "The researchers linked this to the sender hearing the message in their own head. As you type, you hear the wink. You know you're joking, so the joke seems to be right there on the screen. It's very hard to read your own words as someone who doesn't know what you meant.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "title": "Why the sender doesn't notice",
+    "items": [
+     "They hear their own voice while writing",
+     "They know their own intention",
+     "The message seems obvious to them",
+     "Silence from the reader looks like understanding"
+    ]
+   }
+  },
+  {
+   "say": "It's our missing not all over again, one level up. Then, your intention painted over a missing word. Here, your intention paints in a missing tone. In both cases the writer is the person least able to see the gap, because for them it simply isn't empty.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "autumn_overlook",
+    "cap": "Proofreading again",
+    "sub": "The same trap"
+   }
+  },
+  {
+   "say": "And then there's the message that doesn't come at all. You send something a little personal and nothing returns for hours. An empty space, and how quickly it fills. They're offended. You said too much. They've gone off you. Meanwhile your friend is at the dentist with a numb mouth and a flat battery.",
+   "show": {
+    "type": "photo",
+    "file": "lf74_b12_01.jpg",
+    "cap": "Waiting for the next line"
+   }
+  },
+  {
+   "say": "Silence may be the largest gap of all, since it contains no information about its cause. Whatever goes in comes almost entirely from us. That's why the same quiet afternoon can read as nothing on a good day and as rejection on a hard one.",
+   "show": {
+    "type": "quote",
+    "sprite": "N09",
+    "bg": "cabin_fireplace",
+    "text": "Silence is the biggest gap",
+    "by": "So it takes the most paint"
+   }
+  },
+  {
+   "say": "Researchers such as Kenneth Dodge studied how children interpret unclear events, like being bumped by another child. Some were more inclined to see it as deliberate. That leaning, often called a hostile attribution bias, was linked with responding more aggressively. An ambiguous bump is a gap, and what goes into it matters for what happens next.",
+   "show": {
+    "type": "study",
+    "sprite": "A04",
+    "bg": "conspiracy_board",
+    "who": "Kenneth Dodge and colleagues",
+    "where": "Research from the 1980s on reading others' intentions",
+    "what": "Some children more readily saw hostility in unclear situations"
+   }
+  },
+  {
+   "say": "When you catch yourself with a single dark explanation, try laying out several. They're busy. They're thinking about how to answer well. They never saw it. They're having a rough day of their own. They're annoyed. That last one is allowed to stay on the list. It just doesn't get to be the only one.",
+   "show": {
+    "type": "list",
+    "sprite": "N13",
+    "bg": "attic_rain",
+    "title": "Other ways to fill the same silence",
+    "items": [
+     "They're busy",
+     "They're thinking it over",
+     "They didn't see it",
+     "They're having a hard day",
+     "They're annoyed, which is one option among several"
+    ]
+   }
+  },
+  {
+   "say": "Kwame sent his editor a new puzzle on Monday. By Wednesday he's certain it's been judged dreadful, and he's mentally retired from crosswords. On Thursday the editor writes. She's been off with a cold, and hasn't opened it. All that rich and painful detail had been built on an empty square.",
+   "show": {
+    "type": "char",
+    "sprite": "N25",
+    "bg": "bedroom_night",
+    "cap": "Kwame and the editor",
+    "sub": "An imagined wait"
+   }
+  },
+  {
+   "say": "He laughs, mostly. But notice how complete his version was. He knew which clue she'd disliked. He'd heard her tone of voice. The finisher doesn't just offer a maybe. It can furnish an entire scene, with dialogue, and that's why it's so convincing at three in the afternoon, never mind three in the morning.",
+   "show": {
+    "type": "stat",
+    "sprite": "N14",
+    "bg": "conspiracy_board",
+    "title": "Words from the editor by Wednesday",
+    "big": "0",
+    "label": "In our imagined story, every judgement came from Kwame himself"
+   }
+  },
+  {
+   "say": "As a sender, you can shrink the gap. Say the tone plainly: I'm not cross, just curious. Add the warm sentence you'd normally carry in your voice. For anything delicate, ring or meet. And don't count on a full stop or its absence to carry your feelings, since people read them very differently.",
+   "show": {
+    "type": "list",
+    "sprite": "N22",
+    "bg": "attic_rain",
+    "title": "Helpful moves for the sender",
+    "items": [
+     "Say the tone plainly",
+     "Add the friendly sentence",
+     "Use a call for delicate things",
+     "Don't rely on punctuation alone"
+    ]
+   }
+  },
+  {
+   "say": "As a reader, notice the first story that arrives. Hold it up against what you know of this person over years, not minutes. Ask, plainly and without a sting, did you mean that the way I'm reading it? And if you're heated, let the reply wait until you aren't.",
+   "show": {
+    "type": "list",
+    "sprite": "A05",
+    "bg": "living_room_day",
+    "title": "Helpful moves for the reader",
+    "items": [
+     "Notice the first story",
+     "Check it against what you know of them",
+     "Ask rather than assume",
+     "Wait before replying in heat"
+    ]
+   }
+  },
+  {
+   "say": "There's a lovely sentence you can use: I might be filling this in, but you seemed quiet. It says what you noticed, admits that the rest is yours, and invites a correction. It's the separate brush stroke again, the honest seam, offered to another person.",
+   "show": {
+    "type": "quote",
+    "sprite": "A15",
+    "bg": "cabin_fireplace",
+    "text": "I might be filling this in",
+    "by": "A generous sentence"
+   }
+  },
+  {
+   "say": "For some people, the gaps fill darkly and often, and it wears them down. That's more than a curiosity of perception. If worry about what others think is taking over your sleep or your days, talking with a doctor or therapist is a sensible and ordinary thing to do.",
+   "show": {
+    "type": "char",
+    "sprite": "A04",
+    "bg": "bedroom_night",
+    "cap": "When the worry is heavy",
+    "sub": "Not only a puzzle"
+   }
+  },
+  {
+   "say": "For an ordinary evening, though, turning the phone face down is often enough. The message will still be there. The gap will still be a gap. You don't have to decide tonight what it contains, and there's a good chance that tomorrow it'll be filled with something that actually happened.",
+   "show": {
+    "type": "photo",
+    "file": "lf74_b12_01.jpg",
+    "cap": "The phone, turned over"
+   }
+  },
+  {
+   "say": "It isn't only text. A neutral face across a meeting table leaves plenty of room. Is she bored, doubtful, concentrating, thinking about lunch? Many people have been told they look cross when they're simply thinking hard. A still face is another canvas, and the viewer's mood often chooses the colour.",
+   "show": {
+    "type": "char",
+    "sprite": "N13",
+    "bg": "conspiracy_board",
+    "cap": "Faces do it too",
+    "sub": "A neutral look"
+   }
+  },
+  {
+   "say": "It's worth running the two halves again. What arrived: her eyebrows are level and she isn't speaking. What got added: she thinks my idea is poor. Put that way, the second part looks much less solid than it felt, and you might decide to finish your point before deciding what she made of it.",
+   "show": {
+    "type": "quote",
+    "sprite": "N25",
+    "bg": "attic_rain",
+    "text": "What was actually there",
+    "by": "A face at rest"
+   }
+  },
+  {
+   "say": "Consider what a voice carries without a single extra word. Warmth, irony, hesitation, urgency, affection. Strip them all out and then ask a stranger to guess them from the letters alone. It's a wonder that messages land as often as they do, and no surprise that some don't.",
+   "show": {
+    "type": "list",
+    "sprite": "N14",
+    "bg": "bedroom_night",
+    "title": "Clues a voice carries",
+    "items": [
+     "Warmth",
+     "Irony",
+     "Hesitation",
+     "Urgency",
+     "Affection"
+    ]
+   }
+  },
+  {
+   "say": "It helps that with people we know well, we have far more to fill the gap with. Years of their manner, their habits, their jokes. That history is often a better guide than the last five words. The trouble comes when we let one odd message outweigh all of it.",
+   "show": {
+    "type": "char",
+    "sprite": "N22",
+    "bg": "conspiracy_board",
+    "cap": "An old friendship",
+    "sub": "More paint in the tin"
+   }
+  },
+  {
+   "say": "Think how often a worry of this kind simply expired. The reply came, ordinary and friendly, and the whole painted scene vanished so completely that you forgot you'd made it. We rarely keep count of those. If we did, we might give our gloomiest first drafts a little less authority next time.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "rooftop_dusk",
+    "cap": "A week of blank screens",
+    "sub": "The imagination at work"
+   }
+  },
+  {
+   "say": "We've watched gaps get filled without our noticing. But some gaps we notice very well, and they won't leave us alone.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N29",
+    "bg": "cafe_sunset",
+    "n": 13,
+    "title": "The pull of an empty square"
+   }
+  }
+ ]
+}

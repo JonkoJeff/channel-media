@@ -1,0 +1,247 @@
+{
+ "id": "lf74_b07",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Here's a description of the kind psychologists have used. First you arrange things into groups. One pile may be enough, depending on how much there is. It's better to do too few at once than too many. A mistake can be expensive. After it's finished, you arrange things into groups again, and soon the whole cycle must be repeated.",
+   "show": {
+    "type": "char",
+    "sprite": "N13",
+    "bg": "attic_rain",
+    "cap": "Listen to this",
+    "sub": "It's perfectly good English"
+   }
+  },
+  {
+   "say": "Every word is familiar and every sentence is correct. Yet it slides past, and if I asked you to repeat it now, you'd likely lose most of it. There's a gap in the middle of the passage, although nothing has been cut out. What's missing is the single idea that would let each sentence attach to something.",
+   "show": {
+    "type": "quote",
+    "sprite": "N25",
+    "bg": "bedroom_night",
+    "text": "What on earth is that about?",
+    "by": "The fog"
+   }
+  },
+  {
+   "say": "In 1972, John Bransford and Marcia Johnson tested a passage very like it. The topic was washing clothes. People told the topic before hearing it rated it as far easier to understand, and recalled much more. People given no topic struggled. And people told the topic only afterwards did little better than those never told.",
+   "show": {
+    "type": "study",
+    "sprite": "N14",
+    "bg": "conspiracy_board",
+    "who": "John Bransford and Marcia Johnson",
+    "where": "Published in 1972",
+    "what": "Knowing the topic in advance greatly improved understanding and recall"
+   }
+  },
+  {
+   "say": "The timing is the striking part. Learning afterwards that it was about laundry didn't rescue much. The frame needed to be there while the sentences were arriving, so that each one could be completed as it came. Once they'd passed by as fragments, there was little left to assemble.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "title": "Three groups, one passage",
+    "items": [
+     "No topic given",
+     "Topic given after listening",
+     "Topic given before listening"
+    ]
+   }
+  },
+  {
+   "say": "Listen again in your head, now that you know. Arrange things into groups: whites and colours. Do too few rather than too many: don't overload the drum. The whole cycle must be repeated: it'll be laundry day again soon. Nothing has changed in the words. You're now supplying all the objects they left out.",
+   "show": {
+    "type": "photo",
+    "file": "lf74_b07_01.jpg",
+    "cap": "Now it makes sense"
+   }
+  },
+  {
+   "say": "That reveals something about everyday talk. We hardly ever say everything. Put it in the other one, we say, and the person knows which it and which other one. Sentences are more like sketches than paintings, and the listener is trusted to colour them in from what you both already know.",
+   "show": {
+    "type": "char",
+    "sprite": "N18",
+    "bg": "rooftop_dusk",
+    "cap": "Language is mostly gaps",
+    "sub": "We leave things unsaid"
+   }
+  },
+  {
+   "say": "It works beautifully between people who share a kitchen. It works badly between people who only think they do. When an instruction goes wrong, it's often because each person filled the same gap with a different object, and both felt that nothing had been left out at all.",
+   "show": {
+    "type": "quote",
+    "sprite": "A04",
+    "bg": "attic_rain",
+    "text": "Put it in the other one",
+    "by": "A sentence with three holes"
+   }
+  },
+  {
+   "say": "A year earlier, Bransford and Jeffery Franks had shown a related thing. People heard short sentences, each carrying a piece of a little scene, such as ants, jelly, a table. Later they were asked which sentences they'd heard. They often claimed, with confidence, to recognise longer sentences that joined the pieces together, although those had never been presented.",
+   "show": {
+    "type": "study",
+    "sprite": "N22",
+    "bg": "bedroom_night",
+    "who": "John Bransford and Jeffery Franks",
+    "where": "Published in 1971",
+    "what": "People recognised combined ideas they had never actually heard"
+   }
+  },
+  {
+   "say": "It seems people had stored something like the whole scene, and then judged new sentences by how well they matched the scene. The more complete the sentence, the more familiar it felt. The words had been let go, and the built up picture was kept in their place.",
+   "show": {
+    "type": "stat",
+    "sprite": "N13",
+    "bg": "conspiracy_board",
+    "title": "Confidence followed completeness",
+    "big": "New",
+    "label": "The fullest combined sentences felt familiar although they had never been said"
+   }
+  },
+  {
+   "say": "You probably do this with stories. After a long chat you can say what your friend's trouble at work is, clearly and fairly. Could you quote three of her sentences exactly? Likely not. The meaning is kept, the wording mostly goes, and if asked for a quote, the finisher will obligingly write one.",
+   "show": {
+    "type": "char",
+    "sprite": "N25",
+    "bg": "attic_rain",
+    "cap": "Gist and wording",
+    "sub": "What stays"
+   }
+  },
+  {
+   "say": "That's why remembered quotes drift. Meaning is stored more readily than wording. The exact words fade fast. When we rebuild them we tend to use our own turns of phrase. And each retelling makes the line a bit tidier and a bit sharper, until it's much better than anything anyone actually said.",
+   "show": {
+    "type": "list",
+    "sprite": "N14",
+    "bg": "bedroom_night",
+    "title": "Why quotes drift",
+    "items": [
+     "We store the meaning first",
+     "Exact words fade quickly",
+     "Rebuilt words sound like our own style",
+     "Each retelling smooths them further"
+    ]
+   }
+  },
+  {
+   "say": "You said you'd do it. No, I said I'd try. Many a household argument lives in the space between those two lines. Both people may be honestly reporting a gist, coloured by what each hoped or expected to hear. Neither is necessarily inventing anything on purpose.",
+   "show": {
+    "type": "quote",
+    "sprite": "N07",
+    "bg": "autumn_overlook",
+    "text": "You said you'd do it",
+    "by": "Did they?"
+   }
+  },
+  {
+   "say": "For anything that matters, a short written note made at the time is far better than two excellent memories a month later. It can feel unromantic to send a message saying just to confirm, Thursday at six. But that message is a painted patch you can both see, with the date on it.",
+   "show": {
+    "type": "char",
+    "sprite": "A20",
+    "bg": "cabin_fireplace",
+    "cap": "Write it down",
+    "sub": "Unromantic and useful"
+   }
+  },
+  {
+   "say": "Kwame once followed a recipe card from his aunt which said, prepare as usual. As usual for whom? His aunt's usual had forty years in it. He filled the gap with his own usual, which involves considerably less patience, and produced something she described, kindly, as interesting.",
+   "show": {
+    "type": "photo",
+    "file": "lf74_b07_01.jpg",
+    "cap": "Sorting the piles"
+   }
+  },
+  {
+   "say": "The laundry study suggests a gift you can give any listener. Say what it's about first. Name the things instead of saying it and that. Find out what they already know. And if it matters, ask them to tell it back in their own words, so you can see what they painted into your gaps.",
+   "show": {
+    "type": "list",
+    "sprite": "N29",
+    "bg": "rooftop_dusk",
+    "title": "Before you explain something",
+    "items": [
+     "Say what it is about first",
+     "Name the objects, not just it",
+     "Check what the listener already knows",
+     "Ask them to tell it back"
+    ]
+   }
+  },
+  {
+   "say": "Good teachers often do this by instinct. Here's the big idea, they say, now let's see the pieces. The details then have somewhere to go. Without that shelf, even clear sentences can pile up like unsorted washing on a chair, all present, none of it findable.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "cafe_sunset",
+    "cap": "A better kind of teaching",
+    "sub": "Frame first"
+   }
+  },
+  {
+   "say": "So the frame is not decoration on top of the information. In a real sense it's part of what gets understood. Give a mind the right one and it completes sensibly. Give it none and the words fall through. Give it the wrong one and it completes just as smoothly, in the wrong direction.",
+   "show": {
+    "type": "quote",
+    "sprite": "A15",
+    "bg": "autumn_overlook",
+    "text": "The frame is part of the message",
+    "by": "Not an extra"
+   }
+  },
+  {
+   "say": "Stories lean on this constantly. A character picks up her keys and, in the next sentence, she's at the hospital. You don't wonder how she got there. You've supplied a door, a car, a road and probably some traffic lights. A good writer knows exactly how much to leave for you to build.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "living_room_day",
+    "cap": "Stories fill themselves",
+    "sub": "The unstated parts"
+   }
+  },
+  {
+   "say": "If you ask readers afterwards what a story said, they often include things it only implied. He pounded the nail becomes, in memory, something about a hammer. No hammer was mentioned. It was simply the obvious tool, so it walked into the sentence and made itself at home.",
+   "show": {
+    "type": "quote",
+    "sprite": "N18",
+    "bg": "cabin_fireplace",
+    "text": "Did the text say that?",
+    "by": "Readers often can't tell"
+   }
+  },
+  {
+   "say": "Listen for the words that invite a filling. It. That thing. The usual. Soon. Later. My soon might be ten minutes and yours might be next week. Neither of us will notice the difference until one of us is standing outside, waiting, with the other's version nowhere in sight.",
+   "show": {
+    "type": "list",
+    "sprite": "A05",
+    "bg": "cafe_sunset",
+    "title": "Words that invite a filling",
+    "items": [
+     "It",
+     "That thing",
+     "The usual",
+     "Soon",
+     "Later"
+    ]
+   }
+  },
+  {
+   "say": "Odile once asked a helper to put the finished canvases somewhere safe. To her, safe meant the dry rack by the north wall. To him, it meant the top of the cupboard, out of reach. Both were sensible. The word had a gap in the middle, and each of them filled it from their own studio.",
+   "show": {
+    "type": "char",
+    "sprite": "N07",
+    "bg": "living_room_day",
+    "cap": "Instructions at home",
+    "sub": "An imagined shelf"
+   }
+  },
+  {
+   "say": "Understanding is one thing. What happens when we have to remember, and then remember again? Let's visit a famous story about ghosts and canoes.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A20",
+    "bg": "autumn_overlook",
+    "n": 8,
+    "title": "The story that changed in the retelling"
+   }
+  }
+ ]
+}

@@ -1,0 +1,268 @@
+{
+ "id": "lf74_b13",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "A jigsaw with one piece missing. A name on the tip of your tongue. A programme that stops just before the answer. Some gaps don't get quietly painted over. They stand there, plainly empty, and they pull. Kwame has made a living from that pull, and he'd like to understand it.",
+   "show": {
+    "type": "char",
+    "sprite": "A04",
+    "bg": "attic_rain",
+    "cap": "One square left",
+    "sub": "You can't leave it"
+   }
+  },
+  {
+   "say": "In 1994, George Loewenstein proposed an information gap account of curiosity. The idea is that curiosity arises when we become aware of a hole between what we know and what we'd like to know. It's a bit like an itch. You need to know something already for the missing part to be noticeable.",
+   "show": {
+    "type": "study",
+    "sprite": "N13",
+    "bg": "bedroom_night",
+    "who": "George Loewenstein",
+    "where": "Published in 1994",
+    "what": "Curiosity as a response to a gap between what we know and want to know"
+   }
+  },
+  {
+   "say": "That's a neat point. A blank in a subject you know nothing about is just more blankness. You feel no pull to learn the missing name in a list of names you've never heard. But give you nine out of ten, and the tenth becomes irritating. The surrounding pieces create the hole.",
+   "show": {
+    "type": "quote",
+    "sprite": "N25",
+    "bg": "conspiracy_board",
+    "text": "No frame, no itch",
+    "by": "Why strangers' puzzles bore us"
+   }
+  },
+  {
+   "say": "In 2009, Min Jeong Kang, working with Loewenstein, Colin Camerer and others, showed people trivia questions and asked how curious they were. Higher curiosity went with activity in brain areas involved in anticipating rewards, and people tended to remember the surprising answers better later on.",
+   "show": {
+    "type": "study",
+    "sprite": "N14",
+    "bg": "attic_rain",
+    "who": "Min Jeong Kang, George Loewenstein, Colin Camerer and colleagues",
+    "where": "Published in 2009",
+    "what": "Trivia answers were better remembered when people had been curious"
+   }
+  },
+  {
+   "say": "The pull seems stronger when you know a little already, when the answer feels within reach, when it's been put as a question, and when the missing part would complete a pattern. A good crossword clue manages all four at once, which is why Kwame's solvers miss their bus stops.",
+   "show": {
+    "type": "list",
+    "sprite": "N22",
+    "bg": "bedroom_night",
+    "title": "What seems to strengthen the pull",
+    "items": [
+     "You already know a little",
+     "The answer feels within reach",
+     "Someone has framed it as a question",
+     "The missing part completes a pattern"
+    ]
+   }
+  },
+  {
+   "say": "There's a gentle use for this. Before you look something up, make a guess. It opens the square properly. You've now committed to a shape, and you're likely to notice how the real answer differs. Learners who try to answer first often do better later than those who simply read the answer, though it depends on getting the correction.",
+   "show": {
+    "type": "char",
+    "sprite": "N18",
+    "bg": "autumn_overlook",
+    "cap": "Guess first",
+    "sub": "Then look"
+   }
+  },
+  {
+   "say": "In other words, the finisher can be put to work for you. Let it guess, on purpose, and label the guess as a guess. Then check. The check is the important half. A guess that never meets the answer is simply another patch of new paint, quietly settling in.",
+   "show": {
+    "type": "quote",
+    "sprite": "N07",
+    "bg": "living_room_day",
+    "text": "Keep the square open a while",
+    "by": "It's good for learning"
+   }
+  },
+  {
+   "say": "Some of you may have heard that the mind remembers unfinished tasks better than finished ones. It's called the Zeigarnik effect, after Bluma Zeigarnik, who reported it in the 1920s. It's in countless articles about productivity, usually stated as settled fact. It's worth a closer look.",
+   "show": {
+    "type": "photo",
+    "file": "lf74_b13_01.jpg",
+    "cap": "The last piece"
+   }
+  },
+  {
+   "say": "In 2025, Romain Ghibellini and Beat Meier pooled the available studies. They found no reliable general memory advantage for interrupted tasks. What did hold up better was a related finding, associated with Maria Ovsiankina: when given the chance, people tended to go back and resume what had been interrupted.",
+   "show": {
+    "type": "study",
+    "sprite": "N27",
+    "bg": "cafe_sunset",
+    "who": "Romain Ghibellini and Beat Meier",
+    "where": "A meta analysis published in 2025",
+    "what": "No general memory advantage for interrupted tasks, though people tended to resume them"
+   }
+  },
+  {
+   "say": "So the popular version is shaky, while the tug itself has some support. It's a small lesson in our own theme. A tidy claim, unfinished things stick in memory, filled a gap so satisfyingly that it was passed around for decades, and many of us never asked to see the edges.",
+   "show": {
+    "type": "stat",
+    "sprite": "A01",
+    "bg": "cabin_fireplace",
+    "title": "Myth against finding",
+    "big": "Resume",
+    "label": "The urge to go back held up better than any memory bonus"
+   }
+  },
+  {
+   "say": "Still, plenty of people know the feeling of open squares at bedtime. A reply not sent. A decision half made. A conversation cut off. A job with no next step. Whatever the laboratory says about memory, these can keep circling, and the finisher may try to close them with whatever's to hand, often worry.",
+   "show": {
+    "type": "list",
+    "sprite": "A20",
+    "bg": "autumn_overlook",
+    "title": "Open squares that follow us to bed",
+    "items": [
+     "A message not yet answered",
+     "A decision half made",
+     "A conversation cut short",
+     "A job with no next step written down"
+    ]
+   }
+  },
+  {
+   "say": "One practical idea has some research behind it, from Michael Scullin and colleagues: writing a short to do list before bed helped people in a small sleep study fall asleep a little faster than writing about things already done. It's one study, so hold it lightly. It costs a pencil and five minutes.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "rooftop_dusk",
+    "cap": "Write the next step",
+    "sub": "A small closing"
+   }
+  },
+  {
+   "say": "You're not finishing the job. You're giving it a place to wait. Ring the plumber on Friday. Answer Sam after breakfast. It's an honest closing of the square: the answer isn't invented, and the question isn't left to roam. It's written down where you can find it.",
+   "show": {
+    "type": "quote",
+    "sprite": "A05",
+    "bg": "cabin_fireplace",
+    "text": "Not finished, but parked",
+    "by": "A different kind of closed"
+   }
+  },
+  {
+   "say": "Odile's colour is nearly right, but not quite, and the light has gone. Everything in her wants to fill the patch and be done. She covers the easel instead, writes greener, check old photograph, on a slip of paper, and leaves the gap exactly as it was. It will keep.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "cap": "Odile leaves the gap",
+    "sub": "Overnight"
+   }
+  },
+  {
+   "say": "There's a particular skill in leaving a thing unfinished without filling it badly. People who study attitudes sometimes talk about a need for closure, the wish for any firm answer rather than none. It varies between people and between moments, and it tends to press harder when we're tired or rushed.",
+   "show": {
+    "type": "photo",
+    "file": "lf74_b13_01.jpg",
+    "cap": "Waiting is allowed"
+   }
+  },
+  {
+   "say": "Late at night, any answer can seem better than none. They meant to snub me. I'll never manage it. It's decided then. Those are closed squares, and the relief is real, but it's worth asking in the morning whether they were filled with the right letters or only the nearest ones.",
+   "show": {
+    "type": "quote",
+    "sprite": "N18",
+    "bg": "cafe_sunset",
+    "text": "Any answer, or the right one?",
+    "by": "Ask at night"
+   }
+  },
+  {
+   "say": "A few signs can help. The answer came very quickly. It's extreme, all terrible or all wonderful. You feel no wish to check it. And you're tired or upset. None of these makes an answer wrong. Together they suggest it might be kindly set aside until you've slept.",
+   "show": {
+    "type": "list",
+    "sprite": "N29",
+    "bg": "rooftop_dusk",
+    "title": "Signs you're closing a square too early",
+    "items": [
+     "The answer arrived very fast",
+     "It's the worst or the best possible one",
+     "You feel no wish to check it",
+     "You're tired or upset"
+    ]
+   }
+  },
+  {
+   "say": "Then there's the name that won't come. You know the face, the first letter perhaps, roughly how long it is. The square is nearly full and stubbornly isn't. It's one of the few times the finisher visibly fails and admits it, offering you lookalike names while insisting that none of them is right.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "living_room_day",
+    "cap": "The tip of the tongue",
+    "sub": "A gap you can feel"
+   }
+  },
+  {
+   "say": "If it happens, you can say what you do know, stop pushing for a minute, chat about something else, or let someone offer a first sound. Often the word strolls in when nobody's looking. And if it doesn't, it's usually a perfectly ordinary hiccup rather than a sign of anything.",
+   "show": {
+    "type": "list",
+    "sprite": "A20",
+    "bg": "cabin_fireplace",
+    "title": "Gentle ways with a stuck word",
+    "items": [
+     "Say what you do know",
+     "Stop pushing for a minute",
+     "Talk about something else",
+     "Let someone supply a first sound"
+    ]
+   }
+  },
+  {
+   "say": "Storytellers know the pull very well. A chapter closes on an opened door. An episode stops just before the name is spoken. Nothing has been added to the story at that moment. Something has been left out with care, and the audience supplies guesses all week for free.",
+   "show": {
+    "type": "quote",
+    "sprite": "A01",
+    "bg": "autumn_overlook",
+    "text": "Stories end on a gap",
+    "by": "And we come back"
+   }
+  },
+  {
+   "say": "Not every open square deserves your evening. Some gaps are manufactured to tug, by headlines that hide the one fact you'd need. It can help to notice the tug and ask, would I care about this answer if it had simply been told to me? Often you can let it go by.",
+   "show": {
+    "type": "char",
+    "sprite": "N07",
+    "bg": "rooftop_dusk",
+    "cap": "Choose which squares to keep",
+    "sub": "Not all deserve you"
+   }
+  },
+  {
+   "say": "Open gaps aren't only trouble. The evening before a holiday, the next chapter of a good book, a friend who says she has news. There's sweetness in not knowing yet. If every square filled instantly, there'd be nothing to look forward to, and crosswords would be a very short hobby indeed.",
+   "show": {
+    "type": "quote",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "text": "The pleasure of not yet",
+    "by": "A gap can be sweet"
+   }
+  },
+  {
+   "say": "Kwame thinks he understands it a little better now. An empty square inside a filled grid is loud because everything around it is pointing at it. His job is to arrange the pointing. Too little and nobody cares, too much and it's no puzzle. The fun lives in a gap that's almost, but not yet, closed.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "living_room_day",
+    "cap": "Kwame solves his own puzzle",
+    "sub": "Why it pulls"
+   }
+  },
+  {
+   "say": "We've travelled from a triangle to an empty jigsaw. Let's gather what's useful, the parts that might go with you into tomorrow.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A03",
+    "bg": "bedroom_night",
+    "n": 14,
+    "title": "Living with a mind that finishes things"
+   }
+  }
+ ]
+}

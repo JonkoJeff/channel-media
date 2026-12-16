@@ -1,0 +1,261 @@
+{
+ "id": "lf74_b08",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Suppose I read you an unfamiliar folk tale, one whose events don't follow the pattern you're used to. Two young men by a river. Canoes. An invitation to a fight. Warriors who turn out to be ghosts. A wound that isn't felt, and a strange death at sunrise. Then, some time later, I ask you to tell it back.",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "rooftop_dusk",
+    "cap": "A story from elsewhere",
+    "sub": "Hard to hold"
+   }
+  },
+  {
+   "say": "This is what Frederic Bartlett did in the work he published in 1932. He asked English participants to read a Native American tale called The War of the Ghosts, from a cultural tradition unfamiliar to them, and to reproduce it, sometimes repeatedly over long stretches of time. Then he watched how it changed.",
+   "show": {
+    "type": "study",
+    "sprite": "N29",
+    "bg": "cafe_sunset",
+    "who": "Frederic Bartlett, Remembering",
+    "where": "Cambridge, published in 1932",
+    "what": "English readers retold a Native American tale, The War of the Ghosts"
+   }
+  },
+  {
+   "say": "The retellings grew shorter. Details that seemed pointless to these readers fell away. Unfamiliar things slid toward familiar ones, so canoes might become boats. And the strange events tended to acquire more conventional connections, so the story made better sense to the person telling it.",
+   "show": {
+    "type": "list",
+    "sprite": "A15",
+    "bg": "living_room_day",
+    "title": "How the story tended to change",
+    "items": [
+     "It became shorter",
+     "Puzzling details dropped out",
+     "Unfamiliar things became familiar",
+     "Events gained tidier causes"
+    ]
+   }
+  },
+  {
+   "say": "Bartlett concluded that remembering is not simply fetching a stored copy. It's much more a reconstruction, built from fragments and from our existing patterns, which he called schemas. When the fragments run out, the pattern carries on, and the person telling the story doesn't feel the join.",
+   "show": {
+    "type": "quote",
+    "sprite": "A12",
+    "bg": "rooftop_dusk",
+    "text": "Remembering as rebuilding",
+    "by": "Bartlett's great idea"
+   }
+  },
+  {
+   "say": "His methods were informal by today's standards, with loose instructions and no tight controls, and later researchers who tried stricter versions have found that instructions matter. Asking people to be accurate can reduce some of the changes. The broad idea of reconstruction, though, has had a long and well supported life.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "cap": "A careful note",
+    "sub": "About his methods"
+   }
+  },
+  {
+   "say": "Each retelling starts from the last one, not from the original. That's true of a tale in a laboratory, and it's true of the story of how your parents met, the day the pipe burst, or the thing your old boss said. The version you know best is very often the version you've told most.",
+   "show": {
+    "type": "photo",
+    "file": "lf74_b08_01.jpg",
+    "cap": "Told and told again"
+   }
+  },
+  {
+   "say": "Listen to a much loved family story. It usually has a clean beginning, one vivid detail, a clear reason why it happened, and a last line that lands. Real afternoons rarely arrive so well shaped. The shaping is part of the pleasure, and it's also where the gaps get quietly filled.",
+   "show": {
+    "type": "list",
+    "sprite": "A02",
+    "bg": "cabin_fireplace",
+    "title": "What tends to survive in family stories",
+    "items": [
+     "A clear beginning",
+     "One vivid detail",
+     "A tidy cause",
+     "A satisfying last line"
+    ]
+   }
+  },
+  {
+   "say": "Odile has a treasured memory of her grandmother mending a red coat by a window. She can see the needle. Recently she found a photograph. The coat is blue, and the person mending it is her aunt. The window is exactly right. The warmth is exactly right. Some of the paint, it turns out, was new.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "cap": "Odile's grandmother",
+    "sub": "An imagined memory"
+   }
+  },
+  {
+   "say": "It would be a mistake for her to decide that the whole memory is worthless. Much of it may be sound: that someone patient mended things by that window, and that she felt safe watching. A memory can be faithful about what mattered and mistaken about the colour of a coat.",
+   "show": {
+    "type": "quote",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "text": "A wrong detail isn't a false life",
+    "by": "Hold it gently"
+   }
+  },
+  {
+   "say": "Elizabeth Loftus and her colleagues have shown in many experiments that information met after an event, in a question or a conversation, can become woven into what people report remembering. The new patch is taken up as if it had been there from the start.",
+   "show": {
+    "type": "study",
+    "sprite": "A20",
+    "bg": "rooftop_dusk",
+    "who": "Elizabeth Loftus and colleagues",
+    "where": "Decades of research on suggestion",
+    "what": "Later information can become part of what people remember"
+   }
+  },
+  {
+   "say": "The patches can come from a leading question, from hearing someone else's account, from a photograph seen later, or simply from a guess of our own that we've repeated a few times. None of them arrive with a date stamp. After a while they're hard to tell apart from the original material.",
+   "show": {
+    "type": "list",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "title": "Where new patches come from",
+    "items": [
+     "A leading question",
+     "Another witness's account",
+     "A photograph seen later",
+     "Our own guesses repeated"
+    ]
+   }
+  },
+  {
+   "say": "This is why careful interviewers tend to begin with open invitations. Tell me what you remember. And then they wait, without nudging. What colour was the car invites a colour, even from someone who never registered one. Was it the red car goes further, and hands over the paint as well.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "bedroom_night",
+    "cap": "Ask openly",
+    "sub": "Then wait"
+   }
+  },
+  {
+   "say": "You can use this at home. When a child or a friend is describing something, try not to finish their sentences. It's surprisingly hard. But every word you supply is a word they might later remember as theirs, and you'll get a truer account if the gaps are left open for a moment.",
+   "show": {
+    "type": "quote",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "text": "Tell me, and then stop talking",
+    "by": "A restful skill"
+   }
+  },
+  {
+   "say": "There's a small courage in saying, I don't remember that part. It can feel like failing. In fact it's the separate brush stroke, the honest mark showing where the original stops. A story with a few admitted blanks is more trustworthy than one that has an answer for everything.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "attic_rain",
+    "cap": "It's fine to say I don't know",
+    "sub": "A complete answer"
+   }
+  },
+  {
+   "say": "If you keep a diary, you have a rare thing, a version written before the later patches. People are often surprised reading an old entry. The big day was on a different date, the villain was politer, and they themselves were less sure at the time than they now remember being.",
+   "show": {
+    "type": "photo",
+    "file": "lf74_b08_01.jpg",
+    "cap": "Pages and blanks"
+   }
+  },
+  {
+   "say": "So for memories that matter, write them early. Mark what you're unsure about. Try to hear others' accounts after you've recorded your own. And for the rest, enjoy your stories. A dinner table is not a courtroom, and a slightly improved anecdote harms nobody.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "title": "Gentle habits for memories that matter",
+    "items": [
+     "Write them down early",
+     "Note what you are unsure of",
+     "Keep others' accounts separate",
+     "Enjoy the story, check the facts"
+    ]
+   }
+  },
+  {
+   "say": "When two people remember together, something interesting can happen. One supplies the weather, the other supplies the joke, and the story grows richer than either held alone. It can also grow more certain. Hearing your guess agreed with feels like proof, even when the agreement was only politeness.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "cap": "Shared memories",
+    "sub": "Two finishers at once"
+   }
+  },
+  {
+   "say": "It often goes like this. Someone suggests a detail. Nobody objects, because it sounds right. It gets repeated at the next gathering. Before long two or three people remember it, each taking the others' certainty as support for their own. No one set out to add anything.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "title": "How a detail gets adopted",
+    "items": [
+     "Someone suggests it",
+     "Nobody objects",
+     "It's repeated next time",
+     "Soon both remember seeing it"
+    ]
+   }
+  },
+  {
+   "say": "That's why the order matters when facts count. Ask each person for their account separately, before they've compared notes. Differences will show up, and the differences are useful. They mark precisely the places where somebody's picture has been completed by something other than the event.",
+   "show": {
+    "type": "quote",
+    "sprite": "N10",
+    "bg": "bedroom_night",
+    "text": "Separate first, then share",
+    "by": "A good order"
+   }
+  },
+  {
+   "say": "And yet there's nothing wrong with a family's shared legend. It binds people. The point isn't to interrupt your uncle with corrections over pudding. It's only to know the difference between a story we love telling and a fact we're about to act upon, and to treat each accordingly.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "living_room_day",
+    "cap": "The pleasure of the shared version",
+    "sub": "Not to be scolded away"
+   }
+  },
+  {
+   "say": "Why would memory work this way, and not like a sealed box? One common suggestion is that the same flexible parts help us imagine what's coming. A mind that can recombine pieces of past kitchens can plan tomorrow's supper. The price of being able to rearrange is that now and then the rearranging happens to the past.",
+   "show": {
+    "type": "quote",
+    "sprite": "A01",
+    "bg": "autumn_overlook",
+    "text": "Why rebuild at all?",
+    "by": "A useful guess"
+   }
+  },
+  {
+   "say": "Time often adds a wash of its own. A hard year can be retold as the year that made us, and a dull one as a peaceful one. That needn't be false. Meaning can be found afterwards and be perfectly real. It's only that the meaning is newer than the events, however old it feels by now.",
+   "show": {
+    "type": "char",
+    "sprite": "N18",
+    "bg": "cafe_sunset",
+    "cap": "Looking back fondly",
+    "sub": "The warm wash"
+   }
+  },
+  {
+   "say": "Bartlett's idea of a pattern that fills the blanks can be seen very neatly in one small, ordinary room.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N07",
+    "bg": "rooftop_dusk",
+    "n": 9,
+    "title": "The office that had no books"
+   }
+  }
+ ]
+}

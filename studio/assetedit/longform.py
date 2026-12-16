@@ -201,7 +201,7 @@ def card_dynamic(d, sh, lt, dur):
             y += hs[i] + 50
     if t == "stat":
         k = ease((lt - 0.2) / 0.9); m = re.match(r"([^\d]*)([\d.,]+)(.*)", sh["big"])
-        big = sh["big"] if not m else f"{m.group(1)}{round(float(m.group(2).replace(',', '')) * k):,}{m.group(3)}"
+        big = sh["big"] if not m else f"{m.group(1)}{round(float(m.group(2).replace(',', '')) * k):{'' if re.fullmatch(r'(1[0-9]|20)[0-9][0-9]', m.group(2)) else ','}}{m.group(3)}"   # a year ("1949") gets no thousands separator
         f = font(260, "Black"); tw = d.textlength(big, font=f)
         d.text((X0 + (X1 - X0 - tw) / 2, Y0 + 170), big, font=f, fill=ORANGE, stroke_width=10, stroke_fill=INK)
         text_block(d, (X0 + 80, Y0 + 520), sh["label"], font(64, "Bold"), X1 - X0 - 160, align="center")

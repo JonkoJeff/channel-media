@@ -39,8 +39,8 @@ def cover(s, v, path):
     hd = os.path.join(CH, "assets_hd", os.path.basename(ASSETS[spr]["file_path"])); k = 4 if os.path.exists(hd) else 1
     sp = Image.open(hd if k == 4 else os.path.join(CH, ASSETS[spr]["file_path"])).convert("RGBA"); fs = (132, 120, 148, 126)[lay]; txt = s["top"].rstrip(":").upper(); d0 = ImageDraw.Draw(Image.new("L", (8, 8)))
     while True:
-        f = font(fs, "Black"); lines = wrap(d0, txt, f, 900)[:4]
-        if max(d0.textlength(l, font=f) for l in lines) <= 930 or fs < 70: break
+        f = font(fs, "Black"); lines = wrap(d0, txt, f, 900)
+        if (len(lines) <= 4 and max(d0.textlength(l, font=f) for l in lines) <= 930) or fs < 70: break   # shrink until the whole hook fits (it was cut off after 4 lines)
         fs -= 8
     step = int(fs * 1.14); th = len(lines) * step
     W0 = int(max(760, min(1200, (1920 + 90 - (150 + th + 24)) * sp.width / sp.height))); sc = W0 / sp.width * k   # owner 18 Oct: no empty middle -> character as big as fits under the text

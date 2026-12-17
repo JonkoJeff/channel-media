@@ -11,7 +11,12 @@ def get(u):
     raise err
 def commons(q):
     u = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(dict(action="query", generator="search", gsrsearch=q + " filetype:bitmap haswbstatement:P6216=Q19652|P275=Q6938433", gsrnamespace=6, gsrlimit=50, prop="imageinfo", iiprop="url|extmetadata|size", iiurlwidth=1920, format="json"))
-    for p in sorted(json.loads(get(u)).get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99)):
+    for i in range(4):   # rate limit comes back as HTTP 200 with an "error" body
+        r = json.loads(get(u))
+        if "error" not in r: break
+        print("api:", r["error"].get("code"), r["error"].get("info", "")[:90]); time.sleep(20 * (i + 1))
+    if "query" not in r: print("no hits:", q, list(r))
+    for p in sorted(r.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99)):
         ii = (p.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata", {}); lic = md.get("LicenseShortName", {}).get("value", "")
         if re.match(r"(?i)(public domain|pd\b|cc0|cc-0)", lic) and ii.get("width", 0) >= 1200 and ii.get("width", 0) >= ii.get("height", 1) and ii.get("thumburl"):
             yield ii["thumburl"], f"{p['title'][5:]} - {re.sub('<[^>]+>', '', html.unescape(md.get('Artist', {}).get('value', '')))[:80].strip() or 'unknown'} - {lic} - {ii.get('descriptionurl')}"

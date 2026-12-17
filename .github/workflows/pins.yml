@@ -1,0 +1,19 @@
+name: pins
+# Candidate stills for a Belief Through Time episode (image hosts are blocked in the cloud session): studio/religion/pins/<ep>/queries.txt -> branch pins-cand (overwritten each run).
+on:
+  workflow_dispatch:
+    inputs:
+      ep: {description: "Episode, e.g. 314 (needs studio/religion/pins/<ep>/queries.txt)", required: true}
+permissions:
+  contents: write
+jobs:
+  pins:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow && python3 studio/religion/pinsearch.py "studio/religion/pins/$EP/queries.txt" "$RUNNER_TEMP/cand"
+        env: {EP: "${{ inputs.ep }}"}
+      - run: |
+          git config user.name "github-actions[bot]" && git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan pins-cand && git rm -rfq . && cp "$RUNNER_TEMP"/cand/* . && git add . && git commit -qm "pin candidates [skip ci]" && git push -qf origin pins-cand

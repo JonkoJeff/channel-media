@@ -9,7 +9,7 @@ permissions:
 jobs:
   pins:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q pillow && python3 studio/religion/pinsearch.py "studio/religion/pins/$EP/queries.txt" "$RUNNER_TEMP/cand"

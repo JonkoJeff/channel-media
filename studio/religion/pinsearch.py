@@ -3,7 +3,7 @@ python3 pinsearch.py <queries.txt> <outdir>   queries.txt: one 'name | query' pe
 -> outdir/<name>_<n>.jpg (1920x1080), credits.json, sheet.jpg. Look at the sheet, copy the good ones to pins/<ep>/ (see .github/workflows/pins.yml)."""
 import html, io, json, os, re, sys, time, urllib.parse, urllib.request
 from PIL import Image, ImageDraw, ImageOps
-UA = {"User-Agent": "pinsearch/1.0 (public-domain still search)"}; N = 4
+UA = {"User-Agent": "pinsearch/1.0 (public-domain still search)"}; N = 3
 def get(u):
     for i in range(4):
         try: return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read()
@@ -11,7 +11,7 @@ def get(u):
     raise err
 def commons(q):
     u = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(dict(action="query", generator="search", gsrsearch=q + " filetype:bitmap haswbstatement:P6216=Q19652|P275=Q6938433", gsrnamespace=6, gsrlimit=50, prop="imageinfo", iiprop="url|extmetadata|size", iiurlwidth=1920, format="json"))
-    for i in range(4):   # rate limit comes back as HTTP 200 with an "error" body
+    for i in range(6):   # rate limit comes back as HTTP 200 with an "error" body
         r = json.loads(get(u))
         if "error" not in r: break
         print("api:", r["error"].get("code"), r["error"].get("info", "")[:90]); time.sleep(20 * (i + 1))

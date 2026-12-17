@@ -1,0 +1,250 @@
+{
+ "id": "lf75_b05",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "In 2022, Sepehr Mortaheb, Athena Demertzi and their colleagues published a brain scanning study of mind blanking in the Proceedings of the National Academy of Sciences. This time there was no reading and no button game. People simply lay in a scanner with their eyes open and let their minds do whatever they liked.",
+   "show": {
+    "type": "study",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "who": "Sepehr Mortaheb, Athena Demertzi and colleagues",
+    "where": "Proceedings of the National Academy of Sciences, 2022",
+    "what": "Mind blanking as a distinct mental state"
+   }
+  },
+  {
+   "say": "Every so often, a sound would play. That was the signal to report what had just been in mind. Was it something about the surroundings, a sensation such as cold feet, a thought unconnected with the room, or nothing at all? Then back to resting, until the next beep arrived, somewhere around half a minute to a minute later.",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "autumn_overlook",
+    "cap": "Then a beep",
+    "sub": "And a quick report"
+   }
+  },
+  {
+   "say": "Thirty-six healthy adults took part, and each was probed about fifty times. That gives a great many little snapshots, each paired with images of what the brain had been doing at that instant. It's a rather beautiful design for so slippery a subject, though it does ask people to lie very still in a narrow and noisy tube while having ordinary thoughts.",
+   "show": {
+    "type": "stat",
+    "sprite": "N22",
+    "bg": "bedroom_night",
+    "title": "People scanned",
+    "big": "36",
+    "label": "Healthy adults, each probed around 50 times"
+   }
+  },
+  {
+   "say": "Lay the answers side by side and you get a small census of an idle mind. Mostly, people had something. A thought about the afternoon, an itch, the sound of the machine. Now and then they chose nothing. Because the choice was recorded at the moment, nobody had to remember hours later whether they'd had any empty patches.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "title": "What a probe might find",
+    "items": [
+     "Something in the room",
+     "A bodily sensation",
+     "A private thought",
+     "Nothing"
+    ]
+   }
+  },
+  {
+   "say": "Blanks were rare in this 2022 scanning study. The middle participant reported one only two or three times out of about fifty probes. That's lower than the figures from reading and button tasks, which reminds us how much the setting matters. Lying in a scanner being beeped at may be a rather poor place to have nothing going on.",
+   "show": {
+    "type": "stat",
+    "sprite": "A02",
+    "bg": "living_room_day",
+    "title": "Blank reports per person",
+    "big": "2 or 3",
+    "label": "The middle value out of roughly 50 probes"
+   }
+  },
+  {
+   "say": "One small detail caught my attention. When people reported a blank, they tended to answer faster than when they reported a thought. You can see why that might be. If there's content, you have to identify it and sort it. If there's nothing, there's nothing to sort. Whatever the reason, it suggests they weren't dithering over a vague daydream.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "cabin_fireplace",
+    "cap": "But quick to report",
+    "sub": "Faster than a thought"
+   }
+  },
+  {
+   "say": "Then they looked at how different regions were working together at those moments. Around blank reports, they found a recurring profile in which activity across the brain rose and fell together unusually strongly, a sort of broad, uniform togetherness. The authors argued that this set the blank apart as a state of its own.",
+   "show": {
+    "type": "quote",
+    "sprite": "N25",
+    "bg": "attic_rain",
+    "text": "A pattern of its own",
+    "by": "What the scans showed"
+   }
+  },
+  {
+   "say": "You might expect togetherness to be a good thing, a brain nicely in tune. But think of a choir. If every singer holds the same note at the same moment, the sound is strong and there's very little music in it. Information needs differences, one part saying something while another says something else. That's only an analogy, but it may help.",
+   "show": {
+    "type": "photo",
+    "file": "lf75_b05_01.jpg",
+    "cap": "Still water, everything moving together"
+   }
+  },
+  {
+   "say": "The researchers suggested that this profile may go with reduced differentiation, meaning the parts are less distinct from one another in what they're doing. They also raised the possibility of brief local quieting of neurons, something that would sit comfortably beside the sleepy slow waves we heard about. That second part is a proposal, not a measurement.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "rooftop_dusk",
+    "cap": "Less differentiated",
+    "sub": "The authors' suggestion"
+   }
+  },
+  {
+   "say": "So the appeal of the study is this. Nobody was struggling with a task or an audience, and yet moments that people called empty tended to look different from moments they called full. It fits neatly beside the work on slow waves. And the authors themselves said they couldn't determine the mechanism from data like these.",
+   "show": {
+    "type": "list",
+    "sprite": "N10",
+    "bg": "autumn_overlook",
+    "title": "Why this is interesting",
+    "items": [
+     "Nothing was asked of them",
+     "The blank still had a signature",
+     "It echoed ideas about local sleep",
+     "The mechanism is still unknown"
+    ]
+   }
+  },
+  {
+   "say": "A scanner measures changes linked to blood flow, which follow brain activity with a delay of some seconds. It doesn't record experiences. The link between a pattern and an empty feeling rests on the person's report, so all the earlier cautions about reports still apply. What we have is two kinds of evidence leaning gently in the same direction.",
+   "show": {
+    "type": "char",
+    "sprite": "A04",
+    "bg": "attic_rain",
+    "cap": "What a scanner can't say",
+    "sub": "Signals, not experiences"
+   }
+  },
+  {
+   "say": "It's tempting to imagine a future device that lights up whenever a student blanks or a pilot drifts. We're nowhere near being able to say that with confidence about a single person in an ordinary room. A group average can show a clear pattern while leaving any one individual, on any one beep, quite difficult to call.",
+   "show": {
+    "type": "quote",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "text": "Could you tell from outside?",
+    "by": "Not reliably, not yet"
+   }
+  },
+  {
+   "say": "Which is just as well for Sanne, who would not enjoy it. We can't say what her brain looks like as she stands there gripping the back of her chair. The scanner studied people at rest, and she is about as far from rest as a person can get while remaining completely silent. Her blank may well be a different animal.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "Sanne's scanner",
+    "sub": "Fortunately absent"
+   }
+  },
+  {
+   "say": "In fact you might sketch them as opposites. One comes when nothing is asked of you and alertness drifts downward. The other comes when a great deal is asked of you all at once, and your whole body is on high alert. The end result, no words, sounds the same. The road there may run in nearly opposite directions.",
+   "show": {
+    "type": "list",
+    "sprite": "N14",
+    "bg": "attic_rain",
+    "title": "Resting blank and speaking blank",
+    "items": [
+     "One arrives in idleness",
+     "The other arrives under demand",
+     "One may be low in alertness",
+     "The other may be high in it"
+    ]
+   }
+  },
+  {
+   "say": "Researchers have wondered about exactly this, whether blanking might turn up at both ends of the scale of arousal, the very drowsy end and the very keyed-up end. It's a reasonable thought, and it matches what Aurelio saw from his corner. But reasonable thoughts need testing, and we'll shortly meet a group who tried.",
+   "show": {
+    "type": "stat",
+    "sprite": "A15",
+    "bg": "autumn_overlook",
+    "title": "Two roads, one white space",
+    "big": "2",
+    "label": "Very low and very high arousal have both been proposed"
+   }
+  },
+  {
+   "say": "Let's take a slow breath here, since we've been in a scanner. Picture water at first light with no wind on it. You can look at it for a long while without forming a single sentence about it. That isn't quite a blank, because you're seeing the water. But it's near enough to remind you that a quiet mind is nothing to be afraid of.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "cap": "A pause of our own",
+    "sub": "Let the lake be still"
+   }
+  },
+  {
+   "say": "Some researchers have wondered whether these empty moments serve a purpose, a brief relay or reset between one stretch of thought and the next. The 2022 authors mentioned a possibility of that kind. It's an inviting idea, and at present it is mostly that, an idea. A thing can happen often without having been arranged for our benefit.",
+   "show": {
+    "type": "quote",
+    "sprite": "N13",
+    "bg": "bedroom_night",
+    "text": "The state may have a use",
+    "by": "Or may not"
+   }
+  },
+  {
+   "say": "Here is what I'd be willing to say over a cup of tea. People can report an empty mind at the moment it happens. In groups, those moments can look different in the brain from moments filled with thought. And nobody yet knows exactly what produces them. That last sentence may sound disappointing, but it's where the interesting work is.",
+   "show": {
+    "type": "char",
+    "sprite": "A20",
+    "bg": "living_room_day",
+    "cap": "What we can say",
+    "sub": "Three modest claims"
+   }
+  },
+  {
+   "say": "So we have our first few pieces on the table, like a jigsaw with most of the sky missing. The report, the sleepy waves, the profile in the scanner, and a suspicion that alertness matters. That last one is worth following, because it's something you can actually notice in yourself, and sometimes even do something about.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "title": "Pieces so far",
+    "items": [
+     "A state people can report",
+     "Slow waves before some lapses",
+     "A whole-brain profile at rest",
+     "A link with alertness, still being tested"
+    ]
+   }
+  },
+  {
+   "say": "It's worth pausing on how busy a resting brain is. Lying in that scanner doing nothing, people were thinking about meals and messages and whether their foot had gone to sleep. A mind with no job tends to find one. That's what makes the empty reports stand out. Against all that chatter, a moment of nothing is a real change in the weather.",
+   "show": {
+    "type": "char",
+    "sprite": "N07",
+    "bg": "living_room_day",
+    "cap": "An idle mind isn't idle",
+    "sub": "Plenty going on"
+   }
+  },
+  {
+   "say": "Keep in mind too that a probe samples an instant. It can't say whether an empty moment lasted half a second or half a minute, because the person was not timing it, and could not have. When we talk about how long a blank lasts, we're mostly talking about the gap other people hear, which is a different measurement altogether.",
+   "show": {
+    "type": "quote",
+    "sprite": "N22",
+    "bg": "attic_rain",
+    "text": "Probes catch only instants",
+    "by": "Not stretches"
+   }
+  },
+  {
+   "say": "There's a simple place to look for alertness, and it's in plain sight. It's the size of the black circle in the middle of your eye.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N27",
+    "bg": "cafe_sunset",
+    "n": 5,
+    "title": "Too sleepy, too awake"
+   }
+  }
+ ]
+}

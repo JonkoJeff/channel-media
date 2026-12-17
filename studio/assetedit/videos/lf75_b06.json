@@ -1,0 +1,251 @@
+{
+ "id": "lf75_b06",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "In 2016, Nash Unsworth and Matthew Robison at the University of Oregon reported a study of lapses of attention. They had a camera that could measure the size of each person's pupils many times a second, while the person did a plain reaction time task and was asked, now and then, how their attention had been.",
+   "show": {
+    "type": "study",
+    "sprite": "A03",
+    "bg": "autumn_overlook",
+    "who": "Nash Unsworth and Matthew Robison",
+    "where": "Cognitive, Affective, and Behavioral Neuroscience, 2016",
+    "what": "Pupil size during lapses of attention"
+   }
+  },
+  {
+   "say": "The task was about as bare as a task can be. You watch the screen. After an unpredictable pause of a few seconds, a counter starts running, and you press a key as fast as you can to stop it. Then you wait again. Do that a hundred and sixty times and you'll have an excellent idea of what your attention does when nothing entertains it.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "rooftop_dusk",
+    "cap": "Wait, then press",
+    "sub": "For about half an hour"
+   }
+  },
+  {
+   "say": "Among the answers to choose from was one that said, in effect, I'm not very alert, my mind is blank, or I'm drowsy. Notice that it gathers several things into one box. That makes it less precise than we might like, but it captures the low, foggy end of the scale, where not much is happening and not much wants to.",
+   "show": {
+    "type": "list",
+    "sprite": "N25",
+    "bg": "bedroom_night",
+    "title": "One of the choices they offered",
+    "items": [
+     "I am on the task",
+     "I am thinking about something else",
+     "Something around me distracted me",
+     "My mind is blank or I'm drowsy"
+    ]
+   }
+  },
+  {
+   "say": "Data from thirty-seven students went into the analysis. When they chose that foggy answer, their responses tended to be slower. And their pupils, measured just before the trial began, were noticeably smaller than when they said they were on the task. The body was showing something before the finger ever moved.",
+   "show": {
+    "type": "stat",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "title": "Students whose data were used",
+    "big": "37",
+    "label": "A modest sample of university students"
+   }
+  },
+  {
+   "say": "Pupils change mostly with light, of course, which is why the lighting has to be carefully controlled. But they also shift a little with effort and arousal. Under steady light, a somewhat smaller pupil before a trial can be a hint that the system is idling. It's a quiet diary of alertness, written whether or not you feel like keeping one.",
+   "show": {
+    "type": "quote",
+    "sprite": "A04",
+    "bg": "conspiracy_board",
+    "text": "The pupil keeps a diary",
+    "by": "Of how awake you are"
+   }
+  },
+  {
+   "say": "This isn't an invitation to stare into the bathroom mirror for signs of drifting. The differences are small, measured by instruments and averaged over many trials. Its value is that it's a measure that doesn't rely on anybody's description, and it pointed the same way the descriptions did, at least for the sleepy sort of blank.",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "cabin_fireplace",
+    "cap": "Not something to check",
+    "sub": "Please don't use a mirror"
+   }
+  },
+  {
+   "say": "We all know the low end. It's the first quarter of an hour of the day, when you find yourself holding a spoon and unable to say what it was for. Or the stretch after lunch when a simple question has to be asked twice. Nothing is wrong. The pilot light is on and the burners haven't caught yet.",
+   "show": {
+    "type": "photo",
+    "file": "lf75_b06_01.jpg",
+    "cap": "Before the morning has started"
+   }
+  },
+  {
+   "say": "In 2025, Paradeisios Boulakis, Athena Demertzi and colleagues tried to turn the dial of arousal in both directions. The same volunteers came in on separate days. One day was an ordinary baseline. On another they had just done hard cycling. On another they had been awake for about twenty-six hours, including a night without sleep.",
+   "show": {
+    "type": "study",
+    "sprite": "N01",
+    "bg": "living_room_day",
+    "who": "Paradeisios Boulakis, Athena Demertzi and colleagues",
+    "where": "Scientific Reports, 2025",
+    "what": "Mind blanking after exercise and after a night without sleep"
+   }
+  },
+  {
+   "say": "Each time, they sat quietly and were probed about what had been in their minds. Blank, wandering, sensing something, or asleep. Meanwhile the researchers recorded brain waves, heartbeat, skin, breathing and eyes. It was a lot of wires for a person who had not slept, and one hopes there was breakfast afterwards.",
+   "show": {
+    "type": "list",
+    "sprite": "N13",
+    "bg": "conspiracy_board",
+    "title": "The three days",
+    "items": [
+     "An ordinary day",
+     "Just after hard cycling",
+     "After a night without sleep"
+    ]
+   }
+  },
+  {
+   "say": "In this 2025 study, twenty-six young, healthy adults took part. After the sleepless night, blanks were reported more often than at baseline or after exercise. So the drowsy road to an empty mind received support. It also became more likely, after that night, for a spell of wandering to be followed by a blank, as though the drifting thought simply ran out.",
+   "show": {
+    "type": "stat",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "title": "Volunteers",
+    "big": "26",
+    "label": "The same people across all three conditions"
+   }
+  },
+  {
+   "say": "The other direction was murkier. Vigorous exercise didn't produce a general rise in blanks. There was only a partial hint, with more of them in the first half of that session than the second, as if any effect faded quickly. And of course a few minutes on a bicycle is not the same as twenty-six faces and a retirement toast.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "cafe_sunset",
+    "cap": "And the keyed-up road?",
+    "sub": "Less clear"
+   }
+  },
+  {
+   "say": "That's worth saying twice. A racing heart from pedalling and a racing heart from fear are related, but they're not the same event. One comes with effort you chose and understand. The other comes with a sense that something is at stake. So the study doesn't settle what happens to a speaker under pressure. It was never meant to.",
+   "show": {
+    "type": "quote",
+    "sprite": "N14",
+    "bg": "conspiracy_board",
+    "text": "Exercise is not stage fright",
+    "by": "An important difference"
+   }
+  },
+  {
+   "say": "They also tried to have a computer guess, from the brain and body signals, whether a given report would be a blank. It did better than tossing a coin but not by a great margin, about two times in three in their balanced measure, and what it learned from some people didn't carry over well to new ones. Our blanks may be rather personal.",
+   "show": {
+    "type": "char",
+    "sprite": "A20",
+    "bg": "rooftop_dusk",
+    "cap": "Could a computer guess?",
+    "sub": "Somewhat, not well"
+   }
+  },
+  {
+   "say": "There's one more piece from the sleepy end, and it goes all the way down to single cells. In 2017, Yuval Nir and colleagues, including Giulio Tononi and Itzhak Fried, worked with patients who already had fine electrodes in their brains for epilepsy care, some of whom stayed up through a whole night.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "who": "Yuval Nir, Giulio Tononi, Itzhak Fried and colleagues",
+    "where": "Nature Medicine, 2017",
+    "what": "Single neurons before lapses in sleep-deprived patients"
+   }
+  },
+  {
+   "say": "The patients saw pictures and had to say, quickly, whether each one was a face. As the hours awake mounted, their slow responses increased. The researchers compared what individual neurons did just before a very slow response with what they did just before a fast one. These were cells that normally answered briskly to certain pictures.",
+   "show": {
+    "type": "char",
+    "sprite": "N22",
+    "bg": "conspiracy_board",
+    "cap": "Recognise the face",
+    "sub": "Quickly, please"
+   }
+  },
+  {
+   "say": "Before a lapse, those neurons responded more weakly, a little later, and in a more drawn out way. Around them, slower rhythms of the sort linked with sleep grew stronger. It was as if the messenger still set off, but trudged. And all this was local, showing in the regions that were involved, more than everywhere at once.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "title": "Before a slow reply, the neurons were",
+    "items": [
+     "Weaker",
+     "A little later",
+     "Drawn out",
+     "Surrounded by slower rhythms"
+    ]
+   }
+  },
+  {
+   "say": "It was twelve patients, a tiny group and an unusual one, since their brains were being treated for epilepsy. So we borrow from it with care. But recordings like these are rare, and they give a close view of something we otherwise only infer. A tired brain can stumble cell by cell, a fraction of a second at a time.",
+   "show": {
+    "type": "stat",
+    "sprite": "A05",
+    "bg": "cafe_sunset",
+    "title": "Patients in the study",
+    "big": "12",
+    "label": "A very unusual and very small group"
+   }
+  },
+  {
+   "say": "A lapse on a button task isn't the same thing as a reported blank. These patients weren't asked what was in their minds. So I'd put it like this. Tiredness can make the machinery briefly falter, and faltering machinery is a plausible ingredient in some empty moments. Plausible is the word, and it's carrying a little weight.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "attic_rain",
+    "cap": "A lapse is not quite a blank",
+    "sub": "A careful distinction"
+   }
+  },
+  {
+   "say": "It's not a thrilling conclusion, but one of the more sensible responses to frequent foggy blanks may simply be more sleep. It won't protect you from every dry mouth at every lectern. It may make the difference on an ordinary day, between a sentence that arrives a beat late and one that doesn't arrive at all.",
+   "show": {
+    "type": "quote",
+    "sprite": "N07",
+    "bg": "rooftop_dusk",
+    "text": "Sleep is the unglamorous answer",
+    "by": "And often a good one"
+   }
+  },
+  {
+   "say": "You could notice your own dial over a few days, without any equipment. When are words quickest? Many people have an hour when talk comes easily and another when every noun has to be fetched from the shed. It's not something to force. It may simply be useful to know, when you get to choose the time of a difficult conversation.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "cap": "Your own dials",
+    "sub": "Morning, noon and late"
+   }
+  },
+  {
+   "say": "Common low points include the minutes after waking, the early afternoon for many people, the late evening, and any day that follows a poor night. If something important must be said, and you have the luxury of choosing, those might not be your first choices. When you can't choose, a glass of water, fresh air and standing up are cheap things to try.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "title": "When the dial tends to be low",
+    "items": [
+     "Just after waking",
+     "Early afternoon for many people",
+     "Late at night",
+     "After poor sleep"
+    ]
+   }
+  },
+  {
+   "say": "So far we've spoken as if everyone blanks alike. They don't seem to, and one study with children suggests why that matters.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N25",
+    "bg": "conspiracy_board",
+    "n": 6,
+    "title": "Different minds, different blanks"
+   }
+  }
+ ]
+}

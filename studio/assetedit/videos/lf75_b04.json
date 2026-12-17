@@ -1,0 +1,258 @@
+{
+ "id": "lf75_b04",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "In 2021, Thomas Andrillon and colleagues in Australia published a study in Nature Communications about lapses of attention. They recorded the brain's electrical activity from the scalp while volunteers did a long, repetitive task, and stopped them from time to time to ask what had been going on in their heads.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "who": "Thomas Andrillon, Angus Burns, Teigane Mackay, Jennifer Windt and Naotsugu Tsuchiya",
+    "where": "Nature Communications, 2021",
+    "what": "Predicting lapses of attention with sleep-like slow waves"
+   }
+  },
+  {
+   "say": "The task sounds simple. Things appear one after another on a screen, faces in one version, numbers in another. You press a button for nearly all of them, and hold back for one particular kind. It's easy for a minute and remarkably hard for a long while, because the hand falls into a rhythm and the rhythm carries on without you.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "cafe_sunset",
+    "cap": "A deliberately dull job",
+    "sub": "Press, press, press, don't"
+   }
+  },
+  {
+   "say": "At unpredictable moments, the screen paused and asked. Were you focused on the task, thinking about something else, or not thinking of anything? So once again the blank had a box of its own. And this time the researchers also had a continuous record of what the brain had been doing in the seconds leading up to each answer.",
+   "show": {
+    "type": "list",
+    "sprite": "N22",
+    "bg": "conspiracy_board",
+    "title": "What they asked at each stop",
+    "items": [
+     "Were you on the task?",
+     "Was your mind elsewhere?",
+     "Was there nothing at all?"
+    ]
+   }
+  },
+  {
+   "say": "Twenty-six people were included in the analysis. That's a small number by the standards of a survey, though not unusual for work where each person gives many hundreds of responses while wearing sensors. It does mean we should treat the finer details as promising leads and not as fixed facts about everyone on earth.",
+   "show": {
+    "type": "stat",
+    "sprite": "N01",
+    "bg": "rooftop_dusk",
+    "title": "Volunteers analysed",
+    "big": "26",
+    "label": "Healthy adults in the 2021 study by Andrillon and colleagues"
+   }
+  },
+  {
+   "say": "In the version with faces, people said they were on task about half the time. Elsewhere took up a bit more than a third. And blank accounted for around 13 percent, with much the same figure in the version with numbers. So roughly one stop in eight turned up a mind that, by its own account, held nothing.",
+   "show": {
+    "type": "bars",
+    "sprite": "A05",
+    "bg": "cabin_fireplace",
+    "title": "What was reported, faces version",
+    "unit": "%",
+    "bars": [
+     [
+      "On task",
+      49.0
+     ],
+     [
+      "Elsewhere",
+      38.0
+     ],
+     [
+      "Blank",
+      13.0
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Here is what Thomas Andrillon's team did next, in 2021. They looked at the brain recordings just before those reports, and they found slow waves. These are large, rolling swells of activity of a kind that is usually associated with deep sleep. The people were not asleep. Their eyes were open and their thumbs were busy. Yet here and there, something sleep-like was happening.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "autumn_overlook",
+    "cap": "Then they looked backwards",
+    "sub": "What came before the answer"
+   }
+  },
+  {
+   "say": "The idea is often called local sleep. We tend to imagine sleep as a single switch, the whole house dark or the whole house lit. It seems it may be more like a house where one room dims for a moment while the others carry on. A small region drifts into a slow rhythm, briefly, and then returns, and the person may never know.",
+   "show": {
+    "type": "quote",
+    "sprite": "N25",
+    "bg": "conspiracy_board",
+    "text": "Local sleep",
+    "by": "A part nods off"
+   }
+  },
+  {
+   "say": "It's an idea with older roots in studies of animals and of sleep-deprived people. What this study added was a link between where those slow waves turned up and what sort of lapse followed. The same kind of wave, in a different part of the head, seemed to go with a different kind of mistake and a different kind of experience.",
+   "show": {
+    "type": "photo",
+    "file": "lf75_b04_01.jpg",
+    "cap": "One lamp in the room"
+   }
+  },
+  {
+   "say": "When slow waves appeared toward the front of the head, people were more likely to act impulsively, pressing when they should have held back. When they appeared toward the back, people were more likely to be sluggish or to miss things. Waves at the front preceded both wandering and blanking, and waves at the back were tied particularly to blanking.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "title": "Where the slow waves showed up",
+    "items": [
+     "Toward the front, hasty mistakes",
+     "Toward the back, slow or missed replies",
+     "Front waves came before wandering",
+     "Both regions linked to blanks"
+    ]
+   }
+  },
+  {
+   "say": "It's a tidy and rather appealing story, so let's hold it a little loosely. These are associations measured from the scalp, which gives a blurred view of what lies beneath. The waves came before the reports, which is suggestive, but it doesn't prove that they caused the empty feeling. Something else might have been bringing about both.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "living_room_day",
+    "cap": "A tidy story, held loosely",
+    "sub": "It's a correlation"
+   }
+  },
+  {
+   "say": "Still, the timing is worth noticing. The sleepy swells were visible before people were asked, so they weren't produced by the question. To some degree, a lapse could be anticipated from the recording. The brain's drift had begun while the person, as far as they knew, was simply getting on with pressing the button.",
+   "show": {
+    "type": "stat",
+    "sprite": "A04",
+    "bg": "bedroom_night",
+    "title": "Seen from the scalp",
+    "big": "Before",
+    "label": "Slow waves showed up ahead of the lapse reports, not only after"
+   }
+  },
+  {
+   "say": "You may recognise the flavour of this from a long evening. You're listening to someone, nodding at sensible moments, and then you realise the last half minute has no contents. You didn't close your eyes. Nothing dramatic occurred. It is as though a small part of the household had gone to bed early without telling the rest.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "cap": "You may know the drivers' version",
+    "sub": "Eyes open, briefly gone"
+   }
+  },
+  {
+   "say": "This suggests something useful about tiredness. We expect it to announce itself with yawns and heavy lids. But it may also turn up as a gap, a slow reply, or a word that doesn't come. If your blanks cluster late in the day or after a short night, the plainest explanation may be that some part of you would very much like to lie down.",
+   "show": {
+    "type": "quote",
+    "sprite": "A20",
+    "bg": "cafe_sunset",
+    "text": "Tiredness wears many faces",
+    "by": "Not all of them yawn"
+   }
+  },
+  {
+   "say": "And it happens that Sanne was at the flower market before five this morning. She has stripped two hundred stems and driven the van across the county. It's now past eight in the evening, the hall is warm, and she has eaten a plate of something with a great deal of potato in it. She's not in the state she rehearsed in.",
+   "show": {
+    "type": "char",
+    "sprite": "N13",
+    "bg": "attic_rain",
+    "cap": "Sanne's morning",
+    "sub": "Up before five"
+   }
+  },
+  {
+   "say": "It's easy to blame every blank on nerves, and nerves will have their turn tonight. But a short night, a warm room, a long wait and a late hour may all lower the level of alertness that speaking requires. A person can be frightened and sleepy at the same time, which is an unhelpful combination, and quite a common one at suppers.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "title": "Not only fear",
+    "items": [
+     "A short night",
+     "A warm room",
+     "A long dull stretch before your turn",
+     "A heavy meal and a late hour"
+    ]
+   }
+  },
+  {
+   "say": "Aurelio used to say he could predict a dry from the timetable better than from the actor. The second performance of a long day, he said, in the slow middle of the second act, with the heating on. It was rarely the big speech that floored people. It was some small line they'd said two hundred times, gone while they coasted.",
+   "show": {
+    "type": "char",
+    "sprite": "N07",
+    "bg": "autumn_overlook",
+    "cap": "Aurelio and the matinee",
+    "sub": "Second shows"
+   }
+  },
+  {
+   "say": "There's something in that. A dull, repetitive job is the perfect place for a lapse, because nothing is demanding that you wake up. A line said two hundred times runs on its own, and as long as it keeps running all is well. If it stumbles, you may find that nobody was actually minding it, and it takes a moment to get someone back to the desk.",
+   "show": {
+    "type": "quote",
+    "sprite": "A03",
+    "bg": "cafe_sunset",
+    "text": "Coasting is when it happens",
+    "by": "The risk of the familiar"
+   }
+  },
+  {
+   "say": "To be clear, none of this means that your brain stops when your mind goes blank. During sleep itself the brain is very active. What's being described is a change of rhythm in patches, which may interfere with the work those patches were doing for you. The rest of the house is still awake and wondering where everyone went.",
+   "show": {
+    "type": "char",
+    "sprite": "N14",
+    "bg": "conspiracy_board",
+    "cap": "What the brain is not doing",
+    "sub": "It hasn't shut down"
+   }
+  },
+  {
+   "say": "The broad pattern turned up with faces and with numbers, which is mildly reassuring, since it wasn't tied to one sort of picture. Whether it holds during a conversation, a recital or a toast is another matter. Nobody has fitted Sanne with sensors. We're reasoning from a quiet laboratory to a noisy hall, and that is a long walk.",
+   "show": {
+    "type": "stat",
+    "sprite": "N27",
+    "bg": "living_room_day",
+    "title": "Faces or numbers",
+    "big": "Same shape",
+    "label": "The broad pattern appeared in both versions of the task"
+   }
+  },
+  {
+   "say": "If the idea of local sleep seems strange, keep the picture of the house. Someone is still at the stove, someone is answering the door, and upstairs one lamp has lowered itself for a few seconds. Dinner carries on. It's only if you needed something from that particular room, at that particular moment, that you'd find the door shut.",
+   "show": {
+    "type": "quote",
+    "sprite": "N29",
+    "bg": "cabin_fireplace",
+    "text": "The house with one dim room",
+    "by": "A picture to keep"
+   }
+  },
+  {
+   "say": "You might wonder why researchers choose such tedious work. It's because boredom is reliable. A lively task holds people, and the lapses become too rare to count. A monotonous one lets them appear at a steady rate. It does mean the findings describe a mind that's under-occupied, which is worth remembering when we try to carry them into busier places.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "bedroom_night",
+    "cap": "Why the dull task matters",
+    "sub": "It gives the lapse somewhere to show"
+   }
+  },
+  {
+   "say": "Scalp sensors see only the surface. Another team went deeper, into a scanner, and asked whether a blank mind has a signature of its own across the whole brain.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "n": 4,
+    "title": "A recurring profile"
+   }
+  }
+ ]
+}

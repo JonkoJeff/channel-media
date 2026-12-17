@@ -1,0 +1,258 @@
+{
+ "id": "lf75_b09",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "In 2016, Amy Smith, Victoria Floerke and Ayanna Thomas at Tufts University published a study in the journal Science. Its title states the finding plainly: retrieval practice protects memory against acute stress. It's one of the more hopeful things anyone has reported about going blank, so let's take it slowly.",
+   "show": {
+    "type": "study",
+    "sprite": "A03",
+    "bg": "living_room_day",
+    "who": "Amy Smith, Victoria Floerke and Ayanna Thomas",
+    "where": "Science, 2016",
+    "what": "Retrieval practice protects memory against acute stress"
+   }
+  },
+  {
+   "say": "Students learned thirty words and thirty pictures. Half of them studied the items in the ordinary way, seeing them again and again. The other half practised retrieving them, which means putting the material away and trying to write down as much as they could from memory. Same items, same students' time, different kind of work.",
+   "show": {
+    "type": "list",
+    "sprite": "N14",
+    "bg": "conspiracy_board",
+    "title": "The two ways of learning",
+    "items": [
+     "Study the items again and again",
+     "Or practise pulling them from memory"
+    ]
+   }
+  },
+  {
+   "say": "A day passed. Then half of each group was put through a well known stress procedure. It involved giving a speech with very little warning and doing arithmetic aloud, in front of judges, onlookers and a camera. The other half did something calm that took the same amount of time. Then everyone's memory was tested.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "cap": "A day later, the stress",
+    "sub": "A speech with no warning"
+   }
+  },
+  {
+   "say": "This 2016 Tufts study had a hundred and twenty students. That gives four groups, two ways of learning crossed with stress or no stress. It's a tidy shape, the kind that lets you see whether stress hurts, whether the way of learning matters, and whether one can soften the other.",
+   "show": {
+    "type": "stat",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "title": "Students",
+    "big": "120",
+    "label": "Split by how they learned and whether they were stressed"
+   }
+  },
+  {
+   "say": "Among the stressed students, those who had simply restudied recalled about seven items out of thirty. Those who had practised recalling brought back about eleven. The restudy group was clearly hurt by the stress, compared with their calm counterparts, who managed somewhat under nine. The retrieval group, strikingly, wasn't dragged down at all.",
+   "show": {
+    "type": "bars",
+    "sprite": "A15",
+    "bg": "rooftop_dusk",
+    "title": "Items recalled out of 30, stressed",
+    "unit": "",
+    "bars": [
+     [
+      "Restudied",
+      7.0
+     ],
+     [
+      "Practised recall",
+      11.0
+     ]
+    ]
+   }
+  },
+  {
+   "say": "That's the heart of it. If the thing you'll need to do under pressure is pull material out of your head, then it helps to have practised pulling material out of your head. Looking at it again, however many times, practises looking. It can feel more comfortable and more thorough, and it leaves the path back largely untrodden.",
+   "show": {
+    "type": "quote",
+    "sprite": "N22",
+    "bg": "conspiracy_board",
+    "text": "Practise the fetching",
+    "by": "Not only the looking"
+   }
+  },
+  {
+   "say": "Imagine a path across a field. You can gaze at the far gate all afternoon and the grass won't change. Walk there and back a few times and a track appears. It's there in fog, and it's there when you're flustered and not looking very carefully at your feet. Retrieval may work something like that, though the picture is only a picture.",
+   "show": {
+    "type": "photo",
+    "file": "lf75_b09_01.jpg",
+    "cap": "A path made by walking it"
+   }
+  },
+  {
+   "say": "Now think of the van. Sanne ran the speech through in a warm, smooth blur. Each part cued the next, and nothing was ever really missing, because she was half reading it off the inside of her own head with the road humming underneath. She never once stopped cold, with nothing in front of her, and made herself find the beginning.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "autumn_overlook",
+    "cap": "What Sanne did in the van",
+    "sub": "Watching it go by"
+   }
+  },
+  {
+   "say": "A rehearsal built on this idea would look a bit different. Put the notes away. Stand up, and say it aloud from a cold start. Now and then, begin in the middle. Then leave it, make some tea, strip a few stems, and try again later without looking. It will feel much worse than reading it over. That feeling is not a sign that it's working worse.",
+   "show": {
+    "type": "list",
+    "sprite": "A20",
+    "bg": "living_room_day",
+    "title": "A rehearsal that trains the way back",
+    "items": [
+     "Put the notes away",
+     "Say it aloud from nothing",
+     "Start from the middle sometimes",
+     "Try again after a gap of hours"
+    ]
+   }
+  },
+  {
+   "say": "There's a trap in how things feel. Material that goes by smoothly gives a warm sense of knowing it. Material you have to drag up gives a sense of not knowing it at all. People often choose the smooth method for that reason. But smoothness while looking is a different thing from availability while being looked at.",
+   "show": {
+    "type": "char",
+    "sprite": "N25",
+    "bg": "conspiracy_board",
+    "cap": "The comfort trap",
+    "sub": "Smooth feels like safe"
+   }
+  },
+  {
+   "say": "Notice, too, that without stress the gap between methods was smaller. If Sanne only ever needed to recite in an empty van, almost any rehearsal would do. The difference shows itself under pressure. Unfortunately that is exactly when you find out, standing up, which kind of rehearsal you did.",
+   "show": {
+    "type": "stat",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "title": "Calm students who restudied",
+    "big": "Under 9",
+    "label": "Items out of 30, compared with about 7 for those who were stressed"
+   }
+  },
+  {
+   "say": "One study, however handsome, is one study. These were lists of words and pictures, tested with a laboratory stressor, in university students, a day after learning. Other researchers have explored the question since, and the picture for other materials and longer delays is still being filled in. I'd call it a promising reason to practise from memory, not a guarantee.",
+   "show": {
+    "type": "quote",
+    "sprite": "N07",
+    "bg": "cabin_fireplace",
+    "text": "Cautions, again",
+    "by": "One study, one kind of material"
+   }
+  },
+  {
+   "say": "Aurelio never read about any of this, but he had a rule. Scripts down early. He would watch a company protest, because holding the page felt safe and dropping it felt like falling. The first rehearsal without it was always dreadful, full of long silences and people calling for a prompt. The second was better. By the fifth, the path was there.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "rooftop_dusk",
+    "cap": "Aurelio's rule",
+    "sub": "Books down early"
+   }
+  },
+  {
+   "say": "He valued those dreadful silences. They showed where the joins were weak. They gave the actor practice at finding the way back with nobody watching but friends. And the silence itself grew familiar, so that when it happened on the night it wasn't a stranger. You can't practise recovering from a blank if you've arranged never to meet one.",
+   "show": {
+    "type": "list",
+    "sprite": "A04",
+    "bg": "bedroom_night",
+    "title": "Why silences in rehearsal are useful",
+    "items": [
+     "You learn where the weak joins are",
+     "You practise recovering",
+     "The silence becomes familiar",
+     "Better here than on the night"
+    ]
+   }
+  },
+  {
+   "say": "In a speech the weak places are usually the joins, the moment where one part has to hand over to the next. Each part on its own flows well enough. It's the doorway between shavings and teasel where the thread gets dropped. It may be worth practising those handovers by themselves, a last sentence and the next first one, over and over from cold.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "cap": "Learn the joins",
+    "sub": "Where one part meets the next"
+   }
+  },
+  {
+   "say": "It may also help not to memorise every word. A speech held as exact sentences can break completely at a single missing word, like a rhyme you can only say from the start. A speech held as three or four ideas has more ways in. If one sentence has gone, you say the idea in different words, and nobody will ever know there was a better one.",
+   "show": {
+    "type": "quote",
+    "sprite": "N13",
+    "bg": "attic_rain",
+    "text": "Not word for word",
+    "by": "Ideas travel better than sentences"
+   }
+  },
+  {
+   "say": "And spread the practice over several days if you can. Spacing out study is one of the better supported findings in the psychology of learning. Five short visits to the material across a week are likely to leave something sturdier than one long, fervent session the night before, after which you arrive tired into the bargain.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "living_room_day",
+    "cap": "Spread it out",
+    "sub": "The oldest advice that holds up"
+   }
+  },
+  {
+   "say": "Five is only an illustration. There's no magic number that I can honestly give you. The idea is simply to let a little forgetting happen between visits, so that each return is a real act of fetching. A path walked on Monday, Wednesday and Friday is a different path from one walked twenty times on Friday night.",
+   "show": {
+    "type": "stat",
+    "sprite": "N29",
+    "bg": "cafe_sunset",
+    "title": "Short practices",
+    "big": "5 visits",
+    "label": "An illustration of spacing, not a measured dose"
+   }
+  },
+  {
+   "say": "All of this is too late for Sanne's supper, and she would be within her rights to say so. She can't practise from cold now, while standing. What she has now is a warm room, a glass of water, and a crowded head. Crowded may seem an odd word for a blank, but there's quite a lot going on in there, and very little of it is the speech.",
+   "show": {
+    "type": "char",
+    "sprite": "N14",
+    "bg": "bedroom_night",
+    "cap": "Too late for tonight",
+    "sub": "But not for next time"
+   }
+  },
+  {
+   "say": "People have suggested a few reasons why practising recall might protect memory. Each act of fetching may build another route to the same item. A route that has been used is easier to use again. And the gaps show up while there's still time to mend them. These are reasonable ideas, though the reason behind the result is still being worked out.",
+   "show": {
+    "type": "list",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "title": "Why fetching may help under pressure",
+    "items": [
+     "More than one route gets built",
+     "The route has been used before",
+     "Gaps were found and repaired early",
+     "These are ideas, not settled fact"
+    ]
+   }
+  },
+  {
+   "say": "You don't need a classroom. Tell the main points to the cat. Say them while you're washing up, with your hands busy and no page anywhere. Ask a friend to interrupt you with a question halfway through. It may feel a little foolish, and the cat will be unmoved, but each telling is one more trip along the path.",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "rooftop_dusk",
+    "cap": "A kitchen version",
+    "sub": "Tell it to the cat"
+   }
+  },
+  {
+   "say": "One reason a mind under pressure seems empty is that it's full of something else, and you can measure the room that worry takes up with some simple sums.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N20",
+    "bg": "autumn_overlook",
+    "n": 9,
+    "title": "The worry that takes the space"
+   }
+  }
+ ]
+}

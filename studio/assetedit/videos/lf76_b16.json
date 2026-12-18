@@ -1,0 +1,158 @@
+{
+ "id": "lf76_b16",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Let's walk down the lane together, one slow step at a time. The mist lies low in the dips. The hedges on either side are dark and soft. Somewhere an owl is making its small, patient sound, and the air smells of wet grass and, very faintly, of chimney smoke.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "n": 30,
+    "title": "The last window"
+   }
+  },
+  {
+   "say": "At the end of the lane there's a small house, and in the house there's a lit window. It's an ordinary window, with a plain curtain, and the light behind it is yellow and low. It doesn't ask you to come in. It only shows that somebody left a light on, and that the night is not as large as it seems.",
+   "show": {
+    "type": "photo",
+    "file": "lf76_b16_01.jpg",
+    "cap": "The window at the end of the lane"
+   }
+  },
+  {
+   "say": "Imagine, if you like, that it's a kitchen. The long table is bare. The oven has gone quiet. A dough sits under a cloth, rising a little at a time, and a loaf from the morning is wrapped in paper on the shelf. There's a pencil on the table, and a sheet of paper with a few lines on it, written in a careful hand.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "Inside the window",
+    "sub": "A kitchen, asleep"
+   }
+  },
+  {
+   "say": "The last line on the page says, stop when the dough sighs. Nobody taught him that sentence. It came out of twenty-six years of mornings, and it holds more than any number could. It's a small proof that the body keeps what the mind lets go of, and that, with a little patience, some of it can be passed on.",
+   "show": {
+    "type": "quote",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "text": "Stop when the dough sighs",
+    "by": "The last line on the page"
+   }
+  },
+  {
+   "say": "Now you can let the evening go quiet. If you've been listening, thank you. If you've been drifting, that's what the evening was for. Nothing you've heard needs to be remembered. If any of it matters, it's in good hands already, and those hands are your own.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "Let it all go quiet",
+    "sub": "Nothing is required"
+   }
+  },
+  {
+   "say": "If you like, hold just one thing from tonight, as you'd hold a smooth stone in your pocket. Your hands know more than you can say. Skills can be kept without the story. Rooms remember along with you. And rest helps what you learned to settle. That's all. You can put the stone down whenever you like.",
+   "show": {
+    "type": "list",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "title": "Before you sleep",
+    "items": [
+     "Your hands know more than you can say",
+     "Skills are kept without the story",
+     "The room remembers with you",
+     "Rest helps what you learned to settle"
+    ]
+   }
+  },
+  {
+   "say": "The light from the window is just enough to see the lane by, and no more. It lights the edge of the hedge and the top of the gate and the pale road running away into the mist. It isn't trying to show you everything. It's content to be small and warm and there.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "attic_rain",
+    "cap": "The light on the lane",
+    "sub": "Just enough"
+   }
+  },
+  {
+   "say": "The night goes on without any help from you. The stars come out above the lane, and the mist settles, and somewhere a dough rises under a cloth. All of it is being done by quiet workers who know their jobs. You can leave it to them, and let your own mind be as still as the water in the pool.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "bedroom_night",
+    "cap": "And the night goes on",
+    "sub": "Quietly, without you"
+   }
+  },
+  {
+   "say": "Take one more slow breath, in through the nose if that's comfortable, and out again, a very long way. Let your jaw loosen. Let your tongue fall away from the roof of your mouth. Let the space behind your eyes go soft and wide, like a pool at night with the lights turned low.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "cabin_fireplace",
+    "cap": "One more slow breath",
+    "sub": "And let it go"
+   }
+  },
+  {
+   "say": "Your body is warm and heavy now, and the surface under you is taking all the weight. There's nothing left to hold up. Every part of you is being carried, by the bed, by the floor, by the quiet of the house. You are being looked after, as you always are, by a hundred silent habits that began long before tonight.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "cap": "Warm and heavy",
+    "sub": "Sinking gently"
+   }
+  },
+  {
+   "say": "So rest, now. There's nothing to hold on to and nothing to put down, because everything has already been taken care of. The bread will rise. The lamp will burn low. The lane will wait for the morning, and the quiet workers inside you will carry on with their patient work, all night, with no one watching, as they always have.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "cap": "Rest, now",
+    "sub": "Let it all be"
+   }
+  },
+  {
+   "say": "The lamp is turned low now, so low that the circle of light is no bigger than a plate. The room around it has gone to shadow. You can hear the clock, if you listen, and the very faint sound of the house settling, one board at a time.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "The lamp, almost out",
+    "sub": "Soft at the edges"
+   }
+  },
+  {
+   "say": "Far down the lane the window glows, and it stays the same size for a long while, before it seems to come any nearer. You don't need to reach it. It's enough that it's there. In the morning, the dough will have risen, and the light will be pale and ordinary, and the day will come in the way it always has.",
+   "show": {
+    "type": "photo",
+    "file": "lf76_b16_01.jpg",
+    "cap": "One light, left on"
+   }
+  },
+  {
+   "say": "Thank you for spending the evening here. May your hands rest, and your thoughts thin out like mist, and may whatever you learned today be quietly kept. Sleep when you're ready. The night will take care of the rest, and so will the quiet workers inside you who've never needed to be asked.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "cap": "Good night",
+    "sub": "Rest well"
+   }
+  },
+  {
+   "say": "Next time, we'll look at a stranger question still. Why do we so often guess wrong about how we'll feel, and what do the studies on predicting our own feelings say about what really makes us glad?",
+   "show": {
+    "type": "end",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "next": "Why We Misjudge What Will Make Us Happy"
+   }
+  }
+ ]
+}

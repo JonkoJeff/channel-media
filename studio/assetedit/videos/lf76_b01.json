@@ -1,0 +1,204 @@
+{
+ "id": "lf76_b01",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Have you ever tried to explain something your hands do perfectly well? Tying a shoelace, say. You've done it ten thousand times, and yet if somebody asked you to describe it in words, over the phone, you'd probably stumble somewhere around the second loop. Your fingers know. You, in some sense, don't. And that odd little split is what tonight is about.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Your hands knew",
+    "sub": "Before you did"
+   }
+  },
+  {
+   "say": "Here's the puzzle. Sometimes the body remembers what the mind has forgotten. A person can lose the name of the tune, the date, even the memory of ever having practised, and still play the piece, still draw the shape, still flinch from the thing that once hurt. How is that possible? Where is that knowledge kept, and why can't we reach it by asking?",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "The fingers remember a recipe the mind has mislaid",
+    "by": "A puzzle for tonight"
+   }
+  },
+  {
+   "say": "We'll look at two very different kinds of knowing, and at some of the strangest patients in the history of psychology. We'll look at names that feel famous for no reason, at skilled typists who can't say where the letters are, and at what sleep does for a skill. And near the end, we'll ask whether a muscle can truly remember, which turns out to be a real question with a surprising answer.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "Tonight, we'll explore",
+    "items": [
+     "Two ways of knowing",
+     "A pin in a handshake",
+     "The man who drew a star",
+     "Names that feel famous",
+     "What typists can't say",
+     "Sleep, habits and rooms",
+     "Muscles with a memory"
+    ]
+   }
+  },
+  {
+   "say": "Let's begin with someone. Bram is an imagined baker, and he's been getting up at ten to four in the morning for twenty-six years. He lives above his shop in a small town, with a bad knee, a good oven, and a daughter named Fenna who has just moved to a city three hundred kilometres away.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "autumn_overlook",
+    "cap": "Meet Bram",
+    "sub": "An imagined baker"
+   }
+  },
+  {
+   "say": "Fenna phones on a Sunday evening. She's found a flat with a tiny oven, and she'd like her father's rye loaf, the one with the dark crust and the slightly sour smell, the one that tasted of every Saturday of her childhood. Could he write the recipe down? Bram says of course he can. He says it twice, because he's pleased to be asked.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "Fenna's request",
+    "sub": "A recipe, written down"
+   }
+  },
+  {
+   "say": "So on Monday, after the shop closes, he sits at the long table with a pencil and a clean sheet of paper. He knows this loaf better than he knows his own address. He could make it asleep, and on certain winter mornings, he rather suspects, he has. He writes the word rye at the top, underlines it, and then he waits for the rest to arrive.",
+   "show": {
+    "type": "photo",
+    "file": "lf76_b01_01.jpg",
+    "cap": "Flour, a table and two hands"
+   }
+  },
+  {
+   "say": "It doesn't. He can see the bowl and he can hear the sound the dough makes when it's ready, a kind of soft sigh as it comes away from the sides. But how much water? How much starter? How long does he leave it, and what does the inside of the oven feel like when it's right? He holds the pencil for a very long time. Then he gets up, puts on his apron, and decides to make a loaf and watch himself do it.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "Nothing arrives",
+    "sub": "A pencil, hovering"
+   }
+  },
+  {
+   "say": "And here is the strange part. Standing at the bench, he can do every step without the slightest hesitation. His hands reach for the bag of flour before he has thought about flour. His palm tests the temperature of the water against his wrist. He stops kneading at a certain moment, and only then does he realise he has no idea how he knew it was the moment.",
+   "show": {
+    "type": "quote",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "text": "His hands were quicker than his memory",
+    "by": "What he found"
+   }
+  },
+  {
+   "say": "So has Bram forgotten his recipe? In one sense, plainly not. The loaf comes out beautifully, with that dark crust, every single time. In another sense he can't say a word of it, so perhaps he never knew it in the way you'd need to write it down. The answer, as we're about to see, is that he knows it, but in a different place and a different way.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "cabin_fireplace",
+    "cap": "Is it forgotten?",
+    "sub": "Or just stored elsewhere"
+   }
+  },
+  {
+   "say": "Before we go further, a few honest notes, since this is a subject people love to dress up in mystery. We'll meet some classic studies, and some of them are old, small or based on very few people. Where that's the case, I'll tell you. Also, when people say the body remembers, they sometimes mean something nicely scientific and sometimes mean something that has never been shown. We'll try to keep the two apart.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "living_room_day",
+    "cap": "A promise about honesty",
+    "sub": "Some caution first"
+   }
+  },
+  {
+   "say": "So the plan is simple. Each time there's a study, I'll tell you who did it and roughly when. If it was a handful of patients, I'll say so. If a famous idea didn't hold up when others tried it again, we'll mention that too. And if something is popular but has no good support, we'll say that as well, as kindly as we can. This video is for learning, and it isn't medical advice.",
+   "show": {
+    "type": "list",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "title": "How we'll treat the evidence",
+    "items": [
+     "Named studies, with years",
+     "Small samples called small",
+     "Old findings checked against newer ones",
+     "Claims without support left out"
+    ]
+   }
+  },
+  {
+   "say": "It might seem a small matter, a baker and a loaf. But the same puzzle sits behind a good deal of ordinary life. It's behind the driver who arrives home and can't remember the journey. It's behind the pianist whose hands carry on when her mind blanks. It's behind the odd comfort you feel in a house you grew up in, long after you've forgotten which room was which.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "cap": "Why this matters",
+    "sub": "More than bread"
+   }
+  },
+  {
+   "say": "Philosophers noticed this long before psychologists did. They noticed that a person can know how to swim without being able to state a single fact about swimming. They also noticed that you can recite every fact about swimming and still sink. It's one of those puzzles that sounds like a riddle and turns out to be a map of the mind.",
+   "show": {
+    "type": "char",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "cap": "And a very old question",
+    "sub": "Philosophers noticed first"
+   }
+  },
+  {
+   "say": "Think about what Bram has actually done over twenty-six years. He's repeated the same movements, in the same room, at roughly the same hour, perhaps seven thousand times. Nobody sat him down and told him which of those repetitions mattered. Something in him kept the useful parts and quietly dropped the rest, and it never once asked his permission or informed him of the result. That's a remarkable piece of bookkeeping, and he's entirely unaware of it.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "cap": "The thing about practice",
+    "sub": "It goes somewhere"
+   }
+  },
+  {
+   "say": "Try the same experiment on yourself. Explain, step by step, how you keep a bicycle upright. Explain how you recognise your sister's face among two hundred strangers. Explain how your hand knows where the keys will be before they arrive. You'll find you can describe the occasion, and you can even describe the feeling, but the actual know-how slips straight through the words, like water through a sieve.",
+   "show": {
+    "type": "list",
+    "sprite": "N27",
+    "bg": "living_room_day",
+    "title": "Things you can do but struggle to explain",
+    "items": [
+     "Riding a bicycle",
+     "Recognising a face in a crowd",
+     "Whistling a tune",
+     "Catching a thrown set of keys"
+    ]
+   }
+  },
+  {
+   "say": "That slipperiness is the clue. If knowledge were all stored one way, in one tidy filing cabinet of sentences, you'd be able to read it off whenever you liked. The fact that you can't suggests the brain keeps some of what it learns in a form that was never meant to be read aloud. It was meant to be used. And that, in a nutshell, is why the body can remember what the mind has forgotten.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "cap": "A quiet suspicion",
+    "sub": "Something is stored differently"
+   }
+  },
+  {
+   "say": "As we go, you may start to spot the thing we're talking about in your own day. The moment you reach for a light switch in the dark and find it at once. The way your feet find the stairs. The tune you hum without knowing you were humming. Each of them is a small piece of evidence, and by the end of the evening you'll have a whole collection, gathered quite without effort, in the ordinary course of things.",
+   "show": {
+    "type": "char",
+    "sprite": "A20",
+    "bg": "living_room_day",
+    "cap": "What you'll notice",
+    "sub": "Look for it in your day"
+   }
+  },
+  {
+   "say": "Let's draw that map, then. Two quite different ways of knowing something, and a long, interesting history of people discovering that the brain keeps them in different places.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "autumn_overlook",
+    "n": 1,
+    "title": "Two ways of knowing"
+   }
+  }
+ ]
+}

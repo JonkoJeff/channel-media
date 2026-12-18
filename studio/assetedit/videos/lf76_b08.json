@@ -1,0 +1,211 @@
+{
+ "id": "lf76_b08",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "If you've ever struggled with a new skill, gone to bed frustrated, and found it easier the next morning, you'll know the experience I mean. It isn't a trick of mood. There's research suggesting that a good part of skill learning happens when you're not practising at all.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A12",
+    "bg": "rooftop_dusk",
+    "n": 14,
+    "title": "Practice and the night"
+   }
+  },
+  {
+   "say": "In 2002, Matthew Walker, Robert Stickgold and their colleagues published a paper in the journal Neuron with a wonderful title, Practice with Sleep Makes Perfect. Volunteers learned a sequence of finger taps on a keypad, rather like a very short, very boring piece of piano music. They were then tested again after twelve hours, either spent awake or including a night of sleep.",
+   "show": {
+    "type": "study",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "who": "Matthew Walker and colleagues",
+    "where": "Harvard, 2002",
+    "what": "Practice with sleep makes perfect"
+   }
+  },
+  {
+   "say": "The result was that people who slept between sessions came back faster and more accurate than before, even though they hadn't practised in the interval. People who stayed awake for the same number of hours showed much less improvement. The effect was seen in a modest number of volunteers, and later research has refined it, but the basic pattern has been seen again and again.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "title": "The two groups",
+    "items": [
+     "Same practice, same task",
+     "Twelve hours awake: little change",
+     "Twelve hours with sleep: faster and more accurate",
+     "Improvement without extra practice"
+    ]
+   }
+  },
+  {
+   "say": "The usual explanation is that memories of new skills are fragile at first and need time to settle, a process called consolidation. During sleep, the brain seems to replay and reorganise recent learning, strengthening some parts and trimming others. Think of a messy desk at the end of a working day. Overnight, somebody quietly files the important papers and bins the scraps, and in the morning it's easier to find things.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "What might be going on",
+    "sub": "Skills being tidied"
+   }
+  },
+  {
+   "say": "The evidence for particular sleep stages is more mixed. Some studies link motor skill gains to the lighter stages of sleep, with their short bursts of brain activity called sleep spindles. Others point to different stages. It's an active area, and anyone who tells you precisely which minute of the night does which job is claiming more than the research supports.",
+   "show": {
+    "type": "photo",
+    "file": "lf76_b08_01.jpg",
+    "cap": "A bed and a lamp turned low"
+   }
+  },
+  {
+   "say": "It's also fair to say that not every attempt to repeat the sleep effect has found it, and that the size of the benefit seems to depend on the task, the person, and how the learning was measured. So I wouldn't treat the sleep advantage as a guarantee. A better summary is that sleep often helps skills settle, and that the benefit is a tendency across studies, not a promise on any given night.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "A caution",
+    "sub": "Not every study agrees"
+   }
+  },
+  {
+   "say": "In 1996, a quite different experiment showed how fragile a new skill can be in the first hours. Thomas Brashers-Krug, Reza Shadmehr and Emilio Bizzi had people move a handle on a robot arm that pushed against their hands in a particular pattern. They learned to compensate for the pushing, which is a skill rather like walking against a gusty wind.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "rooftop_dusk",
+    "who": "Thomas Brashers-Krug, Reza Shadmehr and Emilio Bizzi",
+    "where": "Cambridge, Massachusetts, 1996",
+    "what": "Consolidation in human motor memory"
+   }
+  },
+  {
+   "say": "Then, they were given a second, different pattern to learn. If they learned the second one right after the first, they showed much poorer recall of the first the next day. But if the second lesson came several hours after the first, the original skill survived. In other words, the first skill needed some quiet time to settle, and a second lesson crammed in on top of it could wreck the foundations.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "living_room_day",
+    "cap": "The twist",
+    "sub": "A second lesson, too soon"
+   }
+  },
+  {
+   "say": "It's a bit like pouring a concrete path and then walking on it straight away. A few hours later it can take your weight. If you can't leave it alone for those hours, the shape you worked so hard on gets scuffed. The skill hasn't vanished, but the settled version never forms. It's a vivid picture of how the body's memory is built, slowly and not all at once.",
+   "show": {
+    "type": "quote",
+    "sprite": "N29",
+    "bg": "autumn_overlook",
+    "text": "Memories of movement take time to set",
+    "by": "A useful picture"
+   }
+  },
+  {
+   "say": "I'm wary of turning research into rules, since these were laboratory tasks with small groups. But the gentle rules that fit the evidence are worth saying. Practise, then give it time. Spread your practice over days instead of one long session. Be a little careful about learning two competing movement patterns back to back. And don't treat sleep as a luxury. It seems to be part of the training.",
+   "show": {
+    "type": "list",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "title": "A gentle rule of thumb",
+    "items": [
+     "Practise, then rest",
+     "Space sessions out",
+     "Don't cram a rival skill straight after",
+     "Sleep when you can"
+    ]
+   }
+  },
+  {
+   "say": "It's no accident, perhaps, that bakers get up so early. But there's a more relevant point. Bram's apprentice, years ago, would practise shaping a loaf all day, then complain on Friday that his hands wouldn't do it. By Monday, after the weekend's sleep, they could. Bram would just smile and say, hands need a holiday. It turns out the old saying may have had a grain of science in it.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "cafe_sunset",
+    "cap": "Bram's mornings",
+    "sub": "The apprentice's secret"
+   }
+  },
+  {
+   "say": "There's a wider lesson. Something that seems lost, such as the touch you had on Friday, can come back on Monday, improved. That reminds us that forgetting and losing aren't the same thing. A skill can sink out of reach for a while and reappear, which brings us to one of the oldest ideas in memory research, and a brilliantly stubborn German scientist.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "living_room_day",
+    "cap": "And what this says about forgetting",
+    "sub": "Not all lost is gone"
+   }
+  },
+  {
+   "say": "In 1885, Hermann Ebbinghaus published a book about the experiments he had performed on himself, memorising lists of nonsense syllables. He noticed that when he had forgotten a list, he could usually relearn it in fewer repetitions than the first time. He called the difference a saving. The forgotten list had left something behind, even if he could no longer recite it.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Hermann Ebbinghaus",
+    "where": "Berlin, 1885",
+    "what": "Savings in relearning"
+   }
+  },
+  {
+   "say": "The idea of savings is lovely, because it gives a way to measure a trace that can't be recalled. It says that the body, or the brain, keeps a kind of residue of past effort. You can't read it off. But when you start again, it shows up as speed. If you ever picked up a language you learned at school and found it came back quickly, you've felt it yourself.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "cap": "Why savings matter",
+    "sub": "A mark you can't read"
+   }
+  },
+  {
+   "say": "In 1994, Avi Karni and colleagues reported a study on a visual skill, spotting a particular pattern in a flash on a screen. Volunteers who were allowed to sleep normally improved overnight. Those who were woken at certain times of the night, in particular during the stage in which most vivid dreaming occurs, improved less. It was a small study, and later work has complicated the picture, but it helped start the whole field.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "who": "Avi Karni and colleagues",
+    "where": "Israel, 1994",
+    "what": "Overnight improvement of a perceptual skill"
+   }
+  },
+  {
+   "say": "In 2003, Sara Mednick and colleagues reported that a daytime nap could boost performance on a similar visual task. A long nap, with a good amount of deep and dreaming sleep, seemed to bring gains comparable to those seen after a night's sleep. It's a lovely idea, and some people find it a comfort. But, as with most findings of this sort, the sample was small and the effects vary from person to person.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "who": "Sara Mednick, Ken Nakayama and Robert Stickgold",
+    "where": "United States, 2003",
+    "what": "A nap as good as a night?"
+   }
+  },
+  {
+   "say": "It would be a mistake to turn these studies into a rigid prescription. What they suggest is that the brain does some of its best learning when you're not looking, and that time away from a task can be part of the task. That's quite a freeing idea if you've ever felt guilty for stopping a practice session when it wasn't going well.",
+   "show": {
+    "type": "char",
+    "sprite": "N29",
+    "bg": "living_room_day",
+    "cap": "Not a rule, but a hint",
+    "sub": "What it suggests"
+   }
+  },
+  {
+   "say": "It follows from all this that marathon practice sessions may be less effective than they feel. Hours of drilling the same movement can look like progress, because performance rises during the session. But some of that rise fades by the next day. Shorter sessions, spaced over several days, with sleep in between, tend to leave more behind. The evidence for spacing in general is strong, even if the precise details differ for each skill.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "autumn_overlook",
+    "cap": "The cramming trap",
+    "sub": "Why marathon sessions disappoint"
+   }
+  },
+  {
+   "say": "So far we've looked at skills and tricks of familiarity. Now to something that shapes your whole week, often without your noticing: the habits that run themselves.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A04",
+    "bg": "conspiracy_board",
+    "n": 15,
+    "title": "Habits that run themselves"
+   }
+  }
+ ]
+}

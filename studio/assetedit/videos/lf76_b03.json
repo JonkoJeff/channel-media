@@ -1,0 +1,199 @@
+{
+ "id": "lf76_b03",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "This story is one of the most retold in the history of memory research, and I want to tell it with a small warning attached. It comes from a short paper, it's been summarised many times, and the details have been polished in the retelling. So treat what follows as the textbook version of a real observation.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "n": 4,
+    "title": "A pin in a handshake"
+   }
+  },
+  {
+   "say": "Édouard Claparède was a Swiss physician and psychologist working in Geneva. In 1911 he described a woman in his care who had a severe memory disorder. She could not retain new events. She would meet the doctors every day and every day treat them as strangers. If he left the room and came back a few minutes later, she had no memory of having seen him.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "who": "Édouard Claparède",
+    "where": "Geneva, 1911",
+    "what": "A patient who could not form new memories"
+   }
+  },
+  {
+   "say": "One day, Claparède decided to test something. He hid a pin in his hand and, when he greeted her, shook hers, pricking her palm. It hurt, of course, and she pulled away. A short while later he returned, offering a hand again, and she had no recollection of him or of the incident. Nobody who had asked her would have found a trace of it. And then she refused to shake his hand.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "The experiment",
+    "sub": "Not one he would repeat"
+   }
+  },
+  {
+   "say": "According to the usual account, when he asked her why she withdrew, she did not say that he had pricked her. She gave a vague answer, something along the lines of whether one is not allowed to take back one's hand, or whether there might be pins in people's hands. She couldn't point to the event. She simply acted as though she knew. That wording varies from book to book, but the shape of the story doesn't.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "rooftop_dusk",
+    "text": "Isn't one allowed to withdraw one's hand?",
+    "by": "The patient, as retold"
+   }
+  },
+  {
+   "say": "It's a small, rather unkind experiment, and it would never pass an ethics committee today. But it showed something striking, in a single afternoon. The memory of the prick wasn't gone. It had left a mark that shaped what she did, even though she couldn't recall the episode and couldn't have told you where the mark came from.",
+   "show": {
+    "type": "photo",
+    "file": "lf76_b03_01.jpg",
+    "cap": "A desk, a notebook and a pin"
+   }
+  },
+  {
+   "say": "The usual interpretation is that two kinds of trace were laid down. One was an episode, a remembered moment with a place and a face, and that one failed. The other was an emotional, practical lesson, something like be careful with this person's hand, and that one succeeded. The body, or at least her behaviour, kept what her narrative memory couldn't.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "cafe_sunset",
+    "cap": "What it suggests",
+    "sub": "Two kinds of trace"
+   }
+  },
+  {
+   "say": "It's useful to lay out what it actually shows, and what it doesn't. It shows that something influenced her behaviour without her being able to say why. It doesn't tell us how many such patients there are, how typical she was, or how the mechanism works. It's one case, one doctor, and one afternoon. But it's the sort of case that sets the right question running.",
+   "show": {
+    "type": "list",
+    "sprite": "A15",
+    "bg": "autumn_overlook",
+    "title": "What Claparède's observation shows",
+    "items": [
+     "A harmful event was never recalled",
+     "Yet behaviour changed",
+     "The change had no spoken reason",
+     "Different systems seem to be at work"
+    ]
+   }
+  },
+  {
+   "say": "For a long time, this observation sat in the literature, interesting but largely unexplained. Memory researchers in the early and middle twentieth century tended to think of memory as one thing, a single store with better or worse access. A patient who forgot was thought to have lost the store. A patient who somehow still acted on it presented a puzzle that few people were equipped to solve.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "living_room_day",
+    "cap": "Why it was overlooked",
+    "sub": "A century of waiting"
+   }
+  },
+  {
+   "say": "Decades later, a team led by Antonio Damasio and Antoine Bechara, working in Iowa, came back to Claparède's idea with real instruments. In a paper published in Science in 1995, they studied a few unusual patients with damage to specific brain regions. We'll meet it properly later in the evening. For now, just note that the pin story turned out not to be a freak. It was an early glimpse of a general principle.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "rooftop_dusk",
+    "who": "Antonio Damasio and colleagues",
+    "where": "Iowa, 1990s",
+    "what": "Fear learned without remembering"
+   }
+  },
+  {
+   "say": "The principle is that the brain can learn that something is dangerous, or pleasant, or worth avoiding, without handing you the story that goes with it. You get the lean, the flinch, the unease. You don't necessarily get the memory. Anyone who has taken against a place without knowing why will recognise the shape of this. It's rarely as dramatic as a pin, but it's the same kind of thing.",
+   "show": {
+    "type": "char",
+    "sprite": "A05",
+    "bg": "cabin_fireplace",
+    "cap": "The principle",
+    "sub": "Feeling first, facts later"
+   }
+  },
+  {
+   "say": "Another way to put it is that the lesson survived without the lesson plan. The woman had no record of the class, the teacher or the date, but she'd passed the course. That's a good picture to hold on to for the rest of the evening, because we're about to meet people who passed all sorts of courses they have no memory of attending.",
+   "show": {
+    "type": "quote",
+    "sprite": "A02",
+    "bg": "living_room_day",
+    "text": "The lesson survived without the lesson plan",
+    "by": "A handy way to say it"
+   }
+  },
+  {
+   "say": "It's easy to think this is something that only happens to people with severe illnesses. But the interesting suggestion is that it happens in all of us, constantly, in the background. You've picked up a hundred small lessons today without any record of the lessons. Which stair creaks. Which friend you'd rather ring. Which route to avoid at five o'clock. None of it needed to be written down in order to guide you.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "A quieter point",
+    "sub": "Not only dramatic cases"
+   }
+  },
+  {
+   "say": "Bram is a gentler version of Claparède's patient. His hands carry lessons about flour and heat that his narrative memory never took the trouble to store. He can't tell you which day he learned to judge a dough, who showed him, or what the first loaf was like. But the lesson is there, so complete that he's never had to look for it.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "autumn_overlook",
+    "cap": "Back to the bakery",
+    "sub": "A habit in the hands"
+   }
+  },
+  {
+   "say": "A few decades after Claparède, the neuroscientist Joseph LeDoux and others began to map the brain circuits behind learned fear, mostly in rats. They proposed that sensory information could reach the amygdala by a quick, rough route, in addition to a slower and more detailed one through the cortex. The fast route can set off a reaction before you've worked out what you're looking at. It's a simplified picture, and it has been refined since.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "who": "Joseph LeDoux",
+    "where": "New York, 1980s and 1990s",
+    "what": "A fast route for fear"
+   }
+  },
+  {
+   "say": "That might explain something you've certainly felt. You jump at a curled shape on the path and then discover it's a rope. The jump came first, and the understanding arrived a moment later, a little embarrassed. The body's early warning system is quick, and it errs on the side of caution, because a mistaken jump costs less than a mistaken step on a snake.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "cafe_sunset",
+    "cap": "The flinch before the thought",
+    "sub": "A familiar feeling"
+   }
+  },
+  {
+   "say": "Think of the small replies that your body makes before you've said a word. The flinch, the tightening, the smile, the reaching hand. Most of them are tiny and harmless, and many are pleasant. They're all signs of a quiet learning system that's been busy for years, filing away what happened and what it meant, without requiring you to read the notes.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "cabin_fireplace",
+    "title": "Ways the body replies before you do",
+    "items": [
+     "A flinch at a sudden movement",
+     "A tightening at a certain smell",
+     "A smile at a certain tune",
+     "A hand that reaches before you decide"
+    ]
+   }
+  },
+  {
+   "say": "It's worth remembering how hard it is to be certain about a single historical case. We have the doctor's brief account and the many retellings. What gives the story its weight isn't any one afternoon in Geneva. It's that the same pattern was found again and again, with proper measurements, in later patients. The pin is the doorway into the idea, and the later studies are the room.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "living_room_day",
+    "text": "Nobody can prove a feeling came from nowhere",
+    "by": "A careful note"
+   }
+  },
+  {
+   "say": "And now to the patient who made all of this impossible to ignore. A man whose name was kept secret for more than fifty years, and who became, in a sense, the most studied person in the history of the brain.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "n": 5,
+    "title": "The man who drew a star"
+   }
+  }
+ ]
+}

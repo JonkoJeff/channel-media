@@ -6,3 +6,5 @@ Rule: every new long video changes at least ONE thing (voice, thumbnail, B-roll,
 |---|---|---|---|
 | lf74 + rel313 (first BAD long + BTT episode rendered after 15 Dec) | Voice emotion (flow.expr): questions lift, punch lines slower with a beat, heavy words (fear/loss/death) sink and slow, light words (joy/wonder) brighten, "!" pushed; pitch by resampling, gain up to +2 dB | avg view duration vs lf68-lf72 / rel305-rel312 | running |
 | rel314 | 37 hand-checked public-domain pins matched to the narration (incl. the Bharhut Jetavana medallion) instead of the same 8 stills used since rel301 | avg view duration vs rel310-rel313 | running (airs 20 Dec) |
+| lf76 | quote cards carry a full sentence instead of only a title | avg view duration vs lf72-lf75 | running (airs 21 Dec) |
+| rel315 | 21 new pins on top of 25 reused ones | avg view duration vs rel310-rel313 | running (airs 21 Dec) |

@@ -1,0 +1,185 @@
+{
+ "id": "lf77_b06",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "There's an old piece of advice that nearly everyone has heard and few follow. Never go shopping when you're hungry. It turns out to be a very good example of how a feeling you're having right now distorts your forecast of a feeling you'll have later.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A02",
+    "bg": "cafe_sunset",
+    "n": 10,
+    "title": "The hungry shopper"
+   }
+  },
+  {
+   "say": "Dev has skipped lunch. On the way home he stops at the supermarket, and he fills his basket with an optimistic abundance. Three kinds of bread. A tub of olives. Biscuits. A big bag of rice, since rice is sensible. At home he unpacks it and realises he bought for a man who is eternally starving. He bought for the Dev of five o'clock, not the Dev of Thursday morning.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Dev at the supermarket",
+    "sub": "Five o'clock, no lunch"
+   }
+  },
+  {
+   "say": "That is the whole idea in miniature. You can't easily imagine being in a state you're not in. Hungry, you can't picture being full. Full, you can't picture being hungry. Calm, you can't picture rage. And what makes this a forecasting problem is that you act on the picture you do have, which is the wrong one.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "We shop for the person we are right now",
+    "by": "Not the person who'll eat it"
+   }
+  },
+  {
+   "say": "The economist and psychologist George Loewenstein gave this its most famous treatment in a 1996 paper called Out of Control: Visceral Influences on Behavior. He argued that strong bodily states such as hunger, thirst, fatigue and pain take over our thinking, and that we underestimate their pull when we aren't in them. He later called the resulting blindness a hot-cold empathy gap.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "George Loewenstein",
+    "where": "Organizational Behavior and Human Decision Processes, 1996",
+    "what": "Out of control: visceral influences on behaviour"
+   }
+  },
+  {
+   "say": "Cold means calm, fed and rested. Hot means hungry, tired, angry or in pain. The empathy gap says that when you're cold, you can't properly imagine the hot version of yourself, and when you're hot, you can't properly imagine the cold one. We routinely make promises and plans across the gap, and then are surprised at how the other person, who is us, behaves.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "cap": "Hot and cold",
+    "sub": "A simple pair"
+   }
+  },
+  {
+   "say": "There's a charming old study on the hungry shopper. In 1969, Richard Nisbett and Donald Kanouse looked at shoppers in a supermarket and found, as reported, that people who hadn't eaten for a while bought more than people who had. It's an old and fairly small study, from a time when methods were looser, so we'd treat it as a charming hint, not a proof. The stronger evidence comes from experiments that test the idea more directly.",
+   "show": {
+    "type": "study",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "who": "Richard Nisbett and Donald Kanouse",
+    "where": "Journal of Personality and Social Psychology, 1969",
+    "what": "Supermarket shopping and food deprivation"
+   }
+  },
+  {
+   "say": "That's a good example of why we keep saying where a result stands. The hungry shopper idea is solid in its general shape, and many of us recognise it in our own lives. A famous grocery-store paper from 2013 on the same topic comes from a research group whose other work has since been heavily criticised, so we've left it out. The best evidence is in other kinds of studies, which we'll turn to now, and not in the shopping aisle itself.",
+   "show": {
+    "type": "photo",
+    "file": "lf77_b06_01.jpg",
+    "cap": "A basket on the floor"
+   }
+  },
+  {
+   "say": "In 1998, Daniel Read and Barbara van Leeuwen ran a study on office workers who were asked to choose a snack for the following week. Some were asked when they were hungry, others when they were not. As the paper reports, hungry people were more likely to choose the unhealthy snack, and the later question was about a future day when they'd be perfectly well fed. People weren't only hungry. They predicted that they'd be hungry.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "who": "Daniel Read and Barbara van Leeuwen",
+    "where": "Organizational Behavior and Human Decision Processes, 1998",
+    "what": "Predicting hunger"
+   }
+  },
+  {
+   "say": "That is the neat part. What a hungry person does in the moment is hardly strange. But a hungry person who chooses for next week, and gets next week wrong because of this afternoon, is making a genuine forecasting error. They've let their current state stand in for all their future states.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "The finding in plain words",
+    "sub": "A wrong forecast"
+   }
+  },
+  {
+   "say": "There's one more experiment that I like because it's so physical. In 2003, Leaf Van Boven and George Loewenstein asked people to predict what a hiker lost in the woods would suffer from most, hunger, thirst, or cold. As the paper reports, people who had just exercised and were thirsty themselves were more likely to say thirst. Your current body leaks into the forecast for somebody else's.",
+   "show": {
+    "type": "study",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "who": "Leaf Van Boven and George Loewenstein",
+    "where": "Personality and Social Psychology Bulletin, 2003",
+    "what": "Social projection of transient drive states"
+   }
+  },
+  {
+   "say": "How well established is the empathy gap? It's one of the better supported ideas in the field. It has been found in several kinds of studies over a quarter of a century, and it fits ordinary experience so well that many people feel they've known it all along. The details, though, depend a lot on the state and on how it's measured, and some of the best known demonstrations are small.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "cap": "How well established",
+    "sub": "A fair assessment"
+   }
+  },
+  {
+   "say": "Once you have the idea, you can see it all over. We shop hungry. We promise things when we're calm and break them when we're tired. We design an ambitious new routine on a high-energy Monday and then find the Wednesday version of ourselves has other ideas. And we make big choices in a low season of the year, or a low season of life, as though the low mood were a permanent fact.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "title": "Where the gap shows up",
+    "items": [
+     "Shopping while hungry",
+     "Making promises while calm and keeping them while tired",
+     "Choosing a new routine on a motivated Monday",
+     "Deciding about a move in the grey of a bad winter"
+    ]
+   }
+  },
+  {
+   "say": "There's a lovely everyday cousin of the empathy gap, which is the tired promise. Late in the evening, you say you'll get up early and go for a run. The evening you can't quite picture the morning you, who is groggy and warm and quite unwilling. Many people have a long history of agreements between those two people that the morning one never signed.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "The tired promise",
+    "sub": "Tomorrow's you will do it"
+   }
+  },
+  {
+   "say": "That last one matters for Marit. She started thinking about the warm city in the grey of January, on the long evenings, when her mood was low. Low moods have a way of making the present look permanent, and the alternative look dazzling. It's an unfair comparison. A February Marit, or a June Marit, might weigh the same decision quite differently.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "living_room_day",
+    "cap": "Marit's winter",
+    "sub": "A decision made in January"
+   }
+  },
+  {
+   "say": "Some researchers suggest a simple precaution. Don't take the big decision at your hottest or your lowest moment, if you can wait. Sleep, eat, and ask again. If the idea still looks good in a calmer state, it's much more likely to be one you'd endorse later. That isn't a law either. It's a habit, and it costs nothing.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "text": "Don't decide at your lowest",
+    "by": "Or your highest"
+   }
+  },
+  {
+   "say": "Marit decides to run a small experiment. She'll hold off deciding until spring. She'll keep the diary of an imagined Tuesday on the fridge, and she'll check the idea when she's rested, fed and in a good light. If the longing is still there, she'll take it seriously. If it fades, she'll have learned something about the weather inside her own head, which is itself worth knowing.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "cap": "What Marit does",
+    "sub": "A small experiment"
+   }
+  },
+  {
+   "say": "So far we've looked at feelings we mispredict. There's another surprise coming, and it's about the choices themselves. It turns out that being able to change your mind can quietly make you less happy with what you chose. A photography class is where that was found.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "cap": "Choices you can't undo",
+    "sub": "And choices you can"
+   }
+  }
+ ]
+}

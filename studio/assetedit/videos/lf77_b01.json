@@ -1,0 +1,238 @@
+{
+ "id": "lf77_b01",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Imagine a woman called Marit. She's thirty-four, she works in a university library, and for most of the winter she has been looking at the same grey view from the same grey window. One evening in January, scrolling through photographs of a city on a warm coast, she says out loud to nobody, \"If I lived there, I'd be happy all the time.\" Then she laughs, because it sounds ridiculous. But she doesn't quite stop thinking it.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "A sunny idea",
+    "sub": "Marit, an imagined librarian"
+   }
+  },
+  {
+   "say": "Notice what Marit has just done. She hasn't asked how she feels today. She has made a prediction about how she will feel, months from now, in a flat she's never seen, in a city where she knows no one. Psychologists call that an affective forecast, which is a rather grand name for a very ordinary habit. We all do it dozens of times a week. Which job, which house, which holiday, which person. Underneath each choice is a quiet guess about how we'll feel afterwards.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "The forecast",
+    "sub": "What she's doing in her head"
+   }
+  },
+  {
+   "say": "And here's why that matters. Almost every big decision we make is really a bet on a feeling. We don't pick the flat for its square metres. We pick it for the mornings we imagine having in it. If those guesses are good, we steer our lives well. If they're systematically off, in a particular direction, then a lot of us are steering by a compass that's a few degrees wrong.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "We choose by imagining how it will feel",
+    "by": "The habit behind nearly every plan"
+   }
+  },
+  {
+   "say": "We'll look at the research on how well people predict their own feelings, and where they go wrong. We'll meet students who guessed how a new house would feel, patients whose lives looked unbearable from outside, and shoppers who forgot what hunger was. We'll also look at why undoing a choice can make it feel worse, and at a surprisingly simple trick that seems to help.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Tonight, we'll explore",
+    "items": [
+     "What a forecast is",
+     "Students and their houses",
+     "The sunshine illusion",
+     "The mind that repairs itself",
+     "Hungry shoppers",
+     "Choices you can undo",
+     "Thinking too hard",
+     "Asking a stranger"
+    ]
+   }
+  },
+  {
+   "say": "Before we start, a word about how we're going to tell this. Psychology has had a rough few years, with famous results that didn't hold up when other teams tried them again. So whenever we meet a classic study tonight, we'll say what's known about whether it has stood up. Some have, some have only partly, and some are mostly one lab's finding. We'll also say where the numbers are small. You deserve to know which parts are solid ground.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "cap": "How this video works",
+    "sub": "Honest notes first"
+   }
+  },
+  {
+   "say": "And one more note. Some of tonight's studies involve illness and disability, and we'll be careful with them. Nothing here says that hard things aren't hard, or that you should expect to feel fine about everything. It's a video about guessing, and about how guessing works, and it's for learning rather than for medical or personal advice. Marit and the other people you'll meet are invented, so they can't mind us walking around inside their heads.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "living_room_day",
+    "cap": "Not medical advice",
+    "sub": "A small note"
+   }
+  },
+  {
+   "say": "Let's start with what a guess about a feeling actually looks like, because it's worth seeing it clearly before we poke at it.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A02",
+    "bg": "cabin_fireplace",
+    "n": 1,
+    "title": "The shape of a guess"
+   }
+  },
+  {
+   "say": "Back in Marit's flat, she has taken a cardboard box out of the cupboard, just to see how it feels. She puts in a jumper, a paperback, a mug with a chipped handle. It's a small, silly ritual, a bit like trying on a coat in a shop, and it works on her the way a real preview works on anyone. Suddenly it feels possible. And the feeling she has about it, right now, at the kitchen table, is going straight into her forecast.",
+   "show": {
+    "type": "photo",
+    "file": "lf77_b01_01.jpg",
+    "cap": "A half-packed box"
+   }
+  },
+  {
+   "say": "Researchers who study this usually break a forecast into pieces. First, what will happen. Second, how it will make you feel. Third, how strongly. And fourth, for how long. Marit's forecast has all four. She'll move, she'll feel joyful, she'll feel very joyful, and she'll feel it for a long time. Hold on to those four, because the research we're about to meet suggests that the last two are where most of the trouble lives.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "What goes in the forecast",
+    "sub": "Four ingredients"
+   }
+  },
+  {
+   "say": "Here's something that might surprise you, given the title of this video. On the first two pieces, people are mostly right. If you ask whether a bereavement will feel worse than a good meal, or whether a sunny holiday will feel nicer than a dentist's appointment, almost everyone gets the direction correct. Nobody needs a psychologist to tell them that losing a job is unpleasant. We shouldn't oversell the errors. They're real, but they live in the details, in how much, and for how long.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "The two easy parts",
+    "sub": "Direction usually fine"
+   }
+  },
+  {
+   "say": "The researchers Timothy Wilson and Daniel Gilbert, who did much of the early work, put the central finding in roughly those terms. People are decent at predicting whether something will feel good or bad, and much less good at predicting how intensely and how long. They call the tendency to overestimate both of those the impact bias. It's a lovely phrase, because it sounds like a bump in the road, and in a way that's what it is.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "text": "The mistake lives in the size",
+    "by": "And in the length"
+   }
+  },
+  {
+   "say": "Notice that last part. If guesses were just noisy, sometimes too high and sometimes too low, they'd cancel out and we'd be fine. The interesting finding is that the misses lean one way. Again and again, in different studies, the imagined feeling is bigger and lasts longer than the real one. Where does that lean come from? That's the question we'll follow.",
+   "show": {
+    "type": "stat",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "title": "The question for tonight",
+    "big": "Why",
+    "label": "Why do our guesses about our future feelings miss in a particular direction"
+   }
+  },
+  {
+   "say": "Marit puts the cardboard box back in the cupboard, turns off the lamp, and falls asleep picturing a balcony, a lemon tree, and a version of herself who walks to work in a light shirt. She is, if you like, in the middle of her forecast. We'll leave her there for now and come back to see how it turns out.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "autumn_overlook",
+    "cap": "Marit goes to sleep",
+    "sub": "With a warm city in her head"
+   }
+  },
+  {
+   "say": "But first, a little history, because this field has a very particular origin, and it starts with a question that sounds almost too simple to need a study.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N01",
+    "bg": "rooftop_dusk",
+    "n": 2,
+    "title": "Where this research began"
+   }
+  },
+  {
+   "say": "For a long time, psychologists studied how people reason about facts, like probabilities and prices. A smaller group wondered about something stranger. Do we know what we will feel? You'd think we would. We have, after all, lived inside ourselves for our entire lives. If anyone is an expert on our own happiness, it ought to be us.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "cabin_fireplace",
+    "cap": "A simple question",
+    "sub": "Can people predict themselves?"
+   }
+  },
+  {
+   "say": "That assumption is built so deeply into daily life that we barely notice it. We let people choose their own careers, partners and homes because we assume they know best what will please them. A great deal of law and custom rests on that idea. So if the research showed that people were often wrong about their own future feelings, it wouldn't just be a curiosity. It would raise a rather large question about how much we should trust our own forecasts.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "living_room_day",
+    "text": "The expert on you is you",
+    "by": "Or so it seems"
+   }
+  },
+  {
+   "say": "The method for testing this is wonderfully plain, and it's worth pausing on because every study tonight uses some version of it. You ask people, before something happens, to predict how they will feel. Then, after it happens, you ask them how they feel. You compare the two. If the predicted feeling is stronger or longer than the actual one, you've found an impact bias. Plain, and a bit clever, because it uses people's own words against their own forecasts.",
+   "show": {
+    "type": "char",
+    "sprite": "A18",
+    "bg": "cafe_sunset",
+    "cap": "The method",
+    "sub": "Predict now, report later"
+   }
+  },
+  {
+   "say": "The strength of this design is that the same people answer both times, on the same rating scale. So you aren't comparing the happy to the unhappy, or one personality to another. You're comparing a person to their own earlier self. If they said they'd be at eight out of ten and they come back at five, that gap belongs to them alone. It isn't a verdict on their character. It's just what happens when a mind makes a guess.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "Why the method works",
+    "sub": "Same person, same scale"
+   }
+  },
+  {
+   "say": "By 2003, Wilson and Gilbert had gathered the evidence into a long review chapter called Affective Forecasting. They described study after study in which people overestimated how long and how hard their feelings would last after events as varied as elections, romantic breakups, and test results. It's the paper most people point to when they say that we're bad at predicting our happiness. Its picture has held up broadly, though as we'll see near the end of tonight, later researchers argued about how big the effect really is.",
+   "show": {
+    "type": "study",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "who": "Timothy Wilson and Daniel Gilbert",
+    "where": "Review, 2003, Advances in Experimental Social Psychology",
+    "what": "Summarised years of forecasting studies"
+   }
+  },
+  {
+   "say": "So the claim is more careful than a headline makes it sound. Not that we know nothing about our future feelings. Not that we're always too optimistic, since people overshoot in the gloomy direction too. The claim is that, on average, the feelings we expect from big events are bigger and longer than the ones that show up. And that this happens for reasons we can actually name, which is the good news. A mistake with a reason can be worked with.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "cap": "The weight of the word",
+    "sub": "Overestimated, not wrong"
+   }
+  },
+  {
+   "say": "So that's the shape of it. The direction is mostly right. The size and the length are the usual misses. That's our map for the evening. In the next part of the story we'll look at the cleanest early field test anyone ran, and it involved nothing grander than where students ended up sleeping.",
+   "show": {
+    "type": "stat",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "What the reviews agree on",
+    "big": "Direction",
+    "label": "Prediction of good or bad is usually right, size and length are the usual misses"
+   }
+  },
+  {
+   "say": "Marit, meanwhile, puts the kettle on. She doesn't know it yet, but the next time she thinks about the warm city, it will be a little brighter in her head than the real one could ever be. Let's see why.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "cabin_fireplace",
+    "cap": "Back to the kettle",
+    "sub": "A quiet transition"
+   }
+  }
+ ]
+}

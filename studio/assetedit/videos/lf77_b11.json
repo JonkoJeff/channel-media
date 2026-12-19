@@ -1,0 +1,215 @@
+{
+ "id": "lf77_b11",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Here's a question that has been bothering researchers for a long time. People make forecasts about their feelings all their lives. They have plenty of chances to see how wrong they were. So why doesn't the error shrink?",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "n": 19,
+    "title": "Why we don't learn"
+   }
+  },
+  {
+   "say": "Think of someone, call her Britt, who says every January that this will be the year of a great new routine. And each year, she's quite sure it will feel wonderful, and each year, by March, it hasn't gone the way she pictured. You'd think that after a few years, she'd update. And yet January comes round, and the forecast is just as bright as ever.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "A promise at New Year",
+    "sub": "The same one, every year"
+   }
+  },
+  {
+   "say": "It isn't that Britt is foolish. It's that the mind is oddly good at keeping a forecast fresh. It doesn't automatically check the new prediction against the old ones. Each time, it starts from the picture in front of it, and the picture is as bright as it ever was.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "A new year, a new forecast",
+    "by": "Hope that never learns"
+   }
+  },
+  {
+   "say": "In 2001, Wilson, Meyers and Gilbert published a paper with the hopeful title Lessons from the Past: Do People Learn from Experience That Emotional Reactions Are Short-Lived? Their finding, in brief, was disappointing. People did not seem to apply what they'd lived through to the next forecast. Past experience didn't make their predictions noticeably less extreme, at least in the situations they tested.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Timothy Wilson, Jay Meyers and Daniel Gilbert",
+    "where": "Personality and Social Psychology Bulletin, 2001",
+    "what": "Lessons from the past"
+   }
+  },
+  {
+   "say": "Part of the explanation, they argued, is that when we think about the past we remember something, but not the thing we need. We remember the event, perhaps even the feeling at its peak, but we don't remember how quickly the feeling died away. The fading is boring and gradual, and it doesn't leave much of a trace.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "One reason",
+    "sub": "We forget the pattern"
+   }
+  },
+  {
+   "say": "A clever follow-up explored another reason. If you're going to learn from a forecasting error, you need to remember what you forecast. And it turns out that we often don't, or rather that we remember wrongly.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "cap": "A second reason",
+    "sub": "We misremember our predictions"
+   }
+  },
+  {
+   "say": "In 2010, Tom Meyvis, Rebecca Ratner and Jonathan Levav published a paper called Why Don't We Learn to Accurately Forecast Feelings? How Misremembering Our Predictions Blinds Us to Past Forecasting Errors. As the title says, they found that people tended to misremember what they'd predicted, recalling forecasts closer to what actually happened than the ones they had really made.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "who": "Tom Meyvis, Rebecca Ratner and Jonathan Levav",
+    "where": "Journal of Experimental Psychology: General, 2010",
+    "what": "Why don't we learn to accurately forecast feelings?"
+   }
+  },
+  {
+   "say": "It's hindsight, applied to our own forecasts. After the event, we feel as though we'd more or less seen it coming. And if you think you predicted it well, there's no error to learn from. The experiments were fairly small and tightly controlled, so I'd treat the exact size with caution. But the idea fits well with decades of research on hindsight.",
+   "show": {
+    "type": "stat",
+    "sprite": "N01",
+    "bg": "living_room_day",
+    "title": "The heart of it",
+    "big": "Hindsight",
+    "label": "We remember being closer to right than we were"
+   }
+  },
+  {
+   "say": "How well does the idea stand up? The broad claim, that people don't update their forecasts from experience as much as they should, has appeared in a number of studies. The specific explanations, forgetting the fading and misremembering the prediction, come from a small number of papers. So I'd say the problem is well documented, and the explanations are plausible but not nailed down.",
+   "show": {
+    "type": "photo",
+    "file": "lf77_b11_01.jpg",
+    "cap": "Days crossed off in pencil"
+   }
+  },
+  {
+   "say": "There's also a third reason that goes back to what we met earlier. The experiences we remember, and use as evidence, are the unrepresentative ones.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "n": 20,
+    "title": "A third reason"
+   }
+  },
+  {
+   "say": "In 2005, Carey Morewedge and colleagues published The Least Likely of Times: How Remembering the Past Biases Forecasts of the Future. As the paper describes it, when people are asked to forecast how an event will feel, they tend to draw on the most memorable past example, which is often an extreme one, and not on a typical one. If your memory of a long commute is the day the train broke down, you'll predict that the next one will be dreadful.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Carey Morewedge, Daniel Gilbert and Timothy Wilson",
+    "where": "Psychological Science, 2005",
+    "what": "The least likely of times"
+   }
+  },
+  {
+   "say": "This should sound familiar, because it is the peak-end idea running at the forecasting stage. The best and the worst days of a kind of experience are the ones that come to mind. The dull average ones don't. And so we forecast from the extremes. When the day actually arrives, it's usually closer to the dull average. The result is a forecast that is more intense than reality, over and over.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "cap": "The pattern",
+    "sub": "The best and worst days"
+   }
+  },
+  {
+   "say": "Let's put them in one place. We forget how fast the feeling faded. We misremember what we predicted. We recall the extreme days, not the typical ones. And we start each new forecast from a fresh, vivid picture. Any one of those would make learning slow. Together, they make it very slow.",
+   "show": {
+    "type": "list",
+    "sprite": "A02",
+    "bg": "living_room_day",
+    "title": "Why the error survives",
+    "items": [
+     "We forget how fast the feeling faded",
+     "We misremember what we predicted",
+     "We recall the extreme days, not the typical ones",
+     "We start each forecast from a fresh picture"
+    ]
+   }
+  },
+  {
+   "say": "If the problem is that we don't keep track, then the cure may be to keep track. A little notebook is the simplest tool anyone has come up with. Before an event, write down, in a line, how you think you'll feel and for how long. Afterwards, write down how you actually felt a week later. It takes a minute or two. And it gives your future self something that hindsight can't change.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cabin_fireplace",
+    "cap": "Is there a way out",
+    "sub": "A very small habit"
+   }
+  },
+  {
+   "say": "It's the writing-down that does the work. Without it, hindsight edits the prediction. With it, you have your own record of how far off you were, in your own handwriting. It's a bit like a weather forecaster who actually checks the forecast against the sky.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "text": "Write the forecast down",
+    "by": "Before you know the answer"
+   }
+  },
+  {
+   "say": "It doesn't need to be an essay. A single line is enough, with a date, a prediction, a number from one to ten, and a guess about how long the feeling will last. A week or a month later, add another line, with how it actually went. After a handful of these, most people start to see a pattern in their own forecasting, and that pattern is more useful than any general advice.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "cafe_sunset",
+    "cap": "How little it takes",
+    "sub": "A line, not an essay"
+   }
+  },
+  {
+   "say": "So Britt tries it. In January she writes, \"I'll love the early mornings, and I expect to feel great every day.\" In March, a week into a bad patch, she opens the page. It makes her laugh. It also makes her gentler with herself. She'd expected too much, and the missing joy isn't a flaw in her. It was a flaw in the forecast. She adjusts the plan instead of abandoning it.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "living_room_day",
+    "cap": "Britt's notebook",
+    "sub": "A different March"
+   }
+  },
+  {
+   "say": "That's an important nuance. Seeing your forecasting errors isn't a way to scold yourself. It's a way to see what a typical person gets wrong, and to adjust the plan so it's gentler and more likely to last. Forecasts that are too grand set people up for a sense of failure. Forecasts that are about right tend to be easier to live with.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "cap": "A note about kindness",
+    "sub": "Not a punishment"
+   }
+  },
+  {
+   "say": "Marit starts a page too. At the top she writes, in pencil, \"How I think I'll feel in the new city after one month, six months and two years.\" She puts three numbers. Then she folds the page into the back of her notebook, so she can check it later, whether she moves or not. It's a small, rather solemn thing to do, and she finds she likes it.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "Marit's notebook",
+    "sub": "A page in the diary"
+   }
+  },
+  {
+   "say": "There's one more puzzle that we haven't touched. Sometimes we get the thing we wanted so badly, and it doesn't feel as good as we expected. Sometimes we want things we don't even like. That points to something deeper, a difference between wanting and liking, and it's next.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "autumn_overlook",
+    "cap": "And what about the wanting",
+    "sub": "The next puzzle"
+   }
+  }
+ ]
+}

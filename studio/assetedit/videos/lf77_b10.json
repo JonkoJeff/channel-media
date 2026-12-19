@@ -1,0 +1,203 @@
+{
+ "id": "lf77_b10",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "If your own imagination isn't a reliable guide to your future feelings, what could be? One of the most intriguing answers to come out of this field is deceptively simple. Ask somebody who's already done the thing.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "n": 17,
+    "title": "Ask someone who's been there"
+   }
+  },
+  {
+   "say": "Marit has a friend named Sunniva who moved abroad four years ago. Over coffee, Marit asks the usual questions. Is it nice? Is the weather good? And Sunniva, who is honest, says, \"The weather's lovely. The first six months I was a bit lost. Now it's just where I live. I still miss the way my mother's kitchen smells.\" That is not at all what Marit's imagination had told her. But it's worth more than any amount of daydreaming.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Marit's friend",
+    "sub": "A coffee on a Saturday"
+   }
+  },
+  {
+   "say": "This is the logic. You are trying to predict an experience. Somebody has already had that experience, and has a firsthand report of what it was like. Their report is data, and it's free of the biases that distort your imagined version. They don't have focalism about it, or immune neglect, because they've actually lived through the repair work.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "A report from the territory",
+    "by": "Better than a map"
+   }
+  },
+  {
+   "say": "In 2009, Gilbert and colleagues published a short paper in Science called The Surprising Power of Neighborly Advice. In one study, women who were about to go on a speed date were asked to predict how much they'd enjoy it. Some were given a profile of the man and a photograph. Others were given the report of another woman who'd already dated him, with her rating of how much she'd enjoyed it.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Daniel Gilbert, Matthew Killingsworth, Rebecca Eyre and Timothy Wilson",
+    "where": "Science, 2009",
+    "what": "The surprising power of neighborly advice"
+   }
+  },
+  {
+   "say": "So there were two kinds of information. One was the details of the person, the kind of thing we usually think we need. The other was a stranger's verdict, which tells you nothing about him except how it felt to be on a date with him. And you might expect the first to be more helpful, because it's rich and specific.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "The setup",
+    "sub": "Two sources of information"
+   }
+  },
+  {
+   "say": "As the paper reports, the women who had the stranger's report predicted their own enjoyment more accurately than the women who'd been given the profile. They were also, in a nice twist, confident that the profile would help them more, and when asked beforehand which they would prefer, people tended to say they would rather have the profile. Our instinct about what information we need turns out to be the wrong way round.",
+   "show": {
+    "type": "stat",
+    "sprite": "N01",
+    "bg": "living_room_day",
+    "title": "The result",
+    "big": "Better",
+    "label": "The women who read the other woman's rating predicted their own enjoyment more accurately"
+   }
+  },
+  {
+   "say": "That's the heart of it. We trust our imagination, and so we want details. But details feed imagination, and imagination is the faulty instrument. A report from someone who's been through it skips the instrument altogether.",
+   "show": {
+    "type": "photo",
+    "file": "lf77_b10_01.jpg",
+    "cap": "Two cups on a table"
+   }
+  },
+  {
+   "say": "The authors called the idea surrogation, because another person acts as a surrogate for you, and their experience stands in for your own. It seems to work best when the other person is a decent match, with a similar taste or situation, and it works worst when you suspect they're very unlike you. But the main point holds across a surprising range. Their feelings, as a rule, are better evidence than your daydream.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "cap": "How the idea is described",
+    "sub": "Surrogation"
+   }
+  },
+  {
+   "say": "How well established is it? The Science paper reported several studies, and the speed-dating one is the best known. Subsequent work from the same group and others has found similar patterns, but much of the evidence has come from the lab that proposed it, and it hasn't been the subject of many large independent replications that I'm aware of. So I'd call it promising and plausible, but not yet as settled as, say, the peak-end rule.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "autumn_overlook",
+    "cap": "How well established",
+    "sub": "A candid look"
+   }
+  },
+  {
+   "say": "It's also a rather humbling thought. If you want to know how you'll feel, your own imagination, which seems like the most direct source, may well be the weakest. The least impressive, least romantic option, a conversation with someone who's done it, might be the best.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "text": "Your imagination is the weakest source",
+    "by": "If a better one is available"
+   }
+  },
+  {
+   "say": "So why don't we do it more often? The researchers had a few ideas, and each of them is easy to recognise.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A02",
+    "bg": "living_room_day",
+    "n": 18,
+    "title": "Why we don't ask"
+   }
+  },
+  {
+   "say": "First, we believe we're different. Our situation is special, and other people's reports won't apply. Second, other people's feelings sound too ordinary, and our imagination seems richer. And third, there's a pleasure in imagining, in building the picture ourselves, that a plain report takes away. Nobody wants to be told that the sunny city will mostly feel like a city.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "title": "Why we skip the advice",
+    "items": [
+     "I'm different from them",
+     "My situation is special",
+     "Their feelings sound too ordinary",
+     "I'd rather imagine it myself"
+    ]
+   }
+  },
+  {
+   "say": "There's a fair objection here. People do differ. What Sunniva felt in a new country, Marit might not feel. A shy person and a gregarious one may experience the same move very differently. The studies suggest that, on average, another person's report beats your own imagination even when you aren't a perfect match. But the better the match, the better the guide. So choose your surrogate with some care, and ask more than one if you can.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "rooftop_dusk",
+    "cap": "A fair objection",
+    "sub": "People differ"
+   }
+  },
+  {
+   "say": "In the past, finding someone who'd lived through what you were considering could be hard. Today it's usually easy. There are people who've moved to the city you're thinking about, taken the job you're offered, or had the surgery your doctor suggests, and many of them are willing to talk about their ordinary days. Their reports are free, and mostly honest, and a lot more informative than a glossy brochure.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cafe_sunset",
+    "cap": "When surrogates are easy to find",
+    "sub": "Today, almost always"
+   }
+  },
+  {
+   "say": "When you do ask, the questions matter. Instead of asking whether someone liked it, ask what a normal week was like. What surprised them. What they'd been wrong about beforehand. What took longest to get used to. What they stopped noticing. These questions draw out the ordinary middle, which is exactly what imagination leaves out.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "cap": "Questions to ask",
+    "sub": "A short list"
+   }
+  },
+  {
+   "say": "If I had to choose one question, it would be the one that asks what you were wrong about beforehand. It does something clever. It asks the person to hand over their own forecasting error, which is the very thing you're trying to avoid. And most people can answer it at once.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "text": "What were you wrong about",
+    "by": "The best single question"
+   }
+  },
+  {
+   "say": "Dev, who still hasn't heard from the design studio, asks a former colleague who left to work freelance about what it's like. He expects tales of freedom. What he hears is, \"I loved it in the first year, then missed having people around, and I made a point of renting a desk in a shared studio.\" It's a more modest story than the one in his head, and also a more useful one.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "Dev's call",
+    "sub": "A conversation with a former colleague"
+   }
+  },
+  {
+   "say": "One more caution. A surrogate's report is evidence, not a verdict. If you hear only from the people who loved it, you'll get a skewed picture, because those who regretted a move often don't write long enthusiastic posts. Ask people who left as well as people who stayed. And remember that the point is to adjust your forecast, not to hand over the decision.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "cap": "The risk of the advice",
+    "sub": "Advice is not a verdict"
+   }
+  },
+  {
+   "say": "That leaves a puzzle. If we make these mistakes over and over, and we've had many chances to see the pattern, why don't we learn? The answer involves a clever experiment on the way we remember our own predictions, and it's next.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "cabin_fireplace",
+    "cap": "Why do we keep doing this",
+    "sub": "The next question"
+   }
+  }
+ ]
+}

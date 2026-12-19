@@ -1,0 +1,204 @@
+{
+ "id": "lf77_b09",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Here's a thing that rarely occurs to us. When you imagine your future feelings, you build the picture from your memories of past ones. If those memories are bent, then so is the forecast.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "n": 15,
+    "title": "How we remember a feeling"
+   }
+  },
+  {
+   "say": "Marit has a memory she's very fond of, a week she once spent on the south coast of a sunny country. In her mind it's a long glow. Warm light, a blue sea, a jug of cold lemonade, nobody in a hurry. She uses that memory as a template for what living by the sea would feel like. But if you could have followed her through that week with a notebook, it was a little different. There was an afternoon of sunburn, a missed bus, a stomach upset, and a rainy day.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Marit's holiday memory",
+    "sub": "A week by the sea"
+   }
+  },
+  {
+   "say": "Psychologists have known for a while that we don't remember experiences like a recording. We remember them like a summary. And the summary leans heavily on a couple of moments, the high point, and how things ended. The long, even stretches in between tend to drop away.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "We remember the shape, not the hours",
+    "by": "A trick of memory"
+   }
+  },
+  {
+   "say": "The cleanest demonstration is a rather unpleasant experiment from 1993. Volunteers put a hand in painfully cold water for sixty seconds. On another occasion, they did it again for sixty seconds, and then thirty seconds more while the water was warmed a little, so that it was still uncomfortable but slightly less so. Afterwards they were asked which of the two they'd prefer to repeat.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Daniel Kahneman, Barbara Fredrickson, Charles Schreiber and Donald Redelmeier",
+    "where": "Psychological Science, 1993",
+    "what": "When more pain is preferred to less"
+   }
+  },
+  {
+   "say": "As the paper reports, a majority chose to repeat the longer trial, the one with more total pain, because it ended on a gentler note. The memory of the end was kinder, and the memory decided the choice. It's a striking result, and the name for it is the peak-end rule.",
+   "show": {
+    "type": "stat",
+    "sprite": "N01",
+    "bg": "living_room_day",
+    "title": "What most chose",
+    "big": "Longer",
+    "label": "The trial with the extra thirty seconds, as the paper reports, was preferred by a majority"
+   }
+  },
+  {
+   "say": "A real-life version came in 1996. Redelmeier and Kahneman asked patients undergoing a colonoscopy to rate their discomfort every minute during the procedure, and again afterwards to give an overall rating. The overall ratings tracked the worst moment and the final moments, and barely tracked how long the procedure had gone on. As reported, duration hardly seemed to matter in the memory.",
+   "show": {
+    "type": "study",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "who": "Donald Redelmeier and Daniel Kahneman",
+    "where": "Pain, 1996",
+    "what": "Patients' memories of painful medical treatments"
+   }
+  },
+  {
+   "say": "How well has the peak-end rule held up? It's among the better replicated ideas in psychology, with many studies in different settings. A 2022 meta-analysis of the research, published in the Journal of Behavioral Decision Making, found support for the effect of peaks and ends on remembered feeling, though the strength varies from one situation to another, and the part about duration being ignored was less consistent. So it's a sound idea, with the edges still being measured.",
+   "show": {
+    "type": "photo",
+    "file": "lf77_b09_01.jpg",
+    "cap": "An album and a lens"
+   }
+  },
+  {
+   "say": "Kahneman called this the difference between the experiencing self and the remembering self. The experiencing self lives through the moments, one after another. The remembering self tells the story afterwards, and it's the remembering self who makes the decisions, books the holidays and takes the advice. If the story is shaped by the peak and the end, our choices will be shaped by them as well.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "cap": "Two selves",
+    "sub": "Experiencing and remembering"
+   }
+  },
+  {
+   "say": "That's a quiet worry for forecasting. We're planning the future on the basis of a story that leaves out most of what the days were really like. We pick the lemonade afternoon, and drop the missed bus.",
+   "show": {
+    "type": "quote",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "text": "We choose from the story, not the days",
+    "by": "A quiet worry"
+   }
+  },
+  {
+   "say": "There's a more specific version of this, and it has a clunky but accurate name, the retrospective impact bias.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "n": 16,
+    "title": "Remembering feelings wrongly"
+   }
+  },
+  {
+   "say": "Timothy Wilson, Jay Meyers and Daniel Gilbert suggested, in a 2003 paper called How Happy Was I, Anyway?, that people also exaggerate, when looking back, the emotional impact that a past event had. In other words, the same bias that distorts forecasts distorts memories, so that people remember feeling more intensely than they actually did. I'd treat the details as one group's finding, and a less settled one, but the idea hangs together well.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "living_room_day",
+    "cap": "Looking back with the same bias",
+    "sub": "Overstating the past"
+   }
+  },
+  {
+   "say": "It matters because of what happens next. If I remember my last move as more thrilling, or more awful, than it was, I'll use that inflated memory to predict my next one. The forecast and the memory feed each other, and the error never gets corrected. We'll look at why in a few minutes.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "Why it matters",
+    "sub": "A loop of overestimates"
+   }
+  },
+  {
+   "say": "Here's a tidy summary. Memory keeps the peak and the end. It drops the long ordinary middle. It tells a tidy story. And it's coloured by how things turned out, so a good ending makes the whole thing look better, and a bad one makes the whole thing look worse.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "How memory bends feelings",
+    "items": [
+     "It keeps the peak and the end",
+     "It drops the long ordinary middle",
+     "It tells a tidy story",
+     "It's coloured by how things turned out"
+    ]
+   }
+  },
+  {
+   "say": "Dev runs a small experiment on himself. For one week, at the end of each day, he writes down three things, one good, one bad, one dull, and gives each a score out of ten. At the end of the week, before he looks at his notes, he writes a summary of how the week went. Then he checks. His summary is cheerier than the notes, and it leaves out nearly all the dull things. The week he remembered isn't the week he lived.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "rooftop_dusk",
+    "cap": "A small trial",
+    "sub": "Dev, at the end of a day"
+   }
+  },
+  {
+   "say": "It's a nice experiment, and you could try it yourself. The point isn't that the remembered week is false. It's a true story, but a story. If Dev is trying to guess how he'd feel in the same job for a year, it matters which of the two weeks he uses as his evidence.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "text": "The week I remember and the week I lived",
+    "by": "Not always the same week"
+   }
+  },
+  {
+   "say": "Why should the end count so much? One plausible reason is that the end is the last thing in memory, and it leaves us with a feeling about the whole. Another is that endings usually mean something. They tell us how it all turned out. So a holiday with a rainy last day can sour a lovely week, and a hard week with a warm last evening can be remembered kindly.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "cafe_sunset",
+    "cap": "Why the end counts so much",
+    "sub": "A plausible reason"
+   }
+  },
+  {
+   "say": "A practical step follows. When you're deciding whether to repeat or avoid something, such as a trip, a job or a living arrangement, try to recall the ordinary hours, not just the highlights and the ending. Better still, if you can, keep a rough record while it's happening. A line a day is enough. Your remembering self is a good storyteller, but it isn't a good bookkeeper.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "cap": "How to use this",
+    "sub": "A practical step"
+   }
+  },
+  {
+   "say": "Marit digs out an old notebook from the holiday. And there it is, in her own handwriting, on the fourth day, a complaint about the heat. On the fifth, a note that the apartment was noisy. On the sixth, a sentence she'd forgotten entirely, \"Want to go home, miss my own bed.\" She laughs. It doesn't spoil the holiday. It just puts it back to its real size, which is still lovely, and not quite a template for a life.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "Marit rereads",
+    "sub": "Her old travel notes"
+   }
+  },
+  {
+   "say": "So far, the problem has been inside our own heads, in the forecasts and in the memories that feed them. The next part is about a cleverer idea. If your own imagination is a poor guide, whose guide could be better? The answer turned out to be surprisingly humble. It's other people who have already been there.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "cap": "A turning point",
+    "sub": "From past to other people"
+   }
+  }
+ ]
+}

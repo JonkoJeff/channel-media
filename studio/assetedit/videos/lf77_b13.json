@@ -1,0 +1,234 @@
+{
+ "id": "lf77_b13",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "A good science video should test its own story. So let's do that. Everything we've said tonight rests on an idea called the impact bias. What if it's partly an artefact of how we ask the questions?",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "n": 23,
+    "title": "A fair fight"
+   }
+  },
+  {
+   "say": "Over the last decade or so, a group of researchers, including Linda Levine, Heather Lench and their colleagues, argued that the evidence for a large, general impact bias is weaker than the textbooks suggest. They don't say that people forecast perfectly. They say that the neat story we've been telling, that we always overestimate, depends on how you measure it.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "The challenge",
+    "sub": "Is the bias real"
+   }
+  },
+  {
+   "say": "Their central point is about wording. In many classic studies, people are asked to predict how they'll feel about the event, and then later are asked how they feel in general. That's not quite the same question. The first is about the event. The second is about everything, the event and all the rest of life together. It's easy to see how a gap might open up.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "Depends on how you ask",
+    "by": "The core of the challenge"
+   }
+  },
+  {
+   "say": "In 2012, Levine and colleagues published a paper called Accuracy and Artifact: Reexamining the Intensity Bias in Affective Forecasting. They ran studies in which the forecast question and the later report were matched more closely, both asking about the same thing. As the paper reports, the apparent overestimation was reduced or disappeared in some of these conditions, and in some cases people actually underestimated their feelings.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Linda Levine, Heather Lench, Robin Kaplan and Mathew Safer",
+    "where": "Journal of Personality and Social Psychology, 2012",
+    "what": "Accuracy and artifact"
+   }
+  },
+  {
+   "say": "The lesson isn't that the earlier research was wrong. It's that the size of the bias, and even whether it shows up, depends on what exactly you ask. If you ask people how much they'll feel the event itself, they may be quite good. If you ask how happy they'll be overall after the event, they probably overshoot, because they forget all the other things going on. It's another way of saying that focalism is real.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "cap": "What this suggests",
+    "sub": "A more careful version"
+   }
+  },
+  {
+   "say": "Another paper from 2012, by Moira Mathieu and Samuel Gosling, has a title that gives away the point, The Accuracy or Inaccuracy of Affective Forecasts Depends on How Accuracy Is Indexed. They noted that if you ask whether people's forecasts are correlated with their later feelings, the answer is yes, reasonably well. If you ask whether the forecasts are the right size, the answer is, often not.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "who": "Moira Mathieu and Samuel Gosling",
+    "where": "Psychological Science, 2012",
+    "what": "The accuracy or inaccuracy of affective forecasts depends on how accuracy is indexed"
+   }
+  },
+  {
+   "say": "So there are two kinds of accuracy. Getting the order right, the good thing feels better than the bad thing, and getting the amount right, by how much. People are better at the first than the second. That's quite a comfortable result. It says our forecasts are useful signposts, and bad rulers.",
+   "show": {
+    "type": "stat",
+    "sprite": "N01",
+    "bg": "cabin_fireplace",
+    "title": "Two ways to be right",
+    "big": "Order and size",
+    "label": "People get the ranking right more than the amount"
+   }
+  },
+  {
+   "say": "How does the field stand? Most researchers now agree that there is an overestimation in many situations, especially for events that are very vivid, with a lot of focus on one feature. They disagree about how widespread and how large it is. The defenders, such as Gilbert and Wilson, point out that the bias has been found in dozens of studies in different settings. The sceptics say that a lot of those depend on the wording. I find both parties persuasive, and that's an honest place to be.",
+   "show": {
+    "type": "photo",
+    "file": "lf77_b13_01.jpg",
+    "cap": "A balance, level"
+   }
+  },
+  {
+   "say": "There are some other limits that deserve a mention, so you can hold all this with the right grip.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "n": 24,
+    "title": "Other limits worth knowing"
+   }
+  },
+  {
+   "say": "First, many of the studies used university students, who aren't a perfect sample of anyone. Second, many of the events were small ones, like a poster, a football game or a speed date. Third, some famous results came from one lab, and have only partly been tested by others. And fourth, the really big events in life, such as a death, a birth or a divorce, are much harder to study, and the evidence for them is more mixed.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "title": "Limits to keep in mind",
+    "items": [
+     "Many studies used students",
+     "Many events were small, like a game or a poster",
+     "Some famous results came from one lab",
+     "Big life events are harder to study"
+    ]
+   }
+  },
+  {
+   "say": "It's a reasonable worry that small laboratory events have been used to make claims about the big events in a life. A speed date is not a marriage. The authors know this, and a few of them have tried to follow people through real life events, with results that are broadly supportive but messier.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "text": "Small events, big claims",
+    "by": "A fair word of warning"
+   }
+  },
+  {
+   "say": "So what can we say with some confidence? When people predict how a vivid event will affect them, the prediction is usually in the right direction. The size and the length are often overestimated, particularly for events where attention is focused on one feature and where recovery processes are likely to kick in. But the bias isn't universal, it can be reduced by how you ask, and in some situations people underestimate.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "cap": "The big picture",
+    "sub": "What we can say"
+   }
+  },
+  {
+   "say": "Does the practical advice we've met tonight survive this challenge? Mostly, yes, because the advice is cheap and sensible even if the effect is smaller than the biggest claims. Picture an ordinary day. Don't decide at your lowest. Ask someone who's been there. Close the loop. Write down your forecast. None of these depend on the bias being huge. They just depend on it being sometimes real.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cabin_fireplace",
+    "cap": "Does the practical advice survive",
+    "sub": "The honest answer"
+   }
+  },
+  {
+   "say": "That's actually a good test for advice in general. Ask whether it still pays off if the effect is only half as large as the headline. A diary costs a few minutes. Asking a friend costs a coffee. Even if the effect is small, the advice is cheap enough to be worth the bet.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "text": "Cheap advice, even if the effect is small",
+    "by": "A decent bet"
+   }
+  },
+  {
+   "say": "Dev's phone buzzes at breakfast. It's the design studio, with a proper answer this time, and it's a yes. A year ago, he'd have imagined this as a moment of pure triumph. What he actually feels is a warm pleasure, mixed with a rush of practical worries. Where will he sit? Will he like his new colleagues? How will he get there? It's a very good morning, and also an ordinary one.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "Dev gets an email",
+    "sub": "An answer at last"
+   }
+  },
+  {
+   "say": "He catches himself doing the diary exercise without being asked. The great news is real, and the day still has dishes in it. And with a sense of mild surprise he realises he's rather glad of that. A day with dishes in it is a day that's still his own.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "What he notices",
+    "sub": "The diary of an ordinary day"
+   }
+  },
+  {
+   "say": "One lesson from the sceptics is worth keeping. Hold the science loosely. We've told you about studies, and several of them were small. Others have been challenged. That's how science is supposed to feel when it's working, with claims being tested and sized and sometimes cut down. Wisdom is not in picking a side, but in knowing how firmly each idea is held.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "cabin_fireplace",
+    "cap": "A lesson from the doubters",
+    "sub": "Hold it loosely"
+   }
+  },
+  {
+   "say": "And so to Marit. It's spring now, the box in the cupboard has been joined by a bag of travel notes, and she has done everything she said she would. She's talked to Sunniva and two other friends who moved. She's checked her imagined Tuesday against a real week in the city, which she spent on a cheap visit in a rainy month. She has her pencilled forecast folded in a notebook. Now comes the part the research can't do for her.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "cap": "And Marit",
+    "sub": "Time for a decision"
+   }
+  },
+  {
+   "say": "That's perhaps the most important thing to say about all of this. These studies can't tell Marit whether to move. They can only improve the question she's asking, from will I be happy there, to what will my ordinary days be like, and how much do I trust my own picture of them. The decision belongs to her. What the research offers is a clearer view of the guess.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "The science can't decide for her",
+    "by": "It can only improve the question"
+   }
+  },
+  {
+   "say": "It's worth pausing on how unusual this is. Two groups of researchers disagree about the size of an effect, and they do it in print, with data, and each side tightens its methods because of the other. That back and forth is slow and a little untidy, and it's exactly how a field gets closer to the truth. The disagreement about the impact bias has made the research better, with more careful questions and clearer wording.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "A note on how science sorts itself out",
+    "sub": "Slowly, and in public"
+   }
+  },
+  {
+   "say": "When experts disagree, the practical move is to use the overlap. Both sides agree that focusing on one feature inflates its imagined impact. Both agree that wording matters. Both agree that asking people who've been through something is wise. You can act on all of that without waiting for the argument to end.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "cap": "What you can do with a disagreement",
+    "sub": "Use the overlap"
+   }
+  },
+  {
+   "say": "In the next part, we'll gather up the main ideas into a short list, and find out what Marit did. And then we'll wind the evening down together, slowly, which is a better way to end a video about happiness than another list of tips.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "cabin_fireplace",
+    "cap": "Next, the takeaways",
+    "sub": "A summary"
+   }
+  }
+ ]
+}

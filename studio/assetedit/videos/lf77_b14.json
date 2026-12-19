@@ -1,0 +1,220 @@
+{
+ "id": "lf77_b14",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Let's gather the evening into something you can carry. Not a list of rules, but a handful of ideas that seem to hold up, along with how firmly each one is held.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "n": 25,
+    "title": "Takeaways"
+   }
+  },
+  {
+   "say": "Here they are in one place. We often overestimate how big and how long our feelings will be. We picture the event and forget the week around it. The mind repairs itself faster than we expect, though not for everything. Closed choices tend to feel better than open ones. And somebody who has been there is often a better guide than our own imagination.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "title": "What the research suggests",
+    "items": [
+     "We often overestimate how big and how long feelings will be",
+     "We picture the event and forget the week around it",
+     "Our mind repairs itself faster than we expect",
+     "Closed choices tend to feel better than open ones",
+     "Someone who's been there is often a better guide than our imagination"
+    ]
+   }
+  },
+  {
+   "say": "If you wanted a single sentence, it might be this one. Picture the week, not the postcard. Whenever you find yourself imagining a future feeling, ask what an ordinary Tuesday in that future would be like, and see whether your forecast survives.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "Picture the week, not the postcard",
+    "by": "One sentence to keep"
+   }
+  },
+  {
+   "say": "A quick scorecard, to be honest about confidence. The idea that we overestimate the length of bad feelings, and the idea that people adapt, are well supported, with limits. The empathy gap, the peak-end rule and the benefits of closing a choice are reasonably well supported. Surrogation is promising but needs more independent testing. And the size of the impact bias overall is still being argued over.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "cap": "How firm is each idea",
+    "sub": "A fair scorecard"
+   }
+  },
+  {
+   "say": "If there's one thing both sides agree on, it's that how you ask the question changes the answer. That's a useful habit of mind in itself. When someone asks you how you'll feel, ask yourself, about what exactly, and compared with what?",
+   "show": {
+    "type": "stat",
+    "sprite": "N01",
+    "bg": "living_room_day",
+    "title": "The one thing everyone agrees on",
+    "big": "Wording",
+    "label": "How you ask the question changes how big the bias looks"
+   }
+  },
+  {
+   "say": "And so, what did Marit do? She didn't buy a one-way ticket. She asked her employer whether she could try working from the library of a partner university in that city for three months, starting in the grey of November. They said yes, to her surprise. She rented a small room near the sea, packed a suitcase and a small plant, and went.",
+   "show": {
+    "type": "photo",
+    "file": "lf77_b14_01.jpg",
+    "cap": "An open suitcase"
+   }
+  },
+  {
+   "say": "The first weeks were very much what Sunniva had described. A bit lost. Tired of living out of a suitcase. A lot of administrative errands in a language she half spoke. The sun was out, and she noticed it perhaps twice a day, which was exactly twice more than she noticed the grey at home. It was nice. It wasn't a transformation.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "rooftop_dusk",
+    "cap": "The first weeks",
+    "sub": "Mostly ordinary"
+   }
+  },
+  {
+   "say": "What she hadn't forecast was something small. A woman in the café downstairs who learned her order, and then her name. A cat that sat on her windowsill. A Sunday walk that took her along the harbour and made her think, for no reason at all, about her mother's kitchen, and smile. Not one of these things was on her list. They were the ones that turned the city from a postcard into a place.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "The surprise",
+    "sub": "What she hadn't forecast"
+   }
+  },
+  {
+   "say": "She sent Sunniva a message. \"The lemon tree is fine. The woman in the café who knows my name is better.\" It's a sentence that no forecast, however careful, would have produced in advance. And it's the kind of thing that you only find by going, or by asking someone who went.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "text": "The lemon tree was fine",
+    "by": "The café woman was better"
+   }
+  },
+  {
+   "say": "At the end of three months, Marit checked her folded page. She'd predicted a seven out of ten after one month. She'd actually been closer to five. She'd predicted nine after six months, which she couldn't test yet. But the gap between the picture and the place made her laugh, and then made her think. Not a bit disappointed, she decided to stay on, for a year, with the simple, un-glamorous aim of finding out.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "cabin_fireplace",
+    "cap": "Three months later",
+    "sub": "A quiet decision"
+   }
+  },
+  {
+   "say": "Notice what's different. She didn't decide because the picture was perfect. She decided because she'd tested the small version, heard from people who'd been there, checked her forecast against an ordinary week, and given herself a rough way to compare. The choice might still turn out well or badly. But it was made with her eyes open, and that's all we can ask of a decision.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "rooftop_dusk",
+    "cap": "A different kind of decision",
+    "sub": "Made with open eyes"
+   }
+  },
+  {
+   "say": "In practical terms, if you're facing a big choice, a decent routine might look like this. Picture an ordinary day on the other side. Ask two people who've done it, and ask what they were wrong about. Try a small version first. Wait until you're rested and fed. Write down your forecast. And then decide, and close the loop, rather than carrying the question around.",
+   "show": {
+    "type": "list",
+    "sprite": "A02",
+    "bg": "living_room_day",
+    "title": "If you're facing a big choice",
+    "items": [
+     "Picture an ordinary day there",
+     "Ask two people who've done it",
+     "Try the small version first",
+     "Wait until you're rested and fed",
+     "Write your forecast down",
+     "Then decide, and close the loop"
+    ]
+   }
+  },
+  {
+   "say": "When friends ask Marit what she learned, she never mentions a study. She says three things. That the lemon tree was the least of it. That the first month was harder than the picture. And that she wishes she'd asked Sunniva one more question, about the second winter. It's not a scientific summary, but it fits the evidence rather well. Things were smaller at first, and then larger in ways nobody had listed.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "What Marit tells her friends",
+    "sub": "A short list"
+   }
+  },
+  {
+   "say": "There's a gentler thought for the days when something has gone wrong and you can't see past it. Your mind is, in all likelihood, already at work in the background, explaining, softening and reshaping. You won't feel exactly as you feel now. That isn't a promise that everything fades, and it doesn't ask you to hurry. It's just a note that the person you'll be in a few months is likely to be better equipped than the one you can picture right now.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "cap": "And for the hard days",
+    "sub": "A gentler thought"
+   }
+  },
+  {
+   "say": "It's a rather hopeful result, if you hold it kindly. We picture ourselves in the future as still photographs, frozen at the first moment after the event. In reality, we're moving pictures. We go on. We find things to like, and things to do, and people to talk to, that the still photograph never had room for.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "text": "You're not a still photograph",
+    "by": "You're someone who changes"
+   }
+  },
+  {
+   "say": "Dev's first week at the design studio is mostly spent finding out where the kettle is. By Friday, he's in a mild argument about fonts. It isn't the glowing future he imagined, and it's better than the grey one he feared. He notes, with some amusement, that by lunchtime on Thursday, he'd forgotten to feel grateful. It's how it goes. The good thing becomes the ordinary thing, and then it becomes your life.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "cap": "Dev, a week later",
+    "sub": "Settling in"
+   }
+  },
+  {
+   "say": "There's one more habit that falls out of all this, and it's a gentle one. Once a week, perhaps on a Sunday, ask yourself how the week actually felt, not just the highlights. Then look at what you'd predicted about it on the Monday. You're not hunting for mistakes. You're getting to know the person who makes your forecasts, and what that person tends to hope for, and tends to fear.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "cap": "One more habit",
+    "sub": "A weekly check"
+   }
+  },
+  {
+   "say": "And a word on the sunny side. Everything we've said about overestimating bad feelings holds for good ones too, and that can be a quiet relief. You don't have to feel as glad as you expected when the good thing arrives, and the flatness isn't a failure of gratitude. It's the mind getting used to the news. A good thing can be fully welcome and still be ordinary by Thursday.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "cap": "A word on the sunny side",
+    "sub": "Where good news is concerned"
+   }
+  },
+  {
+   "say": "That's worth saying out loud, because many people feel guilty when a long-awaited thing feels smaller than expected. They think they ought to be happier. The research says what you'd probably guess. It's usual. A good thing can be welcome and ordinary, both at once, and it's still good.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "text": "Welcome, and ordinary",
+    "by": "Both are true"
+   }
+  },
+  {
+   "say": "That's most of what we set out to explore tonight. And now, if you're still with us, we'll slow everything down. There's no forecast to make for the next little while, and nothing to predict. We'll spend the rest of the evening quietly, in the present, which, as it happens, is the one place where nobody has ever had to guess how it feels.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "cabin_fireplace",
+    "cap": "The end of the evening",
+    "sub": "Slowly"
+   }
+  }
+ ]
+}

@@ -9,3 +9,4 @@ Rule: every new long video changes at least ONE thing (voice, thumbnail, B-roll,
 | lf76 | quote cards carry a full sentence instead of only a title | avg view duration vs lf72-lf75 | running (airs 21 Dec) |
 | rel315 | 21 new pins on top of 25 reused ones | avg view duration vs rel310-rel313 | running (airs 21 Dec) |
 | lf77 | every classic study states its replication status inside the story (F10 format) | avg view duration vs lf74-lf76 | running (airs about 22 Dec) |
+| rel316 | 15 new stills (monks in the forest, Indian sword, Taxila walls) on top of 28 reused ones | avg view duration vs rel311-rel315 | running (airs 22 Dec) |

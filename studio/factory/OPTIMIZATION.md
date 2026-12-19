@@ -8,3 +8,4 @@ Rule: every new long video changes at least ONE thing (voice, thumbnail, B-roll,
 | rel314 | 37 hand-checked public-domain pins matched to the narration (incl. the Bharhut Jetavana medallion) instead of the same 8 stills used since rel301 | avg view duration vs rel310-rel313 | running (airs 20 Dec) |
 | lf76 | quote cards carry a full sentence instead of only a title | avg view duration vs lf72-lf75 | running (airs 21 Dec) |
 | rel315 | 21 new pins on top of 25 reused ones | avg view duration vs rel310-rel313 | running (airs 21 Dec) |
+| lf77 | every classic study states its replication status inside the story (F10 format) | avg view duration vs lf74-lf76 | running (airs about 22 Dec) |

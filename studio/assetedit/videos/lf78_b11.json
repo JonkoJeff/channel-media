@@ -1,0 +1,159 @@
+{
+ "id": "lf78_b11",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Before we go on, a fair fight. Everything we've said so far comes from a field that has had a hard decade, and a thoughtful viewer should ask how much of it can be trusted. Let's do that properly, and list what's solid, what's shaky, and what's simply not known.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "n": 13,
+    "title": "A fair fight"
+   }
+  },
+  {
+   "say": "The first worry is replication. We've seen that the hill result did not replicate in three tries by independent teams, and that the ego-depletion idea behind some of the concealment work has been shaken by large replication projects. The white bear rebound has been found less consistently than its reputation suggests. And the footsie study is a small, old study that's rarely been repeated. That's a lot of caution. It means that several of the most memorable findings in this field should be held loosely.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "The first worry",
+    "sub": "Replication"
+   }
+  },
+  {
+   "say": "The second worry is that much of the best recent evidence is self-report. People tell researchers how often they think about secrets, and how they feel. That's a reasonable way to study thoughts, since it's hard to study them any other way, but it means the numbers reflect what people say about their minds, and not a direct measurement. People can be mistaken about how often they think about things, and they may answer in line with what they believe the researchers want to hear.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "The second worry",
+    "sub": "Self-report"
+   }
+  },
+  {
+   "say": "The third worry is the arrow of cause. People who think often about their secrets also report lower well-being. But a low mood makes people ruminate, so it may be partly that low mood leads to more thinking about secrets, and not only the other way around. The researchers have tried to sort this out with repeated measures, experiments, and statistical controls, and the pattern holds up reasonably. Still, nobody can run a perfect experiment, and it would not be ethical to give people harmful secrets for years.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "attic_rain",
+    "cap": "The third worry",
+    "sub": "Correlation"
+   }
+  },
+  {
+   "say": "It's a habit worth keeping, with any popular psychology. A plausible story is the beginning of an inquiry, and not the end of one. The idea that secrets are heavy because of the way the mind keeps returning to them is plausible, supported by several kinds of evidence, and in line with other work on rumination. That makes it a reasonable working picture. It doesn't make it a law.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "rooftop_dusk",
+    "text": "Plausible is not the same as proven",
+    "by": "A good habit for any psychology"
+   }
+  },
+  {
+   "say": "The fourth worry is about who was studied. Many studies in this area used university students, or people who volunteered to take part in online surveys, largely in the United States and Europe. Some used much more varied groups, which is a good sign. But the experience of secrecy may vary a great deal between cultures, where the rules about family, privacy, honour and disclosure can be very different. A secret that feels shameful in one setting may feel ordinary in another.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "The fourth worry",
+    "sub": "Who was studied"
+   }
+  },
+  {
+   "say": "So here's an honest statement of the gap. We know a good deal about secrets in the societies where most of the psychology has been done. We know much less about how things differ elsewhere. A researcher who claimed that the weight of secrets is exactly the same everywhere would be going beyond the evidence. And a researcher who claimed that it was entirely different would be doing the same. The truthful answer is, we'll know more when more people have looked.",
+   "show": {
+    "type": "stat",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "The cultural question",
+    "big": "Open",
+    "label": "Much less is known outside Western samples"
+   }
+  },
+  {
+   "say": "Despite all this, some things survive. Nearly everyone has secrets. People who think about their secrets a lot tend to feel worse. Shame seems to keep secrets closer than guilt does. Forcing a thought out of the mind is a poor strategy, and acceptance seems a better one. And talking to a responsive person, or writing, tends to help a little on average. These aren't dramatic. But they come from different laboratories, using different methods, and they point roughly the same way.",
+   "show": {
+    "type": "char",
+    "sprite": "A18",
+    "bg": "living_room_day",
+    "cap": "What survives all four worries",
+    "sub": "Some solid ground"
+   }
+  },
+  {
+   "say": "A small average effect, such as the one in the writing studies, can still matter. If a simple, cheap exercise helps a little on average, and a lot for some people, and does very little harm for most, it may be worth trying, as long as you don't expect a miracle. Psychology has often been guilty of overselling. The honest alternative isn't to say nothing works. It's to say that most things work a bit, for some people, some of the time.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "cap": "A word on effect sizes",
+    "sub": "Small can still matter"
+   }
+  },
+  {
+   "say": "So how should you hold all this? Lightly, and with curiosity. Take the findings as maps, not as territory. They can point to places worth looking, and ideas worth trying, while leaving you free to notice what's true for you. If an idea from tonight helps, keep it. If it doesn't, drop it. Your own experience of your own mind is also evidence, and no study can replace it.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "rooftop_dusk",
+    "cap": "What a good viewer does",
+    "sub": "Hold it lightly"
+   }
+  },
+  {
+   "say": "Ines, reading about the doubts, finds them oddly comforting. She'd half expected an authoritative lecture on how she ought to live. Instead, she finds a field that says, we don't know everything, and here's what looks likely. It's easier to trust a source that tells you where it's unsure. And she notices that her own situation, a particular secret, in a particular family, over a particular number of years, is something no study could fully predict.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "living_room_day",
+    "cap": "Ines reads the doubts",
+    "sub": "And likes them"
+   }
+  },
+  {
+   "say": "It's an important point. Research describes groups. It says that, on average, such and such tends to happen. It can't say what will happen to one particular person, with one particular family. That's why good advice about secrets, whether from a friend, a counsellor or a book, always has to be adapted to the person. The research gives the outline. The detail is yours.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "text": "A study describes crowds; you are one person",
+    "by": "Use both"
+   }
+  },
+  {
+   "say": "It's also worth saying that the researchers in this area have been unusually open about the problems. Slepian, whose work we've followed for much of the evening, has been part of the conversation about replication, and others have tested his work and published the results, including the ones that didn't confirm it. That's how a science should behave, and it's one of the reasons it's worth listening to what survives.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "One more thing",
+    "sub": "The humility of the field"
+   }
+  },
+  {
+   "say": "So here's where we stand. The vivid claims have mostly not survived. The quieter claims, about thoughts returning, about shame, about the value of a responsive listener, have a good deal of support. And the practical ideas, like writing, acceptance and setting a time, are reasonable, low-risk and modest in their effects. That's a more modest summary than a headline would give. But it's one you can lean on, because it's honest about its edges.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "The state of play",
+    "sub": "Where we stand"
+   }
+  },
+  {
+   "say": "Now let's go back to the human side. Because behind every piece of this research are people, and the thing that research can't capture is what it feels like, over years, to carry something and then to put it down. For that, we'll turn to Ines once more, and to what happens when she makes a small decision.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "cap": "Next",
+    "sub": "Back to the human stories"
+   }
+  }
+ ]
+}

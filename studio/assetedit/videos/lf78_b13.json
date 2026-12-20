@@ -1,0 +1,173 @@
+{
+ "id": "lf78_b13",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Let's gather the evening into something you can carry. Not a list of orders, but a set of ideas, each with the honest strength of its evidence beside it. First, the findings, and then the practice.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "n": 15,
+    "title": "Takeaways"
+   }
+  },
+  {
+   "say": "These are the claims that come from several teams and several methods, and that most researchers in the area would accept. They're modest, and they leave room for lots of variation between people. But they're a reasonable foundation.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "What the research says",
+    "items": [
+     "Fairly well supported"
+    ]
+   }
+  },
+  {
+   "say": "Each of these has either failed to replicate, been tested only in small studies, or been overstated by popular retellings. They can still be useful as metaphors. They shouldn't be taken as facts. If you've heard one of them stated confidently, you now know that the confidence was a bit ahead of the evidence.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "title": "What the research says",
+    "items": [
+     "Shaky or unproven"
+    ]
+   }
+  },
+  {
+   "say": "If the weight of a secret lives in the returning, the first useful step is to notice it. When your mind goes back to the thing, what time is it, where are you, what were you doing? Many people find that the returns have patterns, such as the commute, the shower, the quiet before sleep. Knowing the pattern turns something that feels random into something you can plan for, and that, in itself, can make the thought less alarming.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "The first takeaway",
+    "sub": "Notice the returning"
+   }
+  },
+  {
+   "say": "Our second takeaway is about the voice you use with yourself. If shame holds a secret close, then self-criticism may keep it closer. Speaking to yourself as you'd speak to a friend with the same secret isn't indulgence. It's a way of loosening the grip that shame has. It doesn't mean you excuse what needs repair. It means you treat the person who did it as someone worth being kind to.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "The second takeaway",
+    "sub": "Be kind about the thought"
+   }
+  },
+  {
+   "say": "This is one of the simplest things in the video, and one of the hardest. Many people find it easier to be kind to others than to themselves. If you try it, you don't have to believe it at first. You can say it the way you'd say lines in a play. Often, belief follows the practice, and not the other way round.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "rooftop_dusk",
+    "text": "A kind voice loosens a tight thought",
+    "by": "Say it as you would to a friend"
+   }
+  },
+  {
+   "say": "The third is the most researched. Give the secret words, somewhere safe. A notebook, a private document, a voice memo, a letter you won't send. It doesn't need to be well written. It doesn't need to be long. A few sessions of fifteen or twenty minutes is the pattern used in most studies. And if it makes you feel low for a short time, that's normal. If it makes you feel worse for long, or brings up something you can't manage, stop and seek help.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "cap": "The third takeaway",
+    "sub": "Give it words"
+   }
+  },
+  {
+   "say": "The fourth is to choose a listener with care. Someone who's kept confidences, who listens before reacting, and who isn't too tangled up in the secret. It could be a friend, a mentor, a counsellor, a doctor, or a trained helpline. It's fine to start with a small piece, and to say what kind of response you want. The research says that who you tell matters at least as much as whether you tell.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "cap": "The fourth takeaway",
+    "sub": "Choose a listener"
+   }
+  },
+  {
+   "say": "The fifth is to decide something. Even a decision to wait, with a date to look again, tends to calm the circling. The worst place to be is the undecided middle, with a question that comes up fifty times a day. Give the question an answer, even a temporary one, and let the mind put it down.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "living_room_day",
+    "cap": "The fifth takeaway",
+    "sub": "Decide something"
+   }
+  },
+  {
+   "say": "The sixth is a counterweight. Keep what's yours. Privacy is not a flaw. A life with some private rooms is a normal, healthy life. You don't need to tell everyone everything, and you don't owe your past to anyone who hasn't earned it. The goal isn't no secrets. It's no secrets that are heavy for no reason.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "cap": "The sixth takeaway",
+    "sub": "Keep what's yours"
+   }
+  },
+  {
+   "say": "If you want one number to remember, it might be this. The largest review of writing about difficult experiences covered 146 studies, and found a small, positive average effect. It's a reminder that most things in psychology work a bit, not a lot, and that small, cheap, safe steps are worth taking even when they're not miracles.",
+   "show": {
+    "type": "stat",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "title": "The numbers worth remembering",
+    "big": "146",
+    "label": "Studies in the largest review of expressive writing, with a small average benefit"
+   }
+  },
+  {
+   "say": "The seventh is to know when to reach for help. If a secret is tied to something that frightens you, that harms you or someone else, that comes with threats, that you can't stop thinking about, or that is tangled up with low mood, anxiety or thoughts of harming yourself, speak to a trained person. A doctor, a counsellor, a helpline, or emergency services in your country. That isn't a last resort. It's the sensible first step for anything that's too heavy to carry alone.",
+   "show": {
+    "type": "char",
+    "sprite": "A18",
+    "bg": "living_room_day",
+    "cap": "The seventh takeaway",
+    "sub": "Know when to get help"
+   }
+  },
+  {
+   "say": "That might be the most hopeful thing in the research. A secret isn't a life sentence. It's a thought, with a story around it, held in a particular way. The thought may not disappear, and the story may stay true. But the way you hold it, how often it returns, how kindly you answer, and who you share it with, can change. And with those changes, the weight can change too.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "text": "A secret is a thought, not a sentence",
+    "by": "It can change shape"
+   }
+  },
+  {
+   "say": "Ines, one Sunday in March, takes the shoebox down from the shelf. She opens it. Inside are a half-finished essay, a course timetable, a letter from the university, and a small photograph of a laughing group of students. It's a smaller box than it looked from the bottom of the wardrobe. She sits on the bed for a while, and she doesn't feel dramatic. She feels like someone who has looked at something at last.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "rooftop_dusk",
+    "cap": "A last look at the shelf",
+    "sub": "Ines and the box"
+   }
+  },
+  {
+   "say": "That afternoon she rings Carla. She doesn't tell her all of it. She says she has something she'd like to talk about, and would Carla like to come for a walk on Saturday. Carla says yes, of course, and asks if everything is all right. Ines says, \"I think so. I'd just like to tell you something.\" It's a short call. It leaves her hands shaking, and her heart feeling oddly clear.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "The phone call",
+    "sub": "A small step"
+   }
+  },
+  {
+   "say": "We'll leave Ines there, at the edge of a conversation that hasn't happened yet. The research can't tell us how it will go. What it can tell us is that she's done something that makes the weight lighter: she's looked, she's decided, and she's chosen a listener. The rest is between her and her sister. And that, perhaps, is as it should be.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "cap": "We'll leave her there",
+    "sub": "At the edge of the conversation"
+   }
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "id": "lf78_b01",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Imagine a woman called Ines. She's thirty-nine, she works as a nurse on a busy ward, and she is very good at her job. Her colleagues like her, her family is proud of her, and on the top shelf of her wardrobe there is a shoebox she hasn't opened in six years. Inside it is something she has never told anyone: before she trained as a nurse, she started a degree she was meant to finish, left it in her second year, and let everyone believe she had graduated. Nobody has ever asked to see the certificate. Nobody ever will. And still, about once a day, usually at an odd moment, she thinks of the box.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "The box on the shelf",
+    "sub": "Ines, an imagined nurse"
+   }
+  },
+  {
+   "say": "Here's what Ines finds strange. The secret weighs nothing. It's a few sentences, a fact about the past, a piece of paper in a box. And yet, when it comes into her mind, she feels it somewhere in her chest and shoulders, almost like carrying a bag she can't put down. If you've ever kept something to yourself, a surprise, a mistake, a feeling, a piece of news, you may know exactly what she means. Tonight's question is simple. Why does keeping a secret feel so heavy?",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "An odd kind of weight",
+    "sub": "Light as paper, heavy as a stone"
+   }
+  },
+  {
+   "say": "It's a good question because the obvious answers don't quite work. A secret isn't a task, like a pile of laundry. It doesn't take up space. It doesn't cost money. Yet people describe secrets in the language of lifting and carrying, of burdens and weights and things that are weighing on them. Is that only a figure of speech, or is something real going on in the mind, and perhaps even the body? Psychologists have spent decades trying to find out, and the answer turns out to be more interesting than either guess.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "The heaviest thing in the room can weigh nothing",
+    "by": "A thought is not a stone"
+   }
+  },
+  {
+   "say": "We'll look at the research on secrecy, from some famously playful experiments to some very large surveys. We'll meet a study that put people's secrets next to a steep hill, a famous experiment about a polar bear, and a project that collected thousands of real secrets from thousands of people. And we'll say, honestly, which of these findings have held up well, and which have been challenged.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Tonight, we'll explore",
+    "items": [
+     "How common secrets are",
+     "The idea of a physical burden",
+     "Thoughts we try not to think",
+     "Why secrets keep coming back",
+     "The effort of hiding",
+     "Shame, guilt and the hidden self",
+     "Writing it down",
+     "Telling one person",
+     "Not every secret is a burden",
+     "What helps"
+    ]
+   }
+  },
+  {
+   "say": "Before we begin, a word about how we tell this. Psychology has had a difficult few years, and some famous results didn't hold up when other laboratories tried them again. So when we meet a classic study tonight, we'll tell you how it has fared. Some have stood up well. Some have only partly. And one of the most famous secrecy experiments, as you'll hear, has not been replicated. You deserve to know which parts are solid ground, and which are still arguments.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "cap": "How this video works",
+    "sub": "Honest notes first"
+   }
+  },
+  {
+   "say": "One more note. Some of tonight's research touches on painful things, such as shame, illness and discrimination, and we'll handle them with care. This is a video for learning. It isn't medical advice or therapy, and if a secret is hurting you, or if you are in any danger, the right person to talk to is a professional or someone you trust in real life. Ines, and the other people you'll meet, are invented, so they can't mind us walking around inside their heads.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "living_room_day",
+    "cap": "Not therapy",
+    "sub": "A small note"
+   }
+  },
+  {
+   "say": "Let's start by being clear about what we mean, because the word covers more ground than you might think.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A02",
+    "bg": "cabin_fireplace",
+    "n": 1,
+    "title": "What counts as a secret"
+   }
+  },
+  {
+   "say": "In the research, a secret is usually defined quite simply. It's something you are intentionally keeping from one person, or from several people, or from everyone. That last part matters. A secret isn't just a private thought. You may have a thousand private thoughts today that nobody hears, and none of them feel like secrets. A secret has a shape. There's a fact, and there is at least one person it's being kept from, and you know both of those things.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "A working definition",
+    "sub": "Something kept from someone"
+   }
+  },
+  {
+   "say": "You could put it like this. A secret is a private thing that has a particular someone on the outside of it. A person who is fond of baking might have a private love of lemon cake. That isn't a secret. But the moment they've told their family they dislike cake, and now have to eat it in the kitchen at midnight, it has become one. The thing hasn't changed. What changed is that there is now a person it must be kept from.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "text": "A secret has an audience it is kept from",
+    "by": "That's what makes it a secret"
+   }
+  },
+  {
+   "say": "So back to the box on Ines's shelf. She doesn't think of it as a heavy object. She thinks of it as a fact she's managing. Each family dinner, each mention of university, each time someone says, \"you must have had such a hard degree,\" she does a small, quick bit of steering, and then the conversation moves along. It takes a second. It happens hundreds of times a year. We'll come back to that arithmetic.",
+   "show": {
+    "type": "photo",
+    "file": "lf78_b01_01.jpg",
+    "cap": "A box on a shelf"
+   }
+  },
+  {
+   "say": "The first thing the research tells us is that Ines is far from alone. If anything, she's typical. When psychologists ask large groups of people about their secrets, almost everyone has some. Not just the dramatic ones you might imagine from a film. The usual kind. A small lie that grew. A private ambition. A thing they're embarrassed about. A feeling for someone they've never said out loud. Most of us are walking around with at least a few.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "The first thing to notice",
+    "sub": "Secrets are not rare"
+   }
+  },
+  {
+   "say": "It's worth saying plainly, because it helps. Having secrets isn't a mark of a secretive or a dishonest person. Researchers who study this treat it as a normal feature of social life, a bit like having a private bedroom in a shared house. We all draw lines around parts of ourselves, and we all decide, again and again, who gets to see what. The interesting questions are about what those lines cost us, and when they are worth it.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "Ordinary and almost universal",
+    "sub": "Not a sign of a bad character"
+   }
+  },
+  {
+   "say": "Let's separate two things that tend to get mixed up. One is the cost of actually concealing a secret when someone is in front of you: the quick, careful steering of a conversation. The other is the cost of carrying a secret around when no one is there at all: the thinking about it, at the sink, on the bus, in bed. Ines does both. And one of the surprises of recent research is which of those turns out to matter more. We'll get there, but we'll earn it first.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cabin_fireplace",
+    "cap": "Two sorts of burden",
+    "sub": "The telling and the keeping"
+   }
+  },
+  {
+   "say": "Here's a hint of the puzzle. You might expect secrets to feel heaviest when you're with the people you're hiding them from. That's when you have to act, after all. But many people find the opposite. The secret weighs most in the quiet moments, when nobody is asking anything. As if the hiding were one thing and the weight were another. Keep that in mind. It's the thread we'll be following all evening.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "attic_rain",
+    "cap": "A small puzzle",
+    "sub": "Why alone is the hard part"
+   }
+  },
+  {
+   "say": "So that's the question in a sentence. Why does something with no weight feel so heavy? We'll look at it from several angles: how the body seems to join in, how the mind keeps returning to what it's told to avoid, how effort builds up in hiding, and what different kinds of secrets do to us. And at the end, we'll look at what seems to help, with the caution that the evidence for some of it is smaller than the headlines.",
+   "show": {
+    "type": "stat",
+    "sprite": "N01",
+    "bg": "living_room_day",
+    "title": "The question",
+    "big": "Why",
+    "label": "Why does something with no weight feel so heavy"
+   }
+  },
+  {
+   "say": "Ines is washing a mug at the sink, and the radio mentions a university graduation ceremony somewhere in the north. She doesn't react. Her face doesn't move. But her mind has already gone up the stairs, along the landing, and opened the wardrobe door. It's gone in an instant, and she doesn't even notice it. That moment, small as it is, is what the rest of this evening is about.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "cap": "Ines at the sink",
+    "sub": "A small moment"
+   }
+  },
+  {
+   "say": "But first, a little perspective. The weight of a secret may feel like a modern, private, personal thing. It's actually one of the oldest human experiences we have records of.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N01",
+    "bg": "rooftop_dusk",
+    "n": 2,
+    "title": "A very old habit"
+   }
+  },
+  {
+   "say": "Ancient writers, in many cultures, describe people struggling with things they couldn't say. Religious traditions built whole practices around confession and the setting down of burdens. Stories in nearly every language feature a character who cannot sleep because of what they know. None of that proves anything about the mind, of course. But it does suggest that the experience of a secret feeling heavy isn't an accident of one culture or one century. It's a very widely shared human report.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "autumn_overlook",
+    "cap": "Secrets in every era",
+    "sub": "Long before psychology"
+   }
+  },
+  {
+   "say": "Notice the images that keep turning up. To confess is to unburden. To admit a thing is to get it off your chest. To keep a secret is to carry it, or to bear it, or to be weighed down by it. Different languages find different words, but the picture is remarkably consistent. It's as if people everywhere reached for the same feeling and found the same shape for it. And modern psychology, as we'll see, has taken that shape surprisingly literally.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "To confess is to put something down",
+    "by": "An old image, in many languages"
+   }
+  },
+  {
+   "say": "There's one more person in Ines's story, and that's her sister Carla. Carla is proud of her. Carla tells people, with a bit of a glow, that her sister the nurse worked so hard at university. Every time she says it, Ines smiles, and feels the box on the shelf shift a little. It's worth noticing that the secret isn't only a private thing. It lives inside relationships, and the people it's kept from are often the people she loves most.",
+   "show": {
+    "type": "char",
+    "sprite": "A18",
+    "bg": "attic_rain",
+    "cap": "Carla, Ines's sister",
+    "sub": "Someone else in the picture"
+   }
+  },
+  {
+   "say": "That's a theme we'll return to. A secret is a thing between people, not just inside one person. It changes how we speak to the ones we love, how close we let ourselves get, and how we feel when they're kind to us. So when psychologists ask why secrets feel heavy, they're asking about minds, but they're also asking about relationships. The two are tangled together, and Ines's story will keep reminding us of that.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "cap": "Why that matters",
+    "sub": "Secrets live between people"
+   }
+  },
+  {
+   "say": "Our first stop is the study that gave this whole field its most famous image: the idea that a secret can make a hill look steeper. It's a wonderful idea, and a very good test of how to think about psychology, because it's a result that was published in a respected journal, reported all over the world, and then challenged. Let's go and look at it properly.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "Where we are going",
+    "sub": "The first stop"
+   }
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "lf78_b16",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "The lamp is turned low now, so low that the circle of light is hardly bigger than a plate. The room has gone to shadow. The edges of things are blurred, and so are the edges of the day. It's a very gentle ending, as endings go.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "cap": "The last of the light",
+    "sub": "Fading"
+   }
+  },
+  {
+   "say": "In the soft glow, there's nothing that needs doing. The things in the room are only themselves: a table, a cup, a book left open. They don't know any secrets. They don't ask for any. They keep the room company, in the way that quiet objects do, and they will do it all night.",
+   "show": {
+    "type": "photo",
+    "file": "lf78_b16_01.jpg",
+    "cap": "A lamp turned low"
+   }
+  },
+  {
+   "say": "So rest. Nothing is asked of you. You've done enough for today, and more than you know. The evening has done its work. The night will do the rest, with its old, patient, unhurried skill, and you needn't help it at all.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "Rest",
+    "sub": "Nothing more to do"
+   }
+  },
+  {
+   "say": "Somewhere near the edge of sleep, there's a place where thoughts turn into pictures, and pictures turn into nothing. You may notice it, or you may not. Either way is fine. You don't have to go anywhere or arrive anywhere. The body knows the way, and it will take you, step by quiet step, without a single instruction from you.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "The edges of sleep",
+    "sub": "Nothing to do"
+   }
+  },
+  {
+   "say": "One more slow breath, then. In, and a very long way out, until there's none left to give. And let the next one come by itself. You don't have to ask for it. It's been coming by itself since the day you were born, patient and unremarkable, and it will keep coming all night, whether or not you're thinking of it.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "cap": "A last slow breath",
+    "sub": "Out, and out"
+   }
+  },
+  {
+   "say": "All through the night there will be quiet workers, in your lungs and your heart and your sleeping mind, doing their tasks without fuss. You've never had to thank them, and they've never asked. It's a very good arrangement, and tonight you can lean on it completely.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "Quiet workers",
+    "by": "All through the night"
+   }
+  },
+  {
+   "say": "Whatever you carry, a worry, a hope, a thing you haven't said, is allowed to rest too. It doesn't have to be solved by morning. It doesn't have to be told, or hidden, or understood. It can lie quietly beside you, like a sleeping cat, and ask for nothing.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "Anything you carry",
+    "sub": "Is allowed to rest too"
+   }
+  },
+  {
+   "say": "Thank you for spending the evening here. May your thoughts thin out like mist, and may the things you carry grow lighter. May the people you tell be kind, and the things you keep be gentle. Sleep when you're ready. Good night.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "Good night",
+    "sub": "Sleep well"
+   }
+  },
+  {
+   "say": "Next time, we'll look at another thing that's easy to carry and hard to put down. Why do we keep old hurts alive for years, and what do studies on forgiveness, rumination and revenge say about the cost of holding on, and what helps us let go?",
+   "show": {
+    "type": "end",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "next": "Why We Hold On to Grudges"
+   }
+  }
+ ]
+}

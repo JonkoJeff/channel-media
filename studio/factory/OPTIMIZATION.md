@@ -10,3 +10,5 @@ Rule: every new long video changes at least ONE thing (voice, thumbnail, B-roll,
 | rel315 | 21 new pins on top of 25 reused ones | avg view duration vs rel310-rel313 | running (airs 21 Dec) |
 | lf77 | every classic study states its replication status inside the story (F10 format) | avg view duration vs lf74-lf76 | running (airs about 22 Dec) |
 | rel316 | 15 new stills (monks in the forest, Indian sword, Taxila walls) on top of 28 reused ones | avg view duration vs rel311-rel315 | running (airs 22 Dec) |
+| lf78 | study cards show surnames only plus a one-line finding; every chapter opens with a plain-language question (F01 deep dive) | avg view duration vs lf75-lf77 | running (airs about 23 Dec) |
+| rel317 | 45 pins reused from 316 (image hosts blocked), a modern-research chapter on grief and a second canonical poem (Ubbiri) | avg view duration vs rel312-rel316 | running (airs about 23 Dec) |

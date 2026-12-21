@@ -58,3 +58,4 @@ Deel 4 — Hindu epics
 315. The Woman Who Asked for Eight Favours (Visakha: the girl of seven, the stale-food quarrel, the Eastern Park, the eight favours and the death of a granddaughter)
 316. The Man With the Necklace of Fingers (Angulimala: the empty road, the commentaries' boyhood, "I have stopped, you stop too", the king at the Jeta Grove, the woman in labour and the stones)
 317. The Mustard Seed (Kisa Gotami: a mother carrying her grief through Savatthi)
+318. Patacara: the woman who lost everyone (the tall house, the storm and the river, the grove, the three pourings, her verses, foremost in the Vinaya)

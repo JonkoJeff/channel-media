@@ -1,0 +1,97 @@
+{
+ "id": "lf79_b16",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "How shall we say good night? Quietly, I think, and without any lesson in it. You've had enough of those. You came with a question about why old hurts stay, and you've kept me company while we turned it over. That's a generous thing to do with an evening. Whatever you take from it, and whatever you leave here, both are entirely up to you.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "n": 16,
+    "title": "How shall we say good night?"
+   }
+  },
+  {
+   "say": "The lamp can be turned down now. The circle of light draws in, over the table, over the cup, and becomes very small. The corners of the room go first, then the chair, then the shape of the door. None of them has gone anywhere. They're only not being looked at, and they manage that beautifully. In the morning they'll all be exactly where you left them.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "The lamp",
+    "sub": "Turning down"
+   }
+  },
+  {
+   "say": "Our piano tuner is asleep. He has a house to visit at nine, an old instrument with a buzzing note that the owner describes as haunted. He's looking forward to it. He didn't go to sleep composing anything. That may not happen every night from now on. Some nights the speech will likely come back. He'll know it when it does, and that's a different thing from being carried off by it.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "Theo sleeps",
+    "sub": "So can you"
+   }
+  },
+  {
+   "say": "And the same goes for you. If the old line returns tomorrow or next month, nothing has been undone. You'll recognise it. You'll perhaps check your jaw, and ask whether there's anything to be done today, and go back to whatever you were doing. That small routine, repeated without fuss, is about as much as anyone manages, and it's quite a lot.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "It may come back and that is all right",
+    "by": "You will know it when you see it"
+   }
+  },
+  {
+   "say": "One more slow breath, then. In, gently, and out a long way, until the shoulders give up whatever little they were still holding. Let the next breath arrive when it wants to. It will. It has never once waited for you to settle an argument before coming in. It's been on your side the whole time, patient and unremarkable, and it will see you through the night.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "A last slow breath",
+    "sub": "Out, and out"
+   }
+  },
+  {
+   "say": "Before you go, thank you for the company. There are many things you could have done with this time, and you chose to think carefully about something tender. I hope it was useful, and I hope it was gentle. If it stirred up more than you expected, be kind to yourself tomorrow, and tell someone you trust. You don't have to sort out an old hurt by yourself, and you certainly don't have to do it tonight.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "cap": "With gratitude",
+    "sub": "For the company"
+   }
+  },
+  {
+   "say": "And if it's very late where you are, and you're still awake, know that plenty of others are too, lying in the dark in other rooms, turning over something somebody said. None of you has to finish it tonight. There's a quiet sort of company in that. You can each set it down, without ever meeting, and each pull the covers up a little, and each let the next breath be a slow one.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "For those listening late",
+    "sub": "You are not the only one awake"
+   }
+  },
+  {
+   "say": "Thank you for spending the evening here. May the things you've been carrying feel a little lighter, and may you put down only what you're ready to put down. May people be gentle with you, and may you find it easy now and then to be gentle back. Sleep when you're ready. Good night.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "Good night",
+    "sub": "Sleep well"
+   }
+  },
+  {
+   "say": "Next time, we'll look at a small word that many of us find surprisingly difficult. Why do we agree to things we'd rather not do, and what do studies of compliance, politeness and the fear of disappointing people tell us about saying no, and saying it kindly?",
+   "show": {
+    "type": "end",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "next": "Why We Find It So Hard to Say No"
+   }
+  }
+ ]
+}

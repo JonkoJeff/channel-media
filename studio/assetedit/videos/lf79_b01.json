@@ -1,0 +1,170 @@
+{
+ "id": "lf79_b01",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Imagine a man called Theo. He's forty-six, he tunes pianos for a living, and he's known as one of the calmest people you could meet. He can spend two hours listening to a single stubborn string without a flicker of impatience. And yet, nine years ago, on the morning of his wedding, his closest friend Daniel sent a short message to say he wasn't coming. He'd promised to speak. He gave no real reason. Theo read the message twice, put the phone in his pocket, and got on with the day.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "The message on the morning",
+    "sub": "Theo, an imagined piano tuner"
+   }
+  },
+  {
+   "say": "The wedding was lovely. The marriage has been a good one. Daniel wrote again a few months later, something brief and awkward, and Theo never answered. That was that. Except that it wasn't. Theo still finds himself composing replies. He does it while driving between appointments. He does it in the shower. He has, by now, a very polished speech that nobody will ever hear, and every so often he improves a sentence in it. He would tell you that he doesn't care about Daniel at all.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "Nine years later",
+    "sub": "It still plays"
+   }
+  },
+  {
+   "say": "If something in that sounds familiar, you're in large company. Most of us have at least one of these. A remark from a parent, a friend who vanished at the wrong moment, a colleague who took the credit, a sibling who said something at a funeral. The event may have lasted a few seconds. The returning can last for years. Tonight's question is why. Why do we keep old hurts alive, when holding them so often feels unpleasant, and what does research say about letting go?",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "An old hurt can be very well rehearsed",
+    "by": "Long after the day itself"
+   }
+  },
+  {
+   "say": "Here's the path for this evening. We'll start by being careful about what a grudge actually is. We'll look at what happens in the body when we rehearse a hurt, and why the mind keeps replaying it. We'll see how two people can live through one event and remember two different ones. We'll look at revenge, at venting, at apologies, and at what forgiveness is not. Then we'll look at what has been tested, and end the evening quietly.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Tonight, we'll explore",
+    "items": [
+     "What a grudge is",
+     "What happens in the body",
+     "Why the mind replays it",
+     "Two versions of one story",
+     "The pull of revenge",
+     "Venting and stepping back",
+     "The power of an apology",
+     "What forgiveness is not",
+     "What has been tested",
+     "A quiet way to end the day"
+    ]
+   }
+  },
+  {
+   "say": "Before we begin, one promise. Nobody here is going to tell you that you must forgive anyone. Some hurts are serious. Some people aren't safe to let back into your life, and no study asks you to. This is about understanding a very human habit, so that you can decide for yourself what you want to do with it. If there's a hurt in your life that involves danger, or that is too heavy to think about alone, a professional or someone you trust is the right next step.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "cabin_fireplace",
+    "cap": "A promise before we start",
+    "sub": "Nobody is being told to forgive"
+   }
+  },
+  {
+   "say": "And a word about the evidence. Some of what we'll meet comes from large reviews that pull together many studies. Some comes from a single small experiment in a university laboratory. Those are not the same strength of evidence, and I'll try to tell you which is which as we go. Psychology has had findings that didn't hold up when other people tried them again. So when a result is small, or hasn't been checked, we'll hold it lightly.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "cap": "How we'll treat the research",
+    "sub": "With care"
+   }
+  },
+  {
+   "say": "Here's Theo on an ordinary Tuesday. He's working on an old upright in a quiet front room. One key is sticking. It goes down, and it doesn't quite come back. He cleans it, eases it, tries it again. As he works, without any invitation at all, he's back on the morning of the wedding, and the speech is running. He notices that he's pressing the key much harder than he needs to. He stops, and for a moment he just sits there.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "cap": "Theo at the piano",
+    "sub": "The sticking key"
+   }
+  },
+  {
+   "say": "I like that picture of the sticking key, although it's only a picture. A healthy key goes down and comes back. Most irritations are like that. Someone cuts in front of us, we feel it, and an hour later it's gone. A grudge is a thought that goes down and stays down. It isn't necessarily the biggest hurt we've had. It's the one that, for some reason, didn't come back up. Our job tonight is to find out what holds it there.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "A thought that doesn't come back up",
+    "sub": "A small picture"
+   }
+  },
+  {
+   "say": "Here's an early clue, and it surprises many people. In 2010, a large review by Ryan Fehr, Michele Gelfand and Monisha Nag pooled a hundred and seventy-five studies with about twenty-six thousand people. The amount of time since the offence was barely connected to how forgiving people were. We say that time heals. In these data, time on its own didn't seem to be doing much of the work. Something else was, and that something is what we're going to look for.",
+   "show": {
+    "type": "stat",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "A question of time",
+    "big": "Years",
+    "label": "Time alone was barely linked to forgiveness in one large review"
+   }
+  },
+  {
+   "say": "That might sound discouraging at first. If waiting doesn't do it, what will? But look at it from the other side. If the passing of years isn't the main ingredient, then a person doesn't have to sit and wait for years. The things that did go along with forgiveness were things like empathy, the sense of whether the harm was meant, apology, anger and the habit of going over it. Several of those can move. Some of them can move quite quickly.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "cap": "What that leaves room for",
+    "sub": "Something we can do"
+   }
+  },
+  {
+   "say": "If you'd like, you can keep a small example of your own in mind as we go. I'd suggest something mild, a slight rather than a wound. A neighbour's sharp comment, perhaps, or a friend who forgot. You don't have to do anything with it. It's just useful to have something real to compare against the research. And if nothing comes to mind, Theo will happily lend you his. He's had it polished and ready for nine years.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "A gentle invitation",
+    "sub": "Pick something small"
+   }
+  },
+  {
+   "say": "So what is a grudge, exactly? In everyday speech it's a lasting feeling of ill will toward someone because of something they did. Researchers usually study the other side of it. They ask what forgiveness is, and they measure how far a person has moved away from resentment, from wanting to avoid the other, and from wanting to pay them back. A grudge, in that sense, is what you have while those three are still running.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A02",
+    "bg": "rooftop_dusk",
+    "n": 1,
+    "title": "What is a grudge, exactly?"
+   }
+  },
+  {
+   "say": "It helps to keep those strands apart, because people differ in which one they carry. Theo has no wish to harm Daniel. None. But he avoids him completely, changes the subject when the name comes up, and feels a flare of resentment whenever he hears the song they were going to play. Another person might see their offender every week, be perfectly polite, and quietly hope that something goes wrong for them. Both are holding something. They aren't holding the same thing.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "cap": "Three strands",
+    "sub": "Resentment, avoidance, payback"
+   }
+  },
+  {
+   "say": "It's worth saying why this deserves a whole evening. A grudge rarely stops anyone doing their job or feeding the cat. It doesn't look like a problem from outside. But it can quietly shape who we phone, which gatherings we attend, which subjects are off limits at dinner, and what our children pick up about people they've hardly met. Something that small and that persistent is worth understanding, simply because so many of us are living with one.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "Why old hurts are worth a whole evening",
+    "sub": "Ordinary and costly"
+   }
+  },
+  {
+   "say": "Many people describe it as an unfinished conversation. Something was said or done, and the reply never happened, or the reply that was given didn't settle it. So the mind keeps the file open. That's a metaphor, not a finding, but it's a useful one to hold as we turn to the body. Because whatever a grudge is in the mind, it doesn't seem to stay there. When people bring a hurt to life again, their bodies appear to notice.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "A grudge is an unfinished conversation",
+    "by": "Or so it can feel"
+   }
+  }
+ ]
+}

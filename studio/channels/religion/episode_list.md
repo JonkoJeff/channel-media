@@ -59,3 +59,4 @@ Deel 4 — Hindu epics
 316. The Man With the Necklace of Fingers (Angulimala: the empty road, the commentaries' boyhood, "I have stopped, you stop too", the king at the Jeta Grove, the woman in labour and the stones)
 317. The Mustard Seed (Kisa Gotami: a mother carrying her grief through Savatthi)
 318. Patacara: the woman who lost everyone (the tall house, the storm and the river, the grove, the three pourings, her verses, foremost in the Vinaya)
+319. Cullapanthaka: the monk who could not remember a verse (the two road-born brothers, the four months and the gate, the clean white cloth, Jivaka's banquet and the thousand monks, his verses, what memory research can and cannot say)

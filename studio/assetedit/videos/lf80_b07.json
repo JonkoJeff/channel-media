@@ -1,0 +1,189 @@
+{
+ "id": "lf80_b07",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Why does saying yes to next month feel so easy? Dalia has noticed something about herself. If someone asks her for a favour on a Thursday, to be done the next day, she hesitates. She checks her bag, thinks about her evening, and often says no. But if the same person asks for something to happen in three weeks, the answer comes out in a breath. Sure, that sounds fine. Then the three weeks pass, and the date arrives, and she wonders who agreed to this.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "n": 15,
+    "title": "Why does saying yes to next month feel so easy?"
+   }
+  },
+  {
+   "say": "It's as if a very generous stranger had been making promises in her name. This stranger has endless energy, no other plans, and a remarkably clear diary. Dalia's future self always seems to have more time than her present self. And that is not a quirk of Dalia's. It's a pattern that researchers have noticed in how people think about their own free time, and it turns out to have two parts, and we'll take them in turn.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "The generous stranger",
+    "sub": "Her future self"
+   }
+  },
+  {
+   "say": "The first part comes from a paper published in 2005 by Gal Zauberman and John Lynch. They were interested in what they called slack, meaning spare room in the future. Across several studies, people tended to expect that they'd have more spare time later than they have right now, and that they'd find it easier to take on a time-consuming task if it was set further away. The future looked emptier than the present, even though nobody could say why.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Zauberman and Lynch",
+    "where": "Journal of Experimental Psychology: General, 2005",
+    "what": "People expected to have more free time in the future than they have now"
+   }
+  },
+  {
+   "say": "I should say a word about how firmly to hold this. The 2005 paper compared how people think about time with how they think about another kind of resource, and its details are a little technical. For our purposes, only the time half matters. And it's one paper, from one lab, although the broad idea, that the future seems to hold more free time than it will, fits with a great deal of other work on how we picture what's ahead.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "A caution on the details",
+    "sub": "A paper to hold lightly"
+   }
+  },
+  {
+   "say": "One reason may be that when we picture next month, we picture it with very little in it. Today is full of specifics. There's a laundry basket, a dentist call, the shoes that need new laces, the long email we haven't answered. Next month has none of that. It's a clear, blank square on the calendar. We forget that those blank squares will, in time, fill up with exactly the same sort of small tasks that fill up today.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "rooftop_dusk",
+    "cap": "Why the future looks empty",
+    "sub": "Missing detail"
+   }
+  },
+  {
+   "say": "Why do we think things will take less time than they do? That's the second part, and it has an older and better known name. It's called the planning fallacy, and it was studied closely by Roger Buehler, Dale Griffin and Michael Ross in a paper published in 1994, in the Journal of Personality and Social Psychology. Their question was a simple one, and they asked it of students who were in the middle of writing their final-year theses.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A02",
+    "bg": "living_room_day",
+    "n": 16,
+    "title": "Why do we think things will take less time than they do?"
+   }
+  },
+  {
+   "say": "The researchers asked students when they thought they'd hand in their thesis, and also when they'd hand it in if everything went as badly as it reasonably could. On average, students predicted they'd finish in about thirty-four days. Their worst-case guess was about forty-nine days. The thesis actually took them, on average, about fifty-six days. So even the gloomy forecast was too optimistic. Only around three in ten finished by the date they'd predicted, as I understand the paper.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Buehler, Griffin and Ross",
+    "where": "Journal of Personality and Social Psychology, 1994",
+    "what": "Students predicted they'd finish their thesis well before they did"
+   }
+  },
+  {
+   "say": "Here are those three numbers side by side. The prediction was thirty-four days, the worst case was forty-nine, and the real figure was fifty-six. Notice that the worst case, the version where the students tried to imagine everything going wrong, still fell short. That tells us something quite specific. The problem isn't that people are naive about risk. It's that our mental picture of a task leaves out the ordinary delays that nearly every real task has.",
+   "show": {
+    "type": "bars",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "How long the thesis took",
+    "unit": "Days",
+    "bars": [
+     [
+      "Predicted",
+      34.0
+     ],
+     [
+      "Worst case",
+      49.0
+     ],
+     [
+      "Actual",
+      56.0
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Buehler and his colleagues found something else that's worth knowing. When people made their predictions, they focused on the plan: first I'll do the reading, then the writing, then the editing. They didn't think about how long similar tasks had taken them in the past. Asked to recall previous projects, they tended to say that those had run late, but that this time would be different. That small phrase, this time, seems to carry a lot of the weight.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "cabin_fireplace",
+    "cap": "What went wrong in their heads",
+    "sub": "The plan, not the past"
+   }
+  },
+  {
+   "say": "There's something rather tender about that. It's a kind of hope, and hope is not a bad thing to have. But when we're deciding whether to agree to a request, it quietly changes the arithmetic. Dalia isn't only picturing a three-week-away Saturday as emptier than it will be. She's also picturing the favour itself as shorter and simpler than it will turn out to be. Both estimates lean in the same direction, and both make a yes look cheap.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "This time will be different",
+    "by": "The most hopeful sentence in planning"
+   }
+  },
+  {
+   "say": "Put the two together, and the picture is clear. Future time looks abundant, and the job looks small. A yes under those conditions isn't a careless one. It's a reasonable decision based on a distorted forecast. And the distortion is hard to see from the inside, which is why even people who know about it can still fall for it.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Two reasons a future yes feels cheap",
+    "items": [
+     "The future calendar looks emptier than it is",
+     "The task looks shorter than it will be",
+     "We picture the plan, not the delays",
+     "Our past overruns seem like exceptions"
+    ]
+   }
+  },
+  {
+   "say": "Is there anything that helps? There's some evidence that looking at how long similar tasks took last time, rather than imagining the plan, brings predictions closer to the truth. Researchers sometimes call this taking the outside view. For Dalia, it could mean glancing at the last three times she helped with the book fair, and noticing how many afternoons they actually took. It's not glamorous, but it uses real information in place of a hopeful sketch.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "cap": "Does knowing help?",
+    "sub": "A little, with practice"
+   }
+  },
+  {
+   "say": "There's a simple question that comes out of this research, although it's more a rule of thumb than a tested treatment, and I'd rather be clear about that. When a request is for some time away, you can ask yourself, would I agree to do this tomorrow, with the diary I have today? If the honest answer is no, that doesn't mean you must refuse. It only means the yes would have been bought with a future that probably won't exist.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "cap": "A question to ask",
+    "sub": "Would I say yes tomorrow?"
+   }
+  },
+  {
+   "say": "And of course, some future yeses are exactly right. A friend's wedding, a long-planned visit, a promise you really do want to keep. The point isn't to distrust all agreements that lie ahead. It's only to know that a yes made from a distance is made by a version of you who can't yet feel the weight of the thing. So it's worth giving that version of you a little supervision.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "Another side of it",
+    "sub": "Some future yeses are right"
+   }
+  },
+  {
+   "say": "So let's go back to her Thursday, and the calendar on her kitchen wall. When she looks at it now, she can see three weeks ahead, and she can see how full those squares were once they arrived. Last month's empty Saturday turned into a cousin's flat, a returned library delivery, and a very long afternoon. None of those were mistakes. But she wouldn't have agreed to all of them if they'd all been asked on the same day.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Dalia's calendar",
+    "sub": "Three weeks on"
+   }
+  },
+  {
+   "say": "So far, we've looked at pressure from the group, and pressure from the calendar. But there's a third kind that's quieter and, for many of us, much heavier. It's what happens in the chest when we picture letting someone down. Next, we'll look at guilt, at friendship, and at why saying no to someone we love can feel so different from saying no to a stranger.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "cap": "A bridge",
+    "sub": "From time to feeling"
+   }
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "id": "lf80_b01",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Imagine a woman called Dalia. She's thirty-eight, she's a school librarian, and she's widely known as the person who will help. On a Thursday afternoon, a colleague leans into the library doorway and asks whether Dalia could possibly cover the front desk on Saturday morning, for the book sale. Before the colleague has quite finished the sentence, Dalia hears herself say, \"Of course, no problem at all.\" The words are out. The decision, strangely, hasn't happened yet.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "The yes that arrived first",
+    "sub": "Dalia, an imagined school librarian"
+   }
+  },
+  {
+   "say": "Dalia has a Saturday. It had a long walk in it, and a very slow breakfast, and a book she has been saving for three weeks. She knew all that while she was saying yes. The sentence simply came out ahead of her, like a dog that has slipped its lead. She smiles at her colleague, her colleague thanks her warmly, and the door closes. Then Dalia sits for a minute with her hand flat on the desk, and wonders what exactly just happened.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "What she says next",
+    "sub": "Nothing, for a while"
+   }
+  },
+  {
+   "say": "If you recognise some of that, you're in very large company. The word is tiny. It takes less than a second to say. And yet for many of us it can feel like walking up to a heavy door that we're not sure we're allowed to open. Tonight's question is a simple one. Why do we find it so hard to say no, even when we'd quite like to, and what does research actually tell us about it?",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "A small word can feel enormous",
+    "by": "Two letters, one syllable"
+   }
+  },
+  {
+   "say": "Here's the path for this evening. We'll begin with why a refusal can feel almost like a small injury. We'll look at how often people really do say no, which may surprise you. We'll see how small favours grow, how groups lean on us, and how we lend our future selves time they don't have. We'll look at guilt, at friendship, and at what many yeses can cost. And we'll finish with some gentle, tested ideas for saying no kindly.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Tonight, we'll explore",
+    "items": [
+     "Why a refusal feels heavy",
+     "How often people really say no",
+     "The pressure of a face",
+     "Small favours and slippery slopes",
+     "The pull of a group",
+     "The future self who has time",
+     "Guilt and friendship",
+     "Who finds it hardest",
+     "What too many yeses cost",
+     "Saying no kindly"
+    ]
+   }
+  },
+  {
+   "say": "Before we begin, a promise. Nobody here is going to tell you to start refusing everything. Saying yes can be one of the loveliest things a person does. Helping a friend move house, covering for someone who is struggling, turning up when it isn't convenient: those are often the best parts of a life. This evening is about the yes that happens without a choice behind it, and about giving you a little more room to decide.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "cabin_fireplace",
+    "cap": "A promise before we start",
+    "sub": "Nobody is being told to refuse"
+   }
+  },
+  {
+   "say": "And a word about the evidence. Some of what we'll meet comes from careful reviews that gather many studies. Some comes from a single experiment with a few dozen students. They're not equally strong, and I'll try to say which is which. Psychology has also had results that didn't hold up when other teams tried them again, so where a finding is small, or disputed, or rests on a clever but narrow setup, we'll hold it lightly together.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "cap": "How we'll treat the research",
+    "sub": "With care"
+   }
+  },
+  {
+   "say": "Here's a picture to carry with us, and it's only a picture. Dalia's library has an old wooden door with a brass latch. The latch is so well oiled that the door swings open at the slightest touch, sometimes when nobody has touched it at all. It's lovely in summer. It's less lovely when what you actually want is a quiet room. Some of us have a latch like that, somewhere between a request and our reply. Tonight we'll look at what keeps it so loose.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "cap": "Dalia and the door",
+    "sub": "The latch"
+   }
+  },
+  {
+   "say": "Is this a flaw in her character? The first thing to say is that it almost certainly isn't. Researchers who study helping and compliance don't describe the quick yes as weakness. They describe it as something that grows from very ordinary human machinery, the need for other people, the habit of keeping a relationship smooth, and the way a request is delivered. A request is never only words. It comes with a face, a moment, a history, and an expectation.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "n": 1,
+    "title": "Is this a flaw in her character?"
+   }
+  },
+  {
+   "say": "That's worth sitting with for a moment, because it changes the question. If saying yes too easily were simply a defect, there would be little to say beyond \"try harder\". But if it's the result of several ordinary forces pulling the same way, then we can name them one by one. And once a force has a name, it's a little less likely to move us without our noticing. That's the whole spirit of this evening: naming, rather than fixing.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "Machinery, not malfunction",
+    "sub": "An ordinary kind of mind"
+   }
+  },
+  {
+   "say": "Roughly speaking, we'll meet seven of these pushes. The need to belong. The mistaken belief that people will say no more often than they do. The pressure of being asked face to face. Small yeses that lead to bigger ones. The pull of a group. A future self who always seems to have spare time. And the glue of guilt in close relationships. Some of them will be familiar. One or two, I suspect, will feel a little uncomfortable, in a useful sort of way.",
+   "show": {
+    "type": "stat",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "The ordinary forces",
+    "big": "Seven",
+    "label": "Everyday pushes toward yes that we'll look at, each tested in its own way"
+   }
+  },
+  {
+   "say": "Ask Dalia why she says yes so quickly, and she'd probably laugh and say, \"I just can't bear letting people down.\" That's a perfectly good answer, and it's also a clue. Notice the phrase, letting people down. It describes a harm, a small one, that she expects to cause. Much of the research we're about to meet is, in a way, a series of careful experiments about whether that harm is as big as it feels, and about who it really lands on, and when.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "living_room_day",
+    "cap": "What Dalia would say",
+    "sub": "A very ordinary explanation"
+   }
+  },
+  {
+   "say": "Back to Dalia. On Friday evening she drafts a message to her colleague. It says, \"I'm so sorry, I've realised I can't do Saturday after all.\" She reads it three times. She deletes the word \"so\", then puts it back. She imagines her colleague's face, a flicker of disappointment, perhaps a sigh. She puts the phone face down on the arm of the sofa, and the message stays a draft. Tonight we'll find out why that small act of sending felt so large.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "The first Saturday",
+    "sub": "Dalia changes her mind, almost"
+   }
+  },
+  {
+   "say": "Notice that nothing has actually happened yet. Her colleague hasn't replied, hasn't frowned, hasn't said a single unkind thing. Everything difficult is taking place inside Dalia's head, in a conversation she's writing for both sides. That's an important clue, and we'll return to it more than once. A lot of what makes refusing hard is not the refusal itself. It's the picture of the reaction, painted in advance, usually in rather darker colours than the real one.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "A thought on the stairs",
+    "sub": "What we imagine"
+   }
+  },
+  {
+   "say": "So where do we begin? With something much older than libraries or Saturdays. For nearly every human who has ever lived, being on good terms with other people wasn't a pleasant extra. It was how you survived. A child alone didn't last. An adult cast out of the group had a hard time of it. If that sounds dramatic for a book sale, hold on, because the brain doesn't always know the difference between a book sale and a winter.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "cap": "Where we begin",
+    "sub": "With the need to belong"
+   }
+  },
+  {
+   "say": "There are many studies to get through, and I won't rush them. Each one will come with a person, a place, a question, and a plain-English finding. If you lose the thread, that's fine, because the thread picks itself up again. Settle in, loosen your shoulders, and let the latch swing a little while we look at it. You don't have to do anything tonight except listen, and notice, and be curious.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cabin_fireplace",
+    "cap": "One more promise",
+    "sub": "We'll go at an easy pace"
+   }
+  }
+ ]
+}

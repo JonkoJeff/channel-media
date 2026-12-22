@@ -1,0 +1,161 @@
+{
+ "id": "lf80_b03",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Do people really say no as often as we fear? Let's turn the question around, because researchers did. Instead of asking how hard it is to refuse, they asked how hard we think it is to be refused. Their question was this. When we ask someone for a small favour, how likely do we think they are to agree, and how likely are they in fact? If our guesses are wrong, they might be wrong in a way that tells us something about both sides of a request.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A02",
+    "bg": "cafe_sunset",
+    "n": 5,
+    "title": "Do people really say no as often as we fear?"
+   }
+  },
+  {
+   "say": "Here's Dalia in a rare moment. Her car is in the garage for the day, and she needs a lift to the repair shop on the far side of town. There are three people she could ask. She goes through them in her head, and every one gets crossed off. One is busy, she tells herself. One would find it a nuisance. One would say yes but secretly mind. She ends up on a bus that takes an hour and a half.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Dalia on the other side",
+    "sub": "Asking, for once"
+   }
+  },
+  {
+   "say": "Notice something about that bus ride. Dalia never received a single refusal. She received three imagined ones, each fully written and performed in her own head. And she believed them. Much of what keeps us from asking, and much of what makes us anxious when we're asked, comes from predictions about other people's minds. The question is how good those predictions are. The answer from the laboratory is, rather humbling, not very.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "The rehearsed refusal",
+    "sub": "A no that never came"
+   }
+  },
+  {
+   "say": "In 2008, Francis Flynn and Vanessa Lake published a set of studies in the Journal of Personality and Social Psychology, with a title that has become a little famous: \"If you need help, just ask.\" They sent people out to ask strangers for small favours, such as filling in a short questionnaire, lending a mobile phone for a call, or walking the asker to a nearby building. Before they went, the askers guessed how many people they'd have to approach to get a yes.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "who": "Flynn and Lake",
+    "where": "Journal of Personality and Social Psychology, 2008",
+    "what": "People asking strangers for help badly underestimated how many would agree"
+   }
+  },
+  {
+   "say": "The askers guessed badly, and in one direction. They expected to need to ask far more people than they actually did. In rough terms, they needed to approach only about half as many people as they'd predicted. In other words, people said yes much more often than the askers expected. Exact figures vary from study to study, and I'd treat that \"about half\" as a general picture rather than a precise law.",
+   "show": {
+    "type": "stat",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "The gap",
+    "big": "About half",
+    "label": "Roughly how many requests the askers needed to make compared with what they predicted"
+   }
+  },
+  {
+   "say": "It's worth being clear about what this finding says. It doesn't say that the askers were cowardly, or that they were lazy. It says that they were mis-estimating something, in a predictable way. When they imagined asking, they pictured the cost of helping, the effort and the inconvenience, and those costs loom large. What they didn't picture in the same detail was how awkward it would be for the other person to look them in the face and say no.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "A kind of mistake",
+    "sub": "Not a lack of courage"
+   }
+  },
+  {
+   "say": "Why is it so awkward to refuse someone to their face? Two years later, Vanessa Bohns and Francis Flynn published a follow-up in the Journal of Experimental Social Psychology, with the pleasingly direct title, \"Why didn't you just ask?\" It looked at the discomfort of being asked, from the side of the person who is asked. Their idea was that the one making a request tends to underestimate how uncomfortable a refusal is for the other person.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "n": 6,
+    "title": "Why is it so awkward to refuse someone to their face?"
+   }
+  },
+  {
+   "say": "Their studies suggested that people who were asked for help felt a pull to agree that the askers didn't fully see. The people being asked found it more uncomfortable to refuse than the askers guessed, and that discomfort fed into saying yes. Put plainly, a request creates a little pressure just by being made, and the person making it often doesn't realise how much. I'd say this fits well with the first study, and, like most laboratory work, it can't capture every real request.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "who": "Bohns and Flynn",
+    "where": "Journal of Experimental Social Psychology, 2010",
+    "what": "Askers underestimated how uncomfortable it is for people to say no"
+   }
+  },
+  {
+   "say": "Vanessa Bohns later wrote a review of this line of work, published in 2016 in the journal Current Directions in Psychological Science, with the title \"(Mis)Understanding Our Influence Over Others\". Its main message was that we tend to misjudge how much influence our requests carry, both when we make them and when we receive them. A review isn't a new experiment, but it's useful here, because it shows that these two studies weren't a one-off. The same pattern kept turning up in related work.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "cap": "A wider picture",
+    "sub": "A review of the idea"
+   }
+  },
+  {
+   "say": "Let's put those two findings side by side, because together they make a rather elegant picture. The person asking is anxious about a refusal, and underestimates how likely a yes is. The person being asked feels pressure to say yes, and the pressure is bigger than the asker knows. Each side has a mental model of the other, and each model is a bit off. Dalia has been living on the second side of this picture for years.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "Two sides of one moment",
+    "sub": "The same request, seen twice"
+   }
+  },
+  {
+   "say": "Put differently, a request is a small act of pressure even when it's made with a smile and a \"no worries if not\". The words say the door is open. The face says someone is waiting. Most of us feel both at once, and we answer the face. That isn't a character flaw. It's what happens when a social creature meets a polite question in a quiet corridor, with nobody else around to help it think.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "A request is never quite neutral",
+    "by": "Even a polite one"
+   }
+  },
+  {
+   "say": "There's a slightly uncomfortable consequence here, and it's worth saying out loud. When you say yes to a request that you didn't want to grant, the other person usually has no idea what it cost you. From their side, you simply agreed. They may be very grateful, but they're grateful for an easy agreement, not for a sacrifice. The effort you spend smoothing things over is mostly invisible, and so it's rarely paid back in the way you might hope.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "cap": "The surprising gift",
+    "sub": "Your yes is worth more than it seems"
+   }
+  },
+  {
+   "say": "And here's the gentle side of the same finding. If people say yes more often than we predict, then a request may not be the burden we fear. Dalia could have asked for her lift, and it's quite likely that somebody would have said yes and been glad to be asked. If people are readier to help than we believe, then perhaps they're also readier to accept a refusal than we believe. That's a hope rather than a proof, but it's a reasonable one.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "The other half of the lesson",
+    "sub": "And it works in reverse too"
+   }
+  },
+  {
+   "say": "I should add one caution. These studies were about small, fairly reasonable favours, asked of strangers or near-strangers. They don't show that anyone should say no to a friend in need, or that a refusal never hurts. Real relationships are richer than laboratory favours. What the research does give us is a more accurate sense of the average request: people are more willing than we think, and being asked is harder than it looks.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "living_room_day",
+    "cap": "What this does not say",
+    "sub": "A fair caution"
+   }
+  },
+  {
+   "say": "If you'd like to try something, and only if you'd like to, you might write down a prediction the next time you're about to ask for something or refuse something. How will the other person react? Then notice what really happens. You can keep the notes private, no one needs to see them. Over a few weeks, most people find that the real reactions are milder and shorter than the imagined ones, and that discovery tends to loosen the latch. It's a quiet kind of evidence, gathered by you, about your own life, and it has the great advantage of being true.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "cap": "A small experiment",
+    "sub": "Notice your predictions"
+   }
+  }
+ ]
+}

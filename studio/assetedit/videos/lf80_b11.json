@@ -1,0 +1,197 @@
+{
+ "id": "lf80_b11",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Does giving a reason make a refusal easier to say, and easier to hear? Most of us feel that it does. If we're going to turn someone down, we like to have something to put beside it, a sort of cushion. Dalia's cushions are famous in her family. A refusal from her can arrive wrapped in three reasons, an apology, and an offer to make it up some other time. And there's an old and rather odd experiment that bears on exactly this habit.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "n": 27,
+    "title": "Does giving a reason make a refusal easier?"
+   }
+  },
+  {
+   "say": "It's easy to picture the scene. A corridor, a machine humming to itself, a few people waiting with their papers, and a small, ordinary question being asked.",
+   "show": {
+    "type": "photo",
+    "file": "lf80_b11_01.jpg",
+    "cap": "A copier in a school corridor"
+   }
+  },
+  {
+   "say": "In 1978, Ellen Langer, Arthur Blank and Benzion Chanowitz published a study in the Journal of Personality and Social Psychology that has been retold in countless books. The setting was ordinary. People were standing in line to use a photocopier at a university library, and a researcher approached the front of the queue and asked if they could jump ahead. The only thing that changed from one person to the next was the way the request was worded.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "The queue at the copier",
+    "sub": "A small laboratory"
+   }
+  },
+  {
+   "say": "In the small version of the request, the researcher had five pages to copy. With no reason given, about sixty percent of people let them go first. When the researcher said \"because I'm in a rush\", about ninety-four percent agreed. And now the odd part. When the researcher said \"because I have to make copies\", which is no reason at all, since everybody in the queue was there to make copies, about ninety-three percent agreed. The shape of a reason seemed to do much of the work.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Langer, Blank and Chanowitz",
+    "where": "Journal of Personality and Social Psychology, 1978",
+    "what": "A small request with a reason was granted far more often than one with none"
+   }
+  },
+  {
+   "say": "Here are the three results side by side, and I'd like you to look at that third bar. The authors read it as a sign of what they called mindlessness. In a small, low-effort request, we often respond to the word \"because\" without examining what follows it. It's a habit of social life that mostly serves us well. We trust that people have their reasons, and we save our attention for something else.",
+   "show": {
+    "type": "bars",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "Letting someone go first",
+    "unit": "Percent who agreed",
+    "bars": [
+     [
+      "No reason",
+      60.0
+     ],
+     [
+      "A real reason",
+      94.0
+     ],
+     [
+      "An empty reason",
+      93.0
+     ]
+    ]
+   }
+  },
+  {
+   "say": "But the same study had a second part, and it's easy to forget. When the researcher asked to copy twenty pages instead of five, the empty \"because\" stopped working. People weren't fooled by a nothing-reason when the favour was a larger one. A real reason helped somewhat, but the pattern changed. The more the request costs, the more carefully we seem to weigh what's being said. That's sensible. We'd be in trouble if a single word could get us to agree to anything.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "The bigger favour",
+    "sub": "Where the trick stops"
+   }
+  },
+  {
+   "say": "I should say how much weight this will bear. It was a field experiment, and a small one by modern standards, run in one place almost fifty years ago. Statisticians and psychologists have written thoughtful critiques of how it's usually retold, and some later studies found weaker effects than the headline numbers suggest. So the best reading is a modest one. In small, everyday requests, having some reason, even a thin one, seems to make people more willing to go along with them.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "cap": "Holding it lightly",
+    "sub": "How strong is this?"
+   }
+  },
+  {
+   "say": "What does that mean when we are the ones refusing? The study was about asking, not about declining, so we have to be careful. But the mirror image is a reasonable thing to wonder about. When someone says no to us with no reason at all, it can feel abrupt, and it can feel like a verdict. A short, honest reason tends to soften that. It tells the other person that the refusal is about circumstances, and not about them.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "living_room_day",
+    "n": 28,
+    "title": "What does that mean when we are the ones refusing?"
+   }
+  },
+  {
+   "say": "That's a modest list, and I like it because it doesn't ask for anything elaborate. Notice also what it leaves out. A short reason isn't an essay. There's a common-sense idea, and I'd call it that, since I don't know of strong studies on it, that a very long justification can sound like an invitation to negotiate. If you give six reasons, the other person can knock down five of them. One honest sentence is often kinder to both of you.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "What a short reason can do",
+    "items": [
+     "Show that it's about the situation",
+     "Treat the other person as a person",
+     "Take less of their time",
+     "Leave the door open for another day"
+    ]
+   }
+  },
+  {
+   "say": "Dalia tried this the following week. Someone asked whether she could help with a fair stall, and instead of her usual cushions, she said, \"I can't this time, I've got a full week.\" Nothing happened. The person said thank you, and asked someone else. Dalia stood there for a second, quite startled that the world had carried on. She would say afterwards that it felt like putting down a bag she hadn't realised she was holding up.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "Dalia's three cushions",
+    "sub": "Too many, too soft"
+   }
+  },
+  {
+   "say": "Is there a difference between saying \"I can't\" and saying \"I don't\"? Two researchers, Vanessa Patrick and Henrik Hagtvedt, thought so. In a paper published in 2012 in the Journal of Consumer Research, they proposed that \"I can't\" and \"I don't\" carry quite different messages. \"I can't\" points to an outside rule, something stopping you. \"I don't\" points to a choice, something about the kind of person you are. And they wondered whether the second might be the stronger of the two.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "n": 29,
+    "title": "Is there a difference between I can't and I don't?"
+   }
+  },
+  {
+   "say": "In their experiments, they asked people to use one phrase or the other when facing a temptation, such as choosing between a healthy snack and a less healthy one. Those told to say \"I don't\" were more likely to stick with their goal than those told to say \"I can't\", and more than people given no phrase at all. In a longer study, over some days, people who used \"I don't\" also seemed to keep up their goals better. The researchers argued that it feels more empowering, as if you were making a choice.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "who": "Patrick and Hagtvedt",
+    "where": "Journal of Consumer Research, 2012",
+    "what": "People who said \"I don't\" resisted temptation more than those who said \"I can't\""
+   }
+  },
+  {
+   "say": "Let me hold that lightly too. These were short studies, with modest numbers of people, and a fair amount of research in this part of psychology has been hard to reproduce. I'm not aware of large, careful replications of this particular finding, so it's an interesting idea with some evidence behind it, and not a proven technique. It's also about resisting your own temptations, like a snack or a missed workout. Whether it works on other people's requests is a further step.",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "cap": "Reading it with care",
+    "sub": "Small studies, thin checking"
+   }
+  },
+  {
+   "say": "Still, there's a sensible idea in there. If you really do have a standing rule, then say so. \"I don't take on weekend shifts\" is plain and true, and it's very hard to argue with. It's also quite different from the rushed \"I can't, I'm so sorry, maybe if things change\", which sounds like a door left open. But there's an honesty condition. If it isn't a real rule, don't pretend it is. A false \"I don't\" is just a disguised excuse, and you'll have to remember it.",
+   "show": {
+    "type": "char",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "cap": "Using it honestly",
+    "sub": "Only if it's true"
+   }
+  },
+  {
+   "say": "What both of these studies hint at, in different ways, is that the sound of a refusal matters. A no that's clear, short, and warm tends to be easier to give and, I suspect, easier to receive than one that's tangled and apologetic. Clear isn't the same as cold. You can say \"I'd love to, and I can't this time\" in a perfectly kind voice. The kindness is in the voice and the pause, and not in the number of words.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "cap": "The sound of a settled no",
+    "sub": "Clear without being cold"
+   }
+  },
+  {
+   "say": "A week later, the person who'd asked about the fair stall stopped Dalia in the corridor. Dalia braced herself. And the colleague simply said that she'd found someone else, that it had worked out fine, and that she hoped the week had calmed down. That was all. In Dalia's imagination, that refusal had been a small catastrophe. In the world, it was a thirty-second exchange that nobody remembered but her.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "Dalia, a week later",
+    "sub": "The fair stall"
+   }
+  },
+  {
+   "say": "It's one thing to know all this on a calm Sunday, and quite another to use it when someone is standing there, hopeful, in a doorway. That's the hard moment, and there's a body of research about how to prepare for exactly such moments in advance. It's one of the better-supported ideas in this whole area, and it works a little like leaving a note for your future self. We'll look at it next.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "cap": "A bridge to planning",
+    "sub": "Before the moment arrives"
+   }
+  }
+ ]
+}

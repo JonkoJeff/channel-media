@@ -1,0 +1,170 @@
+{
+ "id": "lf81_b10",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Tomas once asked his granddaughter how long she thought she had been drawing at the kitchen table. She said, with great confidence, \"ages.\" He checked. It had been about twenty minutes. And then he realised that he had no real idea how he knew the time had passed at all. There's no dial inside his head. So where does the feeling of duration come from? Some researchers have suspected for a long time that the answer is a kind of internal clock.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "A clock with no face",
+    "sub": "Is there one inside us?"
+   }
+  },
+  {
+   "say": "The idea goes like this. Somewhere in the brain there's a process that keeps something like a beat, and the mind counts those beats to judge how long something lasted. If the beat ran faster, more beats would pile up in a given minute, and the minute would seem longer. If it ran slower, fewer would pile up, and the minute would seem shorter. It's a neat picture. It's also a simplified one, and scientists still argue about whether the brain has one clock, many, or something else entirely.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "An old suspicion",
+    "sub": "Something that counts"
+   }
+  },
+  {
+   "say": "Can an animal tell you how long something took? Strangely, yes, in a way. Much of the early work on timing was done with rats and pigeons, who were trained to respond after a particular interval had passed. In 1984, John Gibbon, Russell Church and Warren Meck described what's usually called scalar timing theory in a chapter on the psychology of time. It proposed a pacemaker that sends out pulses, a switch, an accumulator that gathers them, and a memory for past durations.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "n": 27,
+    "title": "Can an animal tell you how long something took?"
+   }
+  },
+  {
+   "say": "As I understand it, the notable thing about this model was a regularity in the data. When animals timed longer intervals, their errors grew in proportion, so a guess about a long interval was fuzzier than a guess about a short one, by a steady ratio. The model explained that neatly. It's worth knowing that this is a model of how timing behaves, built from animal experiments, and it's a theory about the mind's bookkeeping. It doesn't show us a literal clock you could find in a scan.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "who": "Gibbon, Church and Meck",
+    "where": "Annals of the New York Academy of Sciences, 1984",
+    "what": "A pacemaker and counter model explained how animals judge intervals"
+   }
+  },
+  {
+   "say": "If you take the pacemaker picture at face value, it makes a prediction. Anything that speeds up the pacemaker should make a given stretch of time feel longer, because more pulses would be counted. Anything that slows it should make the same stretch feel shorter. And that prediction has been tested, in a number of ways, which brings us to the chemistry of the brain.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "What the model suggests",
+    "sub": "Speed up the beat"
+   }
+  },
+  {
+   "say": "Does a brain chemical change how time feels? One of the best-known lines of work here came from Warren Meck, who in the 1990s studied how drugs affecting dopamine changed animals' timing. In a 1996 paper in the journal Cognitive Brain Research, he reported that drugs which boosted dopamine activity seemed to make the animals behave as though time was passing faster in their heads, and drugs that blocked it seemed to do the opposite. I'd describe that as suggestive rather than settled, and it was in rats.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "n": 28,
+    "title": "Does a brain chemical change how time feels?"
+   }
+  },
+  {
+   "say": "What can we take from it? Carefully, that dopamine is one of the chemicals that seems to be involved when brains judge intervals. That's a long way from saying a dopamine level explains why a year feels quick. Studies in people are more mixed, and timing involves many brain areas. So I'd hold this as an interesting thread, one that connects the feeling of time with the machinery of motivation and reward, without tying it into a tidy knot.",
+   "show": {
+    "type": "stat",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "The loose lesson",
+    "big": "Dopamine",
+    "label": "A chemical linked to the pace of timing"
+   }
+  },
+  {
+   "say": "There's a saying, often attributed to Albert Einstein, that time is what a clock measures. I'd treat the attribution as uncertain, as with many famous lines. But in our case it points at something real. The clock on your wall is steady. The clock in your head is something your brain builds, from attention, memory and perhaps from some kind of rhythm, and it can be nudged by all sorts of things.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "Time is what a clock measures",
+    "by": "Attributed to Albert Einstein"
+   }
+  },
+  {
+   "say": "Does being warm or feverish make time feel different? There's a charming old story about this. In 1933, a researcher named Hudson Hoagland published a paper in the Journal of General Psychology about judgments of duration. The tale, as it's usually told, is that his wife was ill with a fever, and he noticed that when she tried to count off a minute, she counted it faster than a real minute, as though her inner clock was running quick. He then looked at the idea more systematically.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "living_room_day",
+    "n": 29,
+    "title": "Does being warm or feverish make time feel different?"
+   }
+  },
+  {
+   "say": "The suggestion was that a higher body temperature speeds a chemical clock, so a person counts out a minute in less than sixty real seconds. I want to be careful, because this is an old study with a small sample, and the anecdote has probably grown in the retelling. Later researchers have found the effect of temperature on timing to be small and inconsistent. So I'd call it a lovely early hypothesis rather than a fact we can lean on.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Hoagland",
+    "where": "Journal of General Psychology, 1933",
+    "what": "Body temperature may nudge how long a minute feels"
+   }
+  },
+  {
+   "say": "Why mention it at all, then? Because it shows how people first tried to think about this. They asked whether the feeling of duration had a physical basis, something in the body that could be warmed up or slowed down. That question is still alive. It just turns out that the answer is probably spread across many systems, rather than a single dial that fever happens to turn.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "Why mention it?",
+    "sub": "Because it's a good question"
+   }
+  },
+  {
+   "say": "Does the inner clock slow down as we age? Here's where this connects to Tomas. A tempting idea says that as we grow older, the pacemaker slows. Fewer pulses would be counted in a given stretch, so an hour would feel shorter, and the years would seem to fly. It's an appealing story because it's simple, and because it matches how many older people describe their experience.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "n": 30,
+    "title": "Does the inner clock slow down as we age?"
+   }
+  },
+  {
+   "say": "A review in 2016 by Turgeon, Lustig and Meck looked at how timing changes with age. As I understand it, the picture is not a simple one. Some studies find older adults are less precise at certain timing tasks, others find the differences small or dependent on the task, and attention and memory seem to matter as much as any clock. So the honest summary is that this idea is debated. It may play a part, but it hasn't been shown to be the main reason the years speed up.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "who": "Turgeon, Lustig and Meck",
+    "where": "Review chapter on time and ageing, 2016",
+    "what": "The evidence for a slower clock in older adults is mixed"
+   }
+  },
+  {
+   "say": "That seems a fair way to hold it. If there's an inner pacemaker, it may well change a little with age, and it may be influenced by chemistry, mood and temperature. But the experiments that measure seconds in a lab don't tell us much about years in a life. For the years, the strongest stories we have are still the ones about attention, novelty and memory that we've been following all evening.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "Holding it lightly",
+    "sub": "A clue, not a verdict"
+   }
+  },
+  {
+   "say": "Picture the old pocket watch on the table, open, with its small wheels turning. It's a nice emblem for the inner clock idea, a steady little mechanism we imagine somewhere inside. The truth is probably more tangled and more interesting. The brain doesn't keep time the way a watch does. It builds a sense of time out of many parts, and so it can be fooled, stretched and squeezed in ways a watch never would be.",
+   "show": {
+    "type": "photo",
+    "file": "lf81_b10_01.jpg",
+    "cap": "An open pocket watch on a quiet table"
+   }
+  },
+  {
+   "say": "So when Tomas's granddaughter says she's been drawing for ages, she's not being silly. She's reporting something real, which is that for her it felt long. A mind absorbed in something, with a lot happening in it, can build a sense of a long time. Next we'll look at how children and calendars shape that feeling, and why a summer once seemed to have no end.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "Back to the kitchen table",
+    "sub": "Twenty minutes, or ages"
+   }
+  }
+ ]
+}

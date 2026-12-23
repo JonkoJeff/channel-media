@@ -1,0 +1,207 @@
+{
+ "id": "lf81_b16",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Where does the long afternoon go when evening comes? Perhaps it goes where all afternoons go, quietly, into the memory of whoever spent it well enough to notice. We're nearly at the end of tonight's journey, and there's no need to hurry to the last page. Let's let the last of the light go slowly, the way it does at the edge of a field.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A02",
+    "bg": "autumn_overlook",
+    "n": 44,
+    "title": "Where does the long afternoon go when evening comes?"
+   }
+  },
+  {
+   "say": "Picture a small country station at dusk. There's a single platform, a wooden bench, and a clock on a post, and nobody else is waiting. The last train of the day has already gone, and the rails run away into the dim in both directions, shining a little. It's very peaceful, the way a place is when nothing more is expected of it.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "The station platform",
+    "sub": "An empty bench"
+   }
+  },
+  {
+   "say": "Sit on the bench, if you like. The wood is still warm from the sun, and it holds you well. There's a faint smell of cut grass from somewhere, and of rain that fell a little earlier and has dried. You have your hands in your lap and your feet flat on the boards, and you're in no particular hurry to be anywhere else.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "The bench",
+    "sub": "Warm from the day"
+   }
+  },
+  {
+   "say": "The clock on the post says a time that you don't bother to read. Its hands move so slowly that you'd have to look away and look back to see that they'd moved at all. Tonight it seems a friendly thing, an old one, keeping a very patient watch over an empty platform, and quite content to be unconsulted.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "The clock on the post",
+    "sub": "Taking its time"
+   }
+  },
+  {
+   "say": "An hour is only an hour, and you have enough of them. Some will rush and some will crawl, and a great many will slide by unnoticed, and that's allowed. You don't have to catch them all. You only have to meet a few, fully, now and then, and the rest will look after themselves.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "An hour is only an hour",
+    "by": "And you have enough of them"
+   }
+  },
+  {
+   "say": "A little breeze comes down the track, carrying the cool smell of the field. It lifts the corner of a poster on the notice board and lets it fall again. It touches your face very lightly, the way a hand might, checking that you're comfortable. You are. You pull the blanket of the evening a little closer, and the breeze goes on its way.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "The night air",
+    "sub": "Cool and clean"
+   }
+  },
+  {
+   "say": "Somewhere beyond the station, someone is walking home along a gravel path. You can hear each footstep, slow and even, growing fainter. They've had a long day too. They'll put a key in a door and switch on a lamp and put the kettle on. You wish them well, from your bench in the dusk, and the footsteps fade into the general quiet of the night.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "Footsteps on gravel",
+    "sub": "Someone going home"
+   }
+  },
+  {
+   "say": "Notice how everything seems to be in its place. The bench, the clock, the track, the field, the far-off hills. Nothing is missing and nothing needs to be moved. The day has been put away, like a set of plates in a cupboard, and the shelf is tidy and dark, and the cupboard door is closed softly, with a small and satisfying click.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "cap": "Everything in its place",
+    "sub": "The day is put away"
+   }
+  },
+  {
+   "say": "Thank you for spending the evening here. You might have done any number of other things with these hours, and you chose to think gently about time, and about the odd way it seems to speed up as we grow older. I hope that something in it was useful, or at least interesting, and that none of it made you feel hurried.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "cap": "Thank you all",
+    "sub": "For spending the evening here"
+   }
+  },
+  {
+   "say": "My wish for you is a modest one. May your days hold a few small surprises, a few lines you'll be glad to find again, and something to look forward to on the horizon. May your years feel full, whatever their length, and may you have enough rest to enjoy them. And may you meet each autumn with a little less alarm than before.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "A small wish",
+    "sub": "For your coming days"
+   }
+  },
+  {
+   "say": "And if it's very late where you are, and you're still awake, you aren't the only one. There are others, in other rooms and other towns, lying in the dark with their own thoughts and their own clocks. You don't have to meet them to share the quiet. For tonight, the quiet is the same quiet, and it's wide enough for all of you.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "bedroom_night",
+    "cap": "For those listening late",
+    "sub": "Not alone"
+   }
+  },
+  {
+   "say": "If your mind is still busy, that's all right, and it needn't be fought. Choose one small thing to hold, the sound of a far-off train, perhaps, or the glow of a lantern at the edge of a field, and rest your attention there, lightly, like a hand on a banister. When it wanders, and it will, bring it back without a word of complaint.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "cap": "If your mind is busy",
+    "sub": "A very small step"
+   }
+  },
+  {
+   "say": "On the platform, a row of lanterns hangs from the little canopy. Someone has lit them for the evening, and each one makes a soft circle of gold on the boards. Now, slowly, they begin to go out. The one nearest the ticket office dims first, and then the one beside it, with no hurry at all, like a person closing their eyes.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "The lanterns",
+    "sub": "One by one"
+   }
+  },
+  {
+   "say": "The second lantern fades. Then the third. The platform gets a little darker, and the bench becomes a quiet shape, and the clock on its post is only a pale circle. It isn't frightening. It's the ordinary dusk that every station has, every night, and every station comes through it safely and is still there in the morning.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "cap": "The platform grows dim",
+    "sub": "Soft and slow"
+   }
+  },
+  {
+   "say": "Beyond the platform, the field lies still, and the first stars are coming out above it, one at a time, small and patient. Each one has been shining for a very long time, and none of them minds that you've only noticed it now. They don't hurry, and they don't count. They only keep their small places in the sky.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "The field beyond",
+    "sub": "Stars beginning"
+   }
+  },
+  {
+   "say": "Only one lantern is left now. It makes a small, warm circle, and the moths have gone to bed. You can look at it, if you like, with soft eyes, or you can let your eyes close and keep the glow behind your eyelids, where it stays for a while, like a memory of a very good afternoon.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "bedroom_night",
+    "cap": "The last lantern",
+    "sub": "A little glow"
+   }
+  },
+  {
+   "say": "Rest is not a waste of time. It's part of the year, as much as the trips and the new routes and the notebook by the kettle. A year with enough good sleep in it is a year in which the waking hours are likelier to be remembered. So sleep, tonight, without any guilt at all. It's one of the best things you can do with an evening.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "Rest is not a waste of time",
+    "by": "It is part of the year"
+   }
+  },
+  {
+   "say": "Feel the pillow under your head, and let it take the weight of the day's thinking. Let your mouth soften, and your eyelids grow heavy, and your breath settle into its own slow pattern. You don't need to follow it. It knows the way. It has done this every night of your life, and tonight it will do it again, quite without help.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "cap": "The pillow",
+    "sub": "A soft place"
+   }
+  },
+  {
+   "say": "The last lantern goes out, and the platform is dark, and the stars are bright above the field. Somewhere far off a train is on its way, but it won't arrive until morning, and the morning will be fine. Good night. May your sleep be deep and your waking gentle, and may your next day hold at least one thing you'll be glad to remember.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "Good night",
+    "sub": "Sleep well"
+   }
+  },
+  {
+   "say": "Next time, we'll look at something that may sound impossible. Can a mind remember an event that never took place, and feel sure about it? We'll explore what researchers such as Elizabeth Loftus found when, in a well-known 1974 study with John Palmer, people's memory of a car crash seemed to shift with the words used to ask about it. We'll see what that suggests, what it doesn't, and why a vivid memory isn't always an accurate one.",
+   "show": {
+    "type": "end",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "next": "Why We Remember Things That Never Happened"
+   }
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "id": "lf81_b06",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Which years of your life do you remember best? Ask a room full of older people to tell you about their lives, and something curious tends to happen. The stories bunch up. There are plenty from the teens and twenties, a good many from the last few years, and a surprisingly thin patch in between. Tomas, our imagined postman, is no exception. He can tell you the name of the girl he danced with at nineteen, but not what he did on a particular Tuesday in his forties.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "n": 13,
+    "title": "Which years of your life do you remember best?"
+   }
+  },
+  {
+   "say": "Imagine his life as a map with pins stuck in wherever a clear memory lives. Near the start, a few pins, because very early childhood is mostly lost to everyone. Then a thick cluster in the teens and twenties. Then a sparse stretch through the middle years. Then a thicker patch again close to the present. The shape isn't random, and it turns up often enough that psychologists gave it a name, the reminiscence bump.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "The bunching",
+    "sub": "A lopsided map"
+   }
+  },
+  {
+   "say": "In 1986, David Rubin, Scott Wetzler and Robert Nebes described this pattern in a chapter of a book on autobiographical memory. They had gathered results from several studies in which older adults were given cue words and asked to recall a personal memory for each. When the memories were sorted by the age at which the events happened, there was a clear rise for events from roughly the teens through the twenties. Later work found a similar shape in many different groups, though the exact peak varies from study to study.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "who": "Rubin, Wetzler and Nebes",
+    "where": "Autobiographical Memory, 1986",
+    "what": "Older adults recalled a surge of memories from their teens and twenties"
+   }
+  },
+  {
+   "say": "It's worth being careful about what this does and doesn't show. The bump is a pattern in what people can retrieve, not proof that those years were more exciting, or even that those memories are more accurate. It's also an average over many people. Some individuals show it strongly, some barely at all, and the age range moves a little depending on how the researchers ask. So treat it as a typical shape, rather than a rule that everyone follows.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "Careful with the word bump",
+    "sub": "A shape, not a law"
+   }
+  },
+  {
+   "say": "A little over a decade later, Rubin and Marc Schulkind published a study in the journal Memory and Cognition, in 1997, that looked at the spread of remembered events across a wide range of ages. Again, the memories that people produced were not evenly spread across life. There was a rise for the period from roughly ten to thirty, and it could be seen across a number of age groups. The authors took care to separate it from the simple fact that recent events are easier to remember.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Rubin and Schulkind",
+    "where": "Memory and Cognition, 1997",
+    "what": "A broad age range showed a bump for events from the teens and twenties"
+   }
+  },
+  {
+   "say": "Why might those years stand out? Researchers have offered several ideas, and they aren't rivals so much as pieces of a bigger picture. One idea is simply novelty. The late teens and twenties are crowded with firsts, as we saw a moment ago. A first job, a first love, a first flat, a first time being truly on your own. Each of those is distinct, so each is easy to tell apart from the next.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A02",
+    "bg": "living_room_day",
+    "n": 14,
+    "title": "Why might those years stand out?"
+   }
+  },
+  {
+   "say": "Here are a few of the explanations that have been suggested. Those years hold many firsts in a short time. They are when a sharper sense of who you are begins to form. They contain changes that start a story, such as leaving home. The music, films and friends of that time stay with us. And life is still in flux, so lots of things are being decided. Researchers still debate how much weight each deserves, and there's no single agreed winner.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Some ideas about the bump",
+    "items": [
+     "Many firsts in a short time",
+     "A sharper sense of who you are",
+     "Changes that start a story",
+     "Music, films and friends of that age",
+     "A life that is still in flux"
+    ]
+   }
+  },
+  {
+   "say": "The identity idea is a lovely one. In your late teens and twenties you're answering large questions for the first time. What do I care about, who are my people, what kind of life am I building? Events connected to those questions seem to get stored with extra care, because they help to explain who you turned out to be. Ask an older person about the day they chose a career, and the answer arrives with surprising detail.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "cap": "Who am I going to be",
+    "sub": "The question behind the cluster"
+   }
+  },
+  {
+   "say": "This links to a well-known theory from Martin Conway and Christopher Pleydell-Pearce, published in the journal Psychological Review in 2000. They described what they called the self-memory system. In the broad outline, our memories aren't stored as isolated snapshots. They're organised around our goals and our picture of ourselves, and they're rebuilt each time we call them up. It's a theory rather than a single experiment, and researchers still refine it, but it gives a way of thinking about why the memories tied to who we are might be kept so well.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "who": "Conway and Pleydell-Pearce",
+    "where": "Psychological Review, 2000",
+    "what": "Memories are built from goals and a changing sense of self"
+   }
+  },
+  {
+   "say": "There's a gentle point in that. Your life story, as you tell it, is an edited version. The bits that explain how you became you get promoted. The bits that don't quite fit are easier to drop. That isn't dishonest. It's how a person makes a coherent story out of a long and messy stretch of days. But it does mean that the middle of the story, where life often runs smoothly and doesn't change who you are, gets less airtime.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "cabin_fireplace",
+    "cap": "The story we tell",
+    "sub": "An edited life"
+   }
+  },
+  {
+   "say": "What does this mean for how fast the years go? Here is the connection, offered as an idea rather than as a proven law. If the years of your teens and twenties are richly remembered, they feel long and full when you look back on them. If the years of your forties and fifties are only thinly remembered, they feel brief and quick. So, as you stand at the end of a decade, the last ten years may seem to have flown, while the ten years before your thirtieth birthday seem to fill half your life.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "living_room_day",
+    "n": 15,
+    "title": "What does this mean for how fast the years go?"
+   }
+  },
+  {
+   "say": "Here's the figure to hold on to, with a note of caution. The reminiscence bump is usually described as covering the ages of roughly ten to thirty, though different studies place the edges a little differently. It's a typical range seen in older adults who are asked to remember their lives. It isn't a fixed window, and it can't tell us on its own why the years seem to speed up. It simply shows that memory is unevenly spread.",
+   "show": {
+    "type": "stat",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Where memories cluster",
+    "big": "10 to 30",
+    "label": "Roughly, in age, for many older adults"
+   }
+  },
+  {
+   "say": "Think of the pins again. A map with many pins in one corner looks, at a glance, as if most of the journey happened there. Yet the road went on a long way past it, through country that was perfectly real and simply less marked. Looking back across a life, we do something similar. We judge how long a stretch felt by how many pins it holds, and the quiet stretches seem to shrink on the map even though they were just as long on the road.",
+   "show": {
+    "type": "photo",
+    "file": "lf81_b06_01.jpg",
+    "cap": "Pins on a map"
+   }
+  },
+  {
+   "say": "There's a kinder way to read all this. A thinly remembered decade isn't a wasted one. It may have been a decade of steady work, of children growing, of friendships deepening a little each month, of a home slowly becoming a home. Those things matter enormously, and they rarely arrive as single dramatic scenes. They leave few pins precisely because they're woven into everyday life rather than sitting on top of it.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "A kinder reading",
+    "sub": "Quiet is not empty"
+   }
+  },
+  {
+   "say": "If Tomas turned this idea on himself, he might notice that his years from sixty to sixty-seven felt short because they were calm. And he might also notice that the calm was something he'd worked for. The question for the rest of the evening isn't how to make life more chaotic. It's how to keep the good, steady parts of life while still leaving a few more pins in the cloth. And first, we need to look at the most powerful pin-removers of all, routine and autopilot.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "Tomas again",
+    "sub": "What he might notice"
+   }
+  }
+ ]
+}

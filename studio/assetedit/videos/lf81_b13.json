@@ -1,0 +1,231 @@
+{
+ "id": "lf81_b13",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "What can you take away from all this? Here's the honest shape of it. We've spent the evening with Tomas, a retired postman, and with a long line of studies about how people judge time. Now comes the part where we ask what might actually help. I'll be careful here. Some of these ideas have decent support, some have thin support, and none of them is a magic trick. We'll sort them as we go, slowly and without any pressure.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A02",
+    "bg": "living_room_day",
+    "n": 37,
+    "title": "What can you take away from all this?"
+   }
+  },
+  {
+   "say": "Here are the ideas in short, so you can see the road ahead. Add a little novelty. Find small ways to mark the days. Try doing one thing at a time. Give yourself something to look forward to. Protect your rest. And be gentle with the whole subject of the clock, because it's easy to turn a curious idea into one more thing to worry about. We'll take them in that order.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Six plain ideas",
+    "items": [
+     "Add small novelty",
+     "Mark the days",
+     "Do one thing at a time",
+     "Plan something to look forward to",
+     "Protect your rest",
+     "Be gentle with the clock"
+    ]
+   }
+  },
+  {
+   "say": "Does a year really need a trip abroad to feel fuller? Almost certainly not. Remember the idea that came up earlier, that new experiences tend to leave more distinct memories, and that a stretch of time which holds many distinct memories tends to feel longer when we look back on it. If that's roughly right, then small novelties may count for something. A different route to the shop. A café you've never tried. A walk in the opposite direction from your usual one.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "cap": "Start with novelty",
+    "sub": "Small is fine"
+   }
+  },
+  {
+   "say": "The word new can sound grand, but it needn't be. What seems to matter is whether the day contains something that your memory has to file separately, rather than adding it to the pile of sameness. A conversation with someone you don't usually talk to might do it. So might a recipe you've never cooked, or a bus line you've never taken. None of these is dramatic. They're small differences, and small differences are the sort a busy week can still hold.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "What counts as new",
+    "sub": "It's about difference"
+   }
+  },
+  {
+   "say": "Let me be fair about the evidence. The link between novelty and the feeling of a longer past is plausible, and it fits several lines of research on memory. But I'm not aware of a clean experiment showing that a certain number of new activities adds a certain number of felt days to a year. So it's best held as a sensible hunch, supported by the general science of memory, rather than as a promise.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "How strong is this idea",
+    "sub": "Reasonable, not proven"
+   }
+  },
+  {
+   "say": "If I had to put a label on the whole novelty idea, it would be this. The theory behind it is reasonable. The recipe, how much novelty, how often, and with what effect, is not well pinned down. That's a perfectly good place for an idea to stand. It means you can try it, enjoy it if it suits you, and not feel cheated if your year doesn't suddenly stretch like elastic.",
+   "show": {
+    "type": "stat",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "How firm is the evidence?",
+    "big": "Mixed",
+    "label": "Plausible in theory, thin as a recipe"
+   }
+  },
+  {
+   "say": "Can a few lines in a notebook change how a year looks afterwards? Here we're on thinner ground, and I'll say so. The thought is simple. If we remember a period partly by the events we can pick out from it, then leaving ourselves a few markers might give us more to pick out. A photograph, a ticket, a line in a diary. Tomas, in our story, will try exactly this. But whether it changes the felt length of a year is something I can't show you from a study.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "n": 38,
+    "title": "Can a few lines in a notebook change how a year looks afterwards?"
+   }
+  },
+  {
+   "say": "Think of a marker as a small hook on a wall. On its own it weighs nothing. But when you look back, it gives you somewhere to hang a memory, and one memory often pulls others along with it. You see the ticket from a concert, and suddenly you remember who you went with, and what you ate beforehand, and the rain on the way home. That's the general way memory cues work, and it's well supported in everyday experience and in memory research.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "What a marker does",
+    "sub": "A hook for memory"
+   }
+  },
+  {
+   "say": "If you try this, keep it small. A notebook that needs an hour every night will be abandoned by Thursday. Three plain lines will do. What happened, who was there, and one small thing you noticed. Some people prefer a single photograph a day. Others like a jar into which they drop one scrap of paper whenever something nice happens. The method hardly matters. What matters is that it's light enough to survive a tired evening.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "Keep it tiny",
+    "sub": "Three lines is plenty"
+   }
+  },
+  {
+   "say": "Picture the notebook, then, on a windowsill, with a pencil beside it and a fern in the morning light. It isn't a diary in any grand sense. It's just a place where a Tuesday can leave a line. Some people keep it by the kettle, some by the bed. The best place is wherever your hand already goes at the end of the day.",
+   "show": {
+    "type": "photo",
+    "file": "lf81_b13_01.jpg",
+    "cap": "A small notebook and a pencil"
+   }
+  },
+  {
+   "say": "A small marker is enough. It doesn't need to be well written or beautifully kept. It only has to be findable later, by a future version of you who's trying to remember what the spring was like. And if you never open it again, it may still have done some work, because the moment of choosing what to write means you had to notice the day first.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "A small marker is enough",
+    "by": "It only has to be findable"
+   }
+  },
+  {
+   "say": "Does doing one thing at a time make a day feel fuller? Many of us spend hours with several things half-open at once. A show on, a phone in hand, a meal going cold. Earlier we saw that attention shapes how time is experienced while it passes, and that attention to events shapes what's remembered afterwards. If your attention is spread thin, it's reasonable to guess that fewer moments make a clear mark.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "n": 39,
+    "title": "Does doing one thing at a time make a day feel fuller?"
+   }
+  },
+  {
+   "say": "There is research on training attention, including mindfulness courses, and some of it suggests benefits for wellbeing and focus. But I should be straight with you. Many of those studies are small, they differ in method, and the results are mixed. As far as I know, there is no solid evidence that attention training lengthens the felt year. So treat single-tasking as a pleasant way to be present, not as a tool for stretching the calendar.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "The modest evidence",
+    "sub": "Small studies, careful words"
+   }
+  },
+  {
+   "say": "Here's a tiny experiment, if you like. Choose one ordinary ten minutes today, perhaps making tea, or washing up, or walking to the post box. Do only that. Notice the temperature of the water, the weight of the cup, the sound of your own steps. Then see whether those ten minutes seem to hold more than usual. Don't expect a revelation. Just notice what you notice, and let it be whatever it is.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "cap": "A tiny experiment",
+    "sub": "Ten ordinary minutes"
+   }
+  },
+  {
+   "say": "Why might looking forward to something matter? There's a nice little detail in the study of how people think about the future. Time spent waiting for something pleasant often seems to have a different texture from time with nothing ahead of it. A weekend with a plan on it tends to pull the whole week toward it. The evidence for this is mostly everyday and survey-based, so I'd call it a reasonable observation, not a firm law.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "n": 40,
+    "title": "Why might looking forward to something matter?"
+   }
+  },
+  {
+   "say": "A plan doesn't have to be a holiday. It can be a Sunday lunch with a friend, a film you've been meaning to see, or a walk to a hill you've only looked at from the road. Tomas, in our story, puts one small thing in his diary each week, and he says the days around it seem to have a slope, a gentle tilt toward something. That's his description, not a measurement, and I'll leave it as his.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Plans that are small",
+    "sub": "A date in the diary"
+   }
+  },
+  {
+   "say": "It would be odd to end a list about fuller days with advice to do more. Rest matters. A tired person tends to attend less, remember less, and feel that the day went by in a blur. That's not a precise finding about time, but it's very much in line with what we know about sleep and memory. So if the fuller year you're after is made of well-remembered days, protecting your sleep is one of the quieter things you can do for it.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "cabin_fireplace",
+    "cap": "Rest counts too",
+    "sub": "A tired brain files less"
+   }
+  },
+  {
+   "say": "Now for the part that's easy to forget. You can't literally lengthen clock time. A year will hold the same number of days however you spend it. There's no technique, as far as I know, that has been shown to reliably make years feel longer, and anyone who claims otherwise is selling more than the research can deliver. What we have are reasonable ideas, drawn from how attention and memory work, and they're worth trying lightly.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "You cannot lengthen the clock",
+    "by": "Only how a year is remembered"
+   }
+  },
+  {
+   "say": "There's one more thing worth saying quietly. Sometimes time feels strange for reasons that have nothing to do with age or routine. Grief can make days feel endless or blurred. Low mood and depression can change how time is experienced, and so can severe stress. If time has started to feel wrong in a way that worries you, or if you've been feeling low for a while, please talk to a doctor or a mental health professional. This video is for learning and isn't medical advice.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cabin_fireplace",
+    "cap": "A gentle note",
+    "sub": "When time feels wrong"
+   }
+  },
+  {
+   "say": "So here they are, gathered together. Small novelty may help, for plausible reasons. Markers give memory something to hold. Doing one thing at a time is pleasant, even if its effect on the felt year isn't proven. Looking forward to something gives days a slope. Sleep and rest matter. And no trick lengthens the clock. If you keep just one, make it the one that feels easiest, because the easy one is the one you'll actually do.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Takeaways",
+    "items": [
+     "Small novelty may help",
+     "Markers give memory hooks",
+     "One thing at a time is pleasant",
+     "Look forward to something",
+     "Sleep and rest matter",
+     "No trick lengthens the clock"
+    ]
+   }
+  },
+  {
+   "say": "We've covered a good deal tonight, and you've been patient with every study and every caveat. The evening is getting late, and the useful part of the talk is done. In the next stretch, I'll go quieter. We'll go back to Tomas for a moment, and then we'll let the day settle, slowly, the way a long summer afternoon does.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "cap": "The evening is getting late",
+    "sub": "Time to slow down"
+   }
+  }
+ ]
+}

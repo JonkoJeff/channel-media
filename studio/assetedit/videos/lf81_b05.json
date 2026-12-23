@@ -1,0 +1,174 @@
+{
+ "id": "lf81_b05",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "How is a whole year built out of memory? Let's go back to Tomas, our imagined retired postman, standing at his kitchen window with a cup of tea going cold. When he asks himself where the last twelve months went, he isn't replaying a film. He's searching through whatever he stored. And that is the quiet secret behind a lot of what we've said so far. Looking back, a stretch of time doesn't feel long because of the minutes that passed. It feels long because of how much there is to find in it.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A02",
+    "bg": "living_room_day",
+    "n": 10,
+    "title": "How is a whole year built out of memory?"
+   }
+  },
+  {
+   "say": "Many psychologists describe looking back at a year as a kind of reconstruction. You don't have a complete recording. You have a scatter of moments, some vivid, some faint, plus a general sense of how things went. When you're asked how long ago something felt, or how long a year has been, you lean on that scatter. If there are plenty of separate, distinct moments to draw on, the year feels full and stretched. If there are only a few, the year feels thin and quick.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "The filing cabinet",
+    "sub": "Not a film, a set of notes"
+   }
+  },
+  {
+   "say": "Picture two years with exactly the same number of days. In one of them, Tomas moved house, learned the names of eleven new neighbours, took a train to the coast, and broke his wrist on an icy step. In the other, he did the same round of errands, ate roughly the same dinners, and watched the same programmes. Living them, both took twelve months. Remembering them, the first may feel like a long and eventful stretch, and the second like a single grey afternoon.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "A thin year and a fat year",
+    "sub": "The same twelve months"
+   }
+  },
+  {
+   "say": "Here's a study that speaks to this. In 1986, the Dutch psychologist Willem Wagenaar published a paper in the journal Cognitive Psychology called, \"My memory.\" For about six years he kept a careful diary of events in his own life, writing down what happened, who was there, where and when, and how pleasant or unusual it was. Later he tested himself on those entries. He reported that a great many events, well over two thousand in the diary, were recorded, and that plenty of the ordinary ones couldn't be recalled when he tried.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Wagenaar",
+    "where": "Cognitive Psychology, 1986",
+    "what": "A six-year personal diary found that many ordinary events were hard to recall later"
+   }
+  },
+  {
+   "say": "It's worth being fair about this. It was one researcher, testing his own memory, so we can't treat it as a rule for everyone. But it fits something many of us notice. The unusual, emotional or personally important events were more likely to come back. The routine ones tended to fade. A year, in other words, isn't stored in equal slices. It's stored as a few bright pins and a great deal of pale cloth.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "What the diary can and cannot say",
+    "sub": "One careful person"
+   }
+  },
+  {
+   "say": "Think of a row of old photo albums. Most of the pages hold the days somebody thought worth keeping, a birthday, a journey, a wedding, and almost none hold a wet Tuesday in March. Memory keeps an album in much the same way. It isn't keeping a record of everything. It's keeping the pages that felt worth a photograph, and leaving the rest to blur together into the plain background of the year.",
+   "show": {
+    "type": "photo",
+    "file": "lf81_b05_01.jpg",
+    "cap": "Old albums on a shelf"
+   }
+  },
+  {
+   "say": "Why do firsts leave such deep marks? Think of your first day at a school, your first journey alone, the first time you walked into a house that later became yours. Most people can describe at least one of these in rich detail, sometimes decades afterwards. A first time asks a lot of the brain. There's no script yet, so you have to pay attention to everything, the layout of the room, the faces, the sounds, the small rules nobody mentioned.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "n": 11,
+    "title": "Why do firsts leave such deep marks?"
+   }
+  },
+  {
+   "say": "Here's a short way to see it. A first time usually asks for all of this at once. Every detail is new, so you can't run on habit. You pay wide, careful attention. Your feelings run a little higher, because you don't yet know how it will go. And afterwards, you tell the story, which is itself a way of keeping a memory strong. Each of these is a plausible reason that firsts end up standing out in memory, though researchers don't claim any single one explains it alone.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "What a first time asks of you",
+    "items": [
+     "Every detail is new",
+     "No script to follow",
+     "Attention stays wide",
+     "Feelings run a little higher",
+     "The story is easy to retell"
+    ]
+   }
+  },
+  {
+   "say": "Try a small exercise, just in your head. Think of a year when you were nine or ten, and count the things you did for the first time. A bicycle without help. A swim in deep water. A friend who stayed for dinner. Now think of last year and count again. For many adults the second number is smaller, and not because their lives are dull. It's simply that the world has run out of easy firsts, and the ones that remain tend to take more effort to arrange.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "cap": "A thought experiment",
+    "sub": "Count the firsts"
+   }
+  },
+  {
+   "say": "People sometimes put it like this, that a year full of firsts feels like a lifetime, and a year full of repeats feels like a week. It's a nice line, and it's a good summary of an idea rather than a measured result. The idea is that the feeling of a long past comes from many separate memories, and that firsts tend to produce them. Whether that's the whole explanation is still an open question.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "A year of firsts feels like a lifetime",
+    "by": "A way of putting it"
+   }
+  },
+  {
+   "say": "Why do firsts get rarer as we get older? There's a sensible, unromantic answer. When you're small, almost everything is on offer for the first time. By your thirties, you've learned to cook, to travel, to work, to argue, to apologise, and many of those skills now run in the background. That's wonderful for getting through the day. You don't have to think about how to boil an egg. But the cost is that familiar things need less attention, and attention is one of the main ingredients of a lasting memory.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "living_room_day",
+    "n": 12,
+    "title": "Why do firsts get rarer as we get older?"
+   }
+  },
+  {
+   "say": "Think about learning to drive. In the first weeks, every mirror check and every gear change feels like a small event. You come home tired and remember the whole lesson. A few years later you arrive at your destination and can't recall the road at all. Nothing has gone wrong. The skill has simply become so smooth that it stopped leaving marks. A great deal of adult life is like that, smooth, capable, and quietly unrecorded.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "cabin_fireplace",
+    "cap": "Skills that run themselves",
+    "sub": "A good problem to have"
+   }
+  },
+  {
+   "say": "There's another part of it. As we get older, we often build lives with a good deal of structure. A regular job, a regular home, regular friends, a regular shop. These are choices we make because they're comfortable and sensible, and they free up energy for what matters. But they also lower the number of surprises. Fewer surprises means fewer sharp, separate memories, and so, on this account, fewer pins to hold up the year.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Life gets organised",
+    "sub": "Fewer surprises, by design"
+   }
+  },
+  {
+   "say": "Here's a number that doesn't change. A year has 365 days, or 366 in a leap year, for the child and for the grandfather alike. The clock is perfectly fair. What differs is how much distinct material each of them stores along the way, and, as we'll see, how much attention each of them paid. That's why many researchers treat the speeding-up of the years as a story about memory and attention rather than about the clock itself.",
+   "show": {
+    "type": "stat",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "The length of a year",
+    "big": "365 days",
+    "label": "The same for a child and for a grandfather"
+   }
+  },
+  {
+   "say": "So what about Tomas? He isn't failing at anything. His year went by the way a well-run year often does, with the post office gone from his life, the garden doing its seasonal thing, and the same pleasant faces at the same pleasant tables. That's a good year. It just doesn't leave many pins. His granddaughter's summer, meanwhile, was a hundred small firsts, each one stuck firmly in the cloth.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "cap": "Back to Tomas",
+    "sub": "The tea has gone cold"
+   }
+  },
+  {
+   "say": "This raises a natural question. If memory seems to bunch around certain times of life, is there a stretch of years that we remember better than any other? There is, and psychologists have a name for it. It's called the reminiscence bump, and it's what we'll look at in the next part of our evening, along with what it might mean for how quickly the years seem to go.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "cap": "A gentle bridge",
+    "sub": "Where we go next"
+   }
+  }
+ ]
+}

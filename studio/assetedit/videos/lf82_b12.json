@@ -1,0 +1,168 @@
+{
+ "id": "lf82_b12",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Let's ask a plain question that we don't ask often enough. What is memory for? The obvious answer is that it's for remembering the past. But from the point of view of survival, the past matters only in so far as it helps with the present and the future. A mind that remembered every detail of last Tuesday, but couldn't use it to plan next Tuesday, wouldn't be much of a mind. Many researchers now think that memory is, at heart, a tool for the future.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "What is memory for",
+    "sub": "A question worth asking"
+   }
+  },
+  {
+   "say": "Daniel Schacter, a Harvard psychologist, has been one of the leading voices on this question. In a 1999 paper in American Psychologist, and then in a book called The Seven Sins of Memory, published in 2001, he described seven kinds of everyday memory error. They're called transience, absent-mindedness, blocking, misattribution, suggestibility, bias, and persistence. We've met two of them tonight, misattribution, which is getting the source wrong, and suggestibility, which is being changed by what others say.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Schacter",
+    "where": "The Seven Sins of Memory, Houghton Mifflin, 2001",
+    "what": "Daniel Schacter described seven ordinary ways memory goes wrong and argued that they are by-products of features that are useful"
+   }
+  },
+  {
+   "say": "Here are all seven, since they give a useful map. Transience is fading with time. Absent-mindedness is missing something because your attention was elsewhere. Blocking is the frustrating word on the tip of your tongue. Misattribution is getting the source wrong. Suggestibility is being shaped by what others say. Bias is remembering through the lens of today's views. And persistence is the memory you can't shake, however much you'd like to. Schacter's point is that none of them is simply a malfunction.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Schacter's seven ordinary memory errors",
+    "items": [
+     "Transience: fading with time",
+     "Absent-mindedness: not paying attention",
+     "Blocking: the word on the tip of the tongue",
+     "Misattribution: getting the source wrong",
+     "Suggestibility: being shaped by others",
+     "Bias: remembering through today's views",
+     "Persistence: memories we cannot shake"
+    ]
+   }
+  },
+  {
+   "say": "His central idea is that these errors are, in his words, the costs of a system that is, on the whole, very good. A memory that fades lets you forget what's no longer useful. A memory that works by gist lets you understand things quickly. A memory that responds to new information lets you update what you know. Each virtue brings a weakness with it. The system hasn't been built to be a recording. It's been built to help us get by, and for that, a flexible record is often better than a rigid one.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "The sins may be the price of the virtues",
+    "by": "Schacter's central idea"
+   }
+  },
+  {
+   "say": "A second idea builds on this. If memory is built from fragments, then the same fragments could be used to build scenes that haven't happened yet. In 2007, Daniel Schacter and Donna Addis proposed what they called the constructive episodic simulation hypothesis. In plain terms, it's the idea that remembering the past and imagining the future use the same machinery, because both involve putting together details from past experience into a coherent scene.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "Remembering and imagining",
+    "sub": "The same machinery"
+   }
+  },
+  {
+   "say": "Some of the best evidence came from a study published in 2007 by Demis Hassabis and colleagues. They asked patients who had damage to a part of the brain called the hippocampus, and who had trouble remembering past experiences, to imagine new ones, such as lying on a beach. Compared with healthy volunteers, the patients' imagined scenes were thinner, less detailed, and less coherent. It was a small study of a handful of patients, but it supported the idea that remembering and imagining share some machinery.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "who": "Hassabis, Kumaran, Vann and Maguire",
+    "where": "Proceedings of the National Academy of Sciences, 2007",
+    "what": "Patients with damage to the hippocampus, who had trouble remembering the past, also had trouble imagining new experiences"
+   }
+  },
+  {
+   "say": "So a memory that can build might also be a memory that can plan. The same flexibility that lets the mind slip a false detail into a story lets it picture how a conversation might go, or how to get across a river it's never crossed. It's a bit like a builder who's good with bricks. The same skill that lets her rebuild a wall from memory also lets her design a new house, and now and then, her memory of a wall gets a brick wrong.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "What this suggests",
+    "sub": "A memory that builds"
+   }
+  },
+  {
+   "say": "There's another way of seeing why the camera model might not be wise. Perfect recording would mean remembering everything, including every irrelevant detail, every outdated fact, and every painful moment in equal sharpness. There are rare accounts of people with extraordinary autobiographical memory, and many say it isn't a pure gift. A mind that can't let things fade has trouble generalising, and may find it harder to move on. Forgetting and reshaping are part of how a healthy mind keeps its balance.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "Why not a camera",
+    "sub": "The cost of a perfect record"
+   }
+  },
+  {
+   "say": "There's a further twist, which comes from the laboratory. In 2000, Karim Nader, Glenn Schafe and Joseph LeDoux published a paper in Nature showing that in rats, a memory that seemed to be settled became changeable again when it was recalled. The idea, known as reconsolidation, is that each act of remembering briefly reopens the memory, and it has to be saved again afterwards, possibly with changes. It was a study in animals, and the evidence in people is more debated, but the idea fits the theme of tonight.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Nader, Schafe and LeDoux",
+    "where": "Nature, 2000",
+    "what": "In rats, a stored fear memory became changeable again when it was recalled, and could be altered before being stored again"
+   }
+  },
+  {
+   "say": "Think about what reconsolidation, if it works in people at all, might mean. It would mean that the act of recalling a memory could be part of how it changes. A story told many times is a story opened many times, and each time, it has a chance to be saved with slight differences. That's a cautious reading, because human studies have been mixed, and the mechanisms are still being worked out. But it gives a scientific shape to something that storytellers have always sensed.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "Retrieval as rewriting",
+    "sub": "A cautious version"
+   }
+  },
+  {
+   "say": "So here's the more hopeful reading of everything we've learned tonight. The mind isn't a failed camera. It's a very good storyteller, one that's built for meaning, planning and flexibility. Its mistakes are the shadows of its strengths. That doesn't mean we should shrug at errors that matter, as in a courtroom. But it means we can treat our own and each other's mistakes with more patience, and more curiosity than shame.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "The hopeful reading",
+    "sub": "A flexible mind"
+   }
+  },
+  {
+   "say": "It's fair to stress a point we made at the beginning, so it's not lost. Most of what people remember about their lives is broadly right. The errors tend to sit in the details, in the peripheral scenery, and in the sources. If you remember that you grew up by a river, that you had a brother, that your first job was hard, the odds are good that you're right. The research is about the edges, and it's at the edges that care is most useful.",
+   "show": {
+    "type": "stat",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "A balanced figure",
+    "big": "Most",
+    "label": "Most of what people remember about their lives is broadly right; the errors are mostly in the details"
+   }
+  },
+  {
+   "say": "Back at the table, there's a chance for some real investigation. Nora wonders if the gate is still there. Jonas says the old house was knocked down years ago, but their cousin has a photograph. She rings, and the cousin says she'll send it over tomorrow. For tonight, Nora and Jonas are content to let the question stay open, and there's something nicely modern in that, a pair of people comfortable with not being sure.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "cap": "Nora's gate",
+    "sub": "A clue about the gate"
+   }
+  },
+  {
+   "say": "A map and a compass are an apt picture for how to hold a memory. A map isn't the land, and it isn't meant to be. It's a useful, selective, slightly simplified guide. Take it seriously, use it to find your way, and don't be too astonished if the real road turns out to curve a little differently. That is, more or less, the attitude the research invites.",
+   "show": {
+    "type": "photo",
+    "file": "lf82_b12_01.jpg",
+    "cap": "A map and a compass on a table"
+   }
+  },
+  {
+   "say": "How can you hold your memories wisely? Having looked at the mistakes, we can end with something more practical. There are small, kind habits that make memory more reliable, and small ways of talking about the past that make arguments less likely. None of them is a cure, and none has to be done perfectly. But they're worth knowing, and the first of them is the humblest one, which is simply to write things down.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "n": 12,
+    "title": "How can you hold your memories wisely?"
+   }
+  }
+ ]
+}

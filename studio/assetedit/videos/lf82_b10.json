@@ -1,0 +1,155 @@
+{
+ "id": "lf82_b10",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Imagine someone who's seen something quite brief and frightening, a stranger running past on a dark street. A few days later, a police officer asks them to look at a set of photographs and say whether they recognise the person. They look carefully, they hesitate, and then they point. In a court months later, they say they're certain. A jury hears a sincere, calm, confident witness, and it's hard for any of us to imagine not being moved. This is the setting for some of the most important work ever done in memory research.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "A witness",
+    "sub": "An honest person"
+   }
+  },
+  {
+   "say": "This is also where the subject becomes serious. Mistaken identification by eyewitnesses has played a part in a large share of the wrongful convictions that have later been overturned by DNA evidence. The figure often quoted is around two thirds or more of such cases in the United States, though I'd treat any exact percentage with some caution, as it varies by how the cases are counted. The honest point is that it's common enough that courts, police forces and researchers have taken it very seriously.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "cap": "Why this matters",
+    "sub": "Real consequences"
+   }
+  },
+  {
+   "say": "It helps to repeat a sentence that sounds like a contradiction but isn't. A witness can be entirely honest and still be mistaken. We're so used to thinking of memory errors as lies that this is hard to take in. But everything we've seen tonight points the same way. The witness isn't pretending. Their memory has been built, from what they saw, what they expected, what they've been asked, and what they've been told since, and the finished product feels like a recording.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "A sincere witness can still be mistaken",
+    "by": "And that is no insult to the witness"
+   }
+  },
+  {
+   "say": "One of the cleverest findings in this area is about feedback. In 1998, Gary Wells and Amy Bradfield showed people a video of a crime, and asked them to pick the culprit from a set of photographs. In fact the culprit wasn't in the set, so every choice was wrong. Some witnesses were then told, casually, good, you identified the suspect. Others were given no feedback. When later asked how sure they'd been at the time, and how good their view of the culprit had been, the witnesses who'd had the friendly feedback said they'd been surer and had seen better.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "who": "Wells and Bradfield",
+    "where": "Journal of Applied Psychology, 1998",
+    "what": "Witnesses who were told 'good, you identified the suspect' later reported more confidence and a better view than those given no feedback"
+   }
+  },
+  {
+   "say": "Think about what that means. A single friendly sentence, with no evidence in it at all, raised both the witness's reported confidence and their reported view of the event. And it did it after the fact, which means that the confidence a witness shows at trial may be higher than the confidence they felt when they first made a choice. A jury hears the later confidence, and not the earlier doubt, unless someone wrote the doubt down at the time.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "What feedback does",
+    "sub": "A quiet inflation"
+   }
+  },
+  {
+   "say": "Researchers have listed several things that can raise a witness's confidence without improving their accuracy. Friendly feedback after a choice. Repeated questioning. Seeing the same face in photographs again and again. Talking with other witnesses. And the simple passage of time, along with the natural wish to be helpful, which makes a hesitant answer into a firmer one. None of these involves anyone behaving badly. They are the quiet pressures of a serious, well-meaning situation.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Things that can inflate a witness's confidence",
+    "items": [
+     "Friendly feedback after a choice",
+     "Repeated questioning",
+     "Seeing the same person in photographs again",
+     "Talking with other witnesses",
+     "Time and the wish to be helpful"
+    ]
+   }
+  },
+  {
+   "say": "Now for a balancing point, because the story would be misleading if it ended there. Some researchers, most notably John Wixted and Gary Wells in a 2017 review in Psychological Science in the Public Interest, argued that confidence isn't useless. Under good conditions, when the first identification is made in a fair line-up, with no hints, and the witness's confidence is recorded right then, a high initial confidence tends to go with a high chance of being right. The trouble starts when confidence is measured late, after it's been shaped.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "But the picture is not all gloomy",
+    "sub": "A more balanced finding"
+   }
+  },
+  {
+   "say": "That review is a good example of science correcting its own overstatement. For years it was commonly said that confidence tells you almost nothing about accuracy. The new synthesis suggested it's more complicated. A witness who is very sure at the first, fair test is more likely to be right than one who is unsure. But a witness who's become very sure later, after feedback and repetition, tells you much less. So the message isn't distrust everything. It's record the first impression, carefully, and be cautious about the rest.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Wixted and Wells",
+    "where": "Psychological Science in the Public Interest, 2017",
+    "what": "A review concluded that initial confidence in a fair, uncontaminated identification is informative, while later confidence is much less so"
+   }
+  },
+  {
+   "say": "These findings have changed how some police forces and courts work. Some now use what are called double-blind line-ups, in which the officer who runs the procedure doesn't know which person is the suspect, so that no hint can pass. Witnesses are often asked to state how confident they are at the moment they choose, and that statement is recorded. And guidance for juries increasingly says that confidence alone isn't a reliable sign of accuracy. These are small procedural changes, but they follow directly from decades of experiments.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "How practice has changed",
+    "sub": "Fairer procedures"
+   }
+  },
+  {
+   "say": "Most of us will never sit in a witness box, but we are all everyday witnesses. We witness arguments between friends, accidents on the street, and conversations at work. We're asked about them later, sometimes by people who have a view. The same pressures apply, and the same cautions. A friendly nod, a leading question, and a confident neighbour can all shape what we say we saw. Knowing this isn't a reason to stop speaking up. It's a reason to speak with a little humility.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "Everyday witnesses",
+    "sub": "All of us"
+   }
+  },
+  {
+   "say": "Nora and Jonas are both quite confident. That, in itself, doesn't tell them much. Each has told the story many times, each has been nodded at by sympathetic listeners, and each has had decades of friendly feedback. The more they're believed, the more certain they become. It's a warm and perfectly ordinary process, and it explains how two honest people can sit at one table, each completely sure, and each describing a different gate.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "cap": "Nora and Jonas again",
+    "sub": "A confident pair"
+   }
+  },
+  {
+   "say": "If there's one rule of thumb to take from this part, it might be this. A first, fair, written-down impression is worth more than any amount of later confidence. If something important happens and you may be asked about it, write down what you remember, and how sure you are, soon after. The note will be a gift to your future self, and to anyone who has to rely on you. It's one of the simplest, kindest memory aids there is.",
+   "show": {
+    "type": "stat",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "A rule of thumb",
+    "big": "First",
+    "label": "A first, fair, written-down impression is worth more than any amount of later confidence"
+   }
+  },
+  {
+   "say": "An empty chair in a quiet courtroom is a fitting picture for this part of the evening. It reminds us that a memory, when it enters a serious place, becomes evidence, and that evidence ought to be gathered with the same care as any other. The people who work on this research aren't trying to take anyone's memory away. They're trying to keep honest witnesses from being turned, by a flawed procedure, into the cause of an injustice.",
+   "show": {
+    "type": "photo",
+    "file": "lf82_b10_01.jpg",
+    "cap": "An empty witness chair in an old courtroom"
+   }
+  },
+  {
+   "say": "Why do whole groups of people remember the same thing wrongly? That's the question we'll turn to now, and it may be the strangest of all. We've been looking at errors in single minds. But there's another kind of mistake, shared by thousands of people who've never met, and it has acquired its own name in popular culture. It's a good place to see how memory and society mix.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "n": 10,
+    "title": "Why do whole groups remember the same wrong thing?"
+   }
+  }
+ ]
+}

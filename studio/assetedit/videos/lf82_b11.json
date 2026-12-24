@@ -1,0 +1,166 @@
+{
+ "id": "lf82_b11",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Think of a long family dinner. Someone tells a story from years ago, and others chime in with corrections and extra details. Oh, it was the blue car. No, it was Tuesday. By the end of the meal the family has agreed a version, and everyone leaves with it in their heads. It's one of the warmest things that families do. It's also, as it turns out, an excellent way to blend memories. Researchers have studied exactly this, in the laboratory, and they call it social contagion.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Around the table",
+    "sub": "Stories that get shared"
+   }
+  },
+  {
+   "say": "In 2003, Fiona Gabbert, Amina Memon and Kevin Allan ran a study that you can almost picture. Pairs of volunteers watched a video of the same event, a burglary, but filmed from different angles, so that each person saw some things the other didn't. Then the pair were allowed to talk. Afterwards, each person was tested individually on what they'd seen. A large share of them now reported details that they could only have heard from their partner, and some of them were confident that they'd seen those details with their own eyes.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Gabbert, Memon and Allan",
+    "where": "Applied Cognitive Psychology, 2003",
+    "what": "Pairs of people watched slightly different videos of one event, talked about it, and many later reported details they had only heard from the other person"
+   }
+  },
+  {
+   "say": "Notice what that means. The volunteers weren't trying to deceive anyone. They were being helpful, comparing notes, as you might at a dinner. The difficulty is that a detail heard from someone else can lose its label, in exactly the way the source monitoring studies suggest, and settle into your own memory as something seen. The more a person trusts the speaker, the more readily the detail seems to find a home.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "cap": "What the pairs did",
+    "sub": "Honest blending"
+   }
+  },
+  {
+   "say": "That's a thought worth sitting with. When we talk about the past, we're not simply reporting memories. We're helping to write them. A conversation can add a detail, remove one, or tilt the whole thing towards a particular mood. In a loving family that tilt may be gentle and shared. In a tense one, it may harden into two competing versions, each told with equal conviction.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "A conversation can be a memory's author",
+    "by": "Not just its audience"
+   }
+  },
+  {
+   "say": "A related experiment came from Henry Roediger and his colleagues in 2001. Volunteers studied household scenes, and then took turns with a partner, who was actually a confederate working for the researchers, recalling what they'd seen. The partner deliberately included some objects that weren't in the scenes. Later, when the volunteers were tested alone, many of them recalled those objects as having been there. The partner's confident error had passed into their memory, without any pressure at all.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "who": "Roediger, Meade and Bergman",
+    "where": "Psychonomic Bulletin and Review, 2001",
+    "what": "People who studied scenes and then did a recall task with a partner who gave some wrong answers later repeated those wrong answers as their own memories"
+   }
+  },
+  {
+   "say": "Scale this up from a pair of volunteers to a whole society. A tale is told in the newspapers, or in a famous film, or in a school playground. Thousands of people hear it, retell it, and tuck it into their own recollections. The shared version becomes so familiar that people feel they've always known it. When researchers find that a large number of people hold a memory that's not borne out by records, they call it a collective false memory. And in recent years, it's been given a catchy name.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "cap": "The wider echo",
+    "sub": "From dinners to nations"
+   }
+  },
+  {
+   "say": "The name is the Mandela effect. It was coined around 2009 by a writer called Fiona Broome, who found that she, and many other people she talked to, clearly remembered Nelson Mandela dying in prison in the 1980s. In fact, he was released in 1990, became president of South Africa in 1994, and died in 2013. Broome and others noticed that lots of people shared the same false memory, and she gave it a name that has since spread through the internet.",
+   "show": {
+    "type": "stat",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "A name from 2009",
+    "big": "2009",
+    "label": "The year Fiona Broome began to use the term Mandela effect"
+   }
+  },
+  {
+   "say": "People now report many examples of the Mandela effect. A famous person's death or career, the spelling of a well-known name, the look of a familiar logo, the words of a famous line from a film, the details of a well-known object. Some examples are probably simple misreadings, some are plain mistakes, and some may be partly the result of the same kind of gist-filling we've seen tonight. There's no single explanation, and it's worth being sceptical of the ones that claim to find one.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "The kinds of shared false memories people report",
+    "items": [
+     "A famous person's death or career",
+     "The spelling of a well-known name",
+     "The look of a familiar logo",
+     "The words of a famous film line",
+     "The details of a well-known object"
+    ]
+   }
+  },
+  {
+   "say": "The most careful scientific treatment I know of is a 2022 paper by Deepasri Prasad and Wilma Bainbridge, in Psychological Science. They tested many familiar images, such as cartoon characters and logos, and asked people to pick the right version from several. In some cases, large numbers of participants agreed on the same wrong version, and they were confident, even though the real image was easy to check. The authors called it a visual Mandela effect, and argued that it suggests shared memories can be wrong in shared ways.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Prasad and Bainbridge",
+    "where": "Psychological Science, 2022",
+    "what": "Researchers tested familiar cartoon characters and logos and found that large numbers of people shared the same specific wrong version"
+   }
+  },
+  {
+   "say": "Why would many people make the same mistake? One plausible reason is that we share schemas. If a familiar image has a feature that seems to fit the character, such as a particular kind of tail or a detail on a hat, then many of us will fill that in the same way, because we're all using similar expectations. In other words, the false memory may not be random at all. It may be the most natural guess, made by many minds at once.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cafe_sunset",
+    "cap": "Why the same mistake",
+    "sub": "A common schema"
+   }
+  },
+  {
+   "say": "That said, I'd be careful here. The science of the Mandela effect is young, and the explanations are still being tested. Some of the popular claims, such as that these are glimpses into parallel universes, aren't scientific at all, and have no supporting evidence. A far simpler account, based on schemas, familiarity, suggestion and repetition, can explain much of what's reported, and it has the advantage that we can actually test it.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "A word of caution",
+    "sub": "Still hypotheses"
+   }
+  },
+  {
+   "say": "Nora and Jonas could ask their mother, if she were still alive. In this imagined story, she has died, and the photograph album is all that remains. But she told the story at so many Sunday dinners that it's almost certain that her version has seeped into both of theirs. If that's so, then the red gate and the blue gate may both have started as her words, and not as anything they saw. Each of them may be carrying a piece of their mother's storytelling and calling it their own memory.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "Nora and Jonas's mother",
+    "sub": "A third version"
+   }
+  },
+  {
+   "say": "There's a gentler lesson in all this. Shared stories, even when they're not exactly accurate, are part of what binds families and communities. A family story that has been smoothed by a hundred tellings may not be a precise record, but it carries something true about who the family is. The invitation of the research isn't to stop telling stories. It's to hold the details a little lightly, and to be pleased, and not alarmed, when someone remembers it slightly differently.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "cap": "The gentler lesson",
+    "sub": "Shared stories bind people"
+   }
+  },
+  {
+   "say": "A table set for dinner is a good picture to leave this part with. It's where memories are made, and where they're quietly rewritten. Both of those things are part of the same human habit of sharing the past. We'll go on, in the next part of the evening, to ask why a mind would be built to work this way at all, and what, if anything, it gains from its odd and imperfect habits.",
+   "show": {
+    "type": "photo",
+    "file": "lf82_b11_01.jpg",
+    "cap": "A long table set for a family meal"
+   }
+  },
+  {
+   "say": "Why would a mind be built this way? If memory is so open to suggestion, and so ready to fill gaps, you might wonder what the point of it could be. A tape recorder would seem more useful. But the people who study memory have given this question a lot of thought, and the answer they've reached is a surprising and, in a way, rather hopeful one. It has to do with what memory is really for.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A02",
+    "bg": "cabin_fireplace",
+    "n": 11,
+    "title": "Why would a mind be built this way?"
+   }
+  }
+ ]
+}

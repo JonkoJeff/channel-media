@@ -1,0 +1,154 @@
+{
+ "id": "lf82_b04",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Imagine looking at a series of colour slides. They show a small red car driving along a road and stopping at a junction, and then a short accident with a pedestrian. You see the whole thing, and you look at it carefully, because you've been told you'll be asked questions. In one version of the slides, the car stops at a stop sign. In another, it stops at a yield sign. Then, after a little interval, you're asked some questions about what you saw.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "A road sign",
+    "sub": "A very ordinary detail"
+   }
+  },
+  {
+   "say": "This was the design of a study published in 1978 by Elizabeth Loftus, David Miller and Helen Burns. Participants saw the slides, and then they answered a set of questions. One question, in some versions, quietly named the wrong sign. If you'd seen a stop sign, you were asked about the car at the yield sign, as though that were a settled fact. The wording didn't draw attention to itself. It was just a small, confident slip in the middle of a questionnaire.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Loftus, Miller and Burns",
+    "where": "Journal of Experimental Psychology: Human Learning and Memory, 1978",
+    "what": "People saw a car at a stop sign or a yield sign, then answered a question that quietly named the wrong sign"
+   }
+  },
+  {
+   "say": "After a delay, there was a final test. Participants were shown pairs of slides, one with the sign they'd really seen and one with the other sign, and they had to say which one they'd originally seen. If memory were a recording, the question earlier shouldn't matter, because the right answer would be sitting there in the record. But it did matter. People who'd been asked the question with the wrong sign were noticeably less accurate than people who'd been asked a neutral question.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "The test at the end",
+    "sub": "Which did you see"
+   }
+  },
+  {
+   "say": "As I recall the figures, people who'd been given consistent information got around three quarters of the choices right. For the people who'd been given the misleading detail, the figure dropped a great deal, to something nearer two in five, which is worse than a coin toss. I'd hold those exact numbers loosely, because I'm recalling them from a classic study and not reading them off a page. What matters is the scale of the drop, and the fact that it was caused by one phrase in one question.",
+   "show": {
+    "type": "stat",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Accuracy fell sharply",
+    "big": "About 75",
+    "label": "Roughly the percent correct for people given consistent information, compared with a much lower figure for those given a misleading detail"
+   }
+  },
+  {
+   "say": "Loftus gave the pattern a name, and the name stuck. It's called the misinformation effect. In plain terms, it's what happens when information that arrives after an event changes how people remember the event. The information doesn't need to be forceful. It doesn't even need to be noticed as information. It can arrive as an assumption inside a question, and still make its way into the memory.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "The misinformation effect",
+    "by": "Loftus's name for it"
+   }
+  },
+  {
+   "say": "One more small experiment shows just how subtle this can be. In 1975, Loftus and her colleague Guy Zanni showed people a short film of a car accident and then asked them questions about it. Some were asked whether they'd seen a broken headlight. Others were asked whether they'd seen the broken headlight. That tiny change, from a to the, made people more likely to say yes. The word the carries a quiet assumption that there was one. The mind took the assumption and sometimes agreed with it.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "cap": "Quiet words matter more",
+    "sub": "Hidden in the grammar"
+   }
+  },
+  {
+   "say": "Where do these misleading details come from in real life? There are four common routes. A question that assumes something, as in the headlight example. A confident retelling by someone else, who may have seen it differently. A news report or a photograph seen afterwards. And a conversation with other people who were at the same event, which is perhaps the most common route of all. None of these needs bad intent, and all of them are part of ordinary social life.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "How misleading details sneak in",
+    "items": [
+     "A question that assumes a fact",
+     "A confident retelling by someone else",
+     "A news report or a photo seen afterwards",
+     "A conversation with others who were there"
+    ]
+   }
+  },
+  {
+   "say": "By now the misinformation effect has been tested in a great many studies. A review by Chris Frenda, Rebecca Nichols and Elizabeth Loftus, published in Current Directions in Psychological Science in 2011, summarised decades of it. The broad lesson was that misleading post-event information can change what people report, in many settings and with many kinds of material, from road signs and shop items to faces and conversations. It doesn't work on every person or every detail, but it works often enough to be a serious feature of how memory behaves.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "What reviews found",
+    "sub": "A large body of work"
+   }
+  },
+  {
+   "say": "It's worth asking which details are easiest to change. In general, the evidence suggests that peripheral details are more easily altered than central ones. The colour of a bystander's jacket is more open to suggestion than the fact that a crash took place. That's reassuring in a way, because it means that the core of a memorable event often survives. It also suggests that a person can be right about the main thing and still wrong about the surrounding scenery, all in the same breath.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "What kind of details",
+    "sub": "Peripheral and central"
+   }
+  },
+  {
+   "say": "We met those two researchers a moment ago. The test they designed asked people, in a final memory test, to choose between the original detail and an entirely new one, and not between the original and the misleading one. If the original memory had been overwritten, the original detail should do worse. In their experiments it often didn't, which supported the idea that suggestions don't always erase the original. Later researchers used other designs, and found some cases where the original really did seem to become harder to reach. The picture is mixed, and honest.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "who": "McCloskey and Zaragoza",
+    "where": "Journal of Experimental Psychology: General, 1985",
+    "what": "A test designed to separate a changed memory from a forgotten detail followed by a guess"
+   }
+  },
+  {
+   "say": "Think again about Nora and Jonas. When they were children, their mother told the story of the escape at dinner, and most likely told it more than once, and with her own colouring. Their father may have added his view. Over the years, each child heard that retelling, and then told it themselves. At some point the retellings and the original memory would have begun to blend, as Loftus and Palmer suggested. No one tampered with anything. It was just a family doing what families do.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "Nora and the lane",
+    "sub": "What each of them heard"
+   }
+  },
+  {
+   "say": "So what might we take from the misinformation effect? Not that every memory is untrustworthy, but that a memory can pick up passengers. A detail that feels like part of the original may have boarded later, through a question, a retelling, or a photograph. And because the passengers arrive quietly, we can't usually feel them arrive. A calm response is to hold our certainty a little more lightly, especially about small details, and to be generous towards others who remember the same day differently.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "cap": "What to take from this",
+    "sub": "Be gentle with a certain feeling"
+   }
+  },
+  {
+   "say": "And the signpost on the corner stays where it is, whichever sign we think we saw. It is a very ordinary thing, and a very good reminder. The world has a settled version of events, and our memories have a more flexible one, and the gap between them is usually small enough to ignore. Researchers started to ask, though, how big the gap could become, and whether a memory of something that never happened at all could be planted from scratch.",
+   "show": {
+    "type": "photo",
+    "file": "lf82_b04_01.jpg",
+    "cap": "A quiet corner with a signpost"
+   }
+  },
+  {
+   "say": "Can a whole event be planted in someone's mind? It sounds like science fiction, and for a long time it was thought too extreme to be tested. Changing a sign or a headlight is one thing. Persuading someone that they were lost in a shopping centre as a child, when they never were, is quite another. And yet, in the early 1990s, a small group of researchers decided to try, carefully, and with the participants' agreement to take part in a memory study.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A02",
+    "bg": "cabin_fireplace",
+    "n": 4,
+    "title": "Can a whole event be planted?"
+   }
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "id": "lf82_b03",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Imagine you're one of those students. You've just watched a short film of two cars meeting at a junction. The questionnaire asks you a series of things, and one of them is about how fast the cars were going. Half the room reads one wording of the question, and the other half reads a very slightly different one. You don't know that. You've no idea that the wording is the experiment. You simply give your best honest guess, the way anyone would.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "cap": "The question about speed",
+    "sub": "One small difference"
+   }
+  },
+  {
+   "say": "This is the study we'll look at closely now, and it was published in 1974 by Elizabeth Loftus and John Palmer. In the first of their two experiments, a group of students watched short films of traffic accidents, then answered questions. One question asked how fast the cars were going when they, and then came a verb. For different groups the verb was smashed, collided, bumped, hit, or contacted. Everything else was identical. The same films, the same students, the same sentence, apart from one word.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "who": "Loftus and Palmer",
+    "where": "Journal of Verbal Learning and Verbal Behavior, 1974",
+    "what": "Students watched films of car accidents, then estimated speed; the verb in the question changed the estimates"
+   }
+  },
+  {
+   "say": "Here's what came back, rounded to whole numbers. The group asked about cars that contacted each other gave an average estimate of about thirty-two miles per hour. For hit, it was about thirty-four. For bumped, about thirty-eight, for collided about thirty-nine, and for smashed about forty-one. The same film, and yet the single word seemed to lift the estimates by something like nine miles an hour from one end of the scale to the other. A verb had leaned on the memory of the speed.",
+   "show": {
+    "type": "bars",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "Average speed estimates",
+    "unit": "Miles per hour, roughly",
+    "bars": [
+     [
+      "Contacted",
+      32.0
+     ],
+     [
+      "Hit",
+      34.0
+     ],
+     [
+      "Bumped",
+      38.0
+     ],
+     [
+      "Collided",
+      39.0
+     ],
+     [
+      "Smashed",
+      41.0
+     ]
+    ]
+   }
+  },
+  {
+   "say": "That's a striking result, and it was the headline. But there's something more important in the second experiment, which many people forget. In the first study, you could say the students were just guessing a number, and a stronger verb nudged the guess. That's a real effect, but it isn't quite a false memory. The second experiment was designed to ask a harder question. Could the wording leave something behind that wasn't in the film at all?",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "One verb, nine miles per hour",
+    "by": "A small word with a long reach"
+   }
+  },
+  {
+   "say": "In the second experiment, a new group of students saw a short film of a multiple car crash, about a minute long. Some were asked how fast the cars were going when they hit each other. Others were asked the same thing with the word smashed. A third group, the control, wasn't asked about speed. Then everyone went home. A week later they returned, and answered a number of further questions. Tucked among them was one simple, innocent one. Did you see any broken glass?",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "cap": "The second experiment",
+    "sub": "A week later"
+   }
+  },
+  {
+   "say": "There was none. The film showed no broken glass at all. So the correct answer, for every student, was no. If the students' memories were simple recordings, the wording of a question a week earlier shouldn't have mattered in the slightest. But it did, and the pattern was clear. The students who'd been asked about cars that smashed into each other were noticeably more likely to say that they'd seen broken glass than those who'd been asked about cars that hit.",
+   "show": {
+    "type": "stat",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "There was no broken glass",
+    "big": "0",
+    "label": "Pieces of broken glass in the film that the students watched"
+   }
+  },
+  {
+   "say": "In round figures, about a third of the students in the smashed group said they'd seen broken glass, around thirty-two percent. In the hit group it was about fourteen percent, and in the control group about twelve. These are from fairly small groups, around fifty students each as far as I recall, so I'd treat the exact percentages with some caution. But the direction of the result is the reason the study became famous. A word in a question, a week earlier, had apparently helped to put glass into a memory.",
+   "show": {
+    "type": "bars",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "Said they saw broken glass",
+    "unit": "Percent, roughly",
+    "bars": [
+     [
+      "Control",
+      12.0
+     ],
+     [
+      "Hit",
+      14.0
+     ],
+     [
+      "Smashed",
+      32.0
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Loftus and Palmer offered an interpretation. They suggested that people form a memory from two sources. One is the original perception, the film. The other is information that arrives afterwards, such as the words of a question. Over time, they argued, the two get blended into a single memory, and the person can't pull them apart again. The word smashed brought with it the idea of a violent crash, and a violent crash is the sort of thing that has broken glass in it. The mind did what a good schema does, and supplied the glass.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "What Loftus and Palmer suggested",
+    "sub": "Two sources of memory"
+   }
+  },
+  {
+   "say": "Not everyone agreed with that interpretation, and it's worth knowing. In the 1980s, researchers including Michael McCloskey and Maria Zaragoza argued that misleading information might not always change the memory itself. They suggested that in some of these experiments, people may simply have forgotten the detail and then guessed in line with the suggestion. Their own tests, published in 1985, tried to separate the two possibilities. The argument ran for years, and it's a good example of how science works, with one side pushing and the other asking for tighter proof.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "cap": "A debate worth knowing",
+    "sub": "Not everyone agreed"
+   }
+  },
+  {
+   "say": "Where did the debate end up? Not neatly, as is often the case. Many researchers now think both things can happen. Sometimes a suggestion seems to alter or overwrite something in memory, and sometimes it simply fills a gap that was already there. Which one dominates may depend on the detail, the person, the delay, and how strong the original memory was. For the question of whether a suggestion can plant something that feels like a memory, there are more direct experiments, and we'll come to them.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "title": "Two ways the word may have worked",
+    "items": [
+     "The memory itself changed",
+     "The memory faded, so the person guessed",
+     "Both, depending on the detail and the person"
+    ]
+   }
+  },
+  {
+   "say": "Back at the kitchen table, Nora and Jonas have been telling the story of Biscuit's escape for decades. And each time, someone said some words that framed it. Nora called it the day he bolted. Jonas called it the day he wandered off. A dog who bolts is a different dog from one who wanders. Neither word is false, and yet over fifty years the framing may have shaped what each of them thinks they saw. They don't know it, any more than the students in 1974 knew.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Back to the kitchen",
+    "sub": "The word that was used"
+   }
+  },
+  {
+   "say": "Think about how often we frame things in ordinary talk. A friend asks, was it a big argument? A parent asks, did he hit you? A journalist asks about a protest that turned violent. None of those words is a lie. But each carries a little weight, and each might lean on a listener's memory, in the way that smashed leaned on the students. It doesn't make anyone a villain. It just means that questions are never entirely neutral, and the person asking is, quietly, part of the memory that gets built.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "How memories get framed",
+    "sub": "Everyday verbs"
+   }
+  },
+  {
+   "say": "It's easy to overlook how simple the original design was. A film, a question, a verb. There was no trick, no actor, no hypnosis. The effect came from an ordinary conversational habit, applied to an ordinary memory. That's what makes it so unsettling and so useful. It means that the conditions for memory change are present, in small ways, in almost every conversation we have about the past.",
+   "show": {
+    "type": "photo",
+    "file": "lf82_b03_01.jpg",
+    "cap": "An empty crossroads on a wet morning"
+   }
+  },
+  {
+   "say": "What about details that were never there at all? The broken glass was one example, but the field soon moved on to more direct tests. Instead of asking whether a word could stretch an estimate, researchers asked whether a false detail slipped into a question could be adopted and remembered as real. One of the earliest and neatest of these studies involved nothing more dramatic than a road sign.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "n": 3,
+    "title": "What about details that were never there?"
+   }
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "id": "lf82_b08",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Have you ever told a friend a story, only to be told that you got it from them in the first place? Or been certain you'd mentioned something, when you'd only thought about mentioning it? Or tried to remember whether you locked the front door today, or on another day, or only pictured doing it? These are ordinary and slightly annoying experiences, and they have a name in psychology. They're failures of source monitoring.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Who told me that",
+    "sub": "A familiar puzzle"
+   }
+  },
+  {
+   "say": "The idea was set out in a well-known review by Marcia Johnson, Shahin Hashtroudi and D. Stephen Lindsay, published in 1993, building on earlier work by Johnson and Carol Raye in 1981. They suggested that memories don't come stamped with their origin. Instead we judge it, quickly and mostly without noticing. We look at the qualities of the memory, such as how much sensory detail it has, how much context, and how it feels. And from those qualities we infer whether it was seen, heard, imagined, or told.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Johnson, Hashtroudi and Lindsay",
+    "where": "Psychological Bulletin, 1993",
+    "what": "A review proposed that we judge where a memory came from by weighing its details, context and feelings"
+   }
+  },
+  {
+   "say": "Usually the rule of thumb works well. A memory with rich sensory detail and a clear place and time is likely to be something you perceived. A memory that's thin, abstract, and hard to place is more likely to be something you thought about or imagined. But the rule can be fooled. An imagined event repeated until it's rich, or a real event that was only half noticed, can swap their usual signatures, and the judgment goes wrong without any feeling of error.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "A rough rule",
+    "sub": "Detail means real"
+   }
+  },
+  {
+   "say": "There's a simple way to put it. A memory doesn't come with a receipt. You have to infer where it came from, and the inference is usually right but sometimes quietly mistaken. This turns out to explain many of the odd phenomena we've met tonight. A suggestion, an imagined scene, and a real event can all end up in the same cupboard, with their labels worn off. Later, you draw one out and cannot say which shelf it came from.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "The memory does not come with a receipt",
+    "by": "You have to judge where it came from"
+   }
+  },
+  {
+   "say": "One of the most charming experiments on this theme is about fame. In 1989, Larry Jacoby and his colleagues published a study called Becoming Famous Overnight. On the first day, volunteers read out a list of names, which were made-up names of ordinary people, like Sebastian Weisdorf. Then, after a delay, they were shown a new list of names and asked to say which belonged to famous people. The new list included real celebrities, and also some of the names they'd read earlier.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "Famous for no reason",
+    "sub": "A strange experiment"
+   }
+  },
+  {
+   "say": "The result was that when the second test came a day later, rather than straight away, the names they'd read before were more likely to be called famous. They'd become, in the researchers' phrase, famous overnight. The names felt familiar, and the volunteers didn't remember why. The mind took the feeling of familiarity and, lacking a source, supplied the most natural story, that this must be someone well known. When the test was done immediately, people remembered reading the names and weren't fooled.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "who": "Jacoby, Kelley, Brown and Jasechko",
+    "where": "Journal of Personality and Social Psychology, 1989",
+    "what": "Names read on day one were more likely to be judged famous a day later, because they felt familiar"
+   }
+  },
+  {
+   "say": "The finding tells us something about familiarity. It's a feeling, and the mind likes to explain its feelings. When something feels familiar and we can't say why, we reach for an explanation, and the first one that comes to mind isn't always the true one. That's how a stranger's face seems like a friend's, how a song seems like one we've heard, and how an idea seems like a fact. The feeling is real, and the explanation is a guess.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "The role of familiarity",
+    "sub": "A feeling that needs a story"
+   }
+  },
+  {
+   "say": "Source mix-ups can take many forms. You may think you told someone something when you only planned to. You may remember a dream as an event. You may confuse a story you were told with one you lived, which is very common in families. You may take a scene from a film for a real memory. Or you may feel that an idea is your own when you actually read it somewhere. None of this is rare, and none is a sign of anything wrong.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Everyday source mix-ups",
+    "items": [
+     "Thinking you told someone when you only planned to",
+     "Remembering a dream as an event",
+     "Confusing a story you were told with one you lived",
+     "Taking a TV scene for a memory",
+     "Feeling an idea is yours when you read it"
+    ]
+   }
+  },
+  {
+   "say": "The last example is a gentle one. In 1989, Alan Brown and Dana Murphy published a study on what's called cryptomnesia, which means a hidden memory. People took turns coming up with examples of simple categories in a group. Later they were asked to come up with new ones of their own, and sometimes, in small numbers, they offered ideas that someone else in the group had already said, quite sincerely believing they were original. It's a small effect, but it shows how an idea can lose its owner.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Brown and Murphy",
+    "where": "Journal of Experimental Psychology: Learning, Memory, and Cognition, 1989",
+    "what": "In group brainstorming, people sometimes presented other people's ideas as their own new ones"
+   }
+  },
+  {
+   "say": "Cryptomnesia matters because it teaches a kinder reading of some everyday disputes. When a colleague seems to repeat your idea as their own, or a friend retells your anecdote as theirs, it's possible that they have honestly lost track of the source. It doesn't excuse every case, and writers and musicians are properly careful about credit. But it does suggest that the first explanation needn't be theft. Often it's a mind that held an idea and lost its label.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "Why this matters kindly",
+    "sub": "No one is a thief"
+   }
+  },
+  {
+   "say": "There may be something like this in Nora and Jonas's argument. Suppose that when they were small, Jonas told Nora the story of the escape, so many times that she took it on as her own. She now remembers the gate as red, a detail Jonas once mentioned. And Jonas, for his part, may have absorbed Nora's version of what the dog did. It's quite possible that each of them now owns pieces of the other's memory, without either knowing it.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "Nora and the story from Jonas",
+    "sub": "Who told whom"
+   }
+  },
+  {
+   "say": "How often does all this happen in everyday life? Honestly, nobody can give a reliable figure. In experiments, the rates depend on the materials and the delays, and real life is so varied that a single number would be misleading. What we can say is that source errors are common enough to be found in nearly every study that looks for them, and that they tend to grow with time and with repetition.",
+   "show": {
+    "type": "stat",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "An honest number",
+    "big": "Hard to say",
+    "label": "How often real memories carry a wrong source: researchers cannot give one reliable figure for everyday life"
+   }
+  },
+  {
+   "say": "There's a small, gentle habit that comes out of this research, and that's to ask, now and then, where a memory came from. Did I see it, or was I told? Is it something I lived, or something I've heard so often it feels lived? You don't need to answer. Even asking can loosen the grip of a memory that feels more certain than the evidence supports, and it's an easy way to be a little kinder to people who remember things differently.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "cap": "A simple habit",
+    "sub": "Asking where it came from"
+   }
+  },
+  {
+   "say": "A notebook on a desk is one old answer to the source problem. A written note gives a memory a receipt, with a date and a witness. We'll return to that idea in the final part of the evening. For now, let's look at a kind of memory that people are most sure about, and that researchers have studied with special care, because it seems the most vivid memories of all are not always the most accurate.",
+   "show": {
+    "type": "photo",
+    "file": "lf82_b08_01.jpg",
+    "cap": "A desk with a notebook and a pen"
+   }
+  },
+  {
+   "say": "Are our most vivid memories also our most accurate? It seems they should be. If you can remember exactly where you were when you heard some shocking news, with all the sights and sounds, it feels as though that memory must be a good one. And yet this is the very kind of memory that researchers have tested with great care, and their results have been a surprise to many people, including the people who had the memories.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "n": 8,
+    "title": "Are our most vivid memories also our most accurate?"
+   }
+  }
+ ]
+}

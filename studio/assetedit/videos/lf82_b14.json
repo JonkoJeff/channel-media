@@ -1,0 +1,153 @@
+{
+ "id": "lf82_b14",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "The next morning, a message arrives from the cousin, with a photograph attached. It's a little faded, with soft colours, as old prints go. It shows the front of the old house, with a lane running past it, and a gate. Nora and Jonas lean in, one on either side of the screen, and for a moment they're both very quiet. Then Nora laughs, and Jonas laughs, and for the first time that weekend they laugh at the same moment.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "cap": "The photograph arrives",
+    "sub": "A message from the cousin"
+   }
+  },
+  {
+   "say": "The gate in the photograph is green. It's an old, mossy sort of green, with white showing through where the paint's worn. It isn't red, and it isn't blue. Both of them stare at it. Nora says that it looks so ordinary. Jonas says he'd have sworn it was blue, and he can still see it. They are quite sure, in that moment, that the photograph must have been taken in some other year, after someone repainted it. But the cousin says the house was never painted.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "The colour of the gate",
+    "sub": "Neither of them was right"
+   }
+  },
+  {
+   "say": "Jonas says the sentence out loud, almost to himself. I would have sworn it was blue. And Nora says, a little ruefully, that she'd have sworn it was red. It's a very gentle moment. Two sensible people have just met the gap between how sure they felt and how right they were, and the gap hasn't hurt. It has simply been interesting, and a bit funny, and it has shown them both something about the way they'd been remembering.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "I would have sworn it was blue",
+    "by": "And so would I about the red"
+   }
+  },
+  {
+   "say": "There's something else in the photograph, behind the gate. A small figure, blurred, standing in the lane. It might be a child. It might be a neighbour. Neither of them can say. And there's no sign of a dog at all. The picture doesn't tell them what day it was, or whether it was Nora's birthday or a wet Tuesday in October. It answers one question, and leaves the rest exactly where it was, which is, in truth, how evidence often behaves.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "What else the photograph shows",
+    "sub": "A small surprise"
+   }
+  },
+  {
+   "say": "It's worth being clear about what the photograph did and didn't do. It showed that the gate was green, and so that both remembered it wrongly. It showed that both of them had changed a detail without knowing. It couldn't say which day it was, who chased the dog, or whether the dog was in the picture at all. So the memory wasn't proved or disproved. It was merely given a little more honesty, a few of its edges tested against something outside themselves.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "What the photograph settled and did not settle",
+    "items": [
+     "The gate was green",
+     "Both of them had changed a detail",
+     "It could not say which day it was",
+     "It could not say who chased the dog",
+     "It could not say whether the dog was there at all"
+    ]
+   }
+  },
+  {
+   "say": "What the photograph did for Nora and Jonas was to soften the argument. Neither could be sure any more of the details they'd defended so firmly. And once the details were loose, something more important came into view. They both remembered the dog, they both remembered the lane, and they both remembered feeling frightened that he wouldn't come back. That core was shared, and it was almost certainly real. The disagreement had been about the scenery, and the feeling underneath had never been in question.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "What it did to them",
+    "sub": "A softer argument"
+   }
+  },
+  {
+   "say": "It's a nice way to see it. They agreed about three things. There was a dog, there was a lane, and there was a fear that he wouldn't come back. Those are the things that matter in the story. The colour of the gate, the day of the week and the question of whose birthday it was are the details that the mind decorates. Nora and Jonas left the table that evening with the core intact and the scenery a little more loosely held.",
+   "show": {
+    "type": "stat",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "What they agreed on",
+    "big": "3",
+    "label": "The dog, the lane, and the fear that he would not come back"
+   }
+  },
+  {
+   "say": "They've decided something, too, which is that the next time the story is told, at a family meal, they'll tell both versions. Nora's red gate and Jonas's blue one, and the green one in the picture. It will be a better story for it. A family that can say we remember it differently, and that's part of the fun, is a family that has made peace with how memory works, and has found something to love in it.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "Telling it together",
+    "sub": "Both versions"
+   }
+  },
+  {
+   "say": "Nora closes the album, and puts it back on its shelf. It smells of dust and glue, as it always did. On the way out, Jonas stops at the door and says that, whatever colour the gate was, he's glad they were there. And that, in the end, is the part of the memory that doesn't depend on the details. They were there. They were children, a dog was lost, and they loved him. Nothing the experiments find can undo that.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "A small epilogue",
+    "sub": "The album closes"
+   }
+  },
+  {
+   "say": "Let's gather the threads of the evening. We began with the idea that memory is a recording, and we met Frederic Bartlett, who found in the 1930s that people reshape stories to fit their expectations. We met Elizabeth Loftus and John Palmer, whose 1974 study showed that a single word in a question could shift people's memory of a crash. We saw how suggestions can change details, how a small number of people can come to remember a made-up event, and how imagination can add weight to a possibility.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Let's gather the threads",
+    "sub": "What we've learned"
+   }
+  },
+  {
+   "say": "We saw how a mind can supply a word that was never said, and how it can lose track of where a memory came from. We looked at flashbulb memories, which stay vivid and confident while the details change, and at witnesses whose confidence can be inflated by a friendly word. We looked at shared mistakes and the Mandela effect. And we ended with a more hopeful idea, that these quirks may be the costs of a mind that's built to understand, imagine and plan, and not simply to store.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "And then",
+    "sub": "More threads"
+   }
+  },
+  {
+   "say": "If I had to put the evening in a single line, I'd say that the mind is built for meaning, and not for storage. It holds on to the gist and the feeling, and it rebuilds the details when it needs them. Sometimes it rebuilds them wrongly. But the same skill gives us stories, plans and understanding, and it's a skill we wouldn't want to be without. Our job isn't to distrust it. Our job is to know it, and to be kind about its habits.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "A mind built for meaning",
+    "by": "Not for storage"
+   }
+  },
+  {
+   "say": "And so, a gate that was neither red nor blue stands at the end of our story, in the late sun, as it did on a day that might have been a Tuesday, or a birthday. It's an unremarkable object, and it's turned out to be a rather good teacher. It has shown us that we can be sincere and certain and wrong, and that the discovery needn't be a loss, because what's left, the dog and the lane and the love, was always the part that mattered.",
+   "show": {
+    "type": "photo",
+    "file": "lf82_b14_01.jpg",
+    "cap": "An old green garden gate beside a lane"
+   }
+  },
+  {
+   "say": "The evening is beginning to settle now. The light is going from gold to amber, and the day is quietly folding itself away. This is a good time to put down the questions, and the studies, and the names, and to let the mind rest. You've thought about memory tonight, and you've done it gently. Let's spend the rest of our time together just resting, with nothing to remember and nothing to decide.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "n": 14,
+    "title": "Letting the evening settle"
+   }
+  }
+ ]
+}

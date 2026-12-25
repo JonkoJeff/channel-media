@@ -1,0 +1,146 @@
+{
+ "id": "lf83_b11",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Now let's turn the coin over. A gut feeling is a feeling, and feelings can be pushed around by many things that have nothing to do with the question we're trying to answer. The trouble is that a pushed feeling doesn't feel pushed. It feels exactly like a true one, with the same quiet confidence and the same sense of just knowing. For the next few minutes we'll meet some of the best-studied ways that this happens, and see why the same feeling can be a fine guide in one place and a poor one in another. None of this is meant to make you distrust yourself. It's meant to give you a few small handles, so that when a feeling arrives with great confidence, you have a gentle way of asking where it came from.",
+   "show": {
+    "type": "char",
+    "sprite": "A18",
+    "bg": "autumn_overlook",
+    "cap": "The other side",
+    "sub": "When the feeling is wrong"
+   }
+  },
+  {
+   "say": "Paul Slovic and his colleagues have studied this for decades under the name of the affect heuristic. In a well-known study published in 2000, Melissa Finucane and her team asked people to judge the risks and the benefits of things such as nuclear power and food preservatives. Those who felt good about a technology tended to say its risks were low and its benefits high. Those who felt bad about it said the opposite. And when the researchers hurried the volunteers, the pattern grew stronger, as though a quick judgement leaned harder on the feeling.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Finucane, Alhakami, Slovic and Johnson",
+    "where": "Journal of Behavioral Decision Making, 2000",
+    "what": "When people liked a technology they tended to rate its risks low and its benefits high, and time pressure strengthened the link"
+   }
+  },
+  {
+   "say": "This is odd for a simple reason. In the real world, risks and benefits usually pull against each other. Things with big benefits often come with bigger risks, which is why we need to weigh them. But in the minds of the volunteers, the two ran together, as if a single warm or cold feeling were answering both questions at once. It's a lovely demonstration of what the word affect means here. It's a quick, good-or-bad reaction that gets used as a shortcut for a harder question. The study can't tell us which technologies are really safe, and it wasn't meant to. It shows how a feeling does some of the thinking. It also had its limits, as most such studies do. The volunteers answered questionnaires, the feelings were measured by what they said, and the link was a tendency across many people, not a rule for any single person.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "living_room_day",
+    "cap": "Why that is odd",
+    "sub": "Risks and benefits usually trade off"
+   }
+  },
+  {
+   "say": "Faces are another place where a quick feeling can run ahead of the facts. In 2006, Janine Willis and Alexander Todorov showed people unfamiliar faces for only about a tenth of a second, and asked them to rate things such as trustworthiness and competence. The ratings were very similar to those given by people who had much longer to look. Extra time mostly made the volunteers more confident, and didn't change their view much. So an impression can form in a blink, and then stay put, and then feel more certain the longer we look at it.",
+   "show": {
+    "type": "stat",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "Faces in a flash",
+    "big": "100 ms",
+    "label": "About a tenth of a second, the exposure time in Willis and Todorov's 2006 study of first impressions from faces"
+   }
+  },
+  {
+   "say": "Here's the crucial difference between consistent and accurate. People agree remarkably well about which faces look kind or capable. But when researchers have checked those impressions against how people really behave, the match has been weak. Todorov and others have argued that we're overgeneralising, reading a character into small things such as the shape of a mouth, which happen to resemble the look of an emotion. A face that looks a little like a smile is judged warm. It may well be warm. It may also simply have that shape. The impression comes quickly, and with no label saying how reliable it is. There's a quieter point here too. The faces we find easy to trust are often just the ones that look like people we've liked before, and so a gut reaction to a stranger can carry a little of every face we've ever met, along with the habits and expectations of the world we grew up in. That's one reason why a first reaction deserves a second look, especially when the stakes for the other person are high.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "cap": "Consistent, not accurate",
+    "sub": "A crucial difference"
+   }
+  },
+  {
+   "say": "That gives us a short list of feelings that can pose as evidence. Liking something can lower the risks we notice. Familiarity can pass for truth. Ease, the plain smoothness of a thought, can pass for being right. A quick look at a face can pass for knowing a character. And a passing mood can leak into judgements that have nothing to do with it. None of these feelings is wrong to have. The mistake is only in treating them as findings, and the difficulty is that, from the inside, there's rarely any difference.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "cabin_fireplace",
+    "title": "Feelings that pose as evidence",
+    "items": [
+     "Liking, which can lower the risks we see",
+     "Familiarity, which can pass for truth",
+     "Ease of reading, which can pass for being right",
+     "A quick look at a face",
+     "A passing mood"
+    ]
+   }
+  },
+  {
+   "say": "Take familiarity first. Back in the 1970s, Lynn Hasher, David Goldstein and Thomas Toppino found that statements people had seen before were rated as more likely to be true than new ones, even when nobody had checked them. This is often called the illusory truth effect, and it has been found again and again, which is unusual in this field. Later work suggests it can work even on statements that people already know to be false, though the effect is smaller. The lesson is a modest one. Hearing something many times makes it feel solid, and feeling solid isn't the same as being so. It's why a rumour that has circled a harbour for a week begins to sound like a fact, though nobody can say who first saw it. Repetition is a kind of warmth, and the mind mistakes warmth for proof.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "Familiarity and repetition",
+    "sub": "Heard it before"
+   }
+  },
+  {
+   "say": "Ease works in a similar way. In 1999, Rolf Reber and Norbert Schwarz showed people simple statements, such as that a certain town lies in a certain country, printed in colours that were either easy or hard to read against the background. The statements that were easier to read were more often judged true. The facts hadn't changed, only the print had. It's a small effect, from a fairly small experiment, but the idea behind it has support from many others. A thought that arrives smoothly tends to feel right, whether or not it is. People have found similar results with rhyming sayings, which are often judged to be more accurate than the same idea said without a rhyme. The mind seems to say, that was easy to take in, so it must be true. It's a fair rule most days, because true things are often simple. It just isn't a guarantee.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "who": "Reber and Schwarz",
+    "where": "Consciousness and Cognition, 1999",
+    "what": "Plain statements were judged more likely true when printed so they were easier to read"
+   }
+  },
+  {
+   "say": "A famous study from 1983 suggests that even our mood can leak into judgement. Norbert Schwarz and Gerald Clore telephoned people on sunny days and on gloomy ones, and asked how satisfied they were with their lives. People on sunny days said they were happier overall. But when the caller first asked about the weather, the difference faded, as though people then realised that their mood had a simple cause. Some later attempts to repeat the effect have been mixed, so it's best held lightly. But the idea, that we sometimes mistake a mood for a judgement, is a useful one.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "who": "Schwarz and Clore",
+    "where": "Journal of Personality and Social Psychology, 1983",
+    "what": "On sunny days people reported more satisfaction with their lives, unless the weather was pointed out to them first"
+   }
+  },
+  {
+   "say": "Ines, our imagined captain, has her own version of this. She's learned to ask herself a plain question when she feels uneasy before a crossing. Is this unease about the water, or about me? On a day when she hasn't slept well, or when a delay has put her in a bad temper, she knows the feeling may be only mood. On a day when she's rested and the barometer is falling and the gulls are sitting oddly on the quay, she takes the same feeling more seriously. It's the same sensation. What differs is her reason to trust it, and that reason comes from looking at the conditions around the feeling.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "Ines on a grey morning",
+    "sub": "Telling worry from weather"
+   }
+  },
+  {
+   "say": "This is a sentence worth keeping. Ease is not evidence. A thought that comes quickly, reads smoothly, repeats often and feels warm has all the signs of being true, and none of the guarantees. The fix isn't to distrust every feeling, which would be tiring and impossible. It's to notice when a conclusion feels especially comfortable, and to ask, just once, whether anything outside the feeling supports it. That one question, asked at the right moment, is worth a great deal.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "Ease is not evidence",
+    "by": "A way to hold it"
+   }
+  },
+  {
+   "say": "A rainy window is the sort of scene that turns a mood grey without the person noticing. The grey is in the weather, but it can find its way into how we feel about our work, our plans and our friends. A cup of tea on the sill is a small, kind reminder to pause before deciding anything important on such a day, and to ask whether the feeling belongs to the situation, or only to the sky.",
+   "show": {
+    "type": "photo",
+    "file": "lf83_b11_01.jpg",
+    "cap": "A rainy window and a cup of tea"
+   }
+  },
+  {
+   "say": "Can your mind work on a problem while you aren't thinking about it? Many of us believe it can, and have a story of a solution that arrived in the shower or on a walk. One famous experiment claimed to show that sleeping on a hard choice, or simply distracting yourself, gives better decisions than careful thought. Its story is a good lesson in how science tests an exciting idea, so let's look at it, together with a different kind of gut feeling, the feeling of being right.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "living_room_day",
+    "n": 11,
+    "title": "Can the mind think without you noticing?"
+   }
+  }
+ ]
+}

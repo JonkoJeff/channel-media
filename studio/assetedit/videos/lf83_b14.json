@@ -1,0 +1,147 @@
+{
+ "id": "lf83_b14",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Let's go back to the quay, where we left Ines. She's an imagined person, remember, a ferry captain of sixty-one, with thirty-odd years of crossings behind her, and an imagined harbour to match. It's early. The mist is lying low on the water, and the first passengers haven't yet arrived. Her mug of tea is warm in her hands. Nothing has happened. Nothing is obviously wrong. And still there's that small tightening, the feeling she'd have trouble explaining to anyone who asked. She has felt this kind of thing before, a handful of times in all those years, and she has learned to treat it neither as a warning bell nor as a bit of nonsense. It's more like a tap on the shoulder.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "The quay, early",
+    "sub": "Where we left her"
+   }
+  },
+  {
+   "say": "Here's what a sensible Ines does not do. She doesn't announce that the crossing is cancelled, on the strength of a feeling, and she doesn't shrug it off either. She does something much quieter. She sets her tea on the rail, and she says to herself, in effect, all right, something has caught my attention, so let's find out what. In the language of tonight, she treats the feeling as a prompt, and she turns, calmly, to the slow mode of thinking, to see whether the fast one has noticed something real. There's a kind of respect in that. She respects the feeling enough to act on it, and she respects the facts enough not to confuse the two.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "What she does first",
+    "sub": "Not what you might expect"
+   }
+  },
+  {
+   "say": "She runs through her own version of the five questions, though she'd never call them that. Is this a world I know? Yes, a harbour she has worked for decades, with regular tides and a regular timetable. Have I felt this before, and was I right? Sometimes yes, sometimes no, and she's honest about that. Does this hunch come from experience? Plenty of it. What if I'm wrong? The cost of a short delay is small, and the cost of a mistake could be large. And is it only that she slept badly? Possibly, and she allows for it. None of this takes her long. The whole conversation with herself lasts about as long as it takes to drink a few sips of tea.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "Ines asks her questions",
+    "items": [
+     "Is this a world I know?",
+     "Have I felt this before, and was I right?",
+     "How many years of this have I had?",
+     "What happens if I am wrong?",
+     "Am I simply tired?"
+    ]
+   }
+  },
+  {
+   "say": "So she walks the deck, slowly, with her eyes open and her hands in her pockets. This is the part that matters, and it's the part that a bare hunch can't do for her. She looks at the ramp, at the lines, at the lifejackets in their rack, at the water by the hull. She listens to the engine as the crew warm it up. She doesn't know what she's looking for, which is the odd thing about a hunch. She only knows that she'd like to look at everything once more, a little more carefully than usual. A good deal of what experts do is like this, a small slow check hung on the back of a fast signal. From outside it looks like calm, unhurried attention, and perhaps that's just what it is.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "The walk along the deck",
+    "sub": "Looking properly"
+   }
+  },
+  {
+   "say": "It might be that this is the most useful sentence to take away from the whole evening. A hunch tells you where to look. It doesn't tell you what you'll find. The firefighters in Klein's studies didn't know what was wrong, they only knew that something was. The nurses couldn't always name the sign, they only knew it was there. In each case the feeling pointed, and the careful looking, afterwards, did the rest. It's a modest job for a feeling, and a very valuable one.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "A hunch tells you where to look",
+    "by": "It does not tell you what you will find"
+   }
+  },
+  {
+   "say": "In our imagined story, Ines finds something small. At the foot of the loading ramp, a hydraulic line has begun to weep, a thin dark film on the metal, easy to miss on a misty morning. It isn't dramatic. It might well have lasted another day, or another week, or it might have given way under the weight of a heavy lorry. Nobody can say. That's the nature of such things, and it's why Ines, who has seen a fair few of them, would rather look than wonder. And so a small thing, caught at a small moment, stays a small thing.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "cap": "What she finds",
+    "sub": "A small thing, made large"
+   }
+  },
+  {
+   "say": "And here's the quiet link back to everything we've covered. Ines couldn't have told you, on the quay, what it was that had troubled her. But perhaps, over three decades, she'd seen a hundred ramps, and a hundred mornings, and her mind had stored a rough picture of how a healthy one looks and sounds. A slight difference, a darker patch, a faint change in the way the ramp sat as the first car rolled on, may have registered without ever being put into words. That's recognition, working as it does for chess players, nurses and firefighters. None of that is certain, of course, and Ines would be the first to say so. We're telling an imagined story, in the light of real research, and the research can only say that this is the kind of thing experienced people sometimes do.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "Where the feeling came from",
+    "sub": "A pattern she had stored"
+   }
+  },
+  {
+   "say": "Ines doesn't make a drama of it. She calls the engineer, a patient man in his forties who has worked with her for many years, and they look at the line together. He agrees that it's worth replacing, and that it's better done now. The crossing is delayed by an hour or so. A few passengers grumble, politely. A woman with a pushchair asks what the matter is, and Ines says, truthfully, that she'd like to check one small thing, and that it won't take long. The engineer jokes that she must have a nose for it, and she laughs, and says that it's more like an ear and a pair of old eyes. Then they get on with the work, with the kind of steady cheerfulness that comes of people who trust each other.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "title": "Ines and her crew",
+    "items": [
+     "Look at the line together",
+     "Agree it is worth replacing",
+     "Delay the crossing by an hour",
+     "Tell passengers honestly"
+    ]
+   }
+  },
+  {
+   "say": "The part is replaced. The ramp is tested, and tested again. By the time the mist has lifted, the ferry is ready, and the first crossing goes quietly, with the ramp rising and falling as it should, and the gulls following the wake. Nobody on board will ever know that anything was different. That's often how it goes, with a good hunch that's acted on well. When it works, nothing happens, and it's very hard to see a thing that didn't happen. Ines sits for a moment with a fresh cup of tea, and watches the boat slide away from the quay. It's a good feeling, and a quiet one, and she doesn't ask anything more of it.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "cap": "The quiet ending",
+    "sub": "No one is hurt"
+   }
+  },
+  {
+   "say": "A fair question is what would have happened if the line had been perfectly sound. Then Ines would have lost an hour, and heard a few grumbles, and the rest of her day would have gone on as before. And that's all right, too. A hunch isn't a guarantee, and a good habit with hunches isn't to be right every time. It's to make the checking cheap, and to keep your sense of when it's worth the cost. Over the years, she'd learn something from either result.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "text": "Make the checking cheap",
+    "by": "A habit worth keeping"
+   }
+  },
+  {
+   "say": "There's something gentle in how Ines carries it afterwards. She doesn't tell herself that she has a magical sense, or that her gut is always right. She tells herself that she's attentive, and that her years of looking have taught her to notice small differences. And she tells herself that she'll go on checking. That's a healthier thing to believe about yourself than certainty, and it happens to be closer to what the research suggests, from the firefighters to the nurses and beyond. She wouldn't put it quite like that, of course. She would say, if you asked her, that the water teaches you to be humble, and the boat teaches you to look twice.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "What she takes from it",
+    "sub": "Curiosity, not certainty"
+   }
+  },
+  {
+   "say": "Picture the ferry now, tied up at its quay, with the mist burning off and the water going from grey to green. The ramp is lowered, and the lines are coiled, and the engine is a low, steady murmur. It's a peaceful scene, and a rather ordinary one, which is exactly as it should be. Most of the good that careful people do passes by unseen, in the form of an ordinary day.",
+   "show": {
+    "type": "photo",
+    "file": "lf83_b14_01.jpg",
+    "cap": "A small ferry at a misty quay"
+   }
+  },
+  {
+   "say": "So that's Ines, and that's the answer to her hunch, as far as we can tell it. The evening is turning now, and the day on the quay is turning with it. The light is lower, and softer, and the harbour is beginning to quieten. There are no more studies to look at, and no more questions to ask. If you like, you can let your shoulders drop, and let your breath go slow, and come with Ines down to the water's edge, as the last crossing comes in.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "rooftop_dusk",
+    "cap": "Toward the evening",
+    "sub": "A soft change of pace"
+   }
+  }
+ ]
+}

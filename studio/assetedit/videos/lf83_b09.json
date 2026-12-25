@@ -1,0 +1,154 @@
+{
+ "id": "lf83_b09",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Here's a small puzzle to turn over. How much can you learn about a person in six seconds? Not by talking to them, and not by hearing a word they say, but only by watching them move, with the sound turned off. Most of us would say very little. A few seconds of a stranger's face and hands seems a thin basis for any judgement at all. And yet a famous line of research suggests that those thin slices of behaviour carry more information than we'd expect, at least about some things. Let's look at what it found, and at what it didn't. There's a good deal here that supports a quiet trust in first glances, and a good deal that asks you to hold that trust loosely. Both halves are worth hearing, and the second half is the one people tend to forget.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "Six seconds",
+    "sub": "Is it enough?"
+   }
+  },
+  {
+   "say": "In 1993, Nalini Ambady and Robert Rosenthal published a paper with a lovely short title, Half a Minute. They took video of a small group of university teachers at work, and cut out short silent clips of about thirty seconds, and in some versions even shorter, down to roughly five or six seconds. Then they asked strangers, who had never met the teachers, to rate them on things like warmth and enthusiasm. The ratings of the strangers lined up, to a surprising degree, with the evaluations the teachers' own students gave at the end of the whole semester. The details vary a little between accounts, but the headline is the same.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Ambady and Rosenthal",
+    "where": "Journal of Personality and Social Psychology, 1993",
+    "what": "Strangers watched silent clips of teachers lasting seconds, and their ratings tracked what students said at the end of term"
+   }
+  },
+  {
+   "say": "It helps to picture the clips. They had no sound at all, so the judges couldn't hear a single word of the lesson. They saw only a person standing, gesturing, smiling or not smiling, leaning toward a class or away from it. The judges weren't asked whether the teacher was a good scholar, because they couldn't possibly know. They were asked about the visible manner of the person. Was this teacher warm, confident, enthusiastic, active? And those quick, silent ratings turned out to be related to how real students, who had spent months in the room, felt about the same teacher.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "What the clips were like",
+    "sub": "Silent and brief"
+   }
+  },
+  {
+   "say": "It wasn't only about teachers. In 1992, the same two researchers published a review that combined many studies in which people made judgements from very short samples of behaviour, usually under five minutes. Across those studies, the average link between the quick judgement and the later outcome was around 0.4, give or take. In plain terms, that's a real and moderate relationship. It's much better than guessing, and nowhere near certain. Interestingly, shorter slices weren't clearly worse than longer ones, which is part of what made the finding so striking.",
+   "show": {
+    "type": "stat",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "A wider look",
+    "big": "About 0.4",
+    "label": "Roughly the average correlation in Ambady and Rosenthal's 1992 review of thin-slice studies, a moderate link, far from perfect"
+   }
+  },
+  {
+   "say": "Let's go back, for a moment, to Ines, the ferry captain we imagined at the start of the evening. Picture her standing at the quay on a grey morning, long before the first crossing, watching the passengers file past the gate. She isn't counting them or checking tickets, and yet she notices things. A man walking a little too quickly. A girl dawdling at the rail, quite at ease. A crew member who is quiet in a way that is slightly different from his usual quiet. Ines would tell you that she's simply looking. In effect, she's taking thin slices all day long, and over thirty-odd years she has learned which of them to take seriously, which of them mean nothing at all, and which are only the ordinary weather of a busy morning. That last part matters. Her glances are quick, but they've been sharpened by a very long apprenticeship.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "Ines at the quay",
+    "sub": "An imagined glance"
+   }
+  },
+  {
+   "say": "Researchers tend to find that thin slices work best for things that are visible in behaviour. A quick look can tell you something about mood and warmth, about whether a person is energetic or tired, and whether they seem comfortable in the room. It can tell you who is paying attention to whom, and who seems at home in a place and who doesn't. These are the sorts of things our ancestors needed to read quickly, and our minds seem to have a good deal of practice at them. That practice is the reason the effect exists, and it also hints at where it stops.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "What a thin slice can carry",
+    "items": [
+     "Mood and warmth",
+     "Energy and ease",
+     "Whether someone seems comfortable",
+     "Whether a person seems at home in a place",
+     "Who is paying attention to whom"
+    ]
+   }
+  },
+  {
+   "say": "A slice of behaviour can't tell you much about things that don't show. It can't tell you how good a doctor someone is, how honest a person is, how well they'll keep a promise, or what they believe. Those depend on facts and histories that don't leak into the way someone stands. So when people say that first impressions are accurate, a careful scientist asks, accurate about what? About a person's visible mood, often yes, to a modest degree. About their character or competence, much less so. The research is about the first kind of thing, and it's easy to hear it as being about the second.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "Where it stops",
+    "sub": "What a slice can't tell you"
+   }
+  },
+  {
+   "say": "Why would a mind be good at reading people from so little? One reasonable answer is that it's what our minds have always had to do. For almost all of human history, other people were the most important and most unpredictable part of the environment. Knowing quickly whether someone was friendly, tired, tense or on the edge of anger was useful long before anyone could write a sentence. That's a plausible story rather than a proven one, and it's worth saying so. But it fits with what the studies find, which is that the quick skill is strongest for the quick, visible signals, the very ones that would have mattered most.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "Why the mind does this",
+    "sub": "Reading people is old work"
+   }
+  },
+  {
+   "say": "There's a well-known example where quick judgement does very little. In 2006, Charles Bond and Bella DePaulo combined the results of hundreds of studies in which people tried to tell whether someone was lying or telling the truth. On average, people got it right about 54 percent of the time, when pure guessing would give 50. That's a small edge over a coin toss, and it held for ordinary people and, in most studies, for professionals too. Confidence, meanwhile, was often high. So a feeling of reading someone doesn't guarantee that you've read them correctly. One reason may be that the cues people trust, such as looking away or fidgeting, turn out to be weak signs of lying, and the real differences between honest and dishonest speech are small and hard to see in a moment. A quick look is good at mood, and rather poor at truth.",
+   "show": {
+    "type": "bars",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "Spotting a lie by watching",
+    "unit": "Percent correct, roughly",
+    "bars": [
+     [
+      "Chance",
+      50.0
+     ],
+     [
+      "People, on average",
+      54.0
+     ]
+    ]
+   }
+  },
+  {
+   "say": "There are two more cautions worth keeping. The first is that the classic teaching study was small, with only a modest number of teachers, so it's best seen as a good demonstration, not a settled law. Small studies can give a striking result by luck, and later work has tended to find the effect real but less dramatic than the first headlines suggested. The honest version is that quick impressions of visible manner do carry some information, and that nobody should lean on them heavily. The second is that a link between a quick impression and a later rating doesn't prove that the impression is reading something deep. In the same research, judgements of how physically attractive the teachers looked also tracked their evaluations. Perhaps a pleasant appearance helped, or perhaps the students were reacting to the same visible warmth as the judges. The result tells us the two things go together, and leaves open why.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "Two cautions",
+    "sub": "Small samples, hidden causes"
+   }
+  },
+  {
+   "say": "This is probably the cleanest way to hold the whole subject. Many people looking at the same short clip will often form the same impression, which makes it feel like a fact about the person. But agreement between judges isn't the same as being right. A crowd can share a hunch and share a mistake. What the thin-slice work adds is a more careful claim, that for some visible qualities, a quick impression does carry real signal. And that claim sits comfortably next to the warning that the signal is modest, and that the feeling of certainty is stronger than the evidence.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "A quick impression can be consistent without being correct",
+    "by": "A way to hold it"
+   }
+  },
+  {
+   "say": "An empty classroom is a good place to leave this thought. Every teacher who walked into a room like this was, in a sense, being read by thirty strangers before they said a word. Most of the readers were probably right about something, such as whether the teacher seemed kind. And most of them were probably wrong about something else, such as whether the lessons would be any good. The skill, if there is one, is to know which kind of question a quick impression is able to answer. Ask it whether someone seems at ease, and it may have a useful reply. Ask it whether someone can be trusted with something important, and it's mostly guessing, however sure it sounds. Learning to tell those two questions apart is a small, practical form of wisdom.",
+   "show": {
+    "type": "photo",
+    "file": "lf83_b09_01.jpg",
+    "cap": "An empty classroom in afternoon light"
+   }
+  },
+  {
+   "say": "How can a very simple rule ever beat a complicated one? It sounds like a contradiction. We usually assume that more information and more careful weighing must give better answers. But a researcher in Germany has spent decades arguing that, in the right circumstances, ignoring most of the information is exactly what works. His examples range from a baseball fielder to a student guessing which city is bigger, and they offer a very different picture of the gut from the one we've seen so far.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "cafe_sunset",
+    "n": 9,
+    "title": "How can a simple rule beat a complicated one?"
+   }
+  }
+ ]
+}

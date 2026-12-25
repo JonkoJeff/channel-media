@@ -1,0 +1,150 @@
+{
+ "id": "lf83_b01",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Imagine a woman called Ines. She's sixty-one, she has been taking ferries across the same stretch of grey water for thirty-four years, and she is standing on the bridge of her boat just before the first crossing of the morning. Ines is an imagined person, put together for tonight, but the feeling we're about to describe is a real one. The forecast is fine. The checks are done. The passengers are queuing on the quay with their coffee and their bicycles. And yet something, somewhere underneath her thinking, is saying: not yet. She can't say why. She only knows that she doesn't like the look of the morning.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "cap": "The grey morning",
+    "sub": "Ines, an imagined ferry captain"
+   }
+  },
+  {
+   "say": "Here's the curious part. If you asked Ines what was wrong, she wouldn't be able to tell you, at least not at first. The sky is the usual colour. The wind is the usual wind. There's no single thing she could point to. But there is a small alarm, a tightening somewhere between her shoulders and her stomach, and it arrived before any sentence did. It feels less like a thought and more like a mood that has a direction. Most of us have met something like it, perhaps on a night walk, or at the door of an interview. A sense that the stranger on the platform is not quite right, or that the email sounds off, or that a plan is about to go wrong, long before we could explain how we know.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "A small alarm",
+    "sub": "Before there are words"
+   }
+  },
+  {
+   "say": "That sentence is only a way of putting it, and not a finding from any laboratory, but it's a useful place to begin. A gut feeling arrives as a conclusion, finished and confident, while the reasons behind it stay out of sight. Sometimes those hidden reasons are excellent, built from years of watching and noticing. Sometimes they're nothing of the kind, only a habit, a mood, or a prejudice dressed up as wisdom. From the inside, the two feel almost the same. And that, as you'll see, is the whole puzzle of tonight: when is the quiet voice a kind of knowledge, and when is it only noise?",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "A hunch is a conclusion that has lost its reasons",
+    "by": "A thought for tonight"
+   }
+  },
+  {
+   "say": "Here's the path for the evening. We'll begin with the idea that the mind has two speeds, and what that picture gets right and wrong. We'll meet fire commanders, chess players and nurses, people who seem to know things before they can say how. We'll ask what has to be true of the world for a hunch to be trustworthy, and what happens in places where it can't be. We'll look at a famous card game in a laboratory, at judgments made in a few seconds, and at some surprisingly simple rules of thumb. Then we'll look at the ways a gut feeling lets us down, and we'll finish with a few kind, practical habits, and with Ines, and her crossing.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Tonight, we'll explore",
+    "items": [
+     "Two ways of thinking",
+     "Firefighters and their hunches",
+     "Chess masters and stored patterns",
+     "Nurses who notice early",
+     "When expertise is real",
+     "Worlds where nobody can learn",
+     "Experts and their forecasts",
+     "Feelings before knowing",
+     "First impressions in seconds",
+     "Simple rules that work",
+     "When the gut goes wrong",
+     "Listening, and slowing down"
+    ]
+   }
+  },
+  {
+   "say": "Before we start, a small promise. A subject like this one tends to drift towards two extremes. One says that you should always trust your gut, that it's a hidden genius. The other says that your gut is a bundle of biases, and that you should distrust it entirely. The research doesn't support either claim. What it says is more interesting, and more useful: that a gut feeling can be a very good guide in some situations, and a poor one in others, and that the difference can be understood. I'll tell you which findings come from large careful studies and which from small ones. Where I'm not sure of a detail, I'll say so, or leave it out. I'll also try to say what each study can't show, because that's often the most honest part of the story.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "A promise about honesty",
+    "sub": "Neither magic nor nonsense"
+   }
+  },
+  {
+   "say": "So the question for tonight isn't whether to trust your intuition. It's a more modest and more practical one: when? Under what conditions does that quick, quiet sense deserve a hearing? It turns out that psychologists have been arguing about this for decades, and that two of the most famous voices in the argument, who began on opposite sides, eventually sat down together and wrote a paper to find where they agreed. We'll meet that paper in a little while. But the story of how they got there begins with a puzzle that you can feel in your own head, right now.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "A different kind of question",
+    "sub": "Not whether, but when"
+   }
+  },
+  {
+   "say": "It's worth pausing on Ines's thirty-four years, because they're the quiet hero of this story. In that time she has seen the harbour in every season. She has seen fog come down in ten minutes, and tides run strangely after storms, and the way the gulls behave before the weather turns. She has probably never sat down and written any of it out as rules. Nobody asked her to, and she'd have found it difficult. But all of it has gone somewhere. It has been folded into something that works below the level of words, and that comes back to her, on a grey morning, as a feeling with no label. Whether that is really how such feelings arise is exactly what we want to find out.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "Thirty-four years",
+    "sub": "What a long career leaves behind"
+   }
+  },
+  {
+   "say": "The year was 2009. Daniel Kahneman, a psychologist who had spent his career studying the errors of quick judgment, and Gary Klein, a researcher who had spent his studying the strengths of expert intuition, published a paper together. It was called Conditions for Intuitive Expertise: A Failure to Disagree. Each had expected, perhaps, to defend a position. Instead they found that, on the main question, they largely agreed. We'll go through what they said later tonight, because it gives us a clear and rather beautiful answer. For now, simply notice that even the experts spent years finding out when the gut can be trusted.",
+   "show": {
+    "type": "stat",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "Two rivals, one paper",
+    "big": "2009",
+    "label": "The year Daniel Kahneman and Gary Klein published a joint paper on when intuition can be trusted"
+   }
+  },
+  {
+   "say": "Back on the bridge, Ines hasn't moved. Somewhere below her, a radio is murmuring the shipping news, and the kettle in the galley has just clicked off. Through the window she can see the deckhands loosening the ropes, and a little way out, the water looks flat and pewter-coloured, with a faint, oily shine to it. She has made this crossing perhaps twenty thousand times, give or take, though of course nobody has counted. Her hand rests on the throttle, and she doesn't push it. She isn't frightened, exactly. She's attending. Some part of her is reading the morning, and has already read something, and is waiting for the rest of her to catch up.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Back to the bridge",
+    "sub": "The engines wait"
+   }
+  },
+  {
+   "say": "You might think that this is a quaint story about a boat. But the question under it is one that all of us face, every day, in smaller forms. Should I trust my sense about this person? Should I follow the feeling that the job isn't right, or that the house is the one? Should I ignore the little voice that says I've forgotten something, or listen to it? We make these choices constantly, and we rarely have time to think them through. So it matters a great deal whether the quick voice is a friend, or a flatterer, or sometimes one and sometimes the other. And if it's sometimes one and sometimes the other, then the useful skill isn't blind trust or blind doubt. It's knowing, in a given moment, which kind of situation you're in. That's a skill that can be learned, and it's the one we'll be practising together.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "Why it matters",
+    "sub": "More than a ferry"
+   }
+  },
+  {
+   "say": "Here's a way to hold the whole subject lightly. The feeling itself is always real. When Ines feels the alarm, she truly feels it, and when you feel a strong hunch about someone, you truly feel it. What varies is how reliable the feeling is as a guide to the world. A smoke detector is always really beeping when it beeps, but it might be a burnt piece of toast. A good detector is one that has been tested and tuned. A poor one only makes a lot of noise. Tonight, we're going to ask how a mind gets tuned.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "The feeling is real, even when it is not right",
+    "by": "A way to hold it"
+   }
+  },
+  {
+   "say": "A bell, a rope, a quay in the morning mist. Hold that picture in mind, because it will be our companion for the evening. We'll leave the harbour for a while, and visit fire stations, chess clubs, hospital wards and laboratories. But we'll keep coming back to the water, and to a woman with her hand on the throttle, deciding whether to listen to something she cannot name. Neither of us knows yet what she'll decide, and for tonight, that's a good thing, because it means the question is still open. We'll find out together, near the end.",
+   "show": {
+    "type": "photo",
+    "file": "lf83_b01_01.jpg",
+    "cap": "A ship's bell and a coiled rope on a quay"
+   }
+  },
+  {
+   "say": "Is there more than one way of thinking? That's where we'll start, because almost every discussion of gut feelings begins with a simple observation. Some of your thoughts take effort, like long division or planning a route across an unfamiliar city. Others just show up, like recognising a face, or knowing that a sentence is wrong. They seem to belong to two different families. Psychologists have found a useful way of describing that difference, and it comes with a few helpful warnings. So settle in, and let's go and look at the two speeds of the mind, and at what the people who named them were careful to say.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A12",
+    "bg": "rooftop_dusk",
+    "n": 1,
+    "title": "Is there more than one way of thinking?"
+   }
+  }
+ ]
+}

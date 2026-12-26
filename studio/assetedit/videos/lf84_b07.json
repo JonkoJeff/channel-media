@@ -1,0 +1,145 @@
+{
+ "id": "lf84_b07",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Picture Tamsin's desk. It's a good desk, but it's small, and she can only keep a few things on it at once: the paragraph she's working on, the dictionary, a note about the tone she wants. If she lays out a fourth thing, something slides off the edge. Psychologists use almost exactly this picture for working memory, the small mental workspace where you keep things in mind for the moment. You use it to hold a phone number while you dial, or the beginning of a sentence while you wait for the end. And its size, from one person to another, turns out to be linked to how the mind wanders.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "A desk with limited space",
+    "sub": "The idea of working memory"
+   }
+  },
+  {
+   "say": "Here's the first question. When the mind wanders, does it use the same small workspace that the task does? If it does, then the two should compete, and a hard task should push wandering out, because it needs all the room. A 1995 study by John Teasdale and colleagues, in the journal Memory and Cognition, pointed in that direction. They found that tasks which put heavy demands on the mind's central control tended to reduce the number of thoughts unrelated to the task. It was a hint that the inner chatter and the outer job were drawing on shared resources, and that a busy enough job leaves little spare for the chatter.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "Does wandering use the workspace",
+    "sub": "A question about competition"
+   }
+  },
+  {
+   "say": "There's a rival idea that sounds similar and isn't. It says that wandering isn't a competitor for the workspace but a symptom of weak control, a failure to keep the task's goal in mind. On that view, a person with a good ability to hold a goal against distractions would drift less. That was the thinking behind the 2007 daily-life study from the last chapter, in which people with lower working memory capacity wandered more during demanding activities. Michael Kane and Jennifer McVay later wrote a thoughtful paper with a pointed title, asking whether mind wandering reflects executive function or executive failure. They leaned towards failure, at least in demanding tasks.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "A rival idea",
+    "sub": "Drifting as a failure of control"
+   }
+  },
+  {
+   "say": "It helps to line up the two ideas. In the first, wandering and work compete for the same workspace, so a harder job crowds out the wandering. In the second, wandering slips in whenever the control that holds the task's goal gets weaker. These don't have to be enemies. The first might describe what happens when the task is very demanding, and the second what happens when it's moderately demanding but your control is tired. And a third possibility, which we'll come to now, says that something quite different happens when a task is easy.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "Two ways to explain it",
+    "items": [
+     "Wandering competes with the task for space",
+     "Wandering slips in when control lapses",
+     "Both may be true in different moments",
+     "The task decides which one shows up"
+    ]
+   }
+  },
+  {
+   "say": "In 2012, a team led by Daniel Levinson, with Jonathan Smallwood and Richard Davidson, published a paper called The persistence of thought. They gave people a very undemanding task, with a gentle rhythm, one that left a lot of room, and they asked, at intervals, whether their minds had wandered. And in this case, people with the higher working memory capacity reported more mind wandering, not less. It was almost the reverse of the earlier result. The authors suggested that a larger workspace can hold more than the task, and that the spare part can be given over to a thought of your own, as long as the task makes no demands.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "who": "Daniel Levinson, Jonathan Smallwood and Richard Davidson",
+    "where": "Psychological Science, 2012",
+    "what": "Found that in an undemanding task, people with higher working memory capacity reported more mind wandering, not less"
+   }
+  },
+  {
+   "say": "How can both results be true? One tidy way to see it is as a matter of how much the task asks. When a job is demanding, a good working memory helps you hold on to it, and a limited one lets it slip, so the people with more capacity drift less. When a job is easy, the demands are low enough that even a limited workspace copes, and the people with extra capacity have extra to spend on thoughts of their own. It's a little like having a large, well-organised garden. It lets you grow vegetables, and it also lets you plant flowers that have nothing to do with dinner.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "Reconciling the two",
+    "sub": "A sensible picture"
+   }
+  },
+  {
+   "say": "It's right to add a caution. These were laboratory tasks, with modest samples, and the details differ between studies in ways that matter. Different researchers measure mind wandering differently, some by probes, some by button, some by questionnaires, and they use different tasks to measure working memory. The tidy story, easy tasks versus demanding ones, is an attractive summary, but the field itself describes it as a working idea and not as settled fact. If one of the studies in an area contradicts another, it doesn't mean one of them is wrong. It often means we haven't yet found the condition that makes both of them right.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "An honest caution",
+    "sub": "Small studies and open questions"
+   }
+  },
+  {
+   "say": "So far we've talked about how much the mind wanders. What does it wander to? A long-standing idea, from the psychologist Eric Klinger, is that thoughts that arise when we're not occupied tend to be about our current concerns, meaning the goals and unfinished business that matter to us at the moment. A later daily-life study, led by Dorothée Stawarczyk in 2011, found that people's wandering was often about the future and about personal goals. It fits with what we know of ourselves. When Tamsin's mind leaves the page, it doesn't wander to a random place. It goes to her sister, and a conversation that isn't finished.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "What the thoughts are about",
+    "sub": "Unfinished business"
+   }
+  },
+  {
+   "say": "That's worth stopping on. If the wandering were random, it would look like static, a spray of unrelated images. Instead it looks purposeful, as if the mind were using idle moments to tidy up its to-do list. It picks at the things that have a tug on it, the plan that's half made, the worry that has no answer yet, the person we're about to see. Seen that way, a wandering mind isn't empty. It's rather busy, doing a different job from the one you set it. The trouble is mainly one of timing. The job it picks for itself is often an important one, but it picks it at the wrong moment.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "A mind with something to do",
+    "sub": "Not random at all"
+   }
+  },
+  {
+   "say": "Here is one more imagined picture, not drawn from any data. On the left, a task so easy that it asks nothing, and the mind is free to leave. In the middle, a task that asks a fair amount, where the mind has just enough to do that it stays. On the right, a task so demanding that there's no spare room at all, and the drift fades again. Real data are messier than a smooth hill, and the exact shape changes with the person and the task. But the picture catches a friendly idea: a good amount of challenge can be one of the best ways to keep a mind at home.",
+   "show": {
+    "type": "curve",
+    "sprite": "A03",
+    "bg": "cafe_sunset",
+    "title": "An imagined idea, not measured data",
+    "x": "How demanding the task is",
+    "y": "How much the mind drifts",
+    "peak": 0.3,
+    "label": "A rough picture of drifting and task demand"
+   }
+  },
+  {
+   "say": "That's a loose phrase, and not a finding, but it's a way of remembering what the studies seem to say. A mind with nothing to hold it will float. A mind with too much to hold it will drop things. And somewhere between those two, there's a task that is just hard enough to keep you in the room. People who set their own work, a translator, a gardener, a student, can sometimes adjust that setting by choosing the next task, or by making an easy task a little harder, for instance by timing themselves, or by setting a small goal for the next ten minutes.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "A little challenge is a kind of gravity for the mind",
+    "by": "A way to hold it"
+   }
+  },
+  {
+   "say": "A few index cards and a small hourglass on a desk. It's a small scene that holds the whole idea of a limited workspace, a few things kept in view while the sand runs down. Nobody has an unlimited desk, and no mind has unlimited room. What we do with the room we have, and how much of it we hand over to the task and how much to our own thoughts, changes from minute to minute. Perhaps nowhere is this more visible than in a place where very many people sit for long stretches while someone talks, and are asked to hold on to what they hear: the lecture hall.",
+   "show": {
+    "type": "photo",
+    "file": "lf84_b07_01.jpg",
+    "cap": "Index cards and a small hourglass on a desk"
+   }
+  },
+  {
+   "say": "What happens to a mind in a long lecture? Almost everyone has sat through one, and almost everyone has drifted. You might have been told that attention fades after ten minutes, or fifteen. It's a very popular claim, and a surprisingly shaky one. What the careful studies show is more interesting, and it comes with a simple fix that has been tested.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A12",
+    "bg": "rooftop_dusk",
+    "n": 7,
+    "title": "What happens to a mind in a long lecture?"
+   }
+  }
+ ]
+}

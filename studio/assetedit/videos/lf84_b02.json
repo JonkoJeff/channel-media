@@ -1,0 +1,160 @@
+{
+ "id": "lf84_b02",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Let's start with the definition, because it's gentler than you might expect. When psychologists say that a mind is wandering, they usually mean that attention has shifted away from what you're doing, or from the world around you, and towards thoughts of your own. You're in the room, but your thinking is somewhere else. It might be about dinner, or a conversation from last week, or a holiday that hasn't happened yet. The important part is the direction of travel. Attention turns inwards, away from the task in front of you, and it usually does so without anyone deciding that it should.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "A plain definition",
+    "sub": "Where the attention goes"
+   }
+  },
+  {
+   "say": "A paper that helped to shape the field appeared in 2006, written by two researchers, Jonathan Smallwood and Jonathan Schooler. It was called The restless mind, and it appeared in a journal called Psychological Bulletin. It gathered together scattered work on daydreaming and drifting attention, and it argued, in effect, that these things deserved a proper scientific home. The authors described mind wandering as a shift of attention away from the main task, towards internal information such as memories and plans. What the paper offered was a review and an argument, and not a single experiment. It gave people a shared way of talking, which a young field badly needed.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Jonathan Smallwood and Jonathan Schooler",
+    "where": "Psychological Bulletin, 2006",
+    "what": "Reviewed the research on drifting attention in a paper called The restless mind, and described mind wandering as attention shifting from the main task to inner thoughts"
+   }
+  },
+  {
+   "say": "If you read papers on this subject, you'll meet two awkward phrases. One is task-unrelated thought, meaning a thought that has nothing to do with whatever job you're doing. The other is stimulus-independent thought, meaning a thought that isn't triggered by anything in your surroundings. They overlap, but they aren't identical. Imagine Tamsin glancing at her tea and starting to think about her grandmother's teapot. That thought was sparked by something she saw, so it is not independent of the stimulus, but it is certainly unrelated to her translation. Researchers pick whichever label suits their question, and for tonight we'll just say wandering, and let the details sit in the background.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Two labels",
+    "sub": "Task-unrelated and stimulus-independent"
+   }
+  },
+  {
+   "say": "Here are the kinds of thing that usually count. Thinking about dinner while somebody explains a schedule. Replaying yesterday's awkward moment. Imagining a trip next summer, or rehearsing the thing you mean to say to a neighbour. And sometimes a small invented scene that has no purpose at all, the kind of picture the mind produces a bit like a cat kneading a blanket. What these have in common is that they're inward, and that they've drifted away from what the moment asked of you. They can be pleasant, or dull, or worried, and as we'll see, that colour turns out to matter a great deal.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "What usually counts as wandering",
+    "items": [
+     "Thinking about dinner during a meeting",
+     "Replaying a conversation from yesterday",
+     "Imagining a trip next summer",
+     "Rehearsing what you'll say later",
+     "A made-up scene with no purpose at all"
+    ]
+   }
+  },
+  {
+   "say": "There's an important edge to the definition. If a loud motorbike goes past and your attention is pulled to the window, that is a distraction. It came from outside, it grabbed you, and you'd have turned your head whether you wanted to or not. A wandering mind is quieter than that. Nothing grabbed it. It left of its own accord, as if it had remembered an appointment elsewhere. Researchers care about the difference, because the two seem to have different causes and different cures. You can move to a quieter room to avoid the first. The second may follow you into the quietest room you can find.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "What does not count",
+    "sub": "Distraction is a different thing"
+   }
+  },
+  {
+   "say": "Back at her desk, Tamsin gets both kinds in the space of an hour. A neighbour's door bangs downstairs, and her attention leaps to the sound and then settles again. That's a distraction. Later, in perfect silence, she finds herself composing a reply to an email she has no intention of sending that night. That's a wander. Notice how different they feel afterwards. After the bang she knows exactly what happened, but after the email she barely noticed that she'd left at all. That difference, between being pulled away and slipping away, turns out to be one of the more interesting puzzles in the whole area, and we'll come back to it.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "Tamsin's two interruptions",
+    "sub": "A noise and a drift"
+   }
+  },
+  {
+   "say": "Nearly ten years later the same two researchers wrote a second review, called The science of mind wandering, in the Annual Review of Psychology. By then the field had grown a good deal, with studies using brain scans, eye trackers, daily-life diaries and classroom experiments. The review is honest about how much is still unsettled, including exactly how to define the thing, and whether a single idea can cover so many kinds of inner experience. That honesty is worth noticing. When the people who built a field still say, we're not quite sure what this is, it's usually a good sign that they're being careful, and not a sign that nothing is known.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "who": "Smallwood and Schooler",
+    "where": "Annual Review of Psychology, 2015",
+    "what": "A later review called The science of mind wandering, summarising a decade of work and many open questions"
+   }
+  },
+  {
+   "say": "Here is a puzzle that any researcher has to solve. How do you study something that happens inside someone's head, that the person often doesn't notice, and that stops the moment you point at it? The most common answer is a small interruption. In the laboratory, a person might be reading or doing a simple task, and every so often a message appears asking, were you just thinking about something unrelated? These are called probes. Another approach is to let people catch themselves, by pressing a button whenever they notice that their mind has gone elsewhere. Each method catches something a little different, which is part of why the numbers vary so much from study to study.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "How do you catch a thought",
+    "sub": "A tricky thing to measure"
+   }
+  },
+  {
+   "say": "Researchers use a small toolbox. Random probes during a task, where a question pops up and you answer honestly. A button you press when you realise that you've been away. Daily-life messages, which we'll meet in a moment. Questionnaires that ask how often you drift. And, more recently, eye trackers and brain scans, which look for the physical footprints of a mind that has gone inwards. None of these is perfect. A probe can interrupt the very thing it's measuring, and a questionnaire depends on memory. But taken together, they paint a picture that is more convincing than any single method could, and the pieces of the picture tend to fit.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Common ways of catching a wandering mind",
+    "items": [
+     "Random probes during a task",
+     "Pressing a button when you catch yourself",
+     "Daily-life messages sent to a phone",
+     "Questionnaires about how often it happens",
+     "Eye trackers and brain scans"
+    ]
+   }
+  },
+  {
+   "say": "There's a deeper worry, and it deserves a straight answer. A classic 1977 paper by Richard Nisbett and Timothy Wilson, called Telling more than we can know, argued that people are often poor at reporting why they did something, or what really influenced them. That raises a reasonable question for this whole area. If you ask someone whether they were mind-wandering, can you trust the answer? The honest reply is, partly. People seem able to say what they were thinking about at a given moment, especially when they're asked right away. But their reports are never a direct window, and the studies we'll meet tonight rest on them. Keep that in the back of your mind, gently, like a pebble in a pocket.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "A fair warning",
+    "sub": "Can we trust our own reports"
+   }
+  },
+  {
+   "say": "One more distinction, and it's a friendly one. Some drifting is on purpose. You might choose to let your mind roam on a long walk, or to plan your weekend while washing up. Other drifting is not chosen at all. It simply happens in the middle of a task that needed you. In 2016 a group of researchers, including Paul Seli, Evan Risko and Daniel Smilek, argued in the journal Psychological Science that studies should keep these two apart, because they behave differently and may have different causes. The idea is easy to feel from the inside. Choosing to daydream is a kind of holiday. Falling into it while you're trying to read is more like a trapdoor.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "On purpose or not",
+    "sub": "Two kinds of drifting"
+   }
+  },
+  {
+   "say": "That is only a picture and not a result, but it's a useful one. Turning your face inwards isn't wrong in itself. We do it when we remember, when we plan, when we imagine how another person feels. The trouble begins only when it happens at the wrong time, or when it settles into a worry that goes round and round. So the question is almost never whether the mind should wander. It's when, how often, what about, and with what mood. The next step is to find out how often, because the answer was a surprise even to the people who went looking for it.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "A wandering mind is a mind that has turned its face inwards",
+    "by": "A thought for tonight"
+   }
+  },
+  {
+   "say": "A bench by a window with the rain running down the glass. It's the sort of place where an unhurried mind turns inwards without any fuss, and nobody would call that a problem. Most of us have sat somewhere like it, watching drops race each other and thinking about nothing in particular, and then found that twenty minutes had gone by. The question isn't whether such moments happen. They plainly do. The question is how much of an ordinary day they take up, and for that someone had to find a way to ask people in the middle of their lives, and not afterwards, when memory had tidied everything up.",
+   "show": {
+    "type": "photo",
+    "file": "lf84_b02_01.jpg",
+    "cap": "A bench beside a rainy window"
+   }
+  },
+  {
+   "say": "How much of the day does the mind spend away? If you had to guess, you might say ten percent, or perhaps a quarter. It feels like an occasional visitor, something that comes and goes. But when researchers found a way to ask thousands of people what was in their heads at random moments of an ordinary day, the answer was very much larger than most of us would have guessed.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N10",
+    "bg": "cafe_sunset",
+    "n": 2,
+    "title": "How much of the day does the mind spend away?"
+   }
+  }
+ ]
+}

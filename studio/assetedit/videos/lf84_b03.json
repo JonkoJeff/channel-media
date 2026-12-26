@@ -1,0 +1,146 @@
+{
+ "id": "lf84_b03",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Let's return to Tamsin, because tonight she's volunteered for something. Earlier in the week she downloaded an app that sends her a short message at random moments, and this afternoon it chimes while she's queueing at the post office. Three small questions appear. How are you feeling, from very bad to very good? What are you doing? And are you thinking about something other than what you're doing? She taps her answers in about twenty seconds and puts the phone away. It feels like nothing at all. But thousands of taps like hers, added together, are how one of the most quoted studies in this field was built.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "A message in the middle of the day",
+    "sub": "Tamsin's phone buzzes"
+   }
+  },
+  {
+   "say": "The study was published in 2010, in the journal Science, with a title that has been quoted ever since: A wandering mind is an unhappy mind. Killingsworth and Gilbert built a web app for the iPhone, and people from many countries and many walks of life volunteered to be pinged at random times during their waking day. Roughly two thousand adults took part, and between them they sent back something like a quarter of a million answers, though you should treat those figures as approximate. The great virtue of the design was that it caught people in the middle of life, and not remembering it afterwards through a fog of tidied-up memory.",
+   "show": {
+    "type": "study",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "who": "Matthew Killingsworth and Daniel Gilbert",
+    "where": "Science, 2010",
+    "what": "Used a phone app to ask a couple of thousand adults, at random moments, what they were doing, whether their minds were elsewhere, and how they felt"
+   }
+  },
+  {
+   "say": "And here is the headline number. In roughly forty-seven percent of the samples, people said that their minds were wandering, that they were thinking about something other than what they were doing. Nearly half the time. If you'd asked those same volunteers in advance how much they thought their minds drifted, most of them would almost certainly have said less. What's striking is how little this depended on the activity. The researchers listed more than twenty everyday activities, from working to shopping to watching television, and in nearly all of them the mind was away at least a good fraction of the time.",
+   "show": {
+    "type": "stat",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "title": "How often the mind was elsewhere",
+    "big": "About 47%",
+    "label": "The share of sampled moments in which people reported thinking about something other than what they were doing"
+   }
+  },
+  {
+   "say": "Was there anything that kept the mind at home? In that study, one activity stood out as the least wandering of all, and it was an intimate one, the sort of thing we won't describe in detail on a calm evening video. The other activities, from conversation to exercise, held the mind a little better than average, but they were still well short of full attention. What the data suggests is not that some activities cure drifting and others don't. It's more that the mind drifts everywhere, and that some things pull us in so strongly that there's not much room left to leave.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "The one exception",
+    "sub": "A very short list"
+   }
+  },
+  {
+   "say": "Those were the questions: how do you feel, what are you doing, are you thinking about something other than what you're doing, and, if so, is that something pleasant, neutral or unpleasant? That last question turned out to be crucial, because it let the researchers separate two things that are easy to mix up. One is whether the mind has wandered at all. The other is where it has wandered to. A mind that drifts to a lovely memory is in a very different state from a mind that drifts to a worry, and the study had a way to tell them apart.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "What the app asked",
+    "items": [
+     "How do you feel right now",
+     "What are you doing",
+     "Are you thinking about something else",
+     "If so, is it pleasant, neutral or unpleasant"
+    ]
+   }
+  },
+  {
+   "say": "Now to the title. On average, people reported feeling less happy when their minds were wandering than when they weren't. And this held across almost every activity. Even when someone was doing something they disliked, they tended to feel somewhat better if their mind was on it than if their mind was off somewhere else. The size of the effect was not small. The authors suggested that what people were thinking about, whether pleasant or not, predicted their happiness less well than the simple fact of whether their minds were wandering. That sounds odd, and it's worth slowing down to take it in properly.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "The unhappy part",
+    "sub": "Feeling worse when away"
+   }
+  },
+  {
+   "say": "It's an important detail that wandering towards pleasant thoughts was not associated with feeling worse than being on task. People who were daydreaming about something nice reported being about as happy as people who were simply doing what they were doing. It was the neutral and unpleasant wanderings that were linked to lower happiness, and the unpleasant ones most of all. So a better summary than the famous title might be: a mind that wanders somewhere unpleasant is an unhappy mind, and a mind that wanders somewhere pleasant is no worse off than an ordinary one. Titles have to be short. The findings are a little kinder.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "The pleasant daydream",
+    "sub": "An important detail"
+   }
+  },
+  {
+   "say": "The natural question is which way the arrow points. Does the wandering make people unhappy, or does being unhappy make the mind wander? The researchers tried to find out by using the timing of the answers, looking at whether a wandering mind at one moment predicted unhappiness at the next, and whether unhappiness predicted wandering at the next. Their analysis suggested that the mind wandering came first. People's thoughts at one sample were associated with how they felt a little later, and not the other way round. That is interesting, and it was taken as a hint of cause. But a hint is all it is, and the next part of the story is about why.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "cap": "Which came first",
+    "sub": "Thoughts or feelings"
+   }
+  },
+  {
+   "say": "Here's the careful part. The study couldn't run an experiment on anybody. It couldn't make half of the volunteers wander and half stay focused. It could only watch what people reported, and then look for patterns. Several things might lie behind those patterns. A passing low mood might make a mind restless. A tiring day might do both at once. People who agreed to be pinged by an app may not be typical of everyone. And all of it depends on people reporting honestly, in twenty seconds, on a phone. So the study is a fine description of what ordinary days look like. It isn't proof that wandering causes unhappiness.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "What the study cannot show",
+    "sub": "A note of care"
+   }
+  },
+  {
+   "say": "You might picture the idea as a gentle slope. This one is imagined, and not measured, so please don't read numbers into it. On the left, a mind fully absorbed in what it's doing. Moving right, the mind drifts to pleasant places, and the mood stays about where it was. Further right, to neutral and then unpleasant places, and the mood slides downhill. The point of the picture is only that the story isn't one line pointing down. It has a shape, and the shape depends on where you went and what you carried there. A holiday daydream and a three a.m. worry are both wandering, and they are not the same thing.",
+   "show": {
+    "type": "curve",
+    "sprite": "A03",
+    "bg": "living_room_day",
+    "title": "An imagined idea, not measured data",
+    "x": "Where the mind goes",
+    "y": "How pleasant it feels",
+    "peak": 0.5,
+    "label": "Mood and where the mind goes, in rough outline"
+   }
+  },
+  {
+   "say": "That's worth carrying out of this chapter. The mere fact that the mind drifts tells you very little about how a person is doing. Almost everyone drifts. What seems to matter is whether the drift lands somewhere soft or somewhere sharp, and whether there's a way back. If your mind often goes to places that make you feel worse, and if that's weighing on you, it's something to talk through with a professional who knows you, and not something to fix by willpower alone. But if you simply notice that your thoughts roam like cats on a roof, you're in very ordinary company.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "Where your mind goes matters as much as that it went",
+    "by": "A way to hold it"
+   }
+  },
+  {
+   "say": "A watch, a pencil and a notebook, the old-fashioned tools of someone trying to catch moments as they pass. It's a good picture for what this study managed to do, which was to stop ordinary time at random points and look at what was inside it. And what it found at those points was a mind that spends about half its time somewhere other than where its body is. If that's true of Tamsin, and of you, and of nearly everybody else, then a natural question follows. Where does the mind go in the brain when it goes away? Is there a place it goes to, or a way the brain is set when nothing is asked of it?",
+   "show": {
+    "type": "photo",
+    "file": "lf84_b03_01.jpg",
+    "cap": "A wristwatch beside a small notebook"
+   }
+  },
+  {
+   "say": "What is the brain doing when nothing is asked of it? You might guess that it simply idles, like an engine at a red light. But in the late 1990s and early 2000s, some brain researchers noticed something that made no sense at all if that were true. When people were lying in a scanner doing nothing in particular, certain parts of the brain were not quiet. They were busier than they were during the task.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A10",
+    "bg": "rooftop_dusk",
+    "n": 3,
+    "title": "What is the brain doing when nothing is asked of it?"
+   }
+  }
+ ]
+}

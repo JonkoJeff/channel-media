@@ -1,0 +1,139 @@
+{
+ "id": "lf84_b16",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Picture a path that leads out of the town, past the last of the lamps, and into an open meadow. The grass is long and soft, and it moves a little in the evening air. The path is worn smooth by many quiet walkers, and it goes gently downhill, toward water you can't quite see yet. There's nowhere you have to be tonight, and no one waiting for you at the end of it. You can walk as slowly as you like. You can stop whenever you want, and you can let your thoughts go wherever they wish.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "cap": "The meadow path",
+    "sub": "Slowly, with no hurry"
+   }
+  },
+  {
+   "say": "Above the meadow, the clouds are drifting. They're thin and pale, and they move so slowly that you only notice it when you look away and look back. Some of them are shaped like nothing at all, and some, if you let them, look like islands, or sleeping animals, or the roofs of far-off houses. No one is steering them. They go where the air takes them, and they change as they go, and nothing is wrong with any of it. Your thoughts can be like that tonight. They can drift, and change, and pass.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "The clouds",
+    "sub": "Drifting as they please"
+   }
+  },
+  {
+   "say": "When a thought arrives, you needn't do anything with it. It might be about tomorrow, or about something you said last week, or about nothing in particular. Notice it, the way you'd notice a cloud, and let it move across the sky at its own speed. You don't have to push it away, and you don't have to follow it. If you find that you've followed it a little way, that's perfectly all right. Simply notice, and come back to the path, and the soft grass underfoot.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "bedroom_night",
+    "cap": "A thought arrives",
+    "sub": "Let it pass"
+   }
+  },
+  {
+   "say": "A wandering mind is not a lost one. It has simply gone for a walk, and it knows, in its own quiet way, how to come home. Tonight there is nothing to correct, and nothing to improve. If your thoughts wander a great deal, that's a very ordinary thing for a human mind to do, and it has been doing it for longer than there have been words for it. You can let it wander, and you can let it return, and neither of those needs any effort.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "A wandering mind is not a lost mind",
+    "by": "A small reassurance"
+   }
+  },
+  {
+   "say": "The path reaches the lake. It's very wide and very still, and the evening sky is lying on its surface, the clouds and the first faint stars, perfectly mirrored. A wooden jetty reaches a little way out over the water, and the boards are worn and grey. You can sit at the end of it, with your feet just above the surface, and look out across the quiet. The air is cool and soft, and it smells faintly of water and grass. There is no sound except the smallest lapping at the posts.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "bedroom_night",
+    "cap": "The lake",
+    "sub": "Still and wide"
+   }
+  },
+  {
+   "say": "Notice your breathing, without changing it. In, and out. In, and out. Each breath is a little slower than the last, and the pause at the bottom of each one is a little longer. If your mind drifts away from your breathing, as minds do, there's no need to scold it. It will come back by itself, like a boat on a slow tide. Let your shoulders soften, and let your jaw loosen, and let your hands lie open and heavy in your lap.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "cap": "Your breathing",
+    "sub": "Slow and easy"
+   }
+  },
+  {
+   "say": "The lake doesn't try to hold on to anything. It holds the sky for a while, and then the sky changes, and the lake holds the new one. A breath of wind makes a ripple, and the ripple spreads and fades, and the surface is smooth again. Whatever crosses the water leaves no mark for long. Your mind can be a little like that tonight. A thought crosses, a small ripple spreads, and then the surface settles, quietly, without any effort from you.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "title": "What the lake does",
+    "items": [
+     "Holds the sky",
+     "Ripples, then smooths",
+     "Keeps nothing for long"
+    ]
+   }
+  },
+  {
+   "say": "Thank you for spending this evening here. You could have done many other things with these hours, and you chose to think gently about the wandering mind, about daydreams and plans, about problems that solve themselves in the shower, and about the long, odd history of staring out of a window. I hope that something in it was useful, or at least kind company. And I hope that the next time your mind slips away from a page, or a conversation, or a sentence, you'll meet it with a little more curiosity, and a little less irritation.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "bedroom_night",
+    "cap": "Thank you",
+    "sub": "For spending the evening here"
+   }
+  },
+  {
+   "say": "My wish for you is a modest one. May your thoughts drift toward pleasant places, and may you notice when they've gone somewhere else. May you have a notebook, or a good habit, for the thoughts that keep returning. And may you be kind to yourself on the days when your attention seems to have a mind of its own, because, as we've seen, that is simply what attention does, in all of us.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "bedroom_night",
+    "text": "May your mind wander kindly and return gently",
+    "by": "A small wish"
+   }
+  },
+  {
+   "say": "And if it's very late where you are, and you're still awake, you aren't the only one. Somewhere there are other people in other rooms, lying in the dark with their own thoughts drifting by. You don't have to meet them to share the quiet. For tonight, you're at the end of a wooden jetty, beside a still lake, and your only task is to rest. Whatever is left unfinished can wait for the morning, and the morning is good at dealing with such things.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "bedroom_night",
+    "cap": "For those listening late",
+    "sub": "Not alone"
+   }
+  },
+  {
+   "say": "The lake lies still beneath the evening sky, with the old jetty reaching out over the water and the clouds drifting slowly overhead. Nothing here needs fixing, and nothing here needs deciding. It's a place where a wandering mind can come to rest, and simply watch the sky go by.",
+   "show": {
+    "type": "photo",
+    "file": "lf84_b16_01.jpg",
+    "cap": "A still lake at dusk with a wooden jetty"
+   }
+  },
+  {
+   "say": "The last of the light is fading, and the first stars are bright on the water. Somewhere far off, an owl calls once, softly, and then is quiet. Somewhere nearer, the water laps against the posts of the jetty. Good night. May your sleep be deep, and your dreams be kind, and may you wake feeling unhurried, with a mind that has had a good long walk, and has found its way home.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "bedroom_night",
+    "cap": "Good night",
+    "sub": "Sleep well"
+   }
+  },
+  {
+   "say": "Next time, we'll turn to something that most of us know all too well. Why do we put off the things we mean to do, even when we know it will cost us later? We'll look at what researchers have found about delay, about putting things off, and about the odd gap between what we plan and what we do. We'll go carefully, with named studies and honest caveats. If you'd like to join us, we'd be glad to have you. Until then, thank you for being here.",
+   "show": {
+    "type": "end",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "next": "Why We Procrastinate"
+   }
+  }
+ ]
+}

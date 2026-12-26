@@ -1,0 +1,170 @@
+{
+ "id": "lf84_b11",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Imagine being shown into a small, plain room. There's a chair, and nothing else. Your phone has been taken away, and so has your book, and your pen. The researcher tells you that all you have to do is sit and think, for a quarter of an hour at most, and then they close the door. How would you feel about that? Many people say they'd rather enjoy it, a bit of unexpected peace. And here's the curious part. When researchers actually did something very like this, a good number of people found it harder, and less pleasant, than they'd predicted.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "An empty room",
+    "sub": "And nothing to do"
+   }
+  },
+  {
+   "say": "The experiment comes from a paper called Just Think, published in the journal Science in 2014, with Timothy Wilson of the University of Virginia as the lead author, and Daniel Gilbert, whom we met earlier tonight, among the team. It was really a set of eleven studies, using student volunteers and also some community volunteers. In the first batch, people were put in an empty laboratory room for somewhere between six and fifteen minutes, with no phone, no reading and no writing. Afterwards they were asked how much they'd enjoyed it, and how hard it had been to keep their minds on what they were thinking about.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "who": "Wilson, Reinhard, Westgate, Gilbert and others",
+    "where": "Science, 2014",
+    "what": "People asked to sit alone with their thoughts for several minutes mostly did not enjoy it"
+   }
+  },
+  {
+   "say": "As I understand the results, most people said they found the time only mildly enjoyable at best, and a good many said it was hard to concentrate. Their minds wandered, even though the only task was to let the mind do what it liked. That detail is a small irony. People weren't asked to focus on anything in particular, and yet many still felt they couldn't settle. The researchers also checked whether the room made a difference, and found much the same pattern when people did the exercise at home. Though at home, a sizeable minority admitted that they'd cheated, by getting up, or reaching for a phone, or listening to music.",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "cap": "What people said",
+    "sub": "Hard to concentrate"
+   }
+  },
+  {
+   "say": "It's useful to see what they were comparing. They looked at an empty laboratory room and at thinking at home. They asked people to predict how much they'd enjoy it, and then to rate it afterwards. And in some versions, they let people do something mildly pleasant instead, such as reading or listening to music, to see how that felt in comparison. Across versions, the quiet thinking time was usually rated as less enjoyable than the other activities, though the details varied from one version to the next.",
+   "show": {
+    "type": "list",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "title": "What the studies compared",
+    "items": [
+     "An empty room",
+     "Thinking at home",
+     "Predictions beforehand",
+     "Doing something mildly pleasant",
+     "Ratings afterwards"
+    ]
+   }
+  },
+  {
+   "say": "Then came the part that people remember. The researchers wondered whether being alone with your thoughts could be so unappealing that someone would choose an unpleasant experience over it. So they ran a version in which volunteers first received a small electric shock, and rated how unpleasant it was. Many said they would have paid to avoid it. Then they were left alone in the room for fifteen minutes, with a button that would deliver the same shock again if they chose to press it. They were told it was entirely up to them, and that they didn't have to press it.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "The surprising part",
+    "sub": "A mild shock"
+   }
+  },
+  {
+   "say": "What happened? In that study, about two thirds of the men, twelve of eighteen, pressed the button at least once. About a quarter of the women, six of twenty-four, did the same. One man is reported to have pressed it a great many times, well over a hundred. Those are small groups, and the exact numbers are worth checking against the paper. But the general picture is what people took away. A noticeable number of people, when they were given nothing to do, chose a mild pain over a quiet room.",
+   "show": {
+    "type": "bars",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Shocked themselves at least once",
+    "unit": "%",
+    "bars": [
+     [
+      "Men, 12 of 18",
+      67.0
+     ],
+     [
+      "Women, 6 of 24",
+      25.0
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Now the cautions, because this study is easy to over-read. First, the groups were small, and the gap between men and women was one result in one study, not a settled fact about men and women. Second, the shock was mild, and volunteers had just tried it, so it wasn't an unknown danger. Third, curiosity may explain a lot. Some people may have pressed the button simply because it was something to do, or to find out what would happen. Fourth, these were mostly students, in a strange setting, for a short time. And fifth, the research didn't show that people can't enjoy thinking. It showed that, in this setting, many didn't.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "What it does not show",
+    "sub": "Five honest cautions"
+   }
+  },
+  {
+   "say": "That sentence is only a way of putting it, but it may be a fair summary of where the authors landed. They suggested that the mind isn't naturally built to be happy with nothing to attend to, and that enjoying your own thoughts may take some practice. They also noted something hopeful. When people were given something specific and pleasant to think about, the experience wasn't always bad, and some people clearly do enjoy quiet time. Individuals differ, a lot, in how comfortable they are with their own company.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "A quiet mind may be a skill, and not a default",
+    "by": "A way to put it"
+   }
+  },
+  {
+   "say": "It's tempting to connect this to phones. We now fill nearly every empty minute, in queues, on trains, and in lifts, with something to look at. And you might wonder whether we've lost the knack of idle thought. That's a fair question, but the experiment didn't test it. It was published in 2014, and it doesn't tell us whether people were more comfortable with quiet in earlier years, or whether phones changed anything. All we can say is that an unfilled minute seems to be uncomfortable for many people, and that the discomfort has probably been around for a long time. Pascal, the seventeenth century thinker, is often quoted as saying something similar about the trouble of sitting quietly in a room.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "Phones and empty minutes",
+    "sub": "A careful link"
+   }
+  },
+  {
+   "say": "It's also worth connecting this to the study that started our evening. Remember that Killingsworth and Gilbert found people were, on average, less happy when their minds were wandering than when they were focused, and especially when the thoughts were unpleasant. Put the two findings side by side and a small puzzle appears. People seem to dislike an empty mind, and yet a wandering mind doesn't always make them happier. One possible reading is that what matters is where the thoughts go and how we relate to them. That's a reading, not a result, but it points toward what we explore later tonight.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "who": "Killingsworth and Gilbert",
+    "where": "Science, 2010",
+    "what": "People were less happy when their minds were wandering, and the content of the thoughts mattered"
+   }
+  },
+  {
+   "say": "On her break, Tamsin tries something small. She puts her phone in her bag, stands at the window of the office, and gives herself ten minutes with nothing to do. For the first three minutes, she says, it's rather uncomfortable. Her hand keeps drifting toward the bag. Then something loosens, and she starts to notice the street lamps, and the wet road, and her own tiredness, and a half-formed thought about her sister's birthday. By the end it isn't a pleasure, exactly, but it isn't a punishment either. Again, she's imagined, and one person's ten minutes prove nothing. But it's a fair picture of what a gentle experiment might feel like.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "cap": "Tamsin at the window",
+    "sub": "Ten quiet minutes"
+   }
+  },
+  {
+   "say": "If you'd like to try something similar, it's worth being gentle with yourself. Start with just a few minutes. Leave the phone in another room, so that you aren't tempted. Look out of a window, or at a plant, or at the sky. Let your thoughts come and go without chasing them. And if it feels unpleasant, or if difficult thoughts keep arriving, that's a perfectly good reason to stop. This is an experiment in ordinary life, and not a test, and nobody is grading it.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "title": "If you want to try it",
+    "items": [
+     "Start with a few minutes",
+     "Leave the phone in another room",
+     "Look out of a window",
+     "Let thoughts come and go",
+     "Stop if it feels unpleasant"
+    ]
+   }
+  },
+  {
+   "say": "A plain chair in a bare room with a single window. It's a small, quiet picture of what the experiment asked people to do, and a reminder of how unusual it is, in modern life, to sit in a room like this and simply be there for a while.",
+   "show": {
+    "type": "photo",
+    "file": "lf84_b11_01.jpg",
+    "cap": "A plain wooden chair in a quiet room"
+   }
+  },
+  {
+   "say": "If the quiet mind is something of a skill, a natural question follows. Can it be trained? Can you teach a mind to wander less, or to notice when it has wandered? That's the question behind a good deal of research on mindfulness, and it's where we're going next.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "n": 11,
+    "title": "Can you train a mind to wander less?"
+   }
+  }
+ ]
+}

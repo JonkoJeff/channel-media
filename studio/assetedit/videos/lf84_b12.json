@@ -1,0 +1,153 @@
+{
+ "id": "lf84_b12",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Here's a gentle question to begin with. When your mind wanders, how often do you notice it at the moment it happens? For most of us, the honest answer is not very often. You read a whole page and realise you've taken in none of it. You drive a familiar road and arrive without remembering the turns. The wandering itself is invisible while it's going on, and only the sudden return makes us aware that we were away. That gap, between drifting and noticing, is exactly where a lot of mindfulness research has been aimed.",
+   "show": {
+    "type": "char",
+    "sprite": "A01",
+    "bg": "cabin_fireplace",
+    "cap": "Noticing the drift",
+    "sub": "The first small skill"
+   }
+  },
+  {
+   "say": "The word mindfulness can mean a few different things, so let's be plain about it. In most of the research, it means paying attention on purpose, to the present moment, without judging what you find. A common exercise is to focus on the sensation of breathing, and each time the mind wanders off, to notice that it has, and to bring attention back, gently. That return is the heart of the practice. You aren't trying to stop the mind from wandering, which most people find impossible. You are practising the small act of coming back.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "What the word means",
+    "sub": "A plain description"
+   }
+  },
+  {
+   "say": "One of the best known studies on this comes from the same California group we met earlier tonight, led by Michael Mrazek, with Jonathan Schooler and Benjamin Baird among the authors. It was published in 2013 under a long title that said, roughly, mindfulness training improves working memory capacity and reading test performance while reducing mind wandering. The volunteers were university students, and they were assigned to either a two-week mindfulness class or a two-week nutrition class, which served as a comparison. Both were taught for several sessions a week, and the students also had a little practice to do at home.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Mrazek, Franklin, Phillips, Baird and Schooler",
+    "where": "Psychological Science, 2013",
+    "what": "A two-week mindfulness class was followed by better reading-test scores and less mind wandering"
+   }
+  },
+  {
+   "say": "Before and after the classes, the students sat tests. One was a set of reading comprehension questions, of the kind used in graduate school entrance exams. Another measured working memory capacity, which, as we saw earlier, is the mind's small workspace for holding things in view. And during the tests, the students were interrupted now and then and asked whether their minds had wandered. That last measure is self-report, which has its limits, but it's the standard way to catch a thought that has no outward sign.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "What they measured",
+    "sub": "Tests before and after"
+   }
+  },
+  {
+   "say": "As the paper describes it, the students in the mindfulness class improved on the reading questions, improved on the working memory task, and reported fewer wandering thoughts during the tests. The students in the nutrition class showed little change. The authors also looked at whether the drop in wandering seemed to account for the better scores, and found that it appeared to explain part of the improvement in reading. That's a tidy chain of reasoning, though it's worth remembering that a chain of statistics is not the same as watching the mind work.",
+   "show": {
+    "type": "list",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "title": "What changed after the class",
+    "items": [
+     "Mindfulness class: better reading scores",
+     "Mindfulness class: better working memory",
+     "Mindfulness class: fewer wandering reports",
+     "Nutrition class: little change"
+    ]
+   }
+  },
+  {
+   "say": "You can see why the study caught people's attention. Two weeks is a short time. The result seemed to say that a modest amount of practice could make a mind a little better at staying with what it was reading. It also fits with common sense. If you practise noticing when you've drifted, you may catch the drift earlier, and return sooner. A reader who spots the wandering after one sentence will lose less than a reader who spots it after one page.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "Why the result is appealing",
+    "sub": "A small, practical story"
+   }
+  },
+  {
+   "say": "But this is exactly the sort of finding that deserves careful handling. The study was small, with only a few dozen students, and it lasted two weeks. The comparison group did something different, but also something less obviously about attention, and so the teachers and the students may have had different expectations. The mind wandering reports were self-reported. And a single study from one laboratory, however well designed, is a first step and not a final answer. Small early studies of attractive ideas often shrink when they're repeated with larger groups.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "The cautions",
+    "sub": "Small, short, and self-reported"
+   }
+  },
+  {
+   "say": "That caution has been made, quite loudly, by researchers in the field itself. In 2018, a group led by Nicholas Van Dam published a paper called Mind the Hype. They argued that public claims about mindfulness had run well ahead of the evidence, that many studies were small or poorly controlled, and that the definitions and the measurements varied so much from one study to the next that it was hard to compare them. They didn't say that mindfulness was useless. They said that we should be honest about what has been shown, and what is still being worked out.",
+   "show": {
+    "type": "study",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "who": "Van Dam and colleagues",
+    "where": "Perspectives on Psychological Science, 2018",
+    "what": "A group of researchers argued that claims about mindfulness had run ahead of the evidence"
+   }
+  },
+  {
+   "say": "There's one more strand of research that people often mention. Brain imaging studies, such as one by Judson Brewer and colleagues in 2011, have compared experienced meditators with people who hadn't practised, and found differences in the activity of the default mode network, the set of regions we met earlier that tends to be active when the mind wanders. It's an intriguing hint. But as we said before, scans show correlations. People who choose to meditate for years may differ from other people in many ways. So the finding is best taken as an interesting clue and not a proven explanation.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "A brain-scan hint",
+    "sub": "Some early findings"
+   }
+  },
+  {
+   "say": "So where does that leave us? A fair summary might go like this. There's reasonable evidence that practising attention can help people notice their own wandering, and some evidence that it may help with certain tasks, such as reading. The size and the lasting power of those benefits are still being studied, and they probably vary from person to person. Mindfulness isn't a cure for a restless mind, and it isn't necessarily for everyone. Some people find sitting in silence uncomfortable, and for people dealing with difficult experiences, it can stir things up. Anyone in that position should feel free to talk to a professional rather than push through alone.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "cap": "A fair summary",
+    "sub": "Possibly helpful, not magic"
+   }
+  },
+  {
+   "say": "That sentence is not a quotation from a study, but it sums up the spirit of the practice. If you try noticing your breath for a minute and your mind wanders to your shopping list twelve times, that isn't failure. Each of those twelve returns counts as one repetition of the very thing you were training. It's a bit like lifting a light weight. The lift is the point, and nobody feels ashamed that the weight keeps wanting to go back down.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "The skill is not stopping the drift. It is the coming back",
+    "by": "A way to put it"
+   }
+  },
+  {
+   "say": "Tamsin has been trying a very small version. At the start of each shift, before she opens the first file, she sits for two minutes and feels her breath at the tip of her nose. She says her mind wanders almost at once, to the files, to her sister, to a song she can't name. Each time she notices, she smiles a little, and goes back to the breath. She doesn't claim it has changed her life. What she says is that she catches herself drifting a bit sooner than she used to, mid-sentence, and that this makes her work feel steadier. Again, she's imagined, and one person's habit proves nothing, but it's a sensible shape for a small experiment.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "cap": "Tamsin's two minutes",
+    "sub": "A small, kind exercise"
+   }
+  },
+  {
+   "say": "A folded blanket and a small round cushion on a bare floor, in the soft light of a window. Nothing about it is dramatic. It's a quiet place to practise the small act of noticing, and of coming back.",
+   "show": {
+    "type": "photo",
+    "file": "lf84_b12_01.jpg",
+    "cap": "A folded blanket and a cushion by a window"
+   }
+  },
+  {
+   "say": "Are all daydreams the same, or do different kinds of wandering do different things for us? A pleasant story you tell yourself about next summer feels very unlike a loop of worry at three in the morning. There's a research tradition that looks at exactly that difference, and it begins with a psychologist who spent a lifetime studying daydreams.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "n": 12,
+    "title": "Are all daydreams the same?"
+   }
+  }
+ ]
+}

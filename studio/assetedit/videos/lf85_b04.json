@@ -1,0 +1,155 @@
+{
+ "id": "lf85_b04",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "What does delay cost us? Let's begin with the surprising part, which is that at first it may cost nothing at all. It may even feel like a gain. When Ines walks past the box and goes to fill the kettle, her afternoon is lighter, her shoulders drop, and she enjoys the tea. That is the early bargain, and it is a real one. The unpleasant task is out of sight, and the pleasant moment is here. Any honest account of procrastination has to begin by admitting that it works, for a while. If it did not work at all, nobody would do it, and nobody would need to write a long study on the subject.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "The early bargain",
+    "sub": "It feels like a good deal"
+   }
+  },
+  {
+   "say": "The best known study of the early bargain was published in 1997 in the journal Psychological Science, by Dianne Tice and Roy Baumeister, with the title Longitudinal study of procrastination, performance, stress, and health: the costs and benefits of dawdling. They followed undergraduates in a health psychology course at Case Western Reserve University over a semester. The first sample, as reported, had 44 students. Early in the term, the students who put things off showed less stress and fewer illnesses than the students who worked steadily. But by the end of the term, the picture had reversed. The procrastinators reported more stress and more symptoms of illness, and they also turned in their papers later and received lower grades.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Tice and Baumeister",
+    "where": "Psychological Science, 1997",
+    "what": "Followed students through a semester and found that procrastinators had less stress early on but more stress, more illness and lower grades by the end"
+   }
+  },
+  {
+   "say": "There are some good reasons to read that result with care. The group was small, it was drawn from one course at one university, and the stress and health measures were things the students reported themselves. It showed that two things moved together, but not that delay itself caused the illness. A student who was already run down might also have been more likely to put things off. And later reviews of many studies have generally found that the link between delay and grades is real but modest, and not nearly as dramatic as a single study might suggest. Still, the shape of the pattern is a striking one, and it has stayed in the literature for a reason.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "Reading it carefully",
+    "sub": "What it can and cannot show"
+   }
+  },
+  {
+   "say": "Let's lay out that shape in plain order. Early on, delay feels light, and the people who put things off look calmer than everyone else. Then the deadline comes closer, and stress climbs. The work gets squeezed into a smaller amount of time, which is rarely the best condition for doing it well. And at the end, some of the bill arrives, in health, in grades, or in both. The cost comes later than the comfort, and that gap is the whole difficulty. We make our choices in the present, and the present is where the comfort lives. The cost is always in a place we cannot yet see.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "The shape of the pattern",
+    "items": [
+     "Early in the term, delay feels light",
+     "The deadline approaches and stress climbs",
+     "Work is crammed into less time",
+     "Health and grades pay at the end",
+     "The cost arrives later than the comfort"
+    ]
+   }
+  },
+  {
+   "say": "Is it only about school? Researchers have asked, and the answer seems to be no. In a moment we'll look at some work on health. But first, one thing to say plainly. This is not medical advice, and it isn't a diagnosis. Nobody can tell from a video whether delaying something has affected their health. What the studies can offer is a set of patterns across many people, and those patterns are worth knowing about, because they might nudge you towards the appointment you have been meaning to make. If something is worrying you about your health, the right person to ask is a doctor, and sooner is kinder than later.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "Not only homework",
+    "sub": "The body, and the check-up"
+   }
+  },
+  {
+   "say": "In 2003, Fuschia Sirois, Michelle Melia-Gordon and Timothy Pychyl published a study with the title I'll look after my health, later in the journal Personality and Individual Differences. A large group of students filled in questionnaires about procrastination, stress, health behaviour and health. Those who procrastinated more tended to report more stress and more short-term health problems, such as colds. They also reported fewer healthy habits, and less frequent dental and medical check-ups. Stress seemed to explain only part of the link, which suggests that putting off the doctor may play a role of its own.",
+   "show": {
+    "type": "study",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "who": "Sirois, Melia-Gordon and Pychyl",
+    "where": "Personality and Individual Differences, 2003",
+    "what": "Found that people who procrastinated more reported more stress, more acute health problems and fewer health check-ups"
+   }
+  },
+  {
+   "say": "Once more, an honest limit. Questionnaires can show that two things go together, but they cannot show which one comes first. It could be that delaying leads to fewer check-ups. It could also be that people who feel unwell, or anxious, find it harder to start things. The younger and healthier the group, the harder it is to see lasting effects, and this was largely a student sample. The author herself suggested that young people might be less vulnerable to stress. So the finding is best read as a pointer. Putting off the things that look after us is one of the ways in which a small habit could, over many years, add up.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "What that cannot prove",
+    "sub": "Correlation, again"
+   }
+  },
+  {
+   "say": "Now we come to a question that follows from what we saw earlier. If delay is a way of repairing a bad mood, then what would happen if the mood could not be repaired? Suppose a person believed that their feelings were fixed, and that no activity could change them. Would they still reach for the pleasant distraction? A group of researchers asked exactly that, and the way they set up the experiment is one of the cleverest tricks in the whole field. It is also one that should be described carefully, because it is easy to oversell.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "A question about the mood",
+    "sub": "An open loop"
+   }
+  },
+  {
+   "say": "In 2001, Dianne Tice, Ellen Bratslavsky and Roy Baumeister published Emotional distress regulation takes precedence over impulse control, in the Journal of Personality and Social Psychology. In one of their experiments, students were asked to practise for a test, and could instead play with some distracting games. Some had been told that a sound they were listening to would hold their mood steady, a sort of placebo. As summaries describe it, the students who believed their mood was frozen tended not to put off the practice, while those who thought their mood could still change, especially if they felt bad, tended to delay it.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "who": "Tice, Bratslavsky and Baumeister",
+    "where": "Journal of Personality and Social Psychology, 2001",
+    "what": "Found that students who believed their mood was fixed did not delay practice, while those who thought it could change often did"
+   }
+  },
+  {
+   "say": "Why would that matter? If a student believes that no activity will change their mood, then the pleasant distraction has lost its purpose, and so the temptation fades. That fits the idea that the delay is, in part, about mood. But please keep it in proportion. It was a laboratory experiment, with students, a small task, and a belief that was planted by the researchers. It doesn't tell us that you can switch off your own procrastination by believing something. Some research in this wider area of self-control has also proved hard to repeat in later years, so it is best treated as an interesting piece of the picture, and not as a foundation.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "What the trick suggests",
+    "sub": "And what it does not"
+   }
+  },
+  {
+   "say": "What would the cost be, for Ines? Not a crisis. Nobody will be harmed if the photographs stay in their box until the spring. But she has noticed small costs. Each Tuesday, she feels a tiny pinch as she passes the shelf. When someone asks about local history, she knows that an answer might be in that box, and she can't say so honestly. And, quietly, she has begun to wonder whether she will ever be the sort of person who finishes things she starts. That last cost is the least visible, and in some ways the heaviest. It's not a cost in time. It is a cost in how she thinks of herself.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "Ines and the cost",
+    "sub": "Eleven weeks, counted"
+   }
+  },
+  {
+   "say": "That sentence isn't a finding of any study, but it sums up what the studies have in common. Delay is a trade between two different moments, and the two moments are not treated equally by the mind. The comfort is immediate, vivid and certain. The cost is distant, vague and a little hard to believe. If you have ever said that you would pay for it later, you will know that the person who agrees to the deal is not the person who has to pay. That brings us to the next part of the story, and it's a good deal stranger than it first sounds.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "The comfort arrives first and the cost arrives later",
+    "by": "A thought for tonight"
+   }
+  },
+  {
+   "say": "A wall calendar with a few empty squares, a pen pot, and a notebook that is, for the moment, closed. The days are all there, and so are the plans. It's a quiet picture of the gap between what we intend and what we do, a gap that looks very small on a calendar and can feel very large in the middle of a Tuesday. What the research is slowly showing is that this gap has a shape. It isn't random. It follows a rule, and the rule is one that every one of us follows, without having noticed.",
+   "show": {
+    "type": "photo",
+    "file": "lf85_b04_01.jpg",
+    "cap": "A wall calendar with a few unmarked squares and a closed notebook"
+   }
+  },
+  {
+   "say": "Why does later always win over now? You might expect that when we make plans, we would choose the bigger, better outcome, and keep choosing it. Yet again and again, when the moment arrives, the nearer, smaller pleasure wins. Researchers have a name for this, and they have found it in some very ordinary places, including a bowl of snacks.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A12",
+    "bg": "rooftop_dusk",
+    "n": 4,
+    "title": "Why does later always win over now?"
+   }
+  }
+ ]
+}

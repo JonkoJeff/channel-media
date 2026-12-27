@@ -1,0 +1,159 @@
+{
+ "id": "lf85_b03",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "So why do we delay what we mean to do? Let's go back to the doorway of the back room, and look at what Ines feels in the second before she walks past the box. She doesn't have a clear thought. If you asked her, she would say that she'd just rather have a cup of tea first. But if she slowed down enough to notice, she might find something small and uncomfortable underneath. A flicker of dread about the dust. A worry that there will be hundreds of pictures, and no names on any of them. A faint sense that she may do it badly. It is not a big feeling. It is just big enough to turn her around.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "What happens at the door",
+    "sub": "The feeling before the task"
+   }
+  },
+  {
+   "say": "That small flicker is the heart of what researchers have found. Procrastination looks, from the outside, like a problem with time. In the way it's actually experienced, it seems to be much more a problem with feelings. The task in front of us brings up a mild unpleasant mood, such as boredom, anxiety, confusion or doubt. And one very quick way to feel better is to stop looking at the task and do something pleasant instead. It works at once, and that's the trouble. The relief is real, and it arrives within seconds, while the cost of the delay arrives much later, and quietly.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "Not about time",
+    "sub": "A matter of feeling"
+   }
+  },
+  {
+   "say": "One influential paper on this was published in 2000 in the journal Psychological Inquiry, by Dianne Tice and Ellen Bratslavsky. Its title was Giving in to feel good, and its argument was that people often put their efforts into repairing a bad mood, and that this can take priority over other kinds of self-control. They listed several everyday examples, including overeating, spending, and procrastination. It's important to say what kind of paper this was. It was a careful argument, built on earlier experiments, and it wasn't a single new experiment of its own. So it gave researchers a strong idea to test, and not a final answer.",
+   "show": {
+    "type": "study",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "who": "Tice and Bratslavsky",
+    "where": "Psychological Inquiry, 2000",
+    "what": "Argued that people often give in to what feels good now, and that calming a bad mood can override other kinds of self-control"
+   }
+  },
+  {
+   "say": "Think about how that looks for Ines. The kettle is a small and pleasant job. It has a clear beginning and a clear end, it takes three minutes, and it warms her hands. The box is open-ended, and unclear, and a little frightening. If the mind were choosing like a calculator, it would see that the box matters more. But the mind is not only a calculator. In that moment, it is also a creature that would like to feel a bit better, and the kettle offers better feelings immediately. Nothing about this is foolish. It's an entirely understandable trade, and we make it a hundred times a day without noticing that we've made it.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "The kettle always wins",
+    "sub": "Relief, right now"
+   }
+  },
+  {
+   "say": "So what sorts of tasks tend to bring on that flicker? The research on this, which we'll look at more closely later, suggests a rough list. Tasks that are dull or repetitive. Tasks where it is unclear where to begin. Tasks that might show that we're not as good at something as we'd like to be. Tasks that are very large, with no end in sight. And tasks that remind us of something we dread, such as a hard conversation or an official letter you would rather not open. Ines's box has several of these at once, which, if you think about it, is a fairly good explanation of eleven weeks.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "What makes a task feel bad to start",
+    "items": [
+     "It is dull or repetitive",
+     "It is unclear where to begin",
+     "It might show we are not good at it",
+     "It is large and has no end in sight",
+     "It reminds us of something we dread"
+    ]
+   }
+  },
+  {
+   "say": "In 2013, Fuschia Sirois and Timothy Pychyl published a review in the journal Social and Personality Psychology Compass, with the title Procrastination and the priority of short-term mood regulation: consequences for future self. They pulled together earlier work to argue that putting something off can be understood as a way of repairing our mood in the short term, and that the bill for it is handed to the person we will be later. We'll come back to that idea of a future self, because it turns out to be one of the most interesting in the whole field. For now, notice what kind of paper it is. It is a review, not a trial, so it describes a pattern in the evidence.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "who": "Sirois and Pychyl",
+    "where": "Social and Personality Psychology Compass, 2013",
+    "what": "Reviewed evidence that procrastination is a short-term mood repair that is paid for later by the future self"
+   }
+  },
+  {
+   "say": "What the review points out is a painful kind of timing. The relief comes first, and it is genuine. But the task has not gone anywhere. It is still in the back room, and it is now a little bit bigger, because there is less time left and a little more guilt attached. So the next time we look at it, the flicker of dread is often stronger than before. The mind then reaches for the same cure, and the cycle gently tightens. It's a bit like carrying a small pebble in your shoe, and deciding to deal with it later because your feet are tired. The pebble does not mind waiting.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "The relief does not last",
+    "sub": "A short loan"
+   }
+  },
+  {
+   "say": "There is some evidence for this in the pager study we met a moment ago, the one by Pychyl and his colleagues in 2000. As summaries of that work describe it, when students were facing a harder task, they often turned to a more pleasant activity. And yet they reported a good deal of guilt while they were doing it. This is only a small group of students, and a rough picture from one study, so we should be modest. But it is an interesting detail, and it rings true. The break was not, for them, a clean and happy rest. It was a rest with a worry sitting in the next chair.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "What the pagers said",
+    "sub": "Guilt, after the fact"
+   }
+  },
+  {
+   "say": "That helps explain something many of us have noticed. When we put something off and then spend the time on a film or a phone, we don't come back refreshed, and we often feel oddly tired. A real break is a break because nothing is waiting on the other side of it. A put-off task is waiting on the other side. The guilt travels along with the pleasure, the time left shrinks, and the dread grows a little with each round. None of that is a reason to feel terrible about resting. It is a reason to notice the difference between a rest you have chosen and a delay you have drifted into.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Why a break that is not a rest does not restore",
+    "items": [
+     "The task still waits in the background",
+     "Guilt travels along with the pleasure",
+     "The delay shrinks the time that remains",
+     "The dread grows a little each time"
+    ]
+   }
+  },
+  {
+   "say": "There's one more twist, and Ines knows it well. Sometimes the thing we do instead is itself useful. She mended a map. She reorganised a shelf of newspapers. Those are good jobs, and they felt like good work, and they let her feel that she wasn't wasting her afternoon. Some people call this productive procrastination, and it can be the hardest kind to spot, because nobody scolds you for it. But the box is still on the shelf. The test isn't whether you are doing something worthwhile. The test is whether you are using it, quietly, to avoid the one thing that you've said you would do.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "Productive procrastination",
+    "sub": "The tidy drawer"
+   }
+  },
+  {
+   "say": "There is something kind in this picture. If procrastination were mostly laziness, the answer would be to scold ourselves harder. But if it is partly a way of handling a small unpleasant feeling, then the question becomes a gentler one. What feeling is this task bringing up, and is there some way to make it smaller? That is a question you can actually work with. It treats the person doing the delaying as someone who is trying, in a slightly clumsy way, to take care of themselves, and not as someone who needs to be punished into action.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "cap": "Kind to the one who does it",
+    "sub": "Why this is good news"
+   }
+  },
+  {
+   "say": "That sentence is only a way of saying it, and not a finding. But it captures something real. Nothing is wrong with the kettle, or the tidy drawer, or the film. They are simply easy, and pleasant, and available. What the research points to is the small flicker of dread that sends us towards them. If you can name that feeling, even in a whisper, you are already doing something that most of us skip. You are noticing what the delay is for. And that, as we'll see in a moment, is the first step towards seeing what it is costing us.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "The kettle is not the enemy, the dread is",
+    "by": "A way to hold it"
+   }
+  },
+  {
+   "say": "A kettle, a mug, and a table in a quiet back room. It's about as gentle a scene as you could ask for, and it is exactly the sort of place where a small delay begins. There is nothing wrong with a cup of tea. But if you've ever told yourself that you'd do something just as soon as the tea was finished, you will recognise the way the pleasant thing can quietly stretch to fill an afternoon, a week, or, in the case of Ines, eleven weeks. Which raises a fair and honest question, about what it all adds up to.",
+   "show": {
+    "type": "photo",
+    "file": "lf85_b03_01.jpg",
+    "cap": "A kettle and a mug in a quiet library back room"
+   }
+  },
+  {
+   "say": "What does delay cost us? It is a question worth asking without alarm, because the answer is not simple, and the research on it is often less dramatic than the headlines. Some of the early results are rather surprising, and one of them suggests that, at the start, putting things off can actually feel like the better deal.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "n": 3,
+    "title": "What does delay cost us?"
+   }
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "id": "lf85_b14",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Why do we put off sleep? Take Ines, our imagined archivist, on the evening after she writes her little plan on the box lid. It is eleven o'clock, she is tired in the plain way that makes your eyelids heavy, and she knows she has to be up at seven. She brushes her teeth, she turns off the main light, and then she lies in bed with her phone, just to see one last thing. Forty minutes later she is still there, and nothing that held her was particularly good. Nobody asked her to stay up, and nothing was going to happen if she hadn't, and yet she did it anyway.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "The light under the door",
+    "sub": "Ines at eleven at night"
+   }
+  },
+  {
+   "say": "The Dutch psychologist Floor Kroese and her colleagues gave this habit a name in 2014, in a paper in Frontiers in Psychology. They called it bedtime procrastination, and defined it as going to bed later than you intended, without any external reason for doing so. They surveyed 177 adults who were recruited online, and they asked about their sleep, their general tendency to procrastinate, and their self-control. People who reported putting off their bedtime also reported poorer self-regulation, and they also reported sleeping less and feeling more tired in the daytime. It was an early, measured case that this was a thing in its own right.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "who": "Kroese, De Ridder, Evers and Adriaanse",
+    "where": "Frontiers in Psychology, 2014",
+    "what": "In 177 adults, putting off bedtime went with lower self-regulation and with less sleep"
+   }
+  },
+  {
+   "say": "The researchers also asked whether bedtime procrastination was just ordinary procrastination wearing pyjamas. The two were fairly strongly linked, so people who delayed tasks in the day tended to delay bed at night. But they weren't the same thing, because bedtime delay was the better predictor of how little sleep people got. That's interesting, because it hints that the evening has its own special pull, apart from the general habit of putting off. There are limits, as ever. The study was a one-time survey, so it can't show which causes which, the sleep figures were self-reported, and a group of people recruited online may not look like the rest of us.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "cap": "How the two kinds of delay relate",
+    "sub": "Related, but not twins"
+   }
+  },
+  {
+   "say": "Over two thousand Dutch adults kept a sleep diary for a week in a follow-up published in 2016 in the Journal of Health Psychology. Their average sleep was about seven hours a night, which sounds fine, but many of them said they didn't get enough, and over half thought they came up short on two or more nights a week. The researchers compared what predicted the differences in sleep. Age and gender explained a little, and outside circumstances explained a little more. Bedtime procrastination, the habit of choosing something else when it was time to go to bed, explained the largest share of the differences, about thirteen percent.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "cafe_sunset",
+    "who": "Kroese, Evers, Adriaanse and De Ridder",
+    "where": "Journal of Health Psychology, 2016",
+    "what": "Over two thousand Dutch adults kept sleep diaries, and bedtime procrastination explained more of their sleep than other measured factors"
+   }
+  },
+  {
+   "say": "Thirteen percent may not sound like much, and I'd like to be fair about it. It means that of all the ways in which these people's sleep differed, roughly one-eighth went with how much they put off going to bed. That was more than age and gender explained, and more than the other outside factors the researchers measured. It is not a figure for how much sleep you will lose, and it does not say that bedtime delay is the cause of everything. It's a modest, useful signal. Out of all the things that can push a person's sleep around, the habit of stalling at bedtime was the biggest single one they could find.",
+   "show": {
+    "type": "stat",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "title": "Sleep differences linked to bedtime procrastination",
+    "big": "13%",
+    "label": "Kroese and colleagues, 2016"
+   }
+  },
+  {
+   "say": "There are some honest cautions. Sleep and bedtime habits were reported by the participants themselves, so they may be a little off. The study was observational, so it can't show that bedtime procrastination causes short sleep. It could run the other way, since a tired and depleted person may find it harder to resist one more episode. The authors themselves describe their reading of low self-regulation as a speculation. And these were adults in one country, who were chosen to exclude people with sleep disorders and night shifts. For the rest of us, it's a pattern worth knowing about, and it isn't a verdict.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "What it can't tell us",
+    "sub": "A fair limit"
+   }
+  },
+  {
+   "say": "You may have heard a phrase that spread widely online, revenge bedtime procrastination. It is used to describe people who have little time to themselves in the day, and who seem to claim it back by staying up late. I'm not aware of a careful test of that exact explanation, so I'd describe it as a popular label and a plausible hunch. But it does match something Ines recognises. The evening is the one time that nobody needs anything from her, and so the hour before sleep feels like freedom, even when it is spent doing nothing she really wanted to do.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "The label that went around",
+    "sub": "Revenge, and what it may mean"
+   }
+  },
+  {
+   "say": "These aren't findings, only questions that Ines tried, and you might like to try them too. The first is what she wanted from the last hour, because sometimes the answer is a little peace, which might be found in a quieter way. The second is whether it is rest or escape, since the two feel alike at the time. The third is what tomorrow holds, because dread of the morning can make the night feel precious. The fourth asks whether that free hour could be moved earlier into the evening. And the last asks what would make bed itself a more welcoming place to go.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "Questions for eleven at night",
+    "items": [
+     "What did I want from this last hour",
+     "Is it rest, or is it escape",
+     "What is waiting for me tomorrow",
+     "Could that hour be taken earlier",
+     "What would make bed more inviting"
+    ]
+   }
+  },
+  {
+   "say": "Phones are part of the story, and here the evidence is broader but comes with a catch. In 2015, Lauren Hale and Stanford Guan reviewed 67 studies of screen time and sleep, published in Sleep Medicine Reviews. About 90 percent of those studies found that more screen time went with worse sleep, mostly with later bedtimes and shorter sleep. The catch is that the review was about children and adolescents, not adults like Ines. The authors also noted that cause and effect hadn't been confirmed, and that both screen use and sleep were hard to measure well. So we can say that the link is common, but we can't say precisely how much of it the screen itself explains.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "who": "Hale and Guan",
+    "where": "Sleep Medicine Reviews, 2015",
+    "what": "A review of 67 studies found that screen time was linked to shorter and later sleep in children and adolescents"
+   }
+  },
+  {
+   "say": "Why might a screen be so hard to put down at night? One reason, which is my own gloss on the research and not a finding, is that a feed has no natural ending. A book has a last page, and a television programme has a closing scene, but a scrolling feed offers one more thing, and then one more, and each of them takes almost no effort to start. When your willpower is lowest, late in the day, a path with no stopping places is a hard one to leave. It is also worth remembering that this is a matter of design, so if you find it hard to stop, you are not weak. You are meeting something built to be hard to stop.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "Why a screen is hard to leave",
+    "sub": "A design, not a weakness"
+   }
+  },
+  {
+   "say": "There's another strand of research on why the same evening repeats itself. In 2002, Wendy Wood, Jeffrey Quinn and Deborah Kashy published a diary study of students in the Journal of Personality and Social Psychology. The students recorded what they were doing at intervals through the day, and about 43 percent of their actions were things they did almost daily, in the same place, and often while thinking about something else. That is the signature of a habit. The study was of university students, and it was based on self-reports, so I'd treat the exact figure lightly. But the main idea, that much of our daily life runs on repeated routines tied to places, is well supported.",
+   "show": {
+    "type": "study",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "who": "Wood, Quinn and Kashy",
+    "where": "Journal of Personality and Social Psychology, 2002",
+    "what": "In a diary study of students, about 43 percent of daily actions were repeated in the same place, often while thinking about something else"
+   }
+  },
+  {
+   "say": "If a habit is tied to a place, then the place can be changed, and that is the idea behind what is often called friction. You make the habit you don't want a little harder to start, and the one you do want a little easier. A phone left charging in another room, a book on the pillow, the lamp already dimmed, these are small changes to the scene. I don't have a trial to cite that tests this exact bedtime set-up, so this is a reasonable suggestion from the habit research and not a proven treatment. Ines tries it anyway. She leaves her phone on the hall table, and the first night she feels oddly lost without it.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "attic_rain",
+    "cap": "Making the easy path the right one",
+    "sub": "Friction"
+   }
+  },
+  {
+   "say": "That is not a research finding, only a way of looking at the problem. Many of us treat the late hours as a reward for getting through the day, and that is understandable. But sleep is part of the thing that makes the next day bearable, and trading it away has a cost that arrives in the morning. If you can find a small piece of that reward earlier, perhaps a half hour of something you love before the evening turns heavy, the late hour may lose a little of its pull. It won't work every time, and it doesn't have to.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "The night is not a prize for surviving the day",
+    "by": "A gentle reminder"
+   }
+  },
+  {
+   "say": "A bedside table, with a lamp, a closed book and a phone. Each of these is an invitation, and only one of them knows how to stop. There is no great villain in this picture, and no one to blame. There is only a tired person and an evening that has been made very easy to extend. Which brings us to a bigger question about people like Ines. Is this tendency something we are born with, a trait handed down in the family, or is it something we learn? And if it is partly built in, is there anything that genuinely helps?",
+   "show": {
+    "type": "photo",
+    "file": "lf85_b14_01.jpg",
+    "cap": "A bedside lamp, a book and a phone"
+   }
+  },
+  {
+   "say": "Is procrastination in our genes, and what actually helps? Some of us seem to put things off as easily as breathing, while others sail through their lists, and it is natural to wonder whether that is just how we were made. Researchers have tried to answer it with twins, and then to test what actually changes the habit, with results that are more encouraging than you might expect.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "n": 14,
+    "title": "Is procrastination in our genes, and what actually helps?"
+   }
+  }
+ ]
+}

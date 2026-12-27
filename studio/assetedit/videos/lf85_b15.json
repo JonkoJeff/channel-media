@@ -1,0 +1,173 @@
+{
+ "id": "lf85_b15",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Is procrastination in our genes? Ines, our imagined archivist, has wondered about it for years. Her father was famous in the family for starting the garden fence in spring and finishing it in autumn, and her sister, by contrast, answers every email within the hour. When Ines was small, she assumed the difference was a matter of character, and later she suspected it was a matter of upbringing. It is a fair question, because it decides how we ought to feel about ourselves. If the habit is built in, then blaming ourselves is a little pointless, and if it isn't, then we have more hope of changing it. Twin studies can help to tease the two apart.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "cap": "Born this way, or not",
+    "sub": "Ines wonders about her family"
+   }
+  },
+  {
+   "say": "In a study of 347 pairs of twins, about 46 percent of the differences in procrastination went with genes. That is the estimate from a 2014 paper in Psychological Science by Daniel Gustavson, Akira Miyake, John Hewitt and Naomi Friedman. They studied same-sex twins, some identical and some not, from a long-running study in Colorado, and the twins were around 23 years old. Because identical twins share all their genes and non-identical twins share about half, comparing the two kinds lets researchers estimate how much of the differences between people goes with genes. They also found that the genes behind procrastination overlapped almost completely with those behind impulsivity, which is the tendency to act on the spur of the moment.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "who": "Gustavson, Miyake, Hewitt and Friedman",
+    "where": "Psychological Science, 2014",
+    "what": "In 347 twin pairs, about 46 percent of the differences in procrastination went with genetic differences"
+   }
+  },
+  {
+   "say": "It's easy to misread a figure like that, so let's slow down. It does not mean that forty-six percent of your own procrastination is in your genes and the rest is up to you. It's a statement about differences among a group of people at a certain time. In that group, about forty-six percent of the differences between one person and another went with genetic differences. It says nothing about how fixed any one person's habits are, and it doesn't mean that the habit can't be shifted. Height is highly inherited, and yet average height has risen in many countries over the last century, because the environment changed. A trait can be partly inherited and still respond to circumstances.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "What forty-six percent means",
+    "sub": "A common misunderstanding"
+   }
+  },
+  {
+   "say": "So the headline figure is about forty-six percent, with the other share going with the environment each person met, and with chance. The researchers also reported that the same genetic influences seemed to lie behind impulsivity and behind problems with managing goals, such as keeping a goal in mind and ignoring distractions. They suggested that procrastination may be a by-product of those two things, which would make it less a separate trait and more a result of how we hold goals and resist temptations. That is an interesting idea, and I'd call it a hypothesis, because twin data can't tell us exactly what the mechanism is.",
+   "show": {
+    "type": "stat",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "title": "Differences in procrastination linked to genes",
+    "big": "46%",
+    "label": "Gustavson and colleagues, 2014, twin study"
+   }
+  },
+  {
+   "say": "There are limits. The twins were young adults from a single study in one part of one country, so they may not stand for everyone. Twin studies rest on assumptions, one of which is that identical and non-identical twins share their surroundings to the same degree, and that can be argued over. The researchers pointed out that a perfect overlap between the genes for procrastination and for impulsivity could have other explanations, so it needn't mean that exactly the same genes are at work. They also couldn't separate cause and effect. No single gene for procrastination was found, and many hundreds of tiny influences are more likely than any one switch.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "What the study can't show",
+    "sub": "Honest limits"
+   }
+  },
+  {
+   "say": "Another way of looking at inherited tendencies is personality. In the meta-analysis by Piers Steel in 2007, which we met at the start, conscientiousness was among the traits most strongly linked to procrastination, and in a negative direction. People who describe themselves as organised, dutiful and self-disciplined tended to put things off less. Impulsiveness and distractibility went the other way. Personality is a description and not a destiny, but it does tell us where the difficulty tends to lie. If you are easily distracted and spontaneous, you may need more structure from outside, and a calendar that nags may suit you better than a vow to try harder.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cafe_sunset",
+    "cap": "Personality and the calm planner",
+    "sub": "Conscientiousness"
+   }
+  },
+  {
+   "say": "Let's gather the strands from the whole evening. There are some inherited tendencies, which load the dice a little. There are impulsiveness and distraction, which pull us toward the nearer reward. There's the nature of the task itself, and how unpleasant, vague or large it feels. There is our mood, and how kindly or harshly we treat ourselves when we slip. And there are habits and the setting we live in, which can make the easy path the wrong one. None of these is a character flaw, and most of them can be influenced, which is the more hopeful half of the story.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "What seems to shape delay",
+    "items": [
+     "Some inherited tendencies",
+     "Impulsiveness and distraction",
+     "How unpleasant the task feels",
+     "Mood and how we treat ourselves",
+     "Habits and the setting we are in"
+    ]
+   }
+  },
+  {
+   "say": "So what actually helps? In 2018, Wendy van Eerde and Katrin Klingsieck published a meta-analysis in Educational Research Review, which pooled 24 studies with 1,173 people in total. They found that the interventions on average reduced procrastination, and that the effects were still there when people were checked later on. Cognitive behavioural therapy, which works on the thoughts, feelings and habits around a task, did better than the other kinds they compared, such as general self-regulation training. The cautions are that many of the participants were students, that the studies varied a lot, and that some were small, so the exact size of the benefit is uncertain.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "who": "Van Eerde and Klingsieck",
+    "where": "Educational Research Review, 2018",
+    "what": "A review of 24 studies found that interventions reduced procrastination, with cognitive behavioural therapy working best"
+   }
+  },
+  {
+   "say": "A second meta-analysis, also from 2018, was led by Alexander Rozental, who has done a lot of work on treating procrastination. It looked only at randomised trials, which are the sturdier kind, and it found 12 of them with 718 people in all. Psychological treatments gave a small overall improvement compared with doing nothing, and cognitive behavioural therapy did best, though the group of studies behind that was small. The authors also warned that many of the trials were at risk of bias and that nobody had measured the long-term effects. So the news is encouraging, and it is modest. Help exists, and it works a bit, and not like a switch.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "cafe_sunset",
+    "who": "Rozental and colleagues",
+    "where": "Frontiers in Psychology, 2018",
+    "what": "Pooling 12 trials with 718 people, psychological treatments reduced procrastination by a small amount, and cognitive behavioural therapy did best"
+   }
+  },
+  {
+   "say": "This is a short summary of what we have seen across the evening. Make the first step very small, as the research on tasks we dislike suggests. Say when and where you will do it, which is what the studies of implementation intentions found useful. Pair the task with something pleasant, if you can. Treat a slip with kindness, since the work on self-forgiveness found that it tended to lead to less delay and not more. Protect your sleep. And if delay is causing you real distress, talking to a doctor or therapist is not a sign of failure, because treatments do exist.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "What the evidence points toward",
+    "items": [
+     "Make the first step very small",
+     "Say when and where you will do it",
+     "Pair the task with something pleasant",
+     "Treat a slip with kindness",
+     "Protect your sleep",
+     "Ask for help if it hurts"
+    ]
+   }
+  },
+  {
+   "say": "On a grey Tuesday, with the note on the lid and her phone left on the hall table, Ines goes to the library. She puts on the thin cotton gloves, and she lifts the lid of the box. There's a smell of old paper, a little sweet, a little dusty. She takes out ten photographs, as the note instructs, and lays them in a row. A woman beside a bicycle. A school photograph with the faces gone pale. A harbour, and a man holding up a very small fish. She sorts them by decade, writes a pencil number on each back, and finds that her ten minutes have become twenty.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "The lid",
+    "sub": "Ines, at last"
+   }
+  },
+  {
+   "say": "The box isn't finished. There are, she estimates, several hundred photographs still waiting, and she doesn't pretend otherwise. She puts the ten into an envelope, writes the next step on the lid, and closes it gently, which is the plan she made. What strikes her, on the walk home, is how small the thing turned out to be, compared with eleven weeks of dreading it. The dread had been far bigger than the task. That, in a sentence, is what much of this research seems to say. The worst of putting off lies in the waiting, and the first ten minutes tend to be kinder than the long story we tell about them.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "Ten is not the whole box",
+    "sub": "Done enough"
+   }
+  },
+  {
+   "say": "That is not a finding, only a picture to keep. A task we haven't started carries all its weight at once, in imagination. A task we have started carries only the weight of the next small step. If you have something in your own life that has been waiting for eleven weeks, or eleven years, you don't have to do all of it tonight. You might open the lid, and take out the first ten. And then, if you like, you can rest, because rest is not the opposite of progress, but part of the way back to it.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "The box is lighter once the lid has been lifted",
+    "by": "A gentle thought"
+   }
+  },
+  {
+   "say": "An archive box on a library table, with its lid beside it and a pair of white gloves. Somewhere in a box like this there is always a face that nobody has named yet, and a harbour that nobody can place. Those things can wait for another day. For now, the work is done for the evening, and the mind that has been carrying it can set it down. Which raises a last and gentler question, about what happens to all the half-finished things that we carry in our heads at night, and whether they can be put down too.",
+   "show": {
+    "type": "photo",
+    "file": "lf85_b15_01.jpg",
+    "cap": "An archive box of old photographs"
+   }
+  },
+  {
+   "say": "How can a mind put down its unfinished business? As the evening draws on, the unfinished things tend to come out of their drawers, the emails, the photographs, the phone calls. We've seen that a small plan can quieten a goal, and that kindness helps more than scolding. So let's end the way that Ines would like to end her own day, slowly, and with a little less to carry.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "n": 15,
+    "title": "How can a mind put down its unfinished business?"
+   }
+  }
+ ]
+}

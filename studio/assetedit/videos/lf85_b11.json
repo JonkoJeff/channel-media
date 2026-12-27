@@ -1,0 +1,163 @@
+{
+ "id": "lf85_b11",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Can a simple plan really change what we do? For a surprising range of goals, the evidence says yes, as long as the plan has a particular shape. It is not a plan in the sense of a long list, and it is not a resolution. It is one sentence that joins a situation to an action. If it is seven o'clock and the kettle has boiled, then I will take out ten photographs. Ines, our imagined archivist, wrote exactly that on a card at the end of her evening. She is imagined, put together for tonight, but the sentence she wrote is the real thing, and psychologists gave it a name that's rather heavier than it deserves.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "cap": "One sentence, written ahead",
+    "sub": "The plan with a trigger"
+   }
+  },
+  {
+   "say": "The name is implementation intention, and it was set out by the psychologist Peter Gollwitzer, in a paper in the American Psychologist in 1999 with the title Implementation intentions: strong effects of simple plans. The distinction he drew is between two kinds of intention. A goal intention says what you want, as in, I intend to finish the report. An implementation intention says when, where and how, as in, when I sit down at the kitchen table after breakfast, I will write the first paragraph. The second kind hands the decision to a cue in the world, so that you don't have to find the energy at the moment you are least inclined to.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "cap": "The name for it",
+    "sub": "Implementation intentions"
+   }
+  },
+  {
+   "say": "The idea behind it is fairly simple. When you make a plan with a trigger, you are handing some of the work of starting over to the situation itself. The kettle boils, and the cue is there, and the action follows with less deliberation. It's a little like setting an alarm clock in your own mind. Without such a plan, every start needs a small fresh act of will, and that is exactly the moment when we are most likely to be pulled away by something easier. With the plan, the choice has been made already, on a calmer day, by a calmer version of you.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "Why it might work",
+    "sub": "A hand-over to the situation"
+   }
+  },
+  {
+   "say": "The best-known test was run by Gollwitzer and Veronika Brandstätter, and published in 1997 in the Journal of Personality and Social Psychology. Students were given the goal of writing a short report about how they spent Christmas Eve, and sending it in within two days of the holiday. Half of them were also asked to say exactly when and where they would start writing. Of the students whose reports could be analysed, seventy-one percent of those who made the plan wrote within the window, compared with thirty-two percent of those who did not.",
+   "show": {
+    "type": "study",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "who": "Gollwitzer and Brandstätter",
+    "where": "Journal of Personality and Social Psychology, 1997",
+    "what": "Students who named when and where to write a report about Christmas Eve were more likely to do it within two days"
+   }
+  },
+  {
+   "say": "Those two numbers are worth looking at side by side. The people with the plan were more than twice as likely to do it, and the plan took them perhaps a minute to make. But the groups were small. Only thirty-six reports could be analysed in this part of the study, with seventeen in one group and nineteen in the other. That's a real difference, but with so few people the exact percentages are uncertain, and the students had all been handed the same task to do. So it's a lovely demonstration of an idea, and not by itself proof of how large the effect is.",
+   "show": {
+    "type": "bars",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "title": "Wrote the report within two days",
+    "unit": "%",
+    "bars": [
+     [
+      "Made a plan",
+      71.0
+     ],
+     [
+      "No plan",
+      32.0
+     ]
+    ]
+   }
+  },
+  {
+   "say": "For the size of the effect, we need a bigger body of evidence. In 2006, Gollwitzer and Paschal Sheeran published a meta-analysis in the journal Advances in Experimental Social Psychology, combining ninety-four separate tests with thousands of participants in total. They reported a medium-to-large average effect of making an if-then plan on reaching a goal. That's an impressive result, and it covered quite different goals, from health behaviours to everyday tasks. But two cautions apply. A meta-analysis can only be as good as the studies that go in, and the field is one in which early, striking results have sometimes been followed by smaller ones.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "What larger evidence says",
+    "sub": "A review of many studies"
+   }
+  },
+  {
+   "say": "There are also things an if-then plan can't do. It doesn't create a goal you don't have. If you don't want to sort the box at all, a sentence about the kettle won't change that. The research suggests it works best when the person already cares about the goal and is stuck on getting started. It also doesn't make an unpleasant task pleasant. It only makes the starting less of a decision. And a plan that is too vague, such as, I'll do it sometime this week, has no cue to fire, so it behaves like any other intention and fades.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "What it doesn't do",
+    "sub": "Honest limits"
+   }
+  },
+  {
+   "say": "A good plan, as the research describes it, has a few features. It has a clear cue that you will really meet, such as finishing breakfast or sitting down on the train. It names one specific, small action and not a whole project. It is phrased as if this, then that. It is linked to something already in your day, so that the cue turns up without effort. And it's written down where you will see it. Notice that every item on this list is about reducing choices. The person who is tired on Thursday evening doesn't need to be clever. They only need to notice the kettle.",
+   "show": {
+    "type": "list",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "title": "A good if-then plan",
+    "items": [
+     "A clear cue you will really meet",
+     "One specific, small action",
+     "Said as if, then",
+     "Linked to something already in your day",
+     "Written down where you will see it"
+    ]
+   }
+  },
+  {
+   "say": "It's worth asking whether this works outside the laboratory, where people are busy and nobody is watching. One example came in 2011, when Katherine Milkman and colleagues published a field study in the Proceedings of the National Academy of Sciences, about workers at a large company who were invited to have a flu vaccination. As I understand it, when employees were prompted to write down the date they planned to get the vaccination, more of them went than when they were not prompted. The increase was modest, a few percentage points. But for a single written line, on a mass scale, a small shift is still a real one, and it shows that the idea travels beyond students.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "A plan in the real world",
+    "sub": "Vaccination prompts"
+   }
+  },
+  {
+   "say": "Back in her imagined kitchen, Ines didn't feel any dramatic change of heart. At seven o'clock the kettle clicked, and she noticed it, and she remembered the card. For a moment she considered the usual argument, that she might do it tomorrow when she felt fresher. Then she took out ten photographs. It wasn't inspiring. She turned a few over and found that most had no writing at all on the back. But she'd begun, and it felt different to the weeks of intending, in the way that stepping into cold water feels different from standing on the edge.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "living_room_day",
+    "cap": "Ines and the kettle",
+    "sub": "The first evening"
+   }
+  },
+  {
+   "say": "The research can't promise that the plan survives every bad day. Suppose the kettle clicks and the phone rings, or the evening has been so long that the last thing she wants is anything at all. Then the plan may not be followed. What's useful here is what happens next. Some people, having missed one cue, decide the whole scheme has failed and give up. That is the point at which the way we treat ourselves starts to matter, perhaps more than the plan itself. A missed evening is information, and not a verdict.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "What can go wrong",
+    "sub": "The next morning"
+   }
+  },
+  {
+   "say": "That is a way of putting it and not a quotation from the research, but it comes close to what the studies of if-then plans suggest. The aim isn't to become a more forceful person. It is to arrange things so that the start doesn't depend on being in the right mood. A cue is chosen, an action is attached to it, and when the cue arrives the action is already half decided. It's a small, humble tool. It won't solve every kind of delay, and it won't help with a goal you don't hold. But for the particular problem of getting started, it is among the better-supported ideas we have.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "A good plan lets the situation do the remembering",
+    "by": "A way to hold it"
+   }
+  },
+  {
+   "say": "A kettle and a cup, waiting by a window at dusk. It is an ordinary scene, and in this story it's also the cue. But it raises a question we haven't answered. Suppose the plan is a good one, and the kettle clicks, and the evening still goes wrong. Suppose Ines doesn't open the box for another week. What does she say to herself that night? The answer to that turns out to matter far more than most of us would expect, and the research on it is some of the most hopeful in this whole subject.",
+   "show": {
+    "type": "photo",
+    "file": "lf85_b11_01.jpg",
+    "cap": "A kettle and a cup at dusk"
+   }
+  },
+  {
+   "say": "What happens when we are hard on ourselves? Most of us believe that a little harshness keeps us in line, that if we stop scolding ourselves we will drift. It's a very common belief, and it deserves to be tested and not simply trusted, because the studies point in a rather different direction.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A12",
+    "bg": "rooftop_dusk",
+    "n": 11,
+    "title": "What happens when we are hard on ourselves?"
+   }
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "id": "lf85_b08",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Here is a small puzzle. When Ines promises herself that she'll sort the photographs next week, who is she promising it to? The answer seems obvious, since it's herself. But think about how it feels. The Ines who makes the promise is sitting comfortably in the present, and the Ines who must keep it is a figure she hasn't met yet, with a different day, a different mood and a different amount of energy. It's very easy to pass a job on to a person like that. In a way, it feels like handing it to someone else.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "A stranger with your name",
+    "sub": "Whose job is it, really"
+   }
+  },
+  {
+   "say": "Philosophers noticed this long before psychologists did. In 1984, the philosopher Derek Parfit published a book called Reasons and Persons, in which he asked how much a person now has in common with the same person years later. His arguments are complicated, and people still disagree about them, so we won't try to settle them. But they gave researchers a question worth testing. If the future you feels like somebody who is only loosely connected to you, would you treat that person differently? And if you would, might that help to explain why we leave so much to later?",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "An old puzzle",
+    "sub": "What makes you the same person"
+   }
+  },
+  {
+   "say": "In 2008, Emily Pronin, Christopher Olivola and Kathleen Kennedy published four experiments in Personality and Social Psychology Bulletin, under the title Doing unto future selves as you would do unto others. In one of them, students were asked about drinking an unpleasant liquid for a science project. Some were told that they would drink it later in the term, some that another student would, and some that they would drink it right then.",
+   "show": {
+    "type": "study",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "who": "Pronin, Olivola and Kennedy",
+    "where": "Personality and Social Psychology Bulletin, 2008",
+    "what": "Found that choices made for a future self looked more like choices made for other people than for the present self"
+   }
+  },
+  {
+   "say": "The finding was neat. People choosing for their future selves behaved much more like people choosing for another person, and differently from those who would face the task themselves in the present. It was as if the future self was in a different category, close to a stranger. The same pattern turned up in other situations, such as agreeing to tutor other students during exam week.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "What they found",
+    "sub": "A surprising likeness"
+   }
+  },
+  {
+   "say": "Let's gather those points. People treated their future selves much as they treated others. The present self was the odd one out, because its decisions were shaped by what the moment would feel like. The effect showed up when the decisions were real, with real consequences, and not when they were merely imagined. And when the researchers drew people's attention to what the experience would feel like, the gap got smaller. That last point is quite encouraging, because it hints that the distance between us and our future selves may be something we can shorten.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "What the 2008 experiments suggest",
+    "items": [
+     "Choices for a future self resembled choices for others",
+     "The present self was the odd one out",
+     "The effect appeared in real decisions",
+     "Imagining the experience in detail changed things",
+     "Hypothetical choices did not show it"
+    ]
+   }
+  },
+  {
+   "say": "As usual, let's be careful. These were experiments with students, and with a handful of particular tasks, so we can't be sure that the same thing happens when somebody is deciding whether to ring the dentist. The study shows a similarity in how choices were made. It doesn't show that people feel nothing for their future selves, or that the future self is literally a stranger in the mind. It's a comparison of choices, which is a modest thing. But it's the kind of finding that makes one stop and think, which is exactly why it was widely noticed.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "A fair limit",
+    "sub": "What these experiments cannot show"
+   }
+  },
+  {
+   "say": "A different team looked at the brain. In 2009, Hal Ersner-Hershfield, G. Elliott Wimmer and Brian Knutson published a paper in Social Cognitive and Affective Neuroscience, in which 18 young adults lay in a scanner while rating whether personality words described them. Sometimes the words were about themselves now, sometimes about themselves in ten years, and sometimes about two other well-known people. About a week later, the same people made choices between smaller rewards sooner and larger ones later, and that gave the researchers something to compare the scans with.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Ersner-Hershfield, Wimmer and Knutson",
+    "where": "Social Cognitive and Affective Neuroscience, 2009",
+    "what": "Used brain scans to compare thinking about the present self, the future self and other people"
+   }
+  },
+  {
+   "say": "Thinking about the self, as opposed to another person, switched on certain regions in the middle of the brain. And in one of them, a region towards the front called the rostral anterior cingulate, there was more activity when people thought about their present selves than their future selves. The interesting part is that the gap was larger in those who afterwards preferred smaller, sooner rewards. In other words, the people whose brains treated the future self as less like the present self were also those who were readier to give up later gains. It's a link, and a thought-provoking one.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "What the scans showed",
+    "sub": "A matter of midline activity"
+   }
+  },
+  {
+   "say": "We shouldn't lean on this too hard, and the authors themselves were measured about it. It was a small group of 18 young people, and only one future point, ten years ahead, was tested. The link between the brain activity and the choices was moderate, and sensitive to one unusual participant. Brain scans also can't tell us what causes what. A feeling of distance might lead to more impatience, or impatience might lead to a feeling of distance. So the study is best read as one early piece of support for an idea, and not as proof of it.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "A careful note",
+    "sub": "What brain scans cannot show"
+   }
+  },
+  {
+   "say": "Daniel Bartels and Lance Rips published a related paper in 2010, in the Journal of Experimental Psychology: General, called Psychological connectedness and intertemporal choice. In the first two studies, they measured how connected people felt to different parts of their lives, and found that the more connected they felt, the less they discounted future benefits. In the later studies, people read about characters facing big life changes that would weaken the link between who they were and who they'd become. Participants then preferred that good things should happen before the change, and unpleasant ones after it.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "cafe_sunset",
+    "who": "Bartels and Rips",
+    "where": "Journal of Experimental Psychology: General, 2010",
+    "what": "Found that feeling more connected to the future self went with less discounting, and that weakening that connection shifted preferences"
+   }
+  },
+  {
+   "say": "Put the three lines of work together and a modest but consistent picture appears. People who feel closer to their future selves seem to wait more patiently for later gains. People who feel further away tend to hand off the unpleasant jobs and enjoy the nice ones sooner. And the feeling of distance isn't fixed, because it shifts when a change of life makes the future seem unlike the present, and perhaps when we spend a moment picturing that person in detail. None of this says that you are doing something wrong. It says that the mind has a habit of travelling light when it thinks about tomorrow.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "What that adds",
+    "sub": "Distance can move"
+   }
+  },
+  {
+   "say": "These ideas suggest a few gentle experiments, and we should say that they come from the logic of the studies and not from tests of these exact tricks. You can picture the particular evening that your future self will have, with its tiredness and its hunger and its plans. You can leave a note for the person who comes next. You can do one small step now, which helps them directly. And you can ask what you'd want for a friend in the same position, since the research suggests we're kinder to others than to ourselves a week from now.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Ways to shorten the distance",
+    "items": [
+     "Picture the evening you will actually have",
+     "Leave a note for the person who comes next",
+     "Do one small step that helps that person",
+     "Ask what you would want if it were a friend",
+     "Notice how much a week is really made of"
+    ]
+   }
+  },
+  {
+   "say": "This is a way of holding the idea and not a quotation from any one paper. But it contains what the three studies point to. The future self isn't a stranger, though it can feel like one. They'll wake up in the same body and open the same door, and find the same box of photographs where you left it. When you're deciding what to leave for them, it may help to remember that the person arriving at that door is going to be very much like you, tired in just the same places.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "The person who inherits your plans is you, a little later",
+    "by": "A way to hold it"
+   }
+  },
+  {
+   "say": "So Ines does something small. She writes a note, and she leaves it on top of the box. It says where she stopped looking, and which photographs she thought might belong together, and that the tea room closes early on Fridays. She hasn't sorted a single picture. But the next time she sits down, there'll be a trail waiting, left by someone who cared how the day would go. That's the part she hadn't expected. Leaving the note felt less like doing a chore and more like being kind to somebody she'd see soon.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "Ines leaves a note",
+    "sub": "A kindness for later"
+   }
+  },
+  {
+   "say": "A folded note tucked under a mug on a kitchen table. It's the oldest sort of message in the world, written by one person for another, except that here it's written by someone for themselves. It's also a good reminder that the future self doesn't ask for much: only a little help, left in a place where it can be found. All the same, a note can only do so much, and some people feel that what really stands in their way is something different. They say it isn't distance at all, but wanting things to be perfect. Is that really the story?",
+   "show": {
+    "type": "photo",
+    "file": "lf85_b08_01.jpg",
+    "cap": "A folded note under a ceramic mug"
+   }
+  },
+  {
+   "say": "Is it really about perfectionism? Many people say they put things off because they want to do them properly, and it sounds like a noble reason. The research, though, tells a more tangled story, and it's one that may take some of the pressure off the people who call themselves perfectionists.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "n": 8,
+    "title": "Is it really about perfectionism?"
+   }
+  }
+ ]
+}

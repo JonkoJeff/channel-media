@@ -1,0 +1,165 @@
+{
+ "id": "lf85_b01",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Imagine a woman called Ines. She is fifty-eight, she lives in a small town, and two afternoons a week she volunteers at the local library, where she looks after the old records. Ines is an imagined person, put together for tonight, but what happens to her is something you will recognise at once. In the back room, on the second shelf, there is a cardboard box of old photographs. Somebody left it to the library years ago. It needs sorting, dating and labelling, and Ines said she would do it. She said so eleven weeks ago, and every Tuesday and every Friday since then she has walked past the box, and it has stayed exactly where it was.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "The box on the shelf",
+    "sub": "Ines, an imagined volunteer archivist"
+   }
+  },
+  {
+   "say": "Here is the curious part. Ines is not lazy, and she is not too busy. On the same afternoons she has repaired a torn map, answered a stranger's question about a family name, and reorganised an entire shelf of local newspapers that nobody had asked her to touch. She likes the work. She likes the photographs, in fact, and she would tell you cheerfully that she can't wait to see what is in the box. And still, when she reaches the back room, she finds that there is something very urgent to do first. The kettle needs filling. A drawer needs tidying. The lid of the box is, quite simply, never the first thing she reaches for.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "Eleven weeks",
+    "sub": "Not a busy woman's problem"
+   }
+  },
+  {
+   "say": "Ines has a sentence she says to herself in the doorway, and she has said it so often that it no longer feels like a decision at all. It goes, I'll start the box next time. It isn't a lie, exactly. She means it when she says it. That is part of what makes the whole thing so odd, and so human. Nobody stands in a doorway and decides to let something wait for eleven weeks. They decide to let it wait until later, and later quietly turns into a habit that has a calendar attached. Tonight we're going to look at that habit with a kind and steady eye, and ask what is really going on.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "I'll start the box next time",
+    "by": "The sentence she has said eleven times"
+   }
+  },
+  {
+   "say": "We'll begin with a plain question about what researchers actually mean by the word, because it isn't quite the same as being busy, or resting, or waiting for a better moment. Then we'll look at how many of us do it, and why the mind prefers a pleasant minute now to a better evening later. We'll meet some famous studies on mood, on stress and on planning, and a few that are really about the way we picture the person we'll be next week. After that we'll ask whether perfectionism is truly to blame, and finish with the small, practical things the research says can help. And we'll keep checking in on Ines.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Tonight, we'll explore",
+    "items": [
+     "What counts as procrastination",
+     "How common it really is",
+     "Why we delay what we mean to do",
+     "What delay costs us",
+     "Why later beats now",
+     "A formula for the urge",
+     "Why tasks take longer than planned",
+     "The stranger called future you",
+     "Perfectionism and fear",
+     "Small plans that help"
+    ]
+   }
+  },
+  {
+   "say": "Before we start, a small promise, the one we make every night. For each study we meet, we'll say who did it, where it was published, roughly what they found, and what the finding can't tell us. Research on procrastination is full of useful results, and also full of limits. A great deal of it was done with university students, a great deal of it relies on people describing themselves, and much of it shows that two things go together without proving that one causes the other. So when a number comes up, we'll say it is about this much, and we'll try not to promise more than the evidence can carry. Ines, as we said, is invented. The studies are real.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "A promise about honesty",
+    "sub": "Studies, and what they cannot show"
+   }
+  },
+  {
+   "say": "Let's start with the definition, because a lot hangs on it. In 2007, the Canadian researcher Piers Steel, then at the University of Calgary, published a very large review in the journal Psychological Bulletin. It was a meta-analysis, which means that it gathered the results of many earlier studies and combined them, instead of running one new experiment. Its title was a mouthful, The nature of procrastination: a meta-analytic and theoretical review of quintessential self-regulatory failure. That last phrase is a bold one. But before it could say anything about causes, the review had to settle what it was talking about.",
+   "show": {
+    "type": "stat",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "title": "A careful definition, written down",
+    "big": "2007",
+    "label": "The year Piers Steel published his review of procrastination research in the journal Psychological Bulletin"
+   }
+  },
+  {
+   "say": "Steel's working definition is the one most researchers now start from. To procrastinate, he wrote, is to voluntarily delay an intended course of action despite expecting to be worse off for the delay. Read it slowly, because every part of it matters. The delay is voluntary, so nobody forced you to wait. The action was intended, so it is something you really meant to do. And you expect to be worse off, so some honest part of you knows that waiting will cost something. Ines fits all three. Nobody is stopping her, she truly meant to sort the box, and she suspects that the longer she waits, the heavier it gets.",
+   "show": {
+    "type": "study",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "who": "Piers Steel",
+    "where": "Psychological Bulletin, 2007",
+    "what": "Defined procrastination as voluntarily delaying an intended action despite expecting to be worse off for the delay"
+   }
+  },
+  {
+   "say": "Notice what the definition leaves out. Waiting for a better moment is not automatically procrastination. Neither is resting when you are worn out, or putting off a job because something more important has honestly come up. If Ines had decided to wait until the library bought a proper archive scanner, and she believed that the wait would make the work better, that would simply be a plan. The trouble begins when the delay is something you yourself expect to regret. That is a small but important difference, and it is why researchers are careful to say that procrastination is not the same as laziness, or poor time management, or being a person who likes to relax.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "Waiting is not always procrastination",
+    "sub": "A matter of the reason"
+   }
+  },
+  {
+   "say": "Here is a rough way to sort them. Sometimes you wait for information that you truly need, and it would be a mistake to start without it. Sometimes you rest, because you are exhausted and the job will be done badly if you push on. Sometimes a more important job honestly comes first, or you pause on purpose, to let an idea settle. In each of these the person doesn't expect to regret the wait. These are choices, and they are often wise ones. Procrastination is the other thing, the delay that you can see is a mistake while you are making it. That is exactly why it feels so strange from the inside.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "Delay that is not procrastination",
+    "items": [
+     "Waiting for information you really need",
+     "Resting because you are exhausted",
+     "Choosing a more important job first",
+     "Pausing on purpose to make it better",
+     "Delaying with no regret expected"
+    ]
+   }
+  },
+  {
+   "say": "The word itself is old. It comes from Latin, from a prefix that means forward and a word that means belonging to tomorrow, so, at its root, it simply means to put something off until tomorrow. People have noticed the habit for a very long time. Ancient Greek writing, as far as historians can tell, already includes advice not to leave your work until the next day, or the day after. It is a comfort of a sort to think that farmers, scribes and market sellers thousands of years ago stood in front of their own boxes, looked at them, and said that they would begin soon. Ines is in very old company.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "An old word for an old habit",
+    "sub": "Tomorrow, again"
+   }
+  },
+  {
+   "say": "It would be easy to say that a box of photographs isn't important. And in the great scheme of things, it isn't. But the same pattern that keeps Ines away from her box also keeps a person from booking the appointment, writing the letter, or starting the thing they've dreamed of doing. Most of the time, the cost is small and quiet. Sometimes it is not. Researchers have spent decades trying to understand it because it touches so many corners of everyday life, from schoolwork to health to the small promises we make to ourselves. And what they've found is surprisingly kind. It is less a story of weak character than a story of how a very ordinary brain is built.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "Why it matters",
+    "sub": "More than a tidy shelf"
+   }
+  },
+  {
+   "say": "Hold on to that thought as we go. A habit of putting things off can feel like a judgement on your character, a small private proof that you are not the sort of person who gets things done. The research doesn't support that reading. What it describes is a tug between the part of us that wants good things for next month and the part that wants a pleasant feeling this minute. Every human being has both. Some of us have a stronger pull in one direction than others, and some situations pull harder than others, but nobody is missing the machinery. We'll look at how it works, one piece at a time, and with no blame at all.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "Delay is not a verdict on who you are",
+    "by": "A way to hold it"
+   }
+  },
+  {
+   "say": "An archive box, a few photographs lying face down, and a library table in the afternoon light. It is a modest scene, and it is the one that Ines has avoided for eleven weeks. Tonight she won't be rushed, and neither will we. We'll go slowly and see what the studies say about people like her, and about people like us. We'll find that she is far from alone. Which brings us to a very natural question, about how many of us stand in the doorway of our own back room.",
+   "show": {
+    "type": "photo",
+    "file": "lf85_b01_01.jpg",
+    "cap": "An archive box and a few old photographs on a library table"
+   }
+  },
+  {
+   "say": "How common is putting things off? If you have ever felt that you are the only one who does this, you might be surprised. Researchers have been counting for a long time, among students and among adults, and the numbers they have found, though they need careful handling, are a good deal larger than most people expect.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A12",
+    "bg": "rooftop_dusk",
+    "n": 1,
+    "title": "How common is putting things off?"
+   }
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "id": "lf85_b12",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "What happens when we are hard on ourselves? Let's find out by returning to Ines, our imagined archivist. After her first evening of ten photographs, she managed three more, and then life got in the way. A cold, a late shift, a birthday. Nine days passed, and the box sat on its shelf again with the sticky note on the lid. She is imagined, but you may know how this feels. The thought that arrives is rarely, ah well, tomorrow then. It is closer to, there you go again, you never finish anything. Most of us believe that this voice is useful, and we'll see what the research says.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "cap": "Nine days later",
+    "sub": "The evening she missed"
+   }
+  },
+  {
+   "say": "The belief goes something like this. If I let myself off, I'll do even less, and so I had better be firm. It's a belief handed down in many families and workplaces, and it has an honourable intention, which is to keep standards up. It also sounds like common sense. But it can be tested, and when psychologists looked at how people treat themselves after a lapse, the picture was not what the common sense would predict. Being hard on yourself is not the same as holding high standards, and the two can pull in different directions, as we're about to see.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "cap": "The belief in harshness",
+    "sub": "Does scolding work"
+   }
+  },
+  {
+   "say": "The word for the alternative is self-compassion, and a clear definition came from Kristin Neff, in a 2003 paper in the journal Self and Identity. She described three parts. The first is self-kindness, which means treating yourself with understanding and not with harsh judgement when you fall short. The second is common humanity, which means recognising that failing is a shared part of being human and not a private disgrace. The third is mindfulness, which means noticing the painful feeling without either burying it or being swept away. It isn't self-pity, and it isn't lowering the bar. It is the way you might speak to a friend who had missed nine days.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "A name for kindness",
+    "sub": "Self-compassion defined"
+   }
+  },
+  {
+   "say": "A study that speaks directly to delay was published in 2010 by Michael Wohl, Timothy Pychyl and Shannon Bennett, in the journal Personality and Individual Differences. Its title is a sentence in itself: I forgive myself, now I can study. The researchers followed first-year university students across two exams. As I understand it, the students who said they had forgiven themselves for putting off their studying before the first exam were less likely to put it off before the second. The effect seemed to run through a lower level of negative feeling, which fits what we saw earlier about how bad moods feed delay.",
+   "show": {
+    "type": "study",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "who": "Wohl, Pychyl and Bennett",
+    "where": "Personality and Individual Differences, 2010",
+    "what": "Students who forgave themselves for delaying before a first exam delayed less before the second"
+   }
+  },
+  {
+   "say": "It's worth being careful about what that does and doesn't show. The students were in one course, at one kind of university, and the results came from questionnaires and from reports of their own behaviour, not from watching them. The design followed students over time, which is better than a single snapshot, but it still wasn't an experiment in which some people were told to forgive themselves and others weren't. So we can't be sure that forgiveness is what changed the delay and not something that travels with it, such as a generally steadier temperament. It is a hopeful finding and a reasonable one, and not a final answer.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "How far that study goes",
+    "sub": "What it can't tell us"
+   }
+  },
+  {
+   "say": "There is an obvious objection, and the researchers took it seriously. Doesn't forgiving yourself simply give you permission to carry on? If I can forgive myself, why would I ever change? The authors' argument was that forgiveness, in this sense, doesn't mean saying the delay didn't matter. You acknowledge it, take responsibility for it, and then let go of the self-punishment that tends to follow. The punishment, they suggested, is part of the problem, because it makes the next task feel even heavier. That is a plausible argument, though it's worth noticing that it is a claim about how the mind works, and one that should be tested again by other researchers.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "The worry about excuses",
+    "sub": "Is it just letting yourself off"
+   }
+  },
+  {
+   "say": "Let's set two responses side by side. One is the harsh voice, which says, you always fail, so why bother. It tends to produce shame, and shame tends to produce avoidance, so the task is now even more unpleasant than it was. The other is the kinder voice, which acknowledges what happened, names the cause without drama, remembers that everyone misses days, and then chooses the next small step. It is less dramatic, and for many people it feels at first as if it isn't doing anything. But the research suggests that it keeps the door to the task open, and the harsh voice quietly closes it.",
+   "show": {
+    "type": "list",
+    "sprite": "N10",
+    "bg": "cafe_sunset",
+    "title": "Two ways to answer a missed day",
+    "items": [
+     "Harsh voice: why bother",
+     "Why bother, I always fail",
+     "Acknowledge it, name the cause",
+     "Remember everyone has missed days",
+     "Choose the next small step"
+    ]
+   }
+  },
+  {
+   "say": "Fuschia Sirois published a study in 2014, in the same journal, with the title Procrastination and stress: exploring the role of self-compassion. Her question was why people who put things off more tend to report more stress. As I understand it, the finding was that self-compassion helped to explain the link, so that people who treated themselves more kindly reported less of the stress that goes with delay. Again, this was based on what people reported about themselves at one time, and it can't prove cause and effect. But it fits neatly with the idea that it is not only the delay that hurts but also what we say to ourselves about it.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "who": "Sirois",
+    "where": "Self and Identity, 2014",
+    "what": "Found that self-compassion helped explain why people who delay more also report more stress"
+   }
+  },
+  {
+   "say": "Experiments are harder to find, but there is one worth mentioning. In 2012, Juliana Breines and Serena Chen published several studies in Personality and Social Psychology Bulletin, with the title Self-compassion increases self-improvement motivation. In one of them, as I recall it, people who had been encouraged to take a self-compassionate view of a failure on a difficult test went on to spend longer studying for a second test than those who had been given a different kind of encouragement. These were laboratory studies, mostly with students and short tasks, so the results should be held lightly. But they are at least a direct test, and they suggest that kindness doesn't necessarily soften the effort.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "A test with an experiment",
+    "sub": "Studying after failure"
+   }
+  },
+  {
+   "say": "In practice it doesn't need to be elaborate. It might be a single sentence said in the same tone you'd use for a friend. It might be writing down what got in the way, without adjectives. It might be noticing that nearly everyone you know has a box, or a drawer, or a form that has waited too long. And then it moves, quite quickly, to the next small step, because kindness without action can turn into a comfortable place to stay. Ines said something like this, quietly, to the empty kitchen. Nine days isn't a catastrophe, she said, and then she took out ten photographs, the same as before.",
+   "show": {
+    "type": "char",
+    "sprite": "A10",
+    "bg": "cafe_sunset",
+    "cap": "What kindness looks like",
+    "sub": "In practice"
+   }
+  },
+  {
+   "say": "That sentence is a way of putting it, and not a result from the studies. But it names the point that is easiest to miss. Self-compassion, as the researchers describe it, isn't a lower standard. It's a different way of relating to a miss. The scolding voice and the high standard can feel like one thing because they often arrive together, but they can be separated. And when they are, the standard tends to stay while the dread fades, which is the part that was getting in the way of beginning again.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "You can keep your standards and still speak gently to yourself",
+    "by": "A way to hold it"
+   }
+  },
+  {
+   "say": "One more honest note. Nothing here suggests that being kind to yourself is a cure for putting things off. The effects in these studies were modest, the samples were mostly students, and delay has many causes, from unpleasant tasks to plain exhaustion. Some people will find the idea of self-compassion awkward, or even irritating, and that is fine. What the research supports is narrower, and it's still worth having. A harsh reaction to a lapse doesn't seem to be the engine we assume it is, and it may well be a brake.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "A caution on the evidence",
+    "sub": "Not a cure"
+   }
+  },
+  {
+   "say": "A blanket folded over an armchair, near a window in the evening. It stands in for a small, warm thing, and for the plain idea that the way you treat yourself on a bad day is part of the work. The strange thing is how often we find our energy again, not after a lecture to ourselves but after something a little gentler. And there is another trick the mind plays, which is that the energy often seems to arrive at particular moments. A new week, a birthday, the first of the month. Why should a date on a calendar change anything at all?",
+   "show": {
+    "type": "photo",
+    "file": "lf85_b12_01.jpg",
+    "cap": "A folded blanket by a window"
+   }
+  },
+  {
+   "say": "Why does a new start feel so powerful? Many people have felt it. On the first day of a year, or a new month, or even a Monday morning, there's a rush of willingness that was missing the day before. Nothing about the task has changed, and yet the mind seems to turn a page, and researchers have found evidence that the effect is more than a feeling.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A13",
+    "bg": "rooftop_dusk",
+    "n": 12,
+    "title": "Why does a new start feel so powerful?"
+   }
+  }
+ ]
+}

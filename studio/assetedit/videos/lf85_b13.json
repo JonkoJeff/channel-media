@@ -1,0 +1,172 @@
+{
+ "id": "lf85_b13",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Why does a new start feel so powerful? Let's go back to Ines, the imagined volunteer archivist who has been meaning to sort one box of old photographs at her local library. She has now carried that intention around for eleven weeks, and she has made it sound grander each time. This morning she notices that it is the first of the month, and something in her lifts a little. She thinks, quite sincerely, that this is the moment, that last month was last month, and that from today she is the sort of person who sorts the box. If that feeling is familiar, you aren't being silly, and researchers have measured it.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "A feeling of a clean page",
+    "sub": "Ines, our imagined archivist"
+   }
+  },
+  {
+   "say": "Searches for the word diet rise by about 82 percent after the start of a new year. That is one of the findings from a 2014 paper in the journal Management Science by Hengchen Dai, Katherine Milkman and Jason Riis, who named the pattern the fresh start effect. They looked at three sets of real-world data, which included how often people searched for diet-related words online, how often students at one university visited the gym, and how often people created commitment contracts on a goal-setting website. In all three, activity went up after what the authors called temporal landmarks, such as the start of a week, a month, a year, or a semester. In other words, a clean page on the calendar seems to give people a push, and the push is measurable.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "who": "Dai, Milkman and Riis",
+    "where": "Management Science, 2014",
+    "what": "Found that aspirational behaviour rose after temporal landmarks such as a new week, month or year"
+   }
+  },
+  {
+   "say": "That figure of 82 percent is worth sitting with for a moment, because it is the largest of the rises they reported. A new week brought a rise of about fourteen percent in the same searches, and a new month about four percent. So the calendar does something, but it is the big fresh start that does the most. Notice, too, what the number is. It is a rise in searching, which is a first step, and it says nothing about whether the dieting happened or lasted. We'll come back to that, because it is the honest limit of this finding.",
+   "show": {
+    "type": "stat",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "title": "Searches for diet after the new year",
+    "big": "82%",
+    "label": "Rise reported by Dai, Milkman and Riis, 2014"
+   }
+  },
+  {
+   "say": "Why would a date on a calendar change anything? The authors suggested an explanation, and they were careful to say that their data couldn't test it directly. The idea is that a landmark creates a kind of mental break between the old you and the new one. The past, with its failures and its dithering, is felt to belong to a previous version of you, and the future is felt to be a clean page. They also suggested that landmarks lift our eyes from the small details of daily life to the bigger picture, and from that height the goal looks more worth pursuing. It's a plausible story, but at this stage it is a story and not a proven mechanism.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "Why might a date matter",
+    "sub": "The authors' idea"
+   }
+  },
+  {
+   "say": "There are several limits to keep in mind. These were field data, meaning observations of what people did in the world, so the researchers couldn't be sure what lay behind each rise. The gym visits came from a single university, and its students are not everyone. The effect after a holiday also faded quickly, while the rises after a week, a month or a year faded more gradually, which suggests the glow doesn't last long on its own. And none of it shows that the people who started on a landmark kept going any longer than those who started on an ordinary Wednesday. Beginning is one thing, and continuing is another.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "What the data can't tell us",
+    "sub": "A fair limit"
+   }
+  },
+  {
+   "say": "Here is where Ines walks into a trap that you may know. If the first of the month is a good day to begin, then the second of the month is a slightly worse one, and by the fourteenth it hardly seems worth starting until the next landmark arrives. This is our own reading and not a finding, but it fits how people describe themselves. A fresh start can lend a push, and it can also become a very respectable reason to wait. Ines doesn't open the box on the first, because she was busy, and she tells herself that Monday is nearly as good. Monday has a lovely clean feel to it, too.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "Ines and the first of the month",
+    "sub": "A small trap"
+   }
+  },
+  {
+   "say": "That sentence is only a way of putting things, and no laboratory produced it. But it sums up the careful reading of the fresh start research. The landmark gives you a moment of lifted hope, and the hope is real and useful. What it can't do is the walking. If you notice that the push is there, you can spend it on the smallest first step, the same day, while it still lasts. If you let it pass while you plan the grand version, then the feeling fades, and the box is exactly where you left it.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "A fresh start is a door, and someone still has to walk through it",
+    "by": "A thought, not a finding"
+   }
+  },
+  {
+   "say": "Now to a second idea, and a much older one, with a story attached to it. The tale is that in the 1920s, in a Vienna café, the psychologist Kurt Lewin noticed that a waiter could remember a long and complicated order for as long as the order was unfinished, and then forget it completely once the bill was paid. His student, Bluma Zeigarnik, was curious, and she took the question into the laboratory. The story is told so often that its details have probably been polished with use, so treat it as a charming legend of how the question began. What came next, though, was a proper study, and it is the reason we speak of the Zeigarnik effect.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "The waiters in the café",
+    "sub": "A famous story"
+   }
+  },
+  {
+   "say": "In her 1927 paper, Zeigarnik gave people a series of small tasks, such as making a figure out of clay or solving a puzzle. Some of the tasks were interrupted before they were finished, and the others were completed. Afterwards, people were asked what they remembered, and the interrupted tasks were recalled better than the finished ones. The suggested reason was that an unfinished task leaves a kind of tension in the mind, which keeps it available until it is dealt with. That is a lovely idea, and it matches what we feel with an unsent email. Replication status matters here, though, and it's mixed, as we'll see next.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "cafe_sunset",
+    "who": "Zeigarnik",
+    "where": "Psychologische Forschung, 1927",
+    "what": "Reported that people tended to remember interrupted tasks better than finished ones"
+   }
+  },
+  {
+   "say": "The honest summary goes like this. The original report was that interrupted tasks were remembered better. Later attempts to repeat that memory result were inconsistent, and many researchers now treat the memory advantage as unreliable, so you shouldn't count on a half-finished task being remembered better. A separate finding, by Zeigarnik's contemporary Maria Ovsiankina, was that people tend to want to resume a task they were interrupted at, and that urge seems to hold up better. The broader idea, that unfinished goals can nag at us, has support from more recent work. But the exact claim, that unfinished means better remembered, is one to hold loosely.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "cafe_sunset",
+    "title": "What we can say about unfinished tasks",
+    "items": [
+     "The original report was of better memory",
+     "Later attempts found it inconsistent",
+     "The urge to resume seems sturdier",
+     "Unfinished goals can intrude on thought",
+     "The details are still debated"
+    ]
+   }
+  },
+  {
+   "say": "Here is the more recent work, and it brings good news. In 2011, E. J. Masicampo and Roy Baumeister published a set of experiments in the Journal of Personality and Social Psychology under a cheerful title, Consider it done. They had university students think about a goal they hadn't finished, and then some were asked to make a specific plan for it. Afterwards, the students who had made a plan showed less sign of that goal intruding on their thinking during other tasks, and they did better on a reading task. Making a plan seemed to quiet the goal, even though it hadn't yet been achieved.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Masicampo and Baumeister",
+    "where": "Journal of Personality and Social Psychology, 2011",
+    "what": "Making a specific plan for an unfinished goal reduced its pull on later thinking"
+   }
+  },
+  {
+   "say": "It's worth being exact about what that means. The plan didn't finish the goal. It seems to have told the mind that the goal was in hand, that someone had a way of dealing with it, so there was less need for the goal to keep tapping on the shoulder. That is a modest and rather lovely finding, and it fits a lot of ordinary experience, such as the relief of writing a list at the end of the day. The cautions are the usual ones. These were mostly university students in laboratory tasks, the studies were small by today's standards, and I'm not aware of a large replication, so it's a promising result and not a settled one.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "cap": "Why a plan might quiet the mind",
+    "sub": "Not the same as doing it"
+   }
+  },
+  {
+   "say": "Ines decides to try the plan idea, though she is under no illusion that it is a cure. On a sticky note she writes five small steps, and she sticks the note to the lid of the box. Open the lid. Take out ten photographs. Sort them by decade. Stop after ten minutes. Write the next step on the lid. She notices, a little to her surprise, that the box feels lighter already, though she hasn't touched it. That lightness is what Masicampo and Baumeister might predict, and it is worth saying again that she is imagined, so this is an illustration and not evidence.",
+   "show": {
+    "type": "list",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "title": "Ines writes down her plan",
+    "items": [
+     "Open the lid",
+     "Take out ten photographs",
+     "Sort by decade",
+     "Stop after ten minutes",
+     "Write the next step on the lid"
+    ]
+   }
+  },
+  {
+   "say": "A new page on a calendar, still unmarked, with a pencil laid across it. It is a small and hopeful object, and the hope is not foolish. A fresh start can give a real lift, and a plan can calm a restless goal. But neither of them is the same as the quiet, ordinary work of beginning. And there is one place where beginning is put off more stubbornly than almost anywhere else, a place we all visit every night, and where the delay has nothing to do with paperwork or photographs.",
+   "show": {
+    "type": "photo",
+    "file": "lf85_b13_01.jpg",
+    "cap": "A fresh month on a paper calendar"
+   }
+  },
+  {
+   "say": "Why do we put off sleep? It seems the oddest delay of all, because nobody is making us stay up, and the thing we are putting off is rest. Yet many tired people keep themselves awake late into the night for no better reason than that the evening feels like their own. Researchers have given that habit a name, and they have measured it, so let's see what they found.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "n": 13,
+    "title": "Why do we put off sleep?"
+   }
+  }
+ ]
+}

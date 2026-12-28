@@ -1,0 +1,135 @@
+{
+ "id": "lf86_b12",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "By two in the afternoon, Marta's mind is behaving differently. In the morning she could read for twenty minutes before anything pulled her away. Now it is five, and even that takes a fight. The report hasn't changed, and the house is just as quiet. If anything, it is quieter, since the neighbour has finished with the lawn. But the page has begun to swim, and she is catching herself reading the same line again. She tells herself that she is just a bit tired. And that, as it happens, is exactly the question that a famous British experiment was designed to ask, more than seventy years ago.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "The afternoon dip",
+    "sub": "Why the second hour is harder"
+   }
+  },
+  {
+   "say": "In 1948, a psychologist named Norman Mackworth published a paper called The breakdown of vigilance during prolonged visual search. His work grew out of a wartime worry, which was that radar and sonar operators, who had to watch screens for hours, were missing signals. To study it, he made what is now called the Mackworth clock test. Volunteers watched a pointer on a blank clock face that moved one step each second. Every so often, it made a double step. Their job was to notice. The two-hour session, with its long gaps between events, was dull on purpose.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "who": "Norman Mackworth",
+    "where": "Quarterly Journal of Experimental Psychology, 1948",
+    "what": "Had volunteers watch a clock hand for two hours and report rare double jumps, and found that detections fell sharply within the first half hour"
+   }
+  },
+  {
+   "say": "The result was clear, and it has been repeated many times. The volunteers were quite good at first. But the number of double steps that they caught dropped, and it dropped fast, mainly in the first half hour. After that, the decline was slower. Nobody was falling asleep. They were awake, they were trying, and they simply stopped seeing. The researchers called this the vigilance decrement. It is an important idea, since a great many real jobs require watching for rare events, from checking luggage scans to monitoring a screen, and the mind does not seem built to do it for long.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "What the volunteers did",
+    "sub": "A fall that came early"
+   }
+  },
+  {
+   "say": "There was an old explanation, which was that people simply get bored. In 2008, Joel Warm and two colleagues, Raja Parasuraman and Gerald Matthews, published a paper with a different title. It was called Vigilance requires hard mental work and is stressful. They gathered evidence that staying watchful uses up mental resources. Volunteers rated the task as quite demanding and stressful. And measures of blood flow in the brain went down over the session, in a way that fitted a drain on a limited supply. On this view, a drop in vigilance is not laziness. It's what happens when a hard job is done for too long.",
+   "show": {
+    "type": "study",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "who": "Joel Warm, Raja Parasuraman and Gerald Matthews",
+    "where": "Human Factors, 2008",
+    "what": "Argued from several lines of evidence that watching for rare signals is hard mental work and is stressful, rather than simply boring"
+   }
+  },
+  {
+   "say": "That is a helpful reframing, and a kind one. If you struggle to stay alert through a long and tedious stretch, it does not mean that you lack discipline. It means that you are doing something that costs effort, and the cost mounts. Marta's afternoon dip is not a moral failure. It is, at least partly, a measurable feature of the human mind. Of course, there are other reasons for an afternoon dip as well, such as sleep, food and the body's own daily rhythm, and we will meet some of them. But it is worth knowing that the plain act of keeping watch is a cause in itself.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "Staying alert is work",
+    "by": "A reframing"
+   }
+  },
+  {
+   "say": "Is there a way to hold the decline back? In 2011, Atsunori Ariga and Alejandro Lleras, at the University of Illinois, ran an experiment that has been widely discussed. Volunteers did a dull computer task for about fifty minutes. One group did it straight through, and their performance fell, as expected. Another group was asked, twice during the session, to briefly switch to a different task, memorising and reporting two digits. Their performance did not fall at all. The authors suggested that a goal that is held unbroken for too long loses its force, and that a brief break reminds the mind what it is doing.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "who": "Atsunori Ariga and Alejandro Lleras",
+    "where": "Cognition, 2011",
+    "what": "Found that people who briefly switched to a different task twice during a fifty-minute task showed no decline in performance, while those who did not showed the usual decline"
+   }
+  },
+  {
+   "say": "The authors summed it up neatly, in the very title of their paper. Brief and rare mental breaks, they said, keep you focused. The idea is that the mind stops noticing what it has been staring at for a long time, a bit like the way you stop noticing a smell. A short pause lets the goal be seen again, as if for the first time. As always, we should add a caution. It was a laboratory task that was very dull and very long, with a small group of volunteers. Whether the same rhythm of breaks would help with a report, a lecture or a long drive is a fair question that the experiment itself could not settle.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "title": "The idea behind the brief break",
+    "items": [
+     "A long unbroken goal grows stale",
+     "A short pause lets the goal be refreshed",
+     "The pause needs to be brief and rare",
+     "The effect was seen in a laboratory task"
+    ]
+   }
+  },
+  {
+   "say": "The wider research on short breaks supports a modest version of this idea. In 2022, a team led by Alexandra Albulescu combined the results of many studies of breaks of ten minutes or less. Their review found that such breaks tended to raise energy and reduce tiredness. The effect on actual performance was smaller, and it depended on the kind of task. So the fair summary is not that a break is a cure, but that a short break usually helps people feel better, and sometimes helps them do better too.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "who": "Alexandra Albulescu and colleagues",
+    "where": "PLoS ONE, 2022",
+    "what": "Reviewed studies of short breaks at work and found that they tended to raise energy and lower tiredness, with a smaller and less consistent effect on performance"
+   }
+  },
+  {
+   "say": "Marta stands, stretches, and decides to take a proper break. She does not take her phone. She walks to the back door, opens it, and stands on the step, looking down the length of the garden to the fence, and the chimneys beyond it. She does this for about five minutes. When she comes in, the page is no clearer, but she is. It is a small observation, and a single case proves nothing. But it matches what the studies tell us, that a short pause, not filled with something that demands attention, may be what a tired goal needs.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "Marta's afternoon break",
+    "sub": "Looking at something far away"
+   }
+  },
+  {
+   "say": "It might be worth saying that what you do in a break may matter. A break spent on a screen, with notifications and small decisions, may refresh you less than one spent looking out of a window, or walking up the stairs. The research on this is mixed, and depends a great deal on the person and on the work. But there is a reasonable idea behind it. If the aim of a break is to let the goal rest, then something that asks for a new set of decisions is not quite a rest, and something that asks for very little is closer to one.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "cap": "A question of what a break contains",
+    "sub": "Not all pauses are equal"
+   }
+  },
+  {
+   "say": "An old clock with a thin red second hand, going quietly round. It is a picture of the very thing that Mackworth's volunteers had to watch, hour after hour, and it makes it easier to see why the task was so hard. Nothing happens. Nothing happens. And then, perhaps, something does. Marta sits down again, the hand on her own clock about to pass three. She has one more hour of work in her, perhaps two. She is also beginning to notice that some days are better than others, and some people, it seems, find all this easier than she does, which is the next thing to look at.",
+   "show": {
+    "type": "photo",
+    "file": "lf86_b12_01.jpg",
+    "cap": "An old white-faced wall clock with a thin red second hand"
+   }
+  },
+  {
+   "say": "Is distraction worse for some people? It is a question that deserves a careful and kind answer, because the research shows large differences between people, and also shows how much of the difference depends on things we can change.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A13",
+    "bg": "rooftop_dusk",
+    "n": 12,
+    "title": "Is distraction worse for some people?"
+   }
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "lf86_b10",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Marta gets up and stands at the kitchen window for a minute, watching a blackbird work its way across the lawn. It is her first real pause in two hours. She has been reading, and being pulled away, and reading again, and now she thinks about her own head. She wonders what is actually happening inside it when she focuses, and what is happening when she doesn't. It is a fair thing to wonder, and in the last few decades researchers have been able to look. They have watched living brains at work, and what they have found helps to explain much of what we have seen tonight.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "cap": "A moment at the window",
+    "sub": "What is going on in there?"
+   }
+  },
+  {
+   "say": "One of the most useful maps was drawn in 1990, by Michael Posner and Steven Petersen, in a review called The attention system of the human brain. They argued that attention is not a single thing, but a family of at least three systems, which rely on different parts of the brain and different chemical messengers. The first keeps us alert and ready. The second points us toward a place or an object. The third, which they called the executive system, deals with conflict, when different responses compete, and keeps us on course. Posner, who was the same scientist behind the spotlight idea, spent a career filling in the details.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "who": "Michael Posner and Steven Petersen",
+    "where": "Annual Review of Neuroscience, 1990",
+    "what": "Proposed that attention is made up of three distinct brain systems, for staying alert, for orienting to a location, and for resolving conflict between competing responses"
+   }
+  },
+  {
+   "say": "You can think of these as three jobs. The first is like a night watchman, who stays awake, so that anything can be noticed at all. The second is like a person with a torch, who decides where to look. The third is like a manager, who says, no, we are working on this, and not that. When Marta is pulled away by a buzz, it is mainly the second system that has swung round. When she manages to turn back to the page, it is the third that has to step in. And when she is tired, it is the first that is turning down the lights.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "title": "Three systems of attention",
+    "items": [
+     "Alerting: staying ready and awake",
+     "Orienting: pointing the spotlight",
+     "Executive control: keeping a goal when something competes"
+    ]
+   }
+  },
+  {
+   "say": "To check this picture, Jin Fan and colleagues, including Posner, published a test in 2002 called the Attention Network Test. It is a short computer task in which people respond to arrows, with cues beforehand and with arrows around them that either agree or disagree. By comparing the response times in different conditions, the test gives a separate score for each of the three systems. In healthy adults, the three seemed to be largely independent of each other. That is useful, because it means that a person could be strong in one and weaker in another, and nobody needs to be simply good or bad at attention.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "who": "Jin Fan, Bruce McCandliss, Tobias Sommer, Amir Raz and Michael Posner",
+    "where": "Journal of Cognitive Neuroscience, 2002",
+    "what": "Designed a short computer test that measures the three attention systems separately, and found they were largely independent in healthy adults"
+   }
+  },
+  {
+   "say": "That is a helpful correction to the way we usually talk. We say that someone has a good attention span, or a poor one, as if it were a single dial. The research says that it is more like a small team. One member keeps watch, one points the way, and one holds the line. A person could have a lively watchman and a tired manager. A situation could be very hard on the manager, but easy on the others. So when somebody says that they are easily distracted, it is worth asking, in what way, and in what circumstances. The answers can be very different.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "Attention is a family, not a single thing",
+    "by": "A useful correction"
+   }
+  },
+  {
+   "say": "Then there is the surprising part. In 2001, Marcus Raichle and his colleagues at Washington University in St. Louis published a paper called A default mode of brain function. They had noticed something odd in many brain scans. A particular set of regions, towards the middle of the brain, became more active when volunteers were resting than when they were doing a task. That seemed backwards. If the brain does less when we do nothing, why should any region work harder? Raichle suggested that these regions were part of a network that is busy when the mind is left to itself.",
+   "show": {
+    "type": "study",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "who": "Marcus Raichle and colleagues",
+    "where": "Proceedings of the National Academy of Sciences, 2001",
+    "what": "Reported that a set of brain regions is more active during rest than during many demanding tasks, and called it a default mode of brain function"
+   }
+  },
+  {
+   "say": "A few years later, in 2005, Michael Fox and colleagues found that this default network seemed to have a counterpart. There is a second set of regions that become active when we focus on something outside ourselves. The two networks tended to move in opposite directions, like the two ends of a seesaw. When one was busy, the other was quieter. This is a simplified picture, and later work has shown that the boundaries are less neat. But it gave researchers a handy way to think about the shift between turning outward to the world and turning inward to our own thoughts.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "who": "Michael Fox and colleagues",
+    "where": "Proceedings of the National Academy of Sciences, 2005",
+    "what": "Found that the default network and a task-focused network tend to rise and fall in opposite directions"
+   }
+  },
+  {
+   "say": "In 2007, Malia Mason and her colleagues linked the default network to daydreaming. Volunteers lay in a scanner and did a very easy task that they had practised until it was almost automatic. Afterwards, they reported how often their minds had wandered. The people who reported more wandering showed more activity in the default network during the task. This was one of the first clear signs that the network we meet when resting is connected to the wandering of the mind that so often breaks our attention. It is a study of correlation, but it is a striking one.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Malia Mason and colleagues",
+    "where": "Science, 2007",
+    "what": "Found that the default network was more active when people's minds wandered during a practised task, and that more wandering went with more activity there"
+   }
+  },
+  {
+   "say": "In 2009, Kalina Christoff and her team added a twist. Volunteers lay in a scanner doing a simple reading task, and were asked every so often whether their mind had wandered. When it had, the default network was active, as expected. But so were regions linked to executive control. That was puzzling, since we usually think of wandering as the absence of control. The team suggested that wandering is a kind of mental work, and that the executive system may be busy without our knowing it. The volunteers were frequently unaware that their mind had drifted until they were asked.",
+   "show": {
+    "type": "study",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "who": "Kalina Christoff and colleagues",
+    "where": "Proceedings of the National Academy of Sciences, 2009",
+    "what": "Found that during mind wandering both the default network and executive regions were active, and that people were often unaware they had drifted"
+   }
+  },
+  {
+   "say": "Now let's turn to a famous test of that third system, the executive one. In 2001, Michael Kane and colleagues at the Georgia Institute of Technology used a simple task. A flash appears on one side of a screen. In one version, you must look toward it, which is easy. In another, you must look the other way, which is hard, because the flash grabs your eye. People with a lower working memory capacity were slower and made more errors in the hard version, but not in the easy one. It seems that holding a goal against a pull takes a certain kind of mental control.",
+   "show": {
+    "type": "study",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "who": "Michael Kane, Michael Bleckley, Andrew Conway and Randall Engle",
+    "where": "Journal of Experimental Psychology: General, 2001",
+    "what": "Found that people with lower working memory capacity were slower and made more errors when they had to look away from a flash instead of toward it"
+   }
+  },
+  {
+   "say": "It's fair to say a word about the limits of brain imaging. A scan measures blood flow, not thoughts, and it can show that a region is busy without showing what it is doing. Naming a network is a convenience, and the boundaries between the networks are blurrier than a diagram suggests. A finding that a region lights up during mind wandering does not mean that it causes it. And most of these experiments use small groups of volunteers, in a scanner, doing artificial tasks. We can learn a great deal from them, but we should hold the neat pictures loosely.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cabin_fireplace",
+    "cap": "Fair cautions",
+    "sub": "Brain scans are a little blurry"
+   }
+  },
+  {
+   "say": "There is one plain lesson here which fits with what Marta feels. Holding a goal against a pull is not free. It takes mental control, and that control is a limited and tiring resource, which varies from person to person and from hour to hour. It does not mean that focus is a matter of willpower in the old sense, as if we could simply decide harder. It means that focus is a kind of work, which the brain does with the help of sleep, food and quiet, and that it is much easier to do when the pulls around us are small.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "The cost of holding a goal",
+    "sub": "Why focus feels like effort"
+   }
+  },
+  {
+   "say": "A river seen from above, with two currents of different colours running side by side, and every so often, one folding into the other. It makes a gentle image of those two networks, one turned outward and one turned inward, taking turns at the front. Marta watches the blackbird fly off, and goes back to her chair. She reads two pages with a clear head. Then she comes to a table of figures, which is very hard, and she notices something that she hadn't expected. For the length of that table, nothing at all distracts her, and she wonders why.",
+   "show": {
+    "type": "photo",
+    "file": "lf86_b10_01.jpg",
+    "cap": "A river seen from above with two currents of different colour"
+   }
+  },
+  {
+   "say": "Does a hard task shut distractions out? It is a surprising idea that being busy might protect us from interruption, and the research on it has two sides, one of which is a good deal less comfortable than the other.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "n": 10,
+    "title": "Does a hard task shut distractions out?"
+   }
+  }
+ ]
+}

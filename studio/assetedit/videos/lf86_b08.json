@@ -1,0 +1,157 @@
+{
+ "id": "lf86_b08",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Marta's phone lies on the table, face up, a hand's width from the pencil. It has made no sound for almost an hour. Nothing has arrived. And yet she has looked at it, by her own count, five or six times, each time with a flicker of hope or dread that she couldn't have named. She hasn't touched it. She has simply been aware of it, the way you are aware of a person standing at the edge of a room. She wonders whether it's really having any effect, or whether she is only imagining that her mind feels a little scattered.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "cafe_sunset",
+    "cap": "The phone face up",
+    "sub": "Silent, but not quite forgotten"
+   }
+  },
+  {
+   "say": "This question was put to the test in 2017 by a team led by Adrian Ward, at the University of Texas at Austin. In their paper, they described an experiment with more than 500 students. Everyone took tests of memory capacity and of reasoning. Before they began, each person was asked to leave their phone in one of three places, on the desk face down, in a pocket or bag, or in another room. They were told to set it to silent. The students with their phone in another room did best, and the ones with the phone on the desk did worst.",
+   "show": {
+    "type": "study",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "who": "Adrian Ward, Kristen Duke, Ayelet Gneezy and Maarten Bos",
+    "where": "Journal of the Association for Consumer Research, 2017",
+    "what": "Reported that people with their phone on the desk did worse on memory and reasoning tests than people whose phone was in another room"
+   }
+  },
+  {
+   "say": "The authors called it a brain drain. Their idea was that when your phone is near, a part of your attention has to be spent on not looking at it, and not thinking about it, and that this leaves less for the task. The effect was largest for people who said they depended on their phones the most. It is an appealing explanation, and a lot of people found it convincing, partly because it matches what many of us feel. The paper was widely reported, and it entered the common stock of advice about focus. But a good scientist has to ask what happened when other people tried to repeat it.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cabin_fireplace",
+    "cap": "The explanation offered",
+    "sub": "A drain with no sound"
+   }
+  },
+  {
+   "say": "There was an earlier study that pointed the same way, which is helpful to mention. In 2014, Alice Thornton and colleagues asked people to do two attention tasks, one easy and one hard, with either a phone or a notebook on the desk. The phone did not seem to matter on the easy task. On the hard task, the people with the phone on the desk performed worse. It was a small study, and the tasks were fairly narrow. But the pattern, that a phone matters more when the work is demanding, is a sensible one, and we shall see it again.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "who": "Alice Thornton, Adam Faires, Michael Robbins and Eric Rollins",
+    "where": "Social Psychology, 2014",
+    "what": "Found that the mere presence of a phone on the desk lowered performance on a hard attention task but not on an easy one"
+   }
+  },
+  {
+   "say": "Here is where it becomes a lesson about science as well as attention. A single eye-catching result is a first step, not a last word. The test of an idea is whether other teams, in other places, with other volunteers, can see the same thing. When they can, we trust it more. When they can't, we trust it less, and we are told something useful about where the idea breaks down. This isn't a failure of science. It is how the process is supposed to go, even though it is a good deal less exciting than a headline.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cabin_fireplace",
+    "text": "Science is a habit of checking",
+    "by": "A fair view of a headline"
+   }
+  },
+  {
+   "say": "Some later attempts to repeat the 2017 experiment did not find the same result. One of them, published in 2022 by two researchers named Ruiz Pardo and Minda, in the journal Acta Psychologica, carried out a careful new version of the experiment, and found no clear effect of having a phone nearby on the tests they used. Other teams have reported mixed results, some seeing a small effect, some seeing none. So the honest summary is that the idea of a silent phone draining attention is not settled. It may be real for some people, in some conditions, but it isn't a safe conclusion.",
+   "show": {
+    "type": "study",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "who": "Ruiz Pardo and Minda",
+    "where": "Acta Psychologica, 2022",
+    "what": "Ran a new test of the brain drain idea and did not find that a nearby phone lowered performance"
+   }
+  },
+  {
+   "say": "The evidence about alerts that actually sound is a little stronger. In 2015, Cary Stothart and colleagues asked students to do a task that needed steady attention. During the task, some of them received a text or a call on their phone, which they were told to ignore. They did not pick it up. Even so, they made more mistakes afterwards than those who had no alert, and by roughly as much as other volunteers who had been allowed to use their phones. The study was small and short, but it suggests that the sound alone can pull attention away for a moment, even without a reply.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Cary Stothart, Ainsley Mitchum and Courtney Yehnert",
+    "where": "Journal of Experimental Psychology: Human Perception and Performance, 2015",
+    "what": "Found that a phone alert, even when unanswered, made people worse at a sustained attention task, by about as much as actually using the phone"
+   }
+  },
+  {
+   "say": "In 2016, Kostadin Kushlev and his colleagues, at the University of British Columbia, took the question out of the laboratory. They asked 221 adults to spend one week with their phone alerts switched on as usual, and another week with them switched off, in a random order. In the week with alerts on, people reported more symptoms of inattention and of hyperactivity. The researchers were careful to say that this was about everyday symptoms in ordinary people, and not about a diagnosis of any condition. But it is a good example of a study that tried to test the question in real life.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "who": "Kostadin Kushlev, Jason Proulx and Elizabeth Dunn",
+    "where": "Conference on Human Factors in Computing Systems, 2016",
+    "what": "Found that people who kept phone alerts on for a week reported more symptoms of inattention and hyperactivity than in a week with alerts off"
+   }
+  },
+  {
+   "say": "The same fair limits apply. In that study, the symptoms were reported by the volunteers themselves, and people in the alerts-off week might have felt calmer simply because they expected to. It was one week, in one group, mostly of students and young adults. And a study of notifications says nothing about the many good things phones are used for, such as keeping in touch, finding directions, or calling for help. It only suggests that a stream of alerts, which most phones are set up to produce by default, may have a price in attention that we don't always notice paying.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "cap": "What it can and cannot show",
+    "sub": "Fair limits"
+   }
+  },
+  {
+   "say": "There is a small social side to the story as well. In 2016, Shalini Misra and colleagues observed pairs of people talking in cafes, and then asked them about the conversation. The pairs with a phone on the table or in a hand later reported feeling less close, and rated the other person as showing less understanding, than pairs with no phone around. The effect was strongest in conversations about something personal. As with the other findings, this was a single study, and it doesn't prove that a phone is always harmful. But it adds a gentle reminder that attention is not only about work.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "who": "Shalini Misra, Lulu Cheng, Jamie Genevie and Miao Yuan",
+    "where": "Environment and Behavior, 2016",
+    "what": "Found that pairs who talked with a phone visible reported lower closeness and less empathy than pairs with no phone in sight"
+   }
+  },
+  {
+   "say": "So here is a balanced reading. Whether a silent phone on the desk drains attention is not settled. That a phone that sounds, buzzes or lights up can pull attention away looks more likely. Some people report fewer symptoms of inattention when alerts are off, though those reports are self-rated. And almost all of the studies are short, with small groups, run in a particular country, with particular kinds of volunteers. So the sensible conclusion is a modest one, which is that it may be worth trying a simple experiment of your own, and trusting what you find.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "title": "What to take from the phone studies",
+    "items": [
+     "A silent phone nearby: not settled",
+     "Alerts that sound or buzz: a likelier cost",
+     "Everyday symptoms may ease when alerts are off",
+     "Most studies are short and small"
+    ]
+   }
+  },
+  {
+   "say": "Marta decides to try an experiment of her own. She picks up the phone, walks out into the hall, and puts it in the drawer of the little table by the door, on top of her keys. It is five steps away. She sits down again, and the kitchen feels different, though she cannot say how. There is a faint sense of something missing, like a habit of looking at a clock that is no longer there. She picks up the pencil. After twenty minutes, she realises that she has not looked up once, and that is almost the first time all day.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "cap": "Marta's small experiment",
+    "sub": "The phone in the hall"
+   }
+  },
+  {
+   "say": "A closed drawer in a hallway, a pair of keys resting on top, and the morning light falling across the floor. It's not an elaborate solution, and it's not meant to be one. Marta has not conquered anything. She has only made the pull a little weaker, by making the object a little further away. But in the quiet that follows, she notices that she still reaches, once or twice, toward the place on the table where the phone used to be. Her hand goes out on its own, and finds nothing. Which raises the question that sits underneath all this, about why we keep checking things that we know are empty.",
+   "show": {
+    "type": "photo",
+    "file": "lf86_b08_01.jpg",
+    "cap": "A closed drawer in a hallway with house keys on top"
+   }
+  },
+  {
+   "say": "Why do we keep checking things we know are empty? A hand that reaches for a phone before the mind has decided is one of the most ordinary habits of our time, and the explanation for it is older than any screen.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "n": 8,
+    "title": "Why do we keep checking things we know are empty?"
+   }
+  }
+ ]
+}

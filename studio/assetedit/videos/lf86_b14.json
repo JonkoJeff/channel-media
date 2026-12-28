@@ -1,0 +1,142 @@
+{
+ "id": "lf86_b14",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Through the wall, Marta can hear her neighbour's radio, a low murmur of voices that rises and falls without ever quite becoming words. It is the worst kind of sound, because it keeps almost making sense. She thinks about putting on some music of her own, to cover it. But she has the odd suspicion that music with words will make things worse. She has noticed that she can read comfortably to a piano, and not at all to a song with lyrics. It's the kind of private observation that many people make, and it turns out that psychologists have been studying it for more than forty years.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "cap": "The sounds of the house",
+    "sub": "Marta tries some music"
+   }
+  },
+  {
+   "say": "In 1982, Pierre Salamé and Alan Baddeley published a classic experiment. Volunteers were shown a list of digits on a screen and had to remember them in order, while sounds played in the background. Spoken words disrupted their memory, even though they had been told to ignore them. The words did not have to be in a language they knew, since speech in an unfamiliar language did nearly as much harm. Sounds without speech did less. It became known as the irrelevant speech effect, and it has been replicated many times since, with all sorts of tasks that involve keeping things in order.",
+   "show": {
+    "type": "study",
+    "sprite": "A01",
+    "bg": "cabin_fireplace",
+    "who": "Pierre Salame and Alan Baddeley",
+    "where": "Journal of Verbal Learning and Verbal Behavior, 1982",
+    "what": "Found that background speech disrupted memory for lists of digits even when it was in an unfamiliar language, while it mattered less when the sound had no speech in it"
+   }
+  },
+  {
+   "say": "Why would speech be so disruptive? One idea is that speech has a pattern of changing sounds, and the mind automatically tries to keep track of the order of sounds, which interferes with keeping track of the order of other things. That is a guess, and the explanation is still discussed. But it fits Marta's feeling about the radio, which rises and falls like a conversation, and about songs with lyrics. If the task involves words, such as reading or writing, then background words compete for the same part of the mind, and background tunes without words compete less.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "attic_rain",
+    "cap": "Why speech is special",
+    "sub": "A guess about the cause"
+   }
+  },
+  {
+   "say": "A wider view comes from a meta-analysis by James Szalma and Peter Hancock, published in 2011. They gathered studies from several decades on how noise affects performance. Their conclusion, in broad terms, was that noise tends to make performance worse, and that it does most harm to tasks that rely on thinking and memory. They also found that the kind of noise matters, and that sounds which are unpredictable or intermittent tend to do more damage than steady ones. This agrees well with the idea of attention capture, because a sudden sound is exactly the kind of thing that the old alarm system responds to.",
+   "show": {
+    "type": "study",
+    "sprite": "N20",
+    "bg": "cafe_sunset",
+    "who": "James Szalma and Peter Hancock",
+    "where": "Psychological Bulletin, 2011",
+    "what": "Combined many studies of noise and found that it generally worsened performance, especially on tasks that depend on thinking and memory"
+   }
+  },
+  {
+   "say": "There is a handy rule of thumb in all this. A steady sound that never changes, such as the hum of a fan or the patter of rain, is easier to ignore, because it offers no news. A sound that starts and stops, or that carries a voice, is harder to ignore, because it is full of news. This helps to explain why some people find that a gentle, constant background helps them work, and why a quiet room with one occasional noise can be worse than a moderately noisy room with a steady hum. It is, once again, change that catches the ear.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "A steady sound is easier to ignore",
+    "by": "A rule of thumb"
+   }
+  },
+  {
+   "say": "There is a finding that cuts the other way, and it is worth including. In 2012, Ravi Mehta and his colleagues reported experiments in which people did creative tasks with different levels of background noise. A moderate level, about the volume of a busy cafe, helped their creative thinking compared with a low level, while a high level did not. The authors suggested that a moderate amount of distraction can loosen our thinking a little and help us to find new ideas. That is a different matter from careful proofreading, but it is a useful reminder that what suits one kind of work may not suit another.",
+   "show": {
+    "type": "study",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "who": "Ravi Mehta, Rui Zhu and Amar Cheema",
+    "where": "Journal of Consumer Research, 2012",
+    "what": "Found that a moderate level of background noise, about 70 decibels, helped people on creative tasks compared with quieter or louder settings"
+   }
+  },
+  {
+   "say": "Then there is the matter of greenery. In 2008, Marc Berman, John Jonides and Stephen Kaplan, at the University of Michigan, asked volunteers to take a walk, either in a nearby arboretum or along busy downtown streets. Before and after, they were tested on a task that needed focused attention and working memory, remembering a series of digits and repeating them backwards. After the walk in the park, people did better, and the improvement was larger than after the city walk, by roughly a fifth. The authors linked the finding to a theory of restoration, proposed by Stephen Kaplan.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "who": "Marc Berman, John Jonides and Stephen Kaplan",
+    "where": "Psychological Science, 2008",
+    "what": "Found that volunteers who walked in a park did better on a memory test afterwards than volunteers who walked on busy city streets"
+   }
+  },
+  {
+   "say": "Kaplan's idea, from 1995, is called attention restoration theory. It says that the effortful kind of attention that we use for work is a limited resource, and that it becomes tired with use. Natural scenes, he suggested, can help it to recover, because they hold the mind in a gentle way, with what he called soft fascination, such as leaves moving, or clouds drifting, without demanding any decision. It is an appealing idea, and many people say it matches their experience of a walk. But the evidence is not as firm as the pictures suggest.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "who": "Stephen Kaplan",
+    "where": "Journal of Environmental Psychology, 1995",
+    "what": "Proposed that effortful focus tires a limited ability, and that gentle natural scenes may let it recover because they hold attention without demanding it"
+   }
+  },
+  {
+   "say": "Later reviews, including one by Stevenson and colleagues in 2018, found that the research on nature and attention was promising but uneven. Some studies, like Berman's, were small. Some used different tests, or different kinds of nature, and not all of them found a benefit. So it seems fair to say that a short time among trees may help some people to feel refreshed, and may help a little with attention, but that it isn't a guaranteed boost. It is cheap, pleasant and low-risk, which counts for something, and the research gives it a modest and cautious welcome.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "cap": "How firm is the evidence",
+    "sub": "A fair word on restoration"
+   }
+  },
+  {
+   "say": "One more study speaks directly to Marta's table. In 2011, Stephanie McMains and Sabine Kastner, at Princeton, used brain scans to look at what happens when several things are in view at the same time. They found that the objects compete with one another, so that the response of the visual brain to each one is weaker than when it is seen alone. Paying attention to one of them helps it win the competition. This is a laboratory result about simple shapes, and it doesn't prove that a messy desk is harmful. But it gives a plausible reason why a cleared desk may be easier to work at.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "who": "Stephanie McMains and Sabine Kastner",
+    "where": "Journal of Neuroscience, 2011",
+    "what": "Found that several things in view at once compete for the brain's response, so that each is represented less strongly than it would be alone"
+   }
+  },
+  {
+   "say": "Marta looks at her table. There are two empty mugs, a pile of old envelopes, a pen that doesn't work, the sticky notes, and a fruit bowl. She puts the mugs in the sink, the envelopes in a drawer, and the fruit bowl on the counter. She turns her chair a quarter turn, so that she faces the wall rather than the window, with the report in front of her and nothing else. It takes five minutes. She is not sure that it will change anything, but the table looks like a place where one thing happens, and she feels, a little, that one thing might.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "Marta clears the table",
+    "sub": "A small rearrangement"
+   }
+  },
+  {
+   "say": "A bright window, a tree outside, and a small desk with a single plant. It is a gentle place to work, not too empty and not too full, with something living in sight. Whether it's better for the mind than a plain white wall is a question for the studies, and they do not agree. But it is easy to see why it is pleasant. Marta sits down at her cleared table, takes up her pencil, and feels, for the first time that day, a sort of readiness. She has learnt a lot about what pulls at her. Now she wants to know what helps.",
+   "show": {
+    "type": "photo",
+    "file": "lf86_b14_01.jpg",
+    "cap": "A bright window with a green tree outside and a small desk with a plant"
+   }
+  },
+  {
+   "say": "What helps us shield our focus? After all the ways that the mind can be pulled away, it is a relief to turn to the things that research has actually tested, some of them wonderfully simple, and to ask honestly how much each of them can do.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "n": 14,
+    "title": "What helps us shield our focus?"
+   }
+  }
+ ]
+}

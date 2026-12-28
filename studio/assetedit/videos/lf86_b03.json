@@ -1,0 +1,146 @@
+{
+ "id": "lf86_b03",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Marta has been working for an hour and a half, and she has just done something that unsettles her. Reading the last page of the report, she notices that a company name is spelled two different ways. She looks back, and the wrong spelling is on page three, in the first line of the second paragraph. She read that line carefully, with her red pencil right beside it. She is quite sure of that. And yet it went straight past her, as if it were invisible. It's a small thing, but it feels odd, and it brings us to one of the most surprising chapters in the study of attention.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cabin_fireplace",
+    "cap": "The error on page three",
+    "sub": "A mistake in plain sight"
+   }
+  },
+  {
+   "say": "In 1975, two American psychologists, Ulric Neisser and Robert Becklen, ran an experiment that sounds like a magic trick. They made two short films and laid them on top of each other, so that both could be seen at once, rather like a double exposure. In one film, people played a hand-slapping game. In the other, people passed a basketball around. Volunteers were asked to follow just one of the films, and they could do it quite easily. But strange things were happening in the other film, and the volunteers who were following one very often did not see them.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "cafe_sunset",
+    "who": "Ulric Neisser and Robert Becklen",
+    "where": "Cognitive Psychology, 1975",
+    "what": "Played two films laid over one another and found people who followed one missed unexpected events in the other"
+   }
+  },
+  {
+   "say": "The best-known version of this idea came in 1999, from Daniel Simons and Christopher Chabris, who were then at Harvard. They filmed two teams of students, one in white shirts and one in black, passing basketballs around. Viewers were asked to count the passes made by the team in white. Partway through, a person in a gorilla suit walked into the middle of the scene, stopped, beat their chest, and walked off. It was in plain view for several seconds. And roughly half of the people who watched did not see it at all.",
+   "show": {
+    "type": "study",
+    "sprite": "A01",
+    "bg": "living_room_day",
+    "who": "Daniel Simons and Christopher Chabris",
+    "where": "Perception, 1999",
+    "what": "Asked people to count basketball passes and found about half failed to notice a person in a gorilla suit walking through"
+   }
+  },
+  {
+   "say": "About half. That's the number to hold on to, and it deserves a moment of quiet, because it is not a trick played on careless people. These were ordinary volunteers, trying their best to do an ordinary task, and the thing they missed was big, black and hairy, and it walked right across the middle of the screen. When they were shown the film a second time, and told what to look for, they were often astonished. Some of them did not believe it was the same film. The researchers called this inattentional blindness, which means failing to see something unexpected because your attention is busy elsewhere.",
+   "show": {
+    "type": "stat",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "title": "Missing the gorilla",
+    "big": "About half",
+    "label": "Share of viewers who did not notice the gorilla while counting passes, Simons and Chabris 1999"
+   }
+  },
+  {
+   "say": "There is a very old distinction behind all this, between looking at something and seeing it. We tend to think of the eyes as cameras, recording everything in front of them, and of the mind as a viewer who watches the recording. The gorilla experiment says that this isn't how it works. The eyes take in the light, but what we consciously see is what attention picks out. Without it, a gorilla can simply be there, unseen. That isn't a flaw in some people. It is how the system works in everyone, including you and including Marta.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "autumn_overlook",
+    "text": "Looking is not the same as seeing",
+    "by": "A very old distinction"
+   }
+  },
+  {
+   "say": "The gorilla film is the famous one, but it was not the first. Through the early 1990s, two researchers, Arien Mack and Irvin Rock, ran a long series of laboratory experiments, which they gathered into a book in 1998. People looked at a cross on a screen and judged which of its arms was longer. Then, on one trial, a small extra shape appeared, and afterwards, they were asked whether they had seen anything else. Surprisingly often, they had not. The researchers noticed that things which matter to us, such as a person's own name, seemed more likely to get noticed than a plain shape.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cafe_sunset",
+    "who": "Arien Mack and Irvin Rock",
+    "where": "Inattentional Blindness, MIT Press, 1998",
+    "what": "Showed that in many simple tasks people missed a clearly visible object that appeared unexpectedly"
+   }
+  },
+  {
+   "say": "It would be comforting to think that experts are safe from all this. In 2013, a team led by Trafton Drew at Harvard Medical School tested it. They asked 24 radiologists to look through lung scans for small nodules, which is a job they do every day. In the final scan, the researchers had placed a picture of a gorilla, many times larger than a typical nodule. Twenty of the 24 radiologists did not report seeing it. That is about 83 percent. Eye tracking showed that many of the ones who missed it had looked straight at the place where it was.",
+   "show": {
+    "type": "study",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "who": "Trafton Drew, Melissa Vo and Jeremy Wolfe",
+    "where": "Psychological Science, 2013",
+    "what": "Found that 20 of 24 radiologists missed a gorilla picture placed on a lung scan they were checking for small nodules"
+   }
+  },
+  {
+   "say": "There are some honest cautions. In these tasks, people were asked to concentrate hard on something else, and the surprise came out of nowhere. The studies do not show that we miss most of the world most of the time, or that experts are careless. The radiologists were being asked to search for nodules, and they were doing so with great skill. What the results show is narrower, and more interesting. When attention is committed to one demanding job, things that don't fit the job can fail to reach awareness at all, even when we are looking right at them.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "cap": "What it can and cannot tell us",
+    "sub": "A fair limit"
+   }
+  },
+  {
+   "say": "Researchers have drawn a few threads from this work. We are more likely to miss something when the main task is demanding, when the new thing is unexpected, and when it is unlike what we are searching for. And one more thing is worth saying. In many of these studies, people were quite sure beforehand that they would notice a gorilla, and afterwards they were amazed. We are not very good at judging our own attention from the inside. The feeling of seeing everything is very strong, and it is very often wrong, which is a strange and humbling thing to learn about oneself.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "title": "When we are most likely to miss something",
+    "items": [
+     "A demanding task has our attention",
+     "The thing is unexpected",
+     "It looks unlike what we are searching for",
+     "We feel sure we would notice"
+    ]
+   }
+  },
+  {
+   "say": "This helps to explain what happened with the spelling on page three. Marta was reading for sense, following the argument, and her attention was fully committed to that job. A wrong spelling of a name is just the sort of detail that doesn't belong to the job, and it slid under the surface. Experienced proofreaders know this about themselves, which is why many of them read a text twice, once for meaning and once with a different goal, such as letters and punctuation alone. It is not a cure for inattention. It's a way of pointing the spotlight somewhere else on purpose.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "cap": "What this means for Marta",
+    "sub": "Reading for sense"
+   }
+  },
+  {
+   "say": "There is a kindness hidden in this research. Missing something plain does not mean you were lazy or distracted in the moral sense of the word. It can mean that your attention was doing exactly what it is meant to do, which is to commit to a task and hold it steady. The price of that steadiness is that other things go unseen. So the next time you search for your keys while they are in your hand, or miss a spelling on a page you read carefully, you can ease off the blame. You were using a narrow beam, and the beam was somewhere else.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "cafe_sunset",
+    "cap": "A kinder way to think about errors",
+    "sub": "Not carelessness"
+   }
+  },
+  {
+   "say": "Old film reels and a small projector, sitting quietly on a shelf. It is a nice reminder that what we see is something like a film that attention plays for us, one scene at a time, and that a good deal ends up on the cutting room floor without our ever knowing. Marta pours the cold tea down the sink and fills the kettle again, and as she waits, the lawn mower stops. In the sudden quiet, she notices that her shoulders are tight. Something has just changed, and it has caught her eye, which brings us to the question of what grabs our attention without asking.",
+   "show": {
+    "type": "photo",
+    "file": "lf86_b03_01.jpg",
+    "cap": "Old film reels and a small projector on a shelf"
+   }
+  },
+  {
+   "say": "What grabs our eyes and ears without asking? Not everything that catches our attention is something we chose. Some of it is chosen for us, by the oldest parts of the system, and researchers have found surprisingly exact rules about what wins.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A12",
+    "bg": "rooftop_dusk",
+    "n": 3,
+    "title": "What grabs our eyes and ears without asking?"
+   }
+  }
+ ]
+}

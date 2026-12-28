@@ -3,6 +3,7 @@
 The machine adds a rule here every time a published video had a problem. Every new video must follow all rules.
 
 ## Rules
+- (BAD, 28 Dec, lf85) A new video JSON copied from the previous one kept the old `sources` (lf84's mind-wandering list in a procrastination video). Before render, `sources` must match the `who` of the video's own study scenes; QC compares them.
 - AI images (Cloudflare Flux) refuse prompts with roses/romantic/pink + bedside wording as 'NSFW'; use neutral still-life words ("glass vase with garden flowers on a windowsill"). Check the screenshots run annotations for refused prompts before rendering: a missing photo file breaks the render.
 - Every number, name and year on screen must match an opened source.
 - A study's year is the year it was published. Say "published in 2000", never "in 2000 they ran", unless the source gives the year the experiment was run. (lf01: the T-shirt study ran in the late 1990s, published 2000.)

@@ -1,0 +1,150 @@
+{
+ "id": "lf87_b02",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "It is Wednesday morning, and Hana is at the library desk with a cup of tea, and a thought she's had before. She has been worrying for most of her life. Has any of it been worth it? Out of curiosity, she turns to a clean page in a notebook and writes, down the left side, every disaster she imagined last night about the toast. There are nine of them. She is not sure why, but just writing them in a list makes them look a little smaller, and a little more like what they are, which is guesses.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "living_room_day",
+    "cap": "Wednesday morning",
+    "sub": "Hana counts"
+   }
+  },
+  {
+   "say": "Now, here is a question that sounds as if it must have been answered a long time ago. Of all the things people worry about, what share actually happen? It turns out that there are surprisingly few studies, because it's harder to do than you would think. You have to catch worries when they happen, wait for the future to arrive, and then go back and check. Very few researchers have had the patience. But a handful have, and what they found is worth hearing.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "n": 2,
+    "title": "Do the feared things happen?"
+   }
+  },
+  {
+   "say": "In 2020, Lucas LaFreniere and Michelle Newman, at Pennsylvania State University, published a study of twenty-nine adults who had been diagnosed with generalised anxiety disorder. Over about ten days, the people in the study wrote down their worries as they came. Then, in a later period, the researchers asked them to go back through the list and say which of the feared outcomes had really happened. Notice that this sample was small, and they were people for whom worry is a serious problem, so we should be careful about how far to stretch it.",
+   "show": {
+    "type": "study",
+    "sprite": "A03",
+    "bg": "attic_rain",
+    "who": "LaFreniere and Newman",
+    "where": "Behavior Therapy, 2020",
+    "what": "Twenty-nine adults with generalised anxiety disorder logged their worries, then checked later whether the feared outcomes occurred; most did not"
+   }
+  },
+  {
+   "say": "The headline was striking. About nine in every ten of the worries they recorded, around ninety-one percent, did not come true. And among the few that did, many were reported as less bad than the person had feared, or as more manageable than expected. In one analysis of those, roughly four in five of the participants said they had coped better than they had predicted. It is a small study and the judgments were self-reported, so it can't settle the matter. But it is one of the few direct counts we have, and it points in a clear direction.",
+   "show": {
+    "type": "stat",
+    "sprite": "N20",
+    "bg": "living_room_day",
+    "title": "The result",
+    "big": "About 91%",
+    "label": "Worries recorded in that study that did not come true"
+   }
+  },
+  {
+   "say": "You may have seen a different figure, that eighty-five percent of the things we worry about never happen. It is quoted in many articles and videos. As far as we can tell, it traces back to a popular book by a clinician describing an informal exercise with clients, rather than to a published trial that anyone can check. It may be roughly right. But it is a good reminder that a number repeated often is not the same as a number demonstrated, and tonight we'll try to tell the two apart.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "rooftop_dusk",
+    "cap": "A number that gets quoted",
+    "sub": "Where the famous figure comes from"
+   }
+  },
+  {
+   "say": "What does all of this tell us? Not that the bad things never happen. They do, and some of them are serious, and a mind that never prepared for anything would be in trouble. It tells us something narrower and more useful. Our guesses about what is going to happen, when we are in a worried state, tend to be far too pessimistic. The feared thing is usually much less likely than it feels in the middle of the night, and when it does happen, we usually find that we can handle it better than we had expected.",
+   "show": {
+    "type": "quote",
+    "sprite": "N27",
+    "bg": "cafe_sunset",
+    "text": "An honest reading",
+    "by": "Not never, but rarely"
+   }
+  },
+  {
+   "say": "An open notebook, two columns, a pencil lying across the page. On the left, in Hana's handwriting, what she feared. On the right, still empty, what happened. It is a very old and very simple tool, the worry diary, and we will meet it again later in the evening. For now it is enough to notice how calm a page can look, compared with the same nine thoughts when they were circling in the dark.",
+   "show": {
+    "type": "photo",
+    "file": "lf87_b02_01.jpg",
+    "cap": "An open notebook with two columns of handwriting and a pencil across the page"
+   }
+  },
+  {
+   "say": "Back at the desk, Hana looks at her list of nine imagined disasters from the night before. She thinks about last year, when she gave a short speech at the library's anniversary. She had a list then too. Her voice shook for the first thirty seconds, and then it didn't. Nobody noticed, or if they did, no one mentioned it. It was the single most worried-about event of that month, and it passed without any trouble at all. It did not occur to her, until now, to remember that.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "cap": "Hana checks her list",
+    "sub": "The nine disasters"
+   }
+  },
+  {
+   "say": "There is, however, a puzzle here. Psychologists have also found, many times, that most people are rather optimistic about the future. How can both be true? How can the mind believe it will be fine and also fear it will not be? To see what is going on, it helps to start with the optimism side of the story, because it is one of the best-documented findings in the whole field.",
+   "show": {
+    "type": "chapter",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "n": 3,
+    "title": "Is the mind a pessimist, or an optimist?"
+   }
+  },
+  {
+   "say": "In 1980, Neil Weinstein, then at Rutgers University, asked college students to estimate their chances of various life events compared with other students. They thought they were more likely than average to enjoy good things, such as a long life or a pleasant job, and less likely than average to suffer bad things. Of course, not everyone can be above average at the same time. The pattern became known as unrealistic optimism, and it has been found in many groups since, though its size varies.",
+   "show": {
+    "type": "study",
+    "sprite": "A10",
+    "bg": "cabin_fireplace",
+    "who": "Weinstein",
+    "where": "Journal of Personality and Social Psychology, 1980",
+    "what": "Students judged their own chances of good events as above average and of bad events as below average"
+   }
+  },
+  {
+   "say": "Tali Sharot and her colleagues, in 2011, showed something about how the optimism is kept up. People were given information about how likely various bad events were to happen to someone like them, and then asked to update their own estimates. When the information was better than they expected, they changed their minds a lot. When it was worse, they changed their minds much less. The brain scans suggested that the areas involved in processing the unwelcome news were less active. So hope, it seems, is partly a filter.",
+   "show": {
+    "type": "study",
+    "sprite": "N20",
+    "bg": "attic_rain",
+    "who": "Sharot, Korn and Dolan",
+    "where": "Nature Neuroscience, 2011",
+    "what": "In a brain scan study, people updated their beliefs more readily after good news about their futures than after bad news"
+   }
+  },
+  {
+   "say": "So how can a mind be both hopeful and anxious? One answer, and it is a reasonable one, is that they answer different questions. Optimism is about the average, the general feeling that life will turn out well. Worry is about the particular, a specific event, with a specific date, in which something important is at stake. Hana, like most of us, expects her life to go well overall. And she also expects the toast on Friday to go badly. There is no real contradiction. The mind keeps a general mood and a set of specific alarms, and they do not always agree.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "cap": "So where does worry fit?",
+    "sub": "Two different questions"
+   }
+  },
+  {
+   "say": "If there is one thing to take from this part, it is perhaps a small change of word. When the mind produces a worry, it feels like a forecast, something that is going to happen. The evidence suggests that it is closer to a guess made in a tense moment, by a part of us that is trained to look for what might go wrong. Some of those guesses are useful. Most are not. And the first step to dealing with them is just to notice which is which.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "cap": "A pattern to hold on to",
+    "sub": "Guesses, not forecasts"
+   }
+  },
+  {
+   "say": "Which raises another question, and a rather beautiful one. Why do we have a mind that goes into the future at all? If so many of the futures it builds are wrong, why did we evolve to build them? The answer is that this same ability, the one that sends Hana into the imagined theatre of Friday, is also the one that lets us plan a journey, save a seed for spring, or rehearse a hard conversation. In the next chapter, we'll look at where it comes from.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "Looking ahead",
+    "sub": "Why do we imagine at all?"
+   }
+  }
+ ]
+}

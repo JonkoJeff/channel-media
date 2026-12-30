@@ -1,0 +1,176 @@
+{
+ "id": "lf88_b01",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Welcome. Find somewhere comfortable, because tonight we're going to look at something almost all of us do many times a day, and almost none of us choose to do. We look at another person, and without meaning to, we measure ourselves against them. A friend's news, a stranger's holiday, a colleague's pace, a neighbour's garden. A small quiet scale tips one way or the other inside us, and our mood follows. Why does the mind keep doing this, and what does the research say about when it helps us and when it hurts?",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cabin_fireplace",
+    "cap": "Settle in",
+    "sub": "Why do we compare?"
+   }
+  },
+  {
+   "say": "To follow the ideas, we'll keep company with someone who does not exist. Theo is thirty-four, he works in a bookshop, and on Tuesday evenings he sings tenor in a community choir. On Thursday, an email arrives from the choir leader with the solos for the spring concert. Theo reads it twice. His friend Priya, who joined the choir only last year, has been given the solo he had quietly hoped for. He's glad for her, truly. And also, underneath, something sinks a little. Tonight, we'll try to understand that small sinking.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "Meet Theo",
+    "sub": "An imagined evening"
+   }
+  },
+  {
+   "say": "Sixteen chapters in all, each built on named studies, with the numbers given and the disagreements left in. We'll hear about students who were told their scores, athletes standing on podiums, soldiers waiting for promotion, and people scrolling through other people's holidays. We'll say what each study found, and also what it cannot show. By the end, you should have a clearer picture of why comparison is so hard to switch off, and some gentle, evidence-based ways of handling it.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "title": "Tonight, we'll explore",
+    "items": [
+     "Where the idea of comparison began",
+     "Why we need other people as a measuring stick",
+     "When children start to compare",
+     "Whom we choose as a yardstick",
+     "Looking up, inspiration or sting",
+     "Looking down, comfort or cost",
+     "Big fish and small ponds",
+     "The odd happiness of bronze medallists",
+     "Rank, and how it shapes us",
+     "Why most of us feel above average",
+     "Envy and its two faces",
+     "Social media and the highlight reel",
+     "Who compares most, and what helps"
+    ]
+   }
+  },
+  {
+   "say": "Let me say what this isn't. It isn't a lecture telling you to stop comparing yourself to other people, and it isn't a claim that comparison is always bad. Psychologists who study it have found something more useful than either: comparison is a normal tool of the mind, it can lift us or flatten us, and the difference often depends on small details, such as who we compare ourselves with, and what we think we can do about the gap. Those details can be understood, and some of them can be changed.",
+   "show": {
+    "type": "char",
+    "sprite": "A04",
+    "bg": "attic_rain",
+    "cap": "A promise",
+    "sub": "Not a lecture"
+   }
+  },
+  {
+   "say": "What does it actually mean to compare ourselves with other people, and where did psychologists first notice it? The idea has a clear starting point. In 1954, an American social psychologist named Leon Festinger published a paper called A Theory of Social Comparison Processes. He was by then a well-known researcher, later famous for cognitive dissonance, and he made a simple but bold claim: human beings have a drive to evaluate their own opinions and abilities.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "n": 1,
+    "title": "What is social comparison?"
+   }
+  },
+  {
+   "say": "Here is the heart of Festinger's argument. Some things can be measured against a clear standard. You can weigh a stone, or time a race, or check whether a bridge will hold. But many of the things we care about most have no such standard. How good a singer am I? Are my views sensible? Am I clever, or funny, or kind? When there is no ruler to hold up, Festinger said, we look at other people instead. They become the ruler. He set out a series of hypotheses, and most later research on comparison grows from them.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "who": "Festinger",
+    "where": "Human Relations, 1954",
+    "what": "Proposed that people evaluate their abilities and opinions by comparing themselves with others when no objective yardstick exists"
+   }
+  },
+  {
+   "say": "It is worth sitting with that image for a moment, a ruler made of people. A ruler made of steel gives the same answer every time. A ruler made of people does not. It depends entirely on which people we happen to hold up. Stand beside a professional singer, and Theo is a beginner. Stand beside someone who has never sung in public, and Theo is a veteran. The ability is the same in both cases. Only the ruler has changed, and so has the feeling.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "A ruler made of people",
+    "sub": "The core idea"
+   }
+  },
+  {
+   "say": "Psychologists later gave the directions names. Comparing ourselves with someone who seems better off, or better at something, is called an upward comparison. Comparing ourselves with someone who seems worse off is called a downward comparison. There is also a sideways kind, with someone much like us. Nothing about these terms is a judgment. They simply describe where the other person sits relative to us. But as we'll see, the direction we look has a great deal to do with how we end up feeling.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "cafe_sunset",
+    "cap": "Two directions",
+    "sub": "Up and down"
+   }
+  },
+  {
+   "say": "How often does this happen in real life, outside a laboratory? In 1992, Ladd Wheeler and Kunitate Miyake asked students to keep a structured diary, which they called the Rochester Social Comparison Record. Whenever a student noticed that they had compared themselves with someone, they noted who it was, what the comparison was about, and how they felt. The students recorded comparisons regularly, about all sorts of things, and the general pattern was that comparing upward tended to leave people feeling worse, while comparing downward tended to leave them feeling better. We should be careful, since diaries rely on memory and on what people choose to notice.",
+   "show": {
+    "type": "study",
+    "sprite": "A10",
+    "bg": "living_room_day",
+    "who": "Wheeler and Miyake",
+    "where": "Journal of Personality and Social Psychology, 1992",
+    "what": "Students kept diaries of everyday comparisons and found that upward comparisons tended to leave them feeling worse, and downward comparisons better"
+   }
+  },
+  {
+   "say": "Many comparisons are probably quicker than a diary can catch. You walk into a room and register, in a second, who is dressed more smartly. You hear a colleague's news and feel a flicker of something, long before you've decided what you think. Researchers who study this describe it as often automatic, a kind of background process that starts before we have chosen to start it. That's one reason it can feel like something that happens to us, rather than something we do.",
+   "show": {
+    "type": "char",
+    "sprite": "A06",
+    "bg": "street_day",
+    "cap": "Mostly unnoticed",
+    "sub": "Quick and automatic"
+   }
+  },
+  {
+   "say": "Before we move on, we might ask what Theo is actually feeling on Thursday evening. Honestly, he is feeling more than one thing, and the research gives us permission to say so. We can be glad for a friend and also stung, in the same minute. Psychologists don't treat this as a contradiction. Warmth and comparison run on different tracks, and both can be switched on by one piece of news. What matters is what we do next.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "title": "What Theo feels on Thursday",
+    "items": [
+     "Gladness for Priya",
+     "A small sinking",
+     "Both at the same time"
+    ]
+   }
+  },
+  {
+   "say": "Here is an empty rehearsal hall. A choir folder rests on a wooden chair, and the evening light is falling across the floor. No one is here to compare with anyone. And yet, as soon as the singers arrive tomorrow and the solos are known, this plain room will become a place where a dozen small measurements are quietly made. Who stands where. Who is asked to sing alone. Who is complimented. Most of it will never be spoken aloud, and all of it will be felt.",
+   "show": {
+    "type": "photo",
+    "file": "lf88_b01_01.jpg",
+    "cap": "A choir folder and loose sheet music on a chair in an empty rehearsal hall"
+   }
+  },
+  {
+   "say": "A word of balance before we go deeper. Festinger's paper is more than seventy years old, and psychology has moved on. Later researchers have argued that his emphasis on accuracy was too narrow, and that people compare for other reasons too, to feel better, to be inspired, to stay on good terms with a group. Some of his hypotheses held up well, and others needed to be rewritten. The big idea, that other people serve as our ruler, has proved remarkably durable. The details have been argued over ever since.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "A word of caution",
+    "sub": "Old theory, living field"
+   }
+  },
+  {
+   "say": "We might put the lesson of Festinger's paper in a sentence. We are rarely alone when we judge ourselves, because other people are always standing, unseen, behind the judgment. That is not a flaw in the mind. It's closer to a design feature of a social animal, which has always lived in groups, and has always needed to know where it stands. The trouble begins only when the ruler is badly chosen, or held up too often.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "text": "A sentence worth keeping",
+    "by": "We are never quite alone when we judge ourselves"
+   }
+  },
+  {
+   "say": "So that is the starting point. Comparison is a standard human habit, described carefully in 1954, and it comes in two main directions, up and down. But a deeper question remains. Why does the mind need a ruler made of people at all? Why not simply decide how good we are, and be done with it? To answer that, we need to go back to a strange experiment from the late 1950s, in which women waited anxiously in a room for an electric shock that never came.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "rooftop_dusk",
+    "cap": "Where we are going",
+    "sub": "The next question"
+   }
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "id": "lf88_b08",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "There is a line in Thursday's email that Theo has been avoiding. Near the bottom, the choir leader writes that Theo will be the cover for the solo, ready to step in if Priya is ill. It's meant as a compliment, and he knows it. And yet he finds that he'd have preferred not to be on the list at all. Being second, close to the prize and not quite holding it, seems to hurt more than being nowhere near. It sounds irrational. Is it?",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "cap": "A detail in the email",
+    "sub": "Theo as the understudy"
+   }
+  },
+  {
+   "say": "Why would someone who came second feel worse than someone who came third? On paper it makes no sense, since second is better. But in 1995, three psychologists at Cornell University, Victoria Medvec, Scott Madey and Thomas Gilovich, published a study that suggested that, at the Olympic Games, it can happen. Their paper has one of the most memorable titles in the field, When Less Is More: Counterfactual Thinking and Satisfaction Among Olympic Medalists.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "n": 8,
+    "title": "Why is third place sometimes happier than second?"
+   }
+  },
+  {
+   "say": "The idea behind it is a kind of comparison that doesn't involve another person at all. It involves an imagined version of ourselves. Psychologists call it counterfactual thinking, which means imagining how things might have turned out differently. Silver medallists, the authors argued, tend to compare themselves with the gold medallist, and think, I almost won. Bronze medallists are more likely to compare themselves with those who got no medal, and think, at least I'm on the podium.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "The idea behind it",
+    "sub": "What might have been"
+   }
+  },
+  {
+   "say": "Here is what they did. They collected video of athletes from the 1992 Summer Olympics in Barcelona, at the moment the result was known, and then, later, on the podium. Then they asked people who didn't know who had won which medal to rate how happy each athlete looked, on a scale from agony to ecstasy. On average, the bronze medallists were rated as happier than the silver medallists, both at the moment the result was known, and on the podium. The difference wasn't tiny, and it caught the public imagination.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "who": "Medvec, Madey and Gilovich",
+    "where": "Journal of Personality and Social Psychology, 1995",
+    "what": "Judges rated athletes' videotaped expressions and found bronze medallists looked happier than silver medallists at the 1992 Olympics"
+   }
+  },
+  {
+   "say": "Let me give it as a list, because the details matter. The judges rated bronze medallists as looking happier than silver ones. The difference showed up straight after the event, and also on the podium. And when the researchers looked at interviews given by the athletes, they found that the silver medallists talked more about what they had missed, in the spirit of almost, while the bronze medallists talked more about what they had gained, in the spirit of at least.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "title": "What the judges found",
+    "items": [
+     "Bronze medallists were rated happier than silver",
+     "The pattern appeared right after the event",
+     "It also appeared on the podium",
+     "Interviews showed different thoughts",
+     "At least versus almost"
+    ]
+   }
+  },
+  {
+   "say": "We should be fair about the limits. The sample was small, a few dozen athletes at each stage. The judges were looking at facial expressions, which are an imperfect guide to feelings. And the athletes differed in many ways other than their medal. It is also true that being on the podium at all is a remarkable thing, and the silver medallists were by no means unhappy people. The finding is about a relative difference in how happy they looked, not a claim that silver feels bad.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "cap": "What the study can and cannot show",
+    "sub": "A fair caution"
+   }
+  },
+  {
+   "say": "Has it held up? The honest answer is partly. Later researchers who studied spontaneous expressions at other Olympic Games, including David Matsumoto and Bob Willingham in a 2006 paper on judo at the Athens Games, found support for the pattern at the moment a contest ended, but less consistent support on the podium. Other work has found that the effect depends on the sport, the culture and how happiness is measured. So it's best treated as an influential and plausible idea, with some good support, but not a law.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "attic_rain",
+    "cap": "Has it been repeated?",
+    "sub": "A partly-supported finding"
+   }
+  },
+  {
+   "say": "Three empty steps of different heights, like a small podium. There's nobody on them, and so they have no feelings at all. And yet the research is really about these steps, and about how we look at them. Look up from the third step, and you see the second one, which is close, and which doesn't feel like anything you've lost. Look up from the second step, and you see the first, which is so close that it looks like something you've lost. Distance changes the feeling.",
+   "show": {
+    "type": "photo",
+    "file": "lf88_b08_01.jpg",
+    "cap": "Three empty wooden steps of different heights arranged like a small podium"
+   }
+  },
+  {
+   "say": "A related experiment makes the idea more general. In 1997, Medvec and Kenneth Savitsky studied what they called categorical cutoff points. Their experiments suggested that when a result lands very close to a boundary, such as a grade cutoff or a podium place, people find it easy to imagine landing on the other side, and the feeling of the result follows that imagining, as much as it follows the result. The lines we draw change the stories we tell about what almost happened, and the stories change the feelings.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "who": "Medvec and Savitsky",
+    "where": "Personality and Social Psychology Bulletin, 1997",
+    "what": "Where a result fell relative to a category boundary changed how satisfied people felt, because of what they imagined might have happened"
+   }
+  },
+  {
+   "say": "The wider idea here comes from a body of research on counterfactuals, reviewed by Neal Roese in 1997 in Psychological Bulletin. A counterfactual that imagines a better outcome, if only I had done this, is called upward. One that imagines a worse outcome, at least it wasn't that, is called downward. Upward counterfactuals can sting, but they can also teach us what to do differently, and some research suggests that they motivate improvement. Downward ones soothe, but may leave us unmotivated.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "street_day",
+    "cap": "The wider idea",
+    "sub": "Comparing with what might have been"
+   }
+  },
+  {
+   "say": "It helps to see that the mind keeps two rooms for this. In one room is a picture of what other people have. In the other is a picture of what might have been. We walk between them all day, often without noticing, and the feelings come from both. Theo's sinking feeling on Thursday had a first room part, which was Priya's success. But it also had a second room part, which was the second place he'd been given, and how close it seemed.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cabin_fireplace",
+    "cap": "Applying it gently",
+    "sub": "Two rooms in the mind"
+   }
+  },
+  {
+   "say": "A reframe is available here, and it is not a trick. Being second is not the same as having lost. Being the cover for a solo means that a person who knows his voice thinks he can carry it. If the silver medallist's mind goes to almost, there is another sentence just as true, and just as available. I was close enough to be in the conversation. Which comparison we make is, at least a little, a choice.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "text": "A reframe",
+    "by": "Being second is not the same as having lost"
+   }
+  },
+  {
+   "say": "We've now seen how groups and imagination shape comparison. But there is another, quieter way in which the world arranges our feelings, and that is through rank. How much do we care about our position, when we compare ourselves, compared with our actual level? It turns out that this question has a long history, beginning with soldiers during the Second World War.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "cap": "Ahead",
+    "sub": "Rank, not just score"
+   }
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "id": "lf88_b09",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "In the afternoon, Theo thinks about the way the choir is arranged. The tenors stand in two rows, with the strongest voices at the back, in the middle, where the sound is steadiest. Nobody has ever said who is where, and nobody needs to. Theo knows exactly where he stands. He's on the left of the front row. He has always known, and he realises that it has coloured his feelings about the whole group for a year, without a word being spoken.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "Sunday afternoon",
+    "sub": "Where he sits"
+   }
+  },
+  {
+   "say": "If two people have exactly the same ability, but one is near the top of their group and the other near the bottom, will they feel the same about themselves? The research suggests not. It suggests that our position in the group, our rank, may shape our feelings and even our later behaviour more than our absolute level does. And one of the earliest and most surprising findings comes from the Second World War.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "n": 9,
+    "title": "Does our rank matter more than our level?"
+   }
+  },
+  {
+   "say": "During the war, a team of American social scientists led by Samuel Stouffer surveyed hundreds of thousands of soldiers. In one finding, they compared two branches of the Army. In the Air Corps, promotions were fast, and in the Military Police, they were slow. You might expect the Air Corps men to be happier about their chances. Yet they were, on average, more dissatisfied with how promotion worked. The authors suggested that soldiers judged their own luck by looking at the people around them.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "who": "Stouffer and colleagues",
+    "where": "The American Soldier, 1949",
+    "what": "Surveys of United States soldiers found that those in a unit with fast promotion were often more dissatisfied with their promotion chances than those in a unit with slow promotion"
+   }
+  },
+  {
+   "say": "The explanation that grew from this was called relative deprivation, a term developed by Stouffer's team and later by the British sociologist Walter Runciman. It means feeling that you have less than you should, not because of some absolute standard, but because of what the people around you have. In the Air Corps, many men were being promoted, and so each man who was not promoted felt it sharply. In the Military Police, almost nobody was promoted, and so staying where you were felt normal.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "The idea of relative deprivation",
+    "sub": "Feeling short of the standard"
+   }
+  },
+  {
+   "say": "We should be careful with this study. It was a set of surveys from the 1940s, and the interpretations have been debated for decades. Some critics have argued that the differences in dissatisfaction can be explained in other ways, such as differences between the kinds of men in each branch. But the idea of relative deprivation has been tested in many later studies, and a large review in 2012 by Heather Smith and colleagues, in Personality and Social Psychology Review, found that feelings of relative deprivation were linked to worse well-being and health, across many groups.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "street_day",
+    "cap": "A caution",
+    "sub": "Old surveys, careful reading"
+   }
+  },
+  {
+   "say": "The researchers distinguish two forms. The first, sometimes called egoistic, is about feeling short compared with other individuals. The second, sometimes called fraternal, is about feeling that our whole group is falling behind another group. Both depend on who we compare ourselves with, and both can exist even when nothing important is objectively lacking. A person may have everything they need and still feel poor, if the room they've chosen to stand in is full of people who have more.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "title": "Two kinds of relative deprivation",
+    "items": [
+     "Feeling short compared with other individuals",
+     "Feeling that our whole group is short compared with another group",
+     "Both depend on who the comparison is with",
+     "Both can exist when nothing is objectively lacking"
+    ]
+   }
+  },
+  {
+   "say": "A more recent study shows rank in action. In 2020, Richard Murphy and Felix Weinhardt analysed records of a very large group of English schoolchildren. They looked at pupils who had the same test results at the end of primary school, but who had ranked differently within their own class, because some classes were stronger than others. The pupils who had ranked higher in their primary class went on to do better in secondary school tests, even after the researchers accounted for how well they had scored. The authors suggested that a boost to confidence may be part of the explanation.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "who": "Murphy and Weinhardt",
+    "where": "Review of Economic Studies, 2020",
+    "what": "Using records of English schoolchildren, found that pupils with the same test score did better later if they had ranked higher in their primary school class"
+   }
+  },
+  {
+   "say": "A row of coat pegs in a hallway. They stand in a line, in an order that nobody decided, and everybody knows. Rank works like this much of the time. It sits quietly in the background, in the order of a row, a list, a table of results. And yet it tells each of us, many times a day, where we stand. The research on rank suggests that this silent information may do more to shape our confidence than any amount of praise or criticism. We take it in, and it becomes part of who we think we are.",
+   "show": {
+    "type": "photo",
+    "file": "lf88_b09_01.jpg",
+    "cap": "A row of old wooden pegs on a wall, each holding a worn coat"
+   }
+  },
+  {
+   "say": "We should say what this cannot show. The English study is not an experiment, because the children were not randomly placed into classes. The researchers used careful statistical methods to deal with this, but such methods have limits, and other explanations are possible. Other studies have found rank effects in other settings, and some have not, and the size of the effect is probably modest. It's a strong hint that rank matters, not a proof that it is the biggest influence on how any single child turns out.",
+   "show": {
+    "type": "char",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "cap": "What it cannot show",
+    "sub": "A fair limit"
+   }
+  },
+  {
+   "say": "What the studies together suggest is that most of us carry around an invisible ladder, with a rung for ourselves. We don't usually think about it. But we feel it, when we walk into a room, or when we read a list, or when the results come out. And the position on the ladder seems to matter, not just because of the actual advantages that come with it, but because of what it tells us about who we are. A middling rung in a very strong group can feel like failure, whatever the facts.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cabin_fireplace",
+    "cap": "The invisible ladder",
+    "sub": "Where it stands in the mind"
+   }
+  },
+  {
+   "say": "Stouffer's soldiers may have taught us one lesson more than any other. We feel our luck by looking sideways, more than by looking at what we have. A person can be better off than they have ever been, and still feel behind, if the people beside them have moved faster. And a person can be in a modest place, and feel content, if the people beside them are standing still. It isn't logical. But it is human, and it's worth knowing.",
+   "show": {
+    "type": "quote",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "text": "A thought from Stouffer's soldiers",
+    "by": "We feel our luck by looking sideways"
+   }
+  },
+  {
+   "say": "Theo looks again at his place in the front row, left. He realises that the arrangement was probably decided on practical grounds. He's on the left because his voice blends well with the baritones next to him. The choir leader has said as much, in passing, months ago. But he took the position as a rank, and the rank as a verdict, and then carried it for a year. It's a small, human mistake, and a very useful one to notice.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "Theo's row",
+    "sub": "A little unfair"
+   }
+  },
+  {
+   "say": "So far in this video, most of the comparisons have left us feeling smaller. But the strange thing is that most of us, on most days, don't feel small at all. Most of us, if we're asked, think we're slightly above average at nearly everything. How can that be, if comparison is such a source of sting? That is the next puzzle, and it may be one of the funniest in psychology.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "cap": "Looking closer",
+    "sub": "The thought that we are above the middle"
+   }
+  }
+ ]
+}

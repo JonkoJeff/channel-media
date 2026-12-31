@@ -1,0 +1,156 @@
+{
+ "id": "lf89_b02",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "The silence at the wedding doesn't last forever. After what feels like a minute, and is probably four seconds, the groom laughs, loudly and kindly, and starts to clap. A few people join in. Callum raises his glass, says something about the happy couple, and sits down, and the room slowly remembers how to breathe. But Mara is still sitting very straight, with warm cheeks and a tight chest. She is a little puzzled by herself. She has given plenty of speeches of her own, and has been embarrassed for real, in her own life. Is this the same thing, or something else?",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "cap": "Still at table six",
+    "sub": "The silence breaks"
+   }
+  },
+  {
+   "say": "Is feeling embarrassed for somebody else the same feeling as being embarrassed ourselves, or only a cousin of it? Psychologists have been asking that question for a long time, and the answer turns out to be both. To see why, we first need to be clear about the ordinary kind, the first-person kind. This is the embarrassment we feel when we ourselves trip, or forget a name, or say something that comes out wrong. It tends to come quickly, and it tends to come with a very recognisable group of signs.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "n": 2,
+    "title": "Is it the same feeling when it happens to someone else?"
+   }
+  },
+  {
+   "say": "Think of the last time you were embarrassed yourself. Perhaps you called a teacher mum, or waved at someone who was waving at the person behind you. There is a sudden jolt, a sense of having been seen at the wrong moment. Your face grows hot, your eyes drop, and you may laugh, or smile awkwardly, or both. Researchers who study this usually treat embarrassment as a social emotion. It needs an audience, real or imagined, and it comes when our picture of ourselves in front of others is suddenly knocked out of shape.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "The first-person kind",
+    "sub": "When it's our own slip"
+   }
+  },
+  {
+   "say": "Here is where the story really begins. In 1987, a psychologist named Rowland Miller published a paper with the title Empathic Embarrassment. He wanted to know whether people could be embarrassed by an event that happened to someone else, and whether that reaction depended on who the other person was, and on who was watching. In his studies, people watched another person being placed in an awkward social situation, and then reported how they felt. Many of them reported real embarrassment on that person's behalf, and the strength of it varied with how the situation was set up, and with the person doing the watching.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "who": "Miller",
+    "where": "Journal of Personality and Social Psychology, 1987",
+    "what": "Showed that people who only watched someone else in an awkward spot could feel embarrassed too, which he called empathic embarrassment"
+   }
+  },
+  {
+   "say": "We should say plainly what a study like this can and cannot tell us. It was done with students, in a laboratory, in the 1980s, and the main evidence is what people said about their own feelings, which is a useful but slippery measure. It doesn't prove that the feeling is identical to the first-person kind, only that something recognisably similar can happen to an observer. And since then, other researchers using different methods have reported broadly similar patterns, which is reassuring. But no single paper settles it, and we'll be careful with the details as we go.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "street_day",
+    "cap": "What Miller cannot show",
+    "sub": "Honest limits"
+   }
+  },
+  {
+   "say": "Let's try to put the feeling into pieces, as Mara might if she had a notebook. There is first a flinch, a small tightening of the body, as though we were bracing for a blow that never lands. There is a rush of warmth, often in the face and the neck. There is an urge to look away, down at a plate, up at the ceiling, anywhere that isn't the person in trouble. And often there's a wish to disappear, to be somewhere else, as though the awkwardness might spread to us if we stayed near it.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "title": "What the feeling is made of",
+    "items": [
+     "A flinch",
+     "A rush of heat",
+     "An urge to look away",
+     "A wish to disappear"
+    ]
+   }
+  },
+  {
+   "say": "The flinch deserves a moment of its own. It happens so fast that it feels almost like a reflex. A person on a stage loses their place, and before we have thought anything, our body has already done something. We might draw in our breath, or press our lips together, or curl our toes inside our shoes. Nobody has taught us to do this. It seems to be part of how a social animal reacts to a sudden threat to someone's standing, even when that someone is a stranger on a screen and the threat is only a joke gone wrong.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "living_room_day",
+    "cap": "The flinch",
+    "sub": "Bracing for a blow"
+   }
+  },
+  {
+   "say": "Here is a quiet table, and a cup of tea beside a folded napkin. It's the sort of place where, if you've ever watched a stranger spill a whole tray of drinks, you might have felt the same flinch. Notice how a perfectly ordinary scene can hold a small drama. A cup is knocked, a room goes still, and every person nearby feels something, though only one of them is wet. It is the shared nature of that feeling that makes it so interesting to research, and so hard to explain by looking at one mind alone.",
+   "show": {
+    "type": "photo",
+    "file": "lf89_b02_01.jpg",
+    "cap": "A cup of tea and a folded napkin on a small cafe table"
+   }
+  },
+  {
+   "say": "Then there is the heat, and the urge to look away. These two are the most familiar signs of embarrassment, so familiar that we use them in everyday speech. We say that someone went red, or that we couldn't look. Looking away is interesting, because it's a double move. It spares us the sight of what is awkward, and it also signals to everyone nearby that we are not judging. We'll come back to what these signals might be for, because some researchers think they are less like accidents and more like a language.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "cap": "Heat and the eyes",
+    "sub": "Looking away"
+   }
+  },
+  {
+   "say": "One way of stating Miller's insight is this. Watching someone else's awkward moment can sting in a way that feels surprisingly close to living it. We don't always notice this, because we tend to think of embarrassment as a private matter, a thing that happens to a person and stays with them. The evidence suggests it's much more public than that. It can travel across a room, from a person who slipped to people who only saw, and it can arrive in them with hardly any delay at all.",
+   "show": {
+    "type": "quote",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "text": "A line to hold",
+    "by": "Watching can hurt almost like doing"
+   }
+  },
+  {
+   "say": "It helps to separate embarrassment from its heavier relative, shame. Researchers such as Rowland Miller and June Tangney, who compared the two in a paper published in 1994, described embarrassment as typically lighter, more public, and often tied to a sudden slip in how we come across, while shame tends to be heavier, more private, and more tied to a feeling that something is wrong with us as a person. As far as we know, those differences are tendencies, not strict rules. Mara's feeling at the wedding is light embarrassment for another person, not a deep shame about herself.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cabin_fireplace",
+    "cap": "A cousin, not a twin",
+    "sub": "Embarrassment and shame"
+   }
+  },
+  {
+   "say": "There are some differences worth noticing between the two. When the slip is our own, we usually have something to do. We can explain, apologise, or laugh it off. When the slip belongs to someone else, we have nothing to do at all. We simply have to sit through it, which some people say makes it harder. And in both cases, the body seems to react first, and the story arrives afterwards. That ordering matters, because it suggests that the feeling isn't a conclusion we reach by reasoning. It's more like a wave that arrives, and that we then try to make sense of.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "title": "Own slip, or someone else's",
+    "items": [
+     "Our own slip: we can explain, apologise or laugh",
+     "Someone else's slip: we can only watch",
+     "In both: the body reacts first"
+    ]
+   }
+  },
+  {
+   "say": "Mara, for her part, has no wish to analyse any of this. She wants a glass of water, and some air. But she does notice, as she stands up and walks toward the garden doors, that the warmth in her face is real. It is not an idea. She puts her hand to her cheek and finds it warm, as though she herself had told the joke. She wonders whether anyone could see it, and whether the person next to her feels the same. It's a good question, and it has an actual answer, because somebody has measured it.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "cap": "Mara, thinking",
+    "sub": "Not so different"
+   }
+  },
+  {
+   "say": "So, where are we? Embarrassment for someone else seems to be real, and it seems to have at least some of the same ingredients as the first-person kind, a flinch, a wish to look away, and a sense of heat. But a sceptic might say that all of this is just people telling a researcher what they think they felt. Is there any way to check the body itself, to find out whether the warmth in Mara's cheek is real or only a figure of speech? As it happens, there is, and it involves a small sensor and some very patient volunteers.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "cap": "A question about the body",
+    "sub": "Does the cheek really warm?"
+   }
+  }
+ ]
+}

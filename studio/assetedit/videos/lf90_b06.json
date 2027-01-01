@@ -1,0 +1,144 @@
+{
+ "id": "lf90_b06",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "We have met the feeling, and we have met the wrong word that so often stands in the doorway. Now let's ask a question that feels almost unfair to ask of a little everyday annoyance. While the word is stuck, what is happening inside the head? The short answer is that scientists have looked, with some ingenuity, and the picture they have drawn is both more modest and more interesting than you might expect.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "n": 6,
+    "title": "What is the brain doing during the almost?"
+   }
+  },
+  {
+   "say": "Late in the afternoon, Ilse goes to the back of the shop and puts the kettle on. The customers have gone for a while, the harbour light is turning amber, and the name of the lighthouse author is still nowhere to be found. She leans against the counter and listens to the kettle begin its small noise. It is a good moment to wonder, as she does, what her own head is actually doing while it searches. Somewhere behind her forehead, there is a bit of activity that feels like a shrug, a frown, and an itch, all at once.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cabin_fireplace",
+    "cap": "Kettle time",
+    "sub": "A pause at the back of the shop"
+   }
+  },
+  {
+   "say": "It is worth appreciating how hard it is to study this. A tip of the tongue state comes when it likes, and leaves when it likes, and lasts perhaps a few seconds, or a minute, or far longer. You cannot schedule it. Brain scanners, meanwhile, are expensive, noisy, and need people to lie still. So the researchers who wanted to look at the brain in this state faced a genuine puzzle. They needed a way to make the feeling appear in a scanner, on cue, many times over, and then compare it with the moments when people simply knew, or simply did not.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "living_room_day",
+    "cap": "A hard thing to watch",
+    "sub": "Catching a fleeting state"
+   }
+  },
+  {
+   "say": "The team that did this most famously was Anat Maril, Anthony Wagner and Daniel Schacter, and they published their work in the journal Neuron in 2001. They used a method called event-related functional magnetic resonance imaging, or fMRI, which follows changes in blood flow in the brain over short moments. People lay in the scanner and answered general knowledge questions. For each question they could say that they knew the answer, that they did not know it, or that the answer was on the tip of their tongue. As far as the published record shows, the tip of the tongue moments were linked with more activity in a region called the anterior cingulate, and in parts of the right prefrontal cortex.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "who": "Maril, Wagner and Schacter",
+    "where": "Neuron, 2001",
+    "what": "When people were on the tip of the tongue, activity rose in the anterior cingulate and in the right prefrontal cortex"
+   }
+  },
+  {
+   "say": "The design is neat in a very plain way. Three kinds of answer, and the scanner recording what happened in each. Comparing the tip of the tongue moments with the times when people simply did not know helped the researchers to ask whether the feeling has a signature of its own. That matters, because a feeling of almost knowing is not quite the same thing as knowing, and not quite the same thing as blankness. It is a state in between, and the experiment gave that in between its own column in the data.",
+   "show": {
+    "type": "stat",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "title": "The three kinds of answer",
+    "big": "3",
+    "label": "possible responses for every question: know, do not know, or the tip of the tongue"
+   }
+  },
+  {
+   "say": "What might those two regions be doing? Here the authors offered an interpretation, and it is worth being clear that it is an interpretation. The anterior cingulate is often linked with noticing conflict, for instance when two possible responses compete, or when something is going wrong and needs attention. The right prefrontal cortex has been linked with checking and evaluating what has been retrieved. Put together, the suggestion was that the tip of the tongue state looks a bit like the brain monitoring a problem. It senses that a word is almost there, checks the candidates that arrive, and flags a mismatch.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "What those regions do",
+    "sub": "Conflict and monitoring"
+   }
+  },
+  {
+   "say": "A plain reading might go like this. A system that watches for conflict seems to switch on. A checking system seems to weigh each candidate that turns up, the right one and the wrong one alike. And the state is not simple emptiness, because the brain is busy. But the scan cannot tell us how it feels from the inside, and it cannot tell us why a particular word failed. It can only say that, on average, in these people, in this task, some regions were more active than others.",
+   "show": {
+    "type": "list",
+    "sprite": "A16",
+    "bg": "street_day",
+    "title": "A plain reading of the scan",
+    "items": [
+     "A conflict monitor seems to switch on",
+     "A checking system seems to weigh the candidates",
+     "The state is not simply blankness",
+     "The scan does not tell us how it feels"
+    ]
+   }
+  },
+  {
+   "say": "A kettle is a fair picture of the mind at this moment. Nothing visible happens for a while, and then there is a small sound, and a wisp of steam, and a sense that something is building. You cannot see the water at all. You can only infer from the noise that it is working. Brain imaging is a little like that. It shows us the steam. It does not let us see the individual drops, and it certainly does not tell us what the water was thinking.",
+   "show": {
+    "type": "photo",
+    "file": "lf90_b06_01.jpg",
+    "cap": "A kettle beginning to steam in the back room"
+   }
+  },
+  {
+   "say": "Maril's group was not the only one to look. A Japanese team also reported in 2001 on a brain imaging study of the tip of the tongue state, and they too saw activity in frontal regions during the state. The exact details differ between the two studies, and the regions they highlight are not identical. That is normal. Different people, different questions, different scanners. What is reassuring is that the frontal regions keep appearing, which suggests that the finding is more than a fluke of one laboratory.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "A second team",
+    "sub": "Other researchers looked too"
+   }
+  },
+  {
+   "say": "There is a rule worth keeping in mind whenever a brain image appears in the news. A scan shows where blood flow changed, in a particular group of people, doing a particular task. It does not, by itself, show what anyone felt, or why. That does not make the work useless at all. It means that we should treat it as one clue among several, and be a little suspicious of any headline that says a scientist has found the tip of the tongue spot in the brain.",
+   "show": {
+    "type": "quote",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "text": "A line worth keeping",
+    "by": "A scan shows where, not why"
+   }
+  },
+  {
+   "say": "There are some honest limits to mention. Brain imaging studies from that period often had small numbers of volunteers, usually young adults, often students. The tip of the tongue moments were also not very many in each person, because people do not get stuck on demand. These are good reasons to hold the findings loosely. They suggest a pattern that fits the behavioural studies well. They do not prove that the same thing happens in every mind, every time, at every age.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "who": "Limits of early imaging",
+    "where": "Small samples, 2001",
+    "what": "Studies of this kind often had only a small number of volunteers, and the results may not hold for everyone"
+   }
+  },
+  {
+   "say": "The kettle clicks off. Ilse pours the water, and watches the tea leaves turn the cup a pale gold. She does not find the name. But something in her softens, because she has just remembered that her own mind is doing precisely what the research describes, monitoring, checking, flagging a mismatch. It is, in a way, a sign of a careful mind at work, and not of a tired one. She carries the cup back into the shop, and sits for a moment at the desk beside the window.",
+   "show": {
+    "type": "char",
+    "sprite": "A18",
+    "bg": "autumn_overlook",
+    "cap": "Ilse and the kettle",
+    "sub": "A brief moment of calm"
+   }
+  },
+  {
+   "say": "Here is where the story turns to something many of us know too well. If the brain has this careful monitoring system, why does it so often fail on a name? Why is it the name of the actor, or the neighbour, or the author of a book, that slips away, rather than the word for a chair or a kettle? There is a good deal of research on exactly that question, and the answer has something to do with what a name actually is.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "cap": "What comes next",
+    "sub": "Why names are the hardest"
+   }
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "id": "lf90_b04",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Does the mind keep a word's meaning and its sound in the same place, or in separate places that have to be connected each time we speak? It seems like a technical question, but it explains a lot. If meaning and sound live apart, then it becomes easy to imagine a word that is half found, with the meaning in your hand and the sound still out of reach. That is exactly what the tip of the tongue feels like, and it is why some researchers think the feeling is a window onto how speech is put together.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A03",
+    "bg": "autumn_overlook",
+    "n": 4,
+    "title": "Does the mind store meaning and sound separately?"
+   }
+  },
+  {
+   "say": "After her tea, Ilse puts on her coat and walks down to the harbour, as she often does when something is bothering her. The boats are knocking gently against their ropes, and the light is going blue. She is not thinking about the lighthouse author, or she is trying not to. And then, because she cannot help it, she starts to list what she does know. The novel is about a keeper and a long winter. The author is a woman. The name is short. There is a sound, somewhere, that is nearly there. She knows so much, and yet the last small piece is missing.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "cap": "After tea",
+    "sub": "A walk by the harbour"
+   }
+  },
+  {
+   "say": "This list is a useful way to see the puzzle. On one side, there is meaning: the plot, the cover, the fact that the author is a woman. On the other side is sound: the actual sequence of speech sounds that makes up the name. Ilse has plenty of the first, and only a hazy trace of the second. It is as if the part of her mind that knows what the name refers to is working well, and the part that knows how to say it has misplaced its keys.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "title": "What Ilse knows, and what she does not",
+    "items": [
+     "The story of the book",
+     "The grey cover",
+     "That the author is a woman",
+     "Roughly how the name feels",
+     "The actual sounds of the name"
+    ]
+   }
+  },
+  {
+   "say": "The Dutch psychologist Willem Levelt set out a picture of speaking in a book called Speaking, published in 1989. His idea, put very simply, is that finding a word takes two steps. First you choose an entry that holds the word's meaning and its grammar, which he called a lemma. Only then do you fetch the sounds that go with it, the word form. Ordinarily the two steps happen so fast that we never notice the join. The tip of the tongue, on this view, is what it feels like when the first step works and the second one stalls.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "who": "Levelt",
+    "where": "Speaking: From Intention to Articulation, MIT Press, 1989",
+    "what": "Proposed that finding a word happens in two steps, choosing the meaning-and-grammar entry, then the sounds"
+   }
+  },
+  {
+   "say": "A decade later, in 1999, Levelt worked with Ardi Roelofs and Antje Meyer on a detailed version of the idea, published in the journal Behavioral and Brain Sciences. They described a series of stages from the thought you want to express, through the lemma, to the word form, and all the way to the movements of the mouth. It is a model, which means it is a way of organising the evidence, not a photograph of the brain. Other researchers disagree with parts of it, and we'll come to that. But it gives us a very clear way to talk about what Ilse is missing.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "living_room_day",
+    "who": "Levelt, Roelofs and Meyer",
+    "where": "Behavioral and Brain Sciences, 1999",
+    "what": "Laid out a detailed, testable version of the two-stage account of word production"
+   }
+  },
+  {
+   "say": "The harbour is a good place to think about stages. Boats come in, they are tied up, and only then are they unloaded. Each step depends on the one before it, and a delay at the quay does not mean that the boat was lost at sea. In a similar way, Levelt's picture says that a word can be fully chosen, with its meaning settled, and still be waiting at the mooring, not yet unloaded into sound. Ilse is standing at the quay of her own mind, watching the boat she knows is there, and unable to hear it.",
+   "show": {
+    "type": "photo",
+    "file": "lf90_b04_01.jpg",
+    "cap": "A harbour wall at dusk with moored fishing boats"
+   }
+  },
+  {
+   "say": "If the two-stage picture is right, it suggests a test. Suppose the grammar of a word belongs to the first stage, along with the meaning. Then a person who is stuck on the sounds should still be able to tell you the word's grammatical features. In English, that is hard to test, because our nouns have very little grammar of that kind. But in Italian, every noun has a gender, either masculine or feminine, as in il tavolo, the table, and la casa, the house. A speaker who is stuck on the sounds of an Italian noun might still know its gender. The idea was put to the test.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "autumn_overlook",
+    "cap": "A test for the idea",
+    "sub": "If meaning comes first"
+   }
+  },
+  {
+   "say": "In 1997, Gabriella Vigliocco, Tiziana Antonini and Merrill Garrett published a study in Psychological Science. Italian speakers were given definitions of nouns, and when they were stuck on a word, they were asked whether they could say its gender. As far as the published record shows, people did this well above chance, even though they could not say the word. That fits the two-stage picture nicely. The meaning and the grammar seemed to be available, while the sounds were not, exactly as Levelt's account would predict.",
+   "show": {
+    "type": "study",
+    "sprite": "A03",
+    "bg": "cafe_sunset",
+    "who": "Vigliocco, Antonini and Garrett",
+    "where": "Psychological Science, 1997",
+    "what": "Italian speakers in a tip of the tongue state could often say the gender of the noun they could not produce"
+   }
+  },
+  {
+   "say": "The same year brought a result that pointed the other way. In the science of the mind, it is quite common for two careful teams to study the same question, at about the same time, and find different things. It is not a scandal. It is a sign that the question is hard, and that small differences in method, such as how words are chosen, how people are questioned, and how answers are scored, can change what shows up. Here the two studies also happened to appear in 1997, which makes the contrast rather tidy.",
+   "show": {
+    "type": "stat",
+    "sprite": "A12",
+    "bg": "cafe_sunset",
+    "title": "A crowded year",
+    "big": "1997",
+    "label": "The year two different Italian studies of the tip of the tongue state appeared"
+   }
+  },
+  {
+   "say": "Alfonso Caramazza and Michele Miozzo published their own Italian study in the journal Cognition in 1997. They asked a similar question, and reported a different pattern. Knowing the gender of a word did not seem to go together with knowing parts of its sound, in the way that the two-stage account would expect. They argued that the picture might need to be changed, and that grammar and sound may be more closely linked than a strict two-stage model suggests. We should say plainly that we are describing the general direction of their findings, not every detail.",
+   "show": {
+    "type": "study",
+    "sprite": "A10",
+    "bg": "living_room_day",
+    "who": "Caramazza and Miozzo",
+    "where": "Cognition, 1997",
+    "what": "Italian speakers in a tip of the tongue state did not show the pattern the two-stage account predicts"
+   }
+  },
+  {
+   "say": "That is where the story stands, and it's worth sitting with. Two careful studies, in the same language, in the same year, and two different answers. Some researchers take the first as strong support for separate stages. Others take the second as a reason for caution. And many feel that both may be partly right, and that the truth is a little more tangled than either picture. It's not a failure of science. It's what science looks like while it is still working something out.",
+   "show": {
+    "type": "quote",
+    "sprite": "A15",
+    "bg": "cabin_fireplace",
+    "text": "A line to hold",
+    "by": "Two careful studies, two different answers"
+   }
+  },
+  {
+   "say": "Let's be honest about the limits. These studies rely on people's own reports of a feeling, which can be shaky. They come from one language, with a particular kind of grammar, and the results may not carry over to languages that work differently. Gender might be special, and not typical of the other things we know about words. And a model that fits some data is not thereby proven. What we can say is that the idea of separate stages is a useful way of thinking, and that it remains a live subject of debate.",
+   "show": {
+    "type": "list",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "title": "What these studies cannot show",
+    "items": [
+     "How the brain actually stores words",
+     "Whether the result holds in every language",
+     "Whether gender works like other kinds of knowledge",
+     "Which model is finally correct"
+    ]
+   }
+  },
+  {
+   "say": "Standing by the water, Ilse notices something kind of beautiful. She is not short of knowing. She has the meaning, she has the grammar of the whole thing, she has the story and the face of the book, and she has the outline of a name. The only thing she lacks is the sound, and even that feels like a matter of a little more time, and a little less trying. The boats knock on their ropes. A gull complains. And a wrong name, perfectly formed, arrives uninvited, and sits down in her mind as if it belonged there.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "Back on the quay",
+    "sub": "Half a name"
+   }
+  }
+ ]
+}

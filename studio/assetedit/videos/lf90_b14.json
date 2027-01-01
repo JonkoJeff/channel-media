@@ -1,0 +1,157 @@
+{
+ "id": "lf90_b14",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "Why would a mind be built to do this at all? It's the kind of question that comes to you on a slow walk home, and it's one of the oldest in this whole area. If a word is in there, why doesn't it simply come out when we call? It seems a strange design. But there are some sensible ideas about it, and a fair number of honest gaps. So let's follow Ilse out of the shop, into the evening, and see what the researchers have to say.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "n": 14,
+    "title": "Why would a mind work like this at all?"
+   }
+  },
+  {
+   "say": "Ilse turns the sign to closed, locks the door, and starts the short walk home along the harbour. The boats are knocking gently against the quay, and the lamps are coming on one by one. She knows almost every boat by name, and the people who own them, and she says good evening to three neighbours without a single stumble. And that's the odd thing she notices. All day, her mind has been able to find thousands of words without the smallest effort. It has only failed her once, on a single name. If a mind is so good at this, why does it ever stall?",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "autumn_overlook",
+    "cap": "Ilse on the harbour road",
+    "sub": "Closing time"
+   }
+  },
+  {
+   "say": "Part of the answer may be the sheer size of the job. Estimates of how many words a grown-up knows differ, depending on how you count them, and on who is counting. But they are usually somewhere in the tens of thousands. That's a remarkable library for one head, and we search it in fractions of a second, while we're also deciding what to say next. Every ordinary sentence involves picking a few words out of that crowd, and that's without the meaning of the sentence, the grammar, and the sounds all having to line up as well.",
+   "show": {
+    "type": "stat",
+    "sprite": "A13",
+    "bg": "rooftop_dusk",
+    "title": "What a mind carries around",
+    "big": "Tens of thousands",
+    "label": "Words an adult can understand, in rough terms, though estimates vary a lot"
+   }
+  },
+  {
+   "say": "The psycholinguist Willem Levelt, whose work we met earlier, wrote in his 1989 book Speaking that people talk at a rate of a couple of words each second, and only occasionally slip. I'm giving that as a rough summary, and not an exact quotation. The point he made is that this is an impressive feat of speed and accuracy. Seen that way, a tip-of-the-tongue state looks less like a broken machine, and more like a fast machine that, once in a while, fails to finish a lookup before the sentence needs it.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "A very busy search",
+    "sub": "Fast, and mostly right"
+   }
+  },
+  {
+   "say": "In 2011, Bennett Schwartz and Janet Metcalfe published a review of the research on tip-of-the-tongue states in the journal Memory and Cognition. Pulling many studies together, they described a fairly consistent picture. The states happen to most people, they happen every so often, and they tend to cluster around words we use less often, and around names of people and places. It's a review, so it reports what earlier experiments found, and it's best read as a summary of the field, not a single new result.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "who": "Schwartz and Metcalfe",
+    "where": "Memory and Cognition, 2011",
+    "what": "Reviewed the research and reported that tip-of-the-tongue states are most often about rarer words and proper names"
+   }
+  },
+  {
+   "say": "Here's the idea as a simple sketch, and again it's an outline and not a measurement. On the left are words we use all the time, like water, or Tuesday, or tea. They are ready and waiting, and almost never stall. As we move to the right, the words grow rarer, and the chance of a stall tends to go up. This fits a well-known finding in psycholinguistics, that common words are found faster than uncommon ones. I'm fairly sure an early example is the naming study by Oldfield and Wingfield in 1965, though I'd treat the details loosely.",
+   "show": {
+    "type": "curve",
+    "sprite": "A13",
+    "bg": "cafe_sunset",
+    "title": "Why rare words stall, as a sketch",
+    "x": "how rarely we use the word",
+    "y": "how likely it is to stall",
+    "peak": 0.85,
+    "label": "rarer words tend to stall more often"
+   }
+  },
+  {
+   "say": "A harbour in the last of the light. The boats nearest the quay are used every day, and their names are as familiar as anything. Out at the end of the row is one that hasn't moved for years, with the paint a little faded, and its name is harder to read. That's a fair picture of how a word feels when we use it a lot, and how it feels when we don't. The ones we keep in motion are easy to find, and the ones we leave still are harder.",
+   "show": {
+    "type": "photo",
+    "file": "lf90_b14_01.jpg",
+    "cap": "Small boats moored in a quiet harbour at dusk"
+   }
+  },
+  {
+   "say": "Those are the main ideas, and they are not rivals. They can all be true together. A large vocabulary is a fine thing to have, and a large search is bound to miss now and again. Rarely used words have weaker links, because each use tends to strengthen a path. Names have few hooks to hang on to. And the feeling, at the end of the list, is a more interesting suggestion. It's the one that says the stall might not be only a cost.",
+   "show": {
+    "type": "list",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "title": "Some ideas about the why",
+    "items": [
+     "A huge vocabulary makes a hard search",
+     "Rare words get less practice",
+     "Names are often arbitrary labels",
+     "The feeling may tell us to keep looking"
+    ]
+   }
+  },
+  {
+   "say": "Here's that last idea in plain words. Suppose you're asked a question, and you have no idea at all. It would be sensible to stop at once and say so. But suppose you have the tip-of-the-tongue feeling. Then the odds are good that the answer is in there, and it may be worth a few more seconds, or a look at a list, or a ring to a friend. In that reading, the feeling is a gentle nudge to keep going. It may help to decide how to spend our effort, and that's why some researchers treat it as a useful sign, and not only an annoyance.",
+   "show": {
+    "type": "char",
+    "sprite": "A15",
+    "bg": "cabin_fireplace",
+    "cap": "The almost-feeling as a signal",
+    "sub": "A possible use"
+   }
+  },
+  {
+   "say": "At home, Ilse puts the kettle on and stands by the window, where the harbour lights are moving on the water. She thinks about how strange it would be to trade a big vocabulary for a perfect one. A mind that never stalled would probably be a mind that knew far fewer words, and talked in simpler sentences. She decides she would rather keep the tip of the tongue, and the occasional wait, than lose the pleasure of finding exactly the word she wants, nine times in ten, almost before she needs it.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "rooftop_dusk",
+    "cap": "A cost worth paying",
+    "sub": "Ilse's kettle, later"
+   }
+  },
+  {
+   "say": "Alan Brown's 1991 review in Psychological Bulletin, which we've met before, gives us another piece of the picture. He gathered the research then available, and described tip-of-the-tongue states as a common experience in many groups of people, and one that very often ends with the word turning up, either by itself or with a little help. That matches what Ilse knows from her own life. Most of the time, the word does come. The review is now more than thirty years old, so newer work has added to it, but the broad outline has held up well.",
+   "show": {
+    "type": "study",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "who": "Brown",
+    "where": "Psychological Bulletin, 1991",
+    "what": "Reviewed the tip-of-the-tongue research and described the state as common, cross-cultural, and usually resolved in the end"
+   }
+  },
+  {
+   "say": "And now, the honest part. Nobody has shown that the tip-of-the-tongue feeling evolved for any purpose. It could well be a by-product of having a large, flexible way of storing words, with no benefit of its own. The idea that it nudges us to keep searching is sensible, but it's an idea, not a demonstration. We also don't fully know why one word stalls and another doesn't, even when they are equally rare. So, if someone tells you that they know exactly why this happens, it's fair to smile politely, and keep your own counsel.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "What we honestly don't know",
+    "sub": "Gaps in the picture"
+   }
+  },
+  {
+   "say": "It might help to hold it this way. The pause is not a flaw in you. It's what a big, quick, flexible mind sometimes does when it's asked for something it hasn't used in a while. That won't make the next stall any more pleasant, but it may make it a little less worrying. You can treat it the way you would treat a slow lift in a tall building. It is a sign of how many floors there are.",
+   "show": {
+    "type": "quote",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "text": "A mind that is fast and large will sometimes pause",
+    "by": "A gentle reminder"
+   }
+  },
+  {
+   "say": "Ilse sips her tea and notices that her question has moved on. She started by asking why a mind would stall. Now she's wondering what it means for the whole of memory, if words can be almost there like this. Is a memory a thing on a shelf, waiting to be picked up? Or is it something the mind has to build, each time, out of pieces? It's a much larger question, and it's the one that brings us to the next stretch of her day, and ours.",
+   "show": {
+    "type": "char",
+    "sprite": "A13",
+    "bg": "rooftop_dusk",
+    "cap": "A different question",
+    "sub": "What else does it show?"
+   }
+  }
+ ]
+}

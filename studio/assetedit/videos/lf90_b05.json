@@ -1,0 +1,154 @@
+{
+ "id": "lf90_b05",
+ "part": true,
+ "vibe": "calm",
+ "voice": "am_michael",
+ "segments": [
+  {
+   "say": "So far we have been looking at how the right word hides. But anyone who has stood at that doorway knows that the right word is rarely the only visitor. Very often a wrong one turns up instead, confidently, again and again, and will not take a hint. Let's go back to the bookshop, where the morning has begun, and where Ilse is discovering exactly how rude a wrong word can be.",
+   "show": {
+    "type": "chapter",
+    "sprite": "A04",
+    "bg": "conspiracy_board",
+    "n": 5,
+    "title": "Why does the wrong word keep barging in?"
+   }
+  },
+  {
+   "say": "Ilse, our imagined bookseller, is shelving a box of paperbacks near the window, and the lighthouse novel is still on her mind. She knows the author's name is in there somewhere. But every time she reaches for it, a different name steps forward instead. It starts with the same sound. It has about the same length. It even feels like the right sort of name. And she can tell, in that quiet inner way we all can, that it is wrong. She says it under her breath, shakes her head, and tries again. The same name steps forward, as if it had been waiting by the door.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "Ilse at the shelves",
+    "sub": "The wrong name again"
+   }
+  },
+  {
+   "say": "Psychologists have a charming word for this uninvited guest. They sometimes call it an interloper, and the older literature also talks about blockers. The idea is simple. When a word is on the tip of your tongue, your mind often produces some other word instead, one that is related in sound or in meaning, and it may sit so firmly in the way that the real word cannot get past. You are not short of words. You have one too many, and it is the wrong one. Some researchers have suggested that this may be part of why the feeling can last for so long.",
+   "show": {
+    "type": "char",
+    "sprite": "A19",
+    "bg": "cabin_fireplace",
+    "cap": "The interloper",
+    "sub": "A guest nobody invited"
+   }
+  },
+  {
+   "say": "We met Roger Brown and David McNeill in the experiment that created the feeling on purpose, and their paper is also where this story begins. When their students were stuck on a rare word, they were asked to say any words that came to mind. Those words were not random. As far as the published record shows, many of them sounded like the missing word, with a similar beginning, a similar ending, or a similar number of syllables. They also included words that were close in meaning. The researchers noticed that the mind seemed to be reaching in the right neighbourhood, and coming back with the wrong neighbour.",
+   "show": {
+    "type": "study",
+    "sprite": "A15",
+    "bg": "cabin_fireplace",
+    "who": "Brown and McNeill",
+    "where": "Journal of Verbal Learning and Verbal Behavior, 1966",
+    "what": "People in the tip of the tongue state came up with other words that sounded like the missing one"
+   }
+  },
+  {
+   "say": "This is worth pausing on, because it changes how the wrong word feels. If the intruder were random, it would be a kind of noise. But it is not random. It tends to resemble the target. That suggests the mind is not failing blindly. It is searching through words that share some sound or some sense, and the wrong one has simply won the race. It is a little like asking a shop assistant for a book and being handed one with a very similar cover. The error is a clue that the search is working, even while the result is wrong.",
+   "show": {
+    "type": "char",
+    "sprite": "N10",
+    "bg": "rooftop_dusk",
+    "cap": "Not a random miss",
+    "sub": "The neighbour, not the stranger"
+   }
+  },
+  {
+   "say": "A later experiment put this idea to a more direct test. The psychologists Gregory Jones and Sandra Langford, in a paper published in 1987, gave people definitions of uncommon words, much as Brown and McNeill had done. But this time they also supplied a word that sounded like the answer and was not the answer, a deliberate blocker. Reportedly, people who were shown such a word ended up in the tip of the tongue state more often than people who were shown an unrelated word. In other words, handing someone the wrong word with the right sound seemed to make the right word harder to reach.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "cabin_fireplace",
+    "who": "Jones and Langford",
+    "where": "Published in 1987",
+    "what": "Giving people a similar sounding word in place of the answer made the tip of the tongue state more likely"
+   }
+  },
+  {
+   "say": "It helps to keep the findings in proportion. The blocker studies suggest that sound matters a great deal, and that a wrong word sharing the beginning of the right one can crowd it out. There are several ways to explain that, and researchers do not all agree. One idea is that the wrong word has been used more recently, or more often, so it arrives first. But these were laboratory tasks with rare words and students, and real life is messier. We should say that this work points in a direction, and that it does not settle the matter.",
+   "show": {
+    "type": "list",
+    "sprite": "A16",
+    "bg": "street_day",
+    "title": "What the blocker experiments suggest",
+    "items": [
+     "A wrong word with a similar sound can crowd out the right one",
+     "Meaning alone does not seem to do it as clearly",
+     "The blocker may win because it has been said more recently",
+     "The effect does not prove what happens in real life"
+    ]
+   }
+  },
+  {
+   "say": "Picture a shelf in the bookshop with a gap in it, a narrow space between two books where a third used to stand. Now imagine that another book, a little too thick and with a similar spine, has slid sideways to fill the gap. It is not the book you wanted. But it is sitting exactly where the right one belongs, and it is hard to see past it. That is a fair picture of a blocker. It does not delete the right word. It occupies the place where the right word ought to be, and waits there looking plausible.",
+   "show": {
+    "type": "photo",
+    "file": "lf90_b05_01.jpg",
+    "cap": "A bookshelf with a gap between two books"
+   }
+  },
+  {
+   "say": "Ilse puts the paperbacks down and tries something that many of us try. She decides not to think about the wrong name, and then finds that she can think of nothing else. Telling yourself to ignore a word turns out to be an unreliable instruction, and it is a famous one in psychology, though a different story from ours. She goes over the wrong name once more, then its first letter, then the shape of it. And, she notices, she is now more sure than ever that it is not the right name, and more stuck than when she started.",
+   "show": {
+    "type": "char",
+    "sprite": "A03",
+    "bg": "cafe_sunset",
+    "cap": "Ilse tries to think round it",
+    "sub": "A small and stubborn habit"
+   }
+  },
+  {
+   "say": "Some of the best evidence for all this comes from ordinary days, not from laboratories. James Reason and Deborah Lucas, in work reported in 1984, asked people to keep diaries and write down the moments when a word would not come. As far as we know, the diaries contained many cases in which some other word kept pushing in, and the people often felt that it was in the way. Diaries have their own weaknesses, of course. People only record what they notice, and they may remember some moments better than others. But they do show that the intruder is a normal part of everyday life.",
+   "show": {
+    "type": "study",
+    "sprite": "A13",
+    "bg": "attic_rain",
+    "who": "Reason and Lucas",
+    "where": "Diary study, 1984",
+    "what": "People kept notes on everyday memory blocks, and persistent wrong words were a common part of them"
+   }
+  },
+  {
+   "say": "If you want one line from this chapter, it might be this. A wrong word is a sign the search is still alive. It means the mind has found the right neighbourhood, even if it has not found the right door. That is oddly reassuring. You are not blank, and you are not broken. You are working with a close relative of the word you want, and close relatives have a way of announcing themselves first, and loudly.",
+   "show": {
+    "type": "quote",
+    "sprite": "N09",
+    "bg": "bedroom_night",
+    "text": "A line to hold",
+    "by": "A wrong word is a sign the search is still alive"
+   }
+  },
+  {
+   "say": "A little later, a regular customer comes in, and Ilse, half laughing, describes her problem. It begins with the same sound, she says, she knows the first name is wrong, and the right one keeps slipping past. The customer offers a guess, and another, and a third. Each one is wrong, and each one makes Ilse more certain that the wrong word she started with was, in fact, the one blocking her. It is a little scene that many of us have lived, with a friend trying kindly to help and only adding more wrong words to the pile.",
+   "show": {
+    "type": "char",
+    "sprite": "A02",
+    "bg": "street_day",
+    "cap": "Ilse and the customer",
+    "sub": "A kind suggestion"
+   }
+  },
+  {
+   "say": "This is a useful point. When other people offer guesses, they are, in effect, supplying more interlopers. Each wrong suggestion that sounds right can strengthen the crowd around the missing word. The research on blockers suggests that this might be part of why a friend's well-meant guesses sometimes make things worse. That is a hedged idea, and it depends on the person and the word. But it may explain why the person who is stuck so often says, with a tired smile, please stop guessing, it is going to come in a minute.",
+   "show": {
+    "type": "char",
+    "sprite": "A12",
+    "bg": "living_room_day",
+    "cap": "Why guessing can backfire",
+    "sub": "More candidates, more crowding"
+   }
+  },
+  {
+   "say": "There is a hopeful possibility tucked inside all of this. If a wrong word is what holds the right one back, then perhaps the wrong word can fade, given time, or be pushed aside, given some help. That would help to explain why the right word sometimes pops up hours later, when you are thinking about something else. We will come back to that idea later, and look at what the experiments say. For now, it is enough to have met the intruder, and to know that it is not a sign that anything is wrong with you. But first, a closer look at what the brain is doing while all this goes on.",
+   "show": {
+    "type": "char",
+    "sprite": "N20",
+    "bg": "rooftop_dusk",
+    "cap": "A question to carry",
+    "sub": "Can the blocker ever fade?"
+   }
+  }
+ ]
+}
